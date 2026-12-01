@@ -178,9 +178,9 @@ class HomeScreen extends StatelessWidget {
                 const CurriculumHomeCard(), // 토크버스 커리큘럼(2026-11-22 전 언어 공통, CURRICULUM_SPEC)
                 _section(tr('정규과정')),
                 _MenuGrid(items: [
-                  _MenuItem(label: tr('토크버스 커리큘럼'), sub: 'R0~R5', badge: 'TV', color: AppColors.ai,
+                  _MenuItem(label: tr('토크버스 커리큘럼'), sub: '1~5', badge: 'TV', color: AppColors.ai,
                       builder: (_) => const CurriculumScreen()),
-                  _MenuItem(label: tr('언어감각 익히기'), sub: 'L1~L10', badge: 'L', color: AppColors.ai,
+                  _MenuItem(label: tr('언어감각 익히기'), sub: 'S1~S10', badge: 'S', color: AppColors.ai,
                       builder: (_) => const SenseCourseScreen()),
                 ]),
                 _section(tr('기초')),
@@ -211,7 +211,7 @@ class HomeScreen extends StatelessWidget {
                   builder: (context, _) {
                     final items = [
                       if (ContentReady.cliffWords.value)
-                        _MenuItem(label: tr('절벽 단어'), sub: 'R1~R5', badge: 'F', color: AppColors.italia,
+                        _MenuItem(label: tr('절벽 단어'), sub: 'L0A~L3', badge: 'F', color: AppColors.italia,
                             builder: (_) => const WordFreqScreen()),
                       if (ContentReady.topicWords.value)
                         _MenuItem(label: tr('단어'), sub: 'Vocabolario', badge: 'W', color: AppColors.oliva,
@@ -626,7 +626,7 @@ class ExploreTab extends StatelessWidget {
                       badge: 'F',
                       color: AppColors.italia,
                       title: tr('절벽 단어'),
-                      subtitle: 'R1~R5',
+                      subtitle: 'L0A~L3',
                       onTap: () => openPane(context, (_) => const WordFreqScreen()),
                     ),
                   if (ContentReady.topicWords.value)
@@ -668,10 +668,10 @@ class ExploreTab extends StatelessWidget {
                 onTap: () => openPane(context, (_) => const CustomScriptScreen()),
               ),
             _NavRow(
-              badge: 'L',
+              badge: 'S',
               color: AppColors.ai,
               title: tr('언어감각 익히기'),
-              subtitle: tr('L1부터 L10까지 · 영상 → 대화 통째로 외우기'),
+              subtitle: tr('S1부터 S10까지 · 영상 → 대화 통째로 외우기'),
               onTap: () => openPane(context, (_) => const SenseCourseScreen()),
             ),
             _section(tr('문법')),

@@ -27,7 +27,7 @@ class AboutScreen extends StatelessWidget {
       body: ListView(
         padding: EdgeInsets.fromLTRB(16, 12, 16, 24 + bottomInset(context)),
         children: [
-          _Lead(text: tr('이탈리아 영화·드라마 대사에서 자주 나오는 말은 아주 적습니다. 처음 61개 단어가 대사의 55%를 차지하고, 661개면 80%입니다. 그 뒤로는 단어를 아무리 더 외워도 들리는 비율이 조금씩만 오릅니다 — 이 급한 경사를 「절벽」이라 부르고, 절벽이 끝나는 자리마다 구간(R1~R5)을 나눕니다.')),
+          _Lead(text: tr('이탈리아 영화·드라마 대사에서 자주 나오는 말은 아주 적습니다. 처음 61개 단어가 대사의 55%를 차지하고, 661개면 80%입니다. 그 뒤로는 단어를 아무리 더 외워도 들리는 비율이 조금씩만 오릅니다 — 이 급한 경사를 「절벽」이라 부르고, 절벽이 끝나는 자리마다 구간(L0A·L0B·L1~L3)을 나눕니다.')),
           const SizedBox(height: 18),
           _H(tr('1. 단어 기준')),
           const _CliffTable(),
@@ -35,10 +35,10 @@ class AboutScreen extends StatelessWidget {
           _H(tr('2. 산출 방식')),
           _Para(tr('말뭉치 — 이탈리아에서 제작한 영화·드라마의 대사 자막 5,513편(약 3,193만 토큰).')),
           _Para(tr('빈도 — 활용형·여성형·복수형을 기본형으로 합쳐 센 등장 횟수 ÷ 전체 토큰 수. 가중치 없음.')),
-          _Para(tr('구간 — 빈도순으로 누적해 55%·60%·70%·80%에 처음 닿는 순위가 R1·R2·R3·R4 의 끝. 80% 밖은 R5. 이 네 비율은 Talkverse 19개 언어 공통 기준입니다.')),
+          _Para(tr('구간 — 빈도순으로 누적해 55%·60%·70%·80%에 처음 닿는 순위가 L0A·L0B·L1·L2 의 끝. 80% 밖은 L3. 이 네 비율은 Talkverse 19개 언어 공통 기준입니다.')),
           const SizedBox(height: 18),
           _H(tr('3. 앱에서 쓰는 곳')),
-          _Para(tr('절벽 단어 — R1→R5 순서로 20어씩 한 단원. 「회화 단어 포함」을 누르면 회화에 나오는 단어가 「회화」 구간으로 뒤에 붙습니다.')),
+          _Para(tr('절벽 단어 — L0A→L3 순서로 20어씩 한 단원. 「회화 단어 포함」을 누르면 회화에 나오는 단어가 「회화」 구간으로 뒤에 붙습니다.')),
           _Para(tr('회화 — 문장 속 단어를 누르면 뜻을 볼 수 있습니다.')),
           const SizedBox(height: 24),
           Center(child: Text(tr('절벽 기준 · 2026-11-03'), style: const TextStyle(color: AppColors.sumiLight, fontSize: 11, letterSpacing: 2))),
@@ -79,7 +79,7 @@ class _Para extends StatelessWidget {
       );
 }
 
-/// 구간표 — R1~R5: 순위 범위 · 개수 · 누적 %. 막대는 구간 등폭 5칸.
+/// 구간표 — L0A~L3: 순위 범위 · 개수 · 누적 %. 막대는 구간 등폭 5칸.
 class _CliffTable extends StatelessWidget {
   const _CliffTable();
 
@@ -93,10 +93,10 @@ class _CliffTable extends StatelessWidget {
     var prev = 0;
     for (var i = 0; i < 4; i++) {
       final end = kWordCliffs[i];
-      rows.add(('R${i + 1}', '${prev + 1}-$end', '${end - prev}$unit', '${_pct[i]}%'));
+      rows.add((kCliffNames[i], '${prev + 1}-$end', '${end - prev}$unit', '${_pct[i]}%'));
       prev = end;
     }
-    rows.add(('R5', '${prev + 1}-$kWordCap', '${kWordCap - prev}$unit', '≈$kWordCapPct%'));
+    rows.add((kCliffNames[4], '${prev + 1}-$kWordCap', '${kWordCap - prev}$unit', '≈$kWordCapPct%'));
     return Container(
       decoration: BoxDecoration(border: Border.all(color: AppColors.line), borderRadius: BorderRadius.circular(8)),
       child: Column(
@@ -123,7 +123,7 @@ class _CliffTable extends StatelessWidget {
               child: Row(
                 children: [
                   Container(
-                    width: 30,
+                    width: 36,
                     padding: const EdgeInsets.symmetric(vertical: 2),
                     alignment: Alignment.center,
                     decoration: BoxDecoration(color: _colors[i], borderRadius: BorderRadius.circular(2)),
@@ -141,7 +141,7 @@ class _CliffTable extends StatelessWidget {
             ),
           Padding(
             padding: const EdgeInsets.fromLTRB(12, 6, 12, 12),
-            child: Text(tr('기본형 1개 = 단어 1개. R5 는 2,000위에서 끊습니다(누적 약 86.9%).'), style: const TextStyle(color: AppColors.sumiLight, fontSize: 11, height: 1.5)),
+            child: Text(tr('기본형 1개 = 단어 1개. L3 은 2,000위에서 끊습니다(누적 약 86.9%).'), style: const TextStyle(color: AppColors.sumiLight, fontSize: 11, height: 1.5)),
           ),
         ],
       ),

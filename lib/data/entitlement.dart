@@ -38,7 +38,7 @@ class Entitlement {
   /// 문법 스텝 n(1부터)이 열려 있나 — `freeSteps`(기본 2)까지 무료.
   static bool grammarStepOpen(int n) => _paid || n <= _cur.freeSteps;
 
-  /// 언어감각 n급(1부터)이 열려 있나 — `freeSenseLevels`(기본 1)까지 무료.
+  /// 언어감각 n급(1부터)이 열려 있나 — `freeSenseLevels`(앱 안 JSON 5 — 전 언어 S5 까지, 사용자 2026-11-29)까지 무료.
   static bool senseLevelOpen(int n) => _paid || n <= _cur.freeSenseLevels;
 
   /// 열려 있으면 true, 잠겼으면 결제 화면을 띄우고 false.

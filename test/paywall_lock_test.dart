@@ -26,15 +26,15 @@ void main() {
     dir.deleteSync(recursive: true);
   });
 
-  test('앱 안 커리큘럼 JSON rev 2 — 1단계만 무료, freeSteps 2 · freeSenseLevels 1', () {
+  test('앱 안 커리큘럼 JSON rev 4 — 1단계만 무료, freeSteps 2 · freeSenseLevels 5', () {
     final c = CurriculumService.instance;
-    expect(c.configRev, greaterThanOrEqualTo(2));
+    expect(c.configRev, greaterThanOrEqualTo(4));
     expect(c.stages.where((s) => s.free).map((s) => s.id), ['1']);
     expect(c.freeSteps, 2);
-    expect(c.freeSenseLevels, 1);
+    expect(c.freeSenseLevels, 5);
   });
 
-  test('이용권 없음: 1단계·R0·R1 회화·문법 1~2·언어감각 1급만 열림', () {
+  test('이용권 없음: 1단계·R0·R1 회화·문법 1~2·언어감각 S1~S5 만 열림', () {
     expect(Entitlement.stageOpen('1'), isTrue);
     expect(Entitlement.stageOpen('2'), isFalse);
     expect(Entitlement.stageOpen('5'), isFalse);
@@ -45,8 +45,8 @@ void main() {
     expect(svc.list(region: 'R5').any(Entitlement.dialogueOpen), isFalse);
     expect(Entitlement.grammarStepOpen(2), isTrue);
     expect(Entitlement.grammarStepOpen(3), isFalse);
-    expect(Entitlement.senseLevelOpen(1), isTrue);
-    expect(Entitlement.senseLevelOpen(2), isFalse);
+    expect(Entitlement.senseLevelOpen(5), isTrue);
+    expect(Entitlement.senseLevelOpen(6), isFalse);
   });
 
   test('이용권 있으면 전부 열림', () {

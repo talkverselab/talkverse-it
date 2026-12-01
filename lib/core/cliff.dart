@@ -9,7 +9,11 @@ const double kWordCapPct = 86.9;
 /// 한 단원 = 20어.
 const int kWordUnit = 20;
 
-/// 순위 → 구간(R1~R5). 2,000위 밖이면 null.
+/// 화면 이름: 구간 R1~R5 → L0A·L0B·L1·L2·L3(사용자 2026-12-01). 내부 키는 R1~R5 그대로.
+const List<String> kCliffNames = ['L0A', 'L0B', 'L1', 'L2', 'L3'];
+String cliffLabel(String region) => region.startsWith('R') ? kCliffNames[int.parse(region.substring(1)) - 1] : region;
+
+/// 순위 → 구간 내부 키(R1~R5). 2,000위 밖이면 null.
 String? regionOfRank(int rank) {
   if (rank < 1 || rank > kWordCap) return null;
   for (var i = 0; i < kWordCliffs.length; i++) {

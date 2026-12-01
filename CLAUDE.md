@@ -209,3 +209,9 @@ adb -s R3CY20HDN2K install --user 0 -r <apk>
 - 레벨 표시 `DialogueService.levelKo`(레벨 0 첫걸음 … 레벨 5 어휘 완성) — 단어 메뉴의 절벽 R1~R5 와 번호가 다르다.
 - 언어감각 과정 `assets/data/grammar/sense_course.json` + `lib/screens/sense_course_screen.dart`(영상 칸 `video` 비면 「영상 준비 중」, `video_player`). 외국어 단어 퀴즈는 단어장이 비어 있어(§11) 넣지 않음.
 - CI Flutter 는 3.47.7 고정(stable 새 판은 Gradle 9.3.1 을 요구해 실패).
+
+## 17. 화면 이름 — 2026-12-01(사용자 지시, `~/talkverse/VI_STANDARD.md` §1~§3)
+
+- 절벽 구간 화면 이름 = **L0A·L0B·L1·L2·L3**(옛 R1~R5). `cliffLabel`(`lib/core/cliff.dart`) 한 곳. 내부 키 R1~R5·경로·편 id·page id 는 그대로.
+- 언어감각 급 화면 이름 = **S1~S10**(`senseLabel`), 내부 id 는 `L<n>`. 무료는 S5 까지(`freeSenseLevels` 5, 앱 안 커리큘럼 rev 4).
+- 회화 단계 이름은 아직 「레벨 0~5」(커리큘럼 1~5단계) — L1~L4 네 단계로 옮기는 것은 사용자 확정 뒤.
