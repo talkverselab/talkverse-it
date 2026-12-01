@@ -6,6 +6,7 @@ import '../core/pane.dart';
 import '../core/theme.dart';
 import '../data/entitlement.dart';
 import '../services/dialogue_service.dart';
+import '../services/usage.dart';
 import '../services/ko_reading.dart';
 import '../widgets/lemma_chips.dart';
 import '../services/learner_prefs.dart';
@@ -222,6 +223,7 @@ class _DialogueScreenState extends State<DialogueScreen> {
   void initState() {
     super.initState();
     DialogueService.instance.setLastOpened(d.id);
+    Usage.dialogue(d);
   }
 
   @override

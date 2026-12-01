@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../core/l10n.dart';
+import '../services/usage.dart';
 import '../core/embed_env.dart';
 import '../core/platform.dart';
 import '../data/account.dart';
@@ -149,6 +150,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                       textAlign: TextAlign.center,
                       style: const TextStyle(fontSize: 11, color: AppColors.tintaLight, height: 1.4),
                     ),
+                    Text(tr(Usage.storeRefundLine), textAlign: TextAlign.center, style: const TextStyle(fontSize: 11, color: AppColors.tintaLight, height: 1.4)),
                     const LegalLinks(),
                   ]),
                 ),

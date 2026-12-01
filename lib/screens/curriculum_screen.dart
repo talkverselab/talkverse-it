@@ -8,6 +8,7 @@ import '../data/entitlement.dart';
 import '../services/curriculum_service.dart';
 import '../services/tts_service.dart';
 import '../services/dialogue_service.dart';
+import '../services/usage.dart';
 import '../widgets/spanish_decor.dart';
 
 /// 토크버스 커리큘럼 — 전 언어 공통 기준(`~/talkverse/CURRICULUM_SPEC.md`, 2026-11-22). 일본어앱이 기준 구현.
@@ -453,6 +454,12 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
   bool _stop = false;
 
   Dialogue get d => widget.dialogue;
+
+  @override
+  void initState() {
+    super.initState();
+    Usage.dialogue(d);
+  }
 
   @override
   void dispose() {

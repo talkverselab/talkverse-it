@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 
 import '../core/theme.dart';
 import '../data/entitlement.dart';
+import '../services/usage.dart';
 import '../services/ko_reading.dart';
 import '../services/tts_service.dart';
 import '../widgets/spanish_decor.dart';
@@ -113,13 +114,14 @@ class _GrammarHubScreenState extends State<GrammarHubScreen> {
                               : IconButton(
                                   tooltip: tr('테스트'),
                                   icon: const Icon(Icons.quiz, color: AppColors.rojo),
-                                  onPressed: () => Navigator.push(
-                                    context,
-                                    MaterialPageRoute(builder: (_) => GrammarTestScreen(lesson: l)),
-                                  ),
+                                  onPressed: () {
+                                    Usage.grammar(l.number);
+                                    Navigator.push(context, MaterialPageRoute(builder: (_) => GrammarTestScreen(lesson: l)));
+                                  },
                                 ),
                           onTap: () async {
                             if (!await Entitlement.gate(context, Entitlement.grammarStepOpen(l.number)) || !context.mounted) return;
+                            Usage.grammar(l.number);
                             Navigator.push(context, MaterialPageRoute(builder: (_) => GrammarLessonScreen(lesson: l)));
                           },
                         ),

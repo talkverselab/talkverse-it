@@ -215,3 +215,4 @@ adb -s R3CY20HDN2K install --user 0 -r <apk>
 - 절벽 구간 화면 이름 = **L0A·L0B·L1·L2·L3**(옛 R1~R5). `cliffLabel`(`lib/core/cliff.dart`) 한 곳. 내부 키 R1~R5·경로·편 id·page id 는 그대로.
 - 언어감각 급 화면 이름 = **S1~S10**(`senseLabel`), 내부 id 는 `L<n>`. 무료는 S5 까지(`freeSenseLevels` 5, 앱 안 커리큘럼 rev 4).
 - 회화 단계 이름은 아직 「레벨 0~5」(커리큘럼 1~5단계) — L1~L4 네 단계로 옮기는 것은 사용자 확정 뒤.
+- 화면 열람 기록(12-01): `lib/usage_log.dart`(공용 원본 복사, 고치지 말 것)·`lib/services/usage.dart`. 화면 목록 `python3 tools/usage_catalog_it.py` → `tool/usage_catalog.json`, 편·급·잠금이 바뀌면 다시 내고 uk 에 알림.

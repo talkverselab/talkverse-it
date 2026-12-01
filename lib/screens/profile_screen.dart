@@ -7,6 +7,7 @@ import '../core/theme.dart';
 import '../widgets/achievement_desk.dart';
 import '../widgets/spanish_decor.dart';
 import '../core/l10n.dart';
+import '../widgets/usage_rate_tile.dart';
 import '../core/pane.dart';
 import '../embed.dart';
 import '../data/account.dart';
@@ -48,6 +49,7 @@ class ProfileSections extends StatelessWidget {
         _SectionTitle(tr('계정')),
         const SizedBox(height: 8),
         const _AccountSection(),
+        ValueListenableBuilder(valueListenable: Account.user, builder: (_, u, _) => u == null ? const SizedBox.shrink() : UsageRateTile(key: ValueKey(u['id'] ?? u['email']))),
         const SizedBox(height: 16),
         _SectionTitle(tr('성과')),
         const SizedBox(height: 8),

@@ -10,6 +10,7 @@ import '../core/platform.dart';
 import '../core/prefs.dart';
 import '../core/theme.dart';
 import '../data/entitlement.dart';
+import '../services/usage.dart';
 import '../services/ko_reading.dart';
 import '../services/tts_service.dart';
 
@@ -222,7 +223,9 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
   void initState() {
     super.initState();
     SenseCourse.load().then((d) {
-      if (mounted) setState(() => _all = SenseCourse.flat(d));
+      if (!mounted) return;
+      setState(() => _all = SenseCourse.flat(d));
+      Usage.sense(_all![widget.index].$2['id'] as String);
     });
   }
 
