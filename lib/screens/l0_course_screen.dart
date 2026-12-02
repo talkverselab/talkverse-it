@@ -9,12 +9,12 @@ import '../core/prefs.dart';
 import '../core/theme.dart';
 import '../services/ko_reading.dart';
 import '../services/script_sync.dart';
-import '../services/tts_service.dart';
+import '../services/l0_audio.dart';
 import '../services/usage.dart';
 
 /// L0 「자주 쓰는 문장」 — 이탈리아어 화자가 많이 쓰는 문장 200개, 하루 20문장 × 10일(사용자 지시 2026-12-02, 베트남어앱 구조).
 /// 2일차부터 맨 위에 누적 복습: 한국어 뜻을 보고 말해 본 뒤 카드를 뒤집고, 아는 문장만 체크한다. 달성률은 낮아도 그대로 보여 주고 칭찬만 한다.
-/// 자료 `assets/data/sentences/l0_sentences_it.json`(서버 원고가 있으면 그것 — [ScriptSync]). 무료.
+/// 소리는 서버 녹음이 있으면 녹음, 없으면 기기 음성([L0Audio]). 자료 `assets/data/sentences/l0_sentences_it.json`(서버 원고가 있으면 그것 — [ScriptSync]). 무료.
 class L0Item {
   final String id, it, rd, ko;
   const L0Item(this.id, this.it, this.rd, this.ko);
@@ -151,6 +151,7 @@ class _L0DayScreenState extends State<L0DayScreen> {
   @override
   void initState() {
     super.initState();
+    L0Audio.ensureLoaded();
     L0Course.known().then((k) {
       if (mounted) setState(() => _known = k);
     });
@@ -158,7 +159,7 @@ class _L0DayScreenState extends State<L0DayScreen> {
 
   @override
   void dispose() {
-    TtsService.instance.stop();
+    L0Audio.stop();
     super.dispose();
   }
 
@@ -233,7 +234,7 @@ class _L0DayScreenState extends State<L0DayScreen> {
             if (review && !open) {
               setState(() => _flipped.add(x.id));
             }
-            TtsService.instance.speak(x.it);
+            L0Audio.speak(x.it);
           },
           child: Padding(
             padding: const EdgeInsets.fromLTRB(14, 10, 6, 10),

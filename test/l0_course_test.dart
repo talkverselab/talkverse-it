@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:italian_universe/screens/l0_course_screen.dart';
+import 'package:italian_universe/services/l0_audio.dart';
 
 void main() {
   test('L0 자주 쓰는 문장 — 10일 × 20문장, id 겹침 없음, 뜻·독음 있음', () {
@@ -14,6 +15,12 @@ void main() {
     expect({for (final x in all) x.id}.length, all.length);
     expect({for (final x in all) x.it}.length, all.length);
     expect(all.every((x) => x.it.isNotEmpty && x.ko.isNotEmpty && x.rd.isNotEmpty), isTrue);
+  });
+
+  test('녹음은 문장 글자로 찾는다 — l0_ 편만, 구두점·대소문자 무시', () {
+    final m = L0Audio.index('{"base":"https://x/","items":[{"episode":"l0_day1","turn":1,"voice":"f","key":"audio/it/l0/a.mp4","text":"Sì, lo so."},{"episode":"r1_life_a1","turn":1,"voice":"f","key":"audio/it/b.mp4","text":"Ciao!"}]}');
+    expect(m[L0Audio.norm('sì lo so')], 'https://x/audio/it/l0/a.mp4');
+    expect(m.containsKey(L0Audio.norm('Ciao!')), isFalse);
   });
 
   test('달성률 한마디는 낮아도 칭찬', () {
