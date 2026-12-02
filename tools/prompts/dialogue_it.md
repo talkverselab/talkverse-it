@@ -42,7 +42,7 @@
 2. 장면: SNS·DM·언어교류앱·단톡방 채팅을 많이. 채팅 편 턴은 `"ui":"bubble"`, `"at":"21:03"`, 읽씹 `"read": false`, 이모지 1~2개.
 3. 톤: 편마다 외우고 싶은 한 줄, 코믹한 킥 1회, 연애는 설렘·여백(말끝 흐리기·「…」·침묵). **여성이 먼저 다가가는 편을 더 많이**. 금지: 교과서체·번역투·설명하는 대사·다짐/감사 마무리·정리된 AI 말투.
 4. 반전 1회/편: `twist`(턴 번호) + `twist_type` = chaos·slip·reveal·emotion·ignore. **레벨마다 chaos 30% 이상**. 심쿵 한 줄은 연애 편마다, 다른 주제에도 자주(킥과 다른 턴).
-5. 인물: A = 학습자, 이름·국적 고정 금지(`{name}`·`{city}`·`{lang}` 만; `{country}` 는 관사 문제로 전치사 뒤에 쓰지 말 것). B·C = `CHARACTERS.md` 고정 인물 Giulia(다정하지만 놀림, 로마 토박이)·Chiara(수다·손짓·젤라토)·Marco(말수 적은데 한마디가 웃김, 카페 바리스타)·Luca(룸메이트, 축구·스쿠터, 직진). R0 은 친구·연인·룸메이트만, R1 부터는 가게·낯선 사람 장면도 된다(Lei). 레벨 4·5 조연은 이름 있는 새 인물을 쓰면 편 메타 `speakers` 에 쓰고 보고할 것.
+5. 인물: A = 학습자, 이름은 `{name}`(앱 기본 Alex·여성판 Stella — 한국 이름 금지), 국적·출신 문장 금지(「Vengo dalla Corea」·「Sono coreano」 쓰지 않음, 필요하면 「Vengo dall'estero」), 이름·국적 고정 금지(`{name}`·`{city}`·`{lang}` 만; `{country}` 는 관사 문제로 전치사 뒤에 쓰지 말 것). B·C = `CHARACTERS.md` 고정 인물 Giulia(다정하지만 놀림, 로마 토박이)·Chiara(수다·손짓·젤라토)·Marco(말수 적은데 한마디가 웃김, 카페 바리스타)·Luca(룸메이트, 축구·스쿠터, 직진). R0 은 친구·연인·룸메이트만, R1 부터는 가게·낯선 사람 장면도 된다(Lei). 레벨 4·5 조연은 이름 있는 새 인물을 쓰면 편 메타 `speakers` 에 쓰고 보고할 것.
 6. 수위 iOS 12+. 술·질투·가벼운 욕은 드물게 `flags[]`(alcohol·profanity_mild·jealousy·haggle·romance).
 7. **성별판(A9)**: 학습자(A) 본인을 말하거나 학습자를 가리키는 성별 어미가 들어가면 그 턴에 여성판 `it_f`·`ko_f` 를 쓴다(`it` = 남성 학습자판). 피하지 말고 자연스러우면 쓴다(sono stanco/stanca, sei pronto/pronta, sono arrivato/arrivata). rd_f 는 검사기가 채운다. 감정이 다르면 `segs_f`.
 8. **감정 열(B11)**: 턴마다 `emotion`(neutral polite stiff cheerful amused teasing excited surprised shout tsukkomi annoyed sad worried flustered shy gentle). 한 턴에서 감정이 바뀌면 `emotion` 대신 `segs` = [[감정, 본문 조각], …](조각을 이으면 `it` 과 같아야 함, 네 글자 미만 조각 금지 — 짧은 첫 말은 뒷문장과 한 조각). neutral 만 쓰지 말 것.

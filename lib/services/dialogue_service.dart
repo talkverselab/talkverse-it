@@ -141,7 +141,7 @@ class Dialogue {
   String speakerName(String sp) {
     final raw = speakers[sp] ?? sp;
     if (sp == learner || raw.contains('{name}')) {
-      return LearnerPrefs.name.value.isNotEmpty ? LearnerPrefs.name.value : '나';
+      return LearnerPrefs.name.value.isNotEmpty ? LearnerPrefs.name.value : LearnerPrefs.defaultName;
     }
     return raw.replaceAll(RegExp(r'[{}]'), '');
   }

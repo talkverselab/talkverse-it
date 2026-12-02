@@ -22,7 +22,7 @@ Future<void> ensureLearnerName(BuildContext context, {required bool needed}) asy
         content: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
           Text(tr('회화의 화자 「나」 이름으로 쓰입니다. 「나」 탭에서 언제든 바꿀 수 있어요.'), style: const TextStyle(fontSize: 12.5, color: AppColors.sumiLight, height: 1.4)),
           const SizedBox(height: 12),
-          TextField(controller: c, maxLength: 20, autofocus: true, decoration: InputDecoration(hintText: tr('이름 (예: 민준, Mina)'), counterText: '')),
+          TextField(controller: c, maxLength: 20, autofocus: true, decoration: InputDecoration(hintText: tr('이름 (예: Alex, Stella)'), counterText: '')),
           const SizedBox(height: 10),
           SegmentedButton<String>(
             segments: [ButtonSegment(value: 'male', label: Text(tr('남'))), ButtonSegment(value: 'female', label: Text(tr('여')))],

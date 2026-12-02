@@ -15,7 +15,7 @@
    - R5: 새 문법 없음, 생활 어휘(집·일·건강·날씨·여행·돈·가족 행사)를 넓게, 한 줄 14낱말 안쪽.
 5. 낱말: 초보 단계일수록 아주 흔한 낱말만. 어려운 낱말은 한 편에 1~2개까지, 그 줄 note 에 뜻. `expressions:` 의 표현은 대사에 그대로 남긴다.
 6. 굴절 되풀이(가장 중요): 한 편 안에서 같은 동사·형용사가 여러 인칭·시제·성으로 되풀이되게(「Sei stanc{o|a}? — Stanchissim{o|a}. E tu? — Anch'io sono stanca. Luca è più stanco.」). 묻고 답하기·되묻기·제3자에게 옮기기로 자연스럽게. `goal:` 의 굴절 낱말을 쓴다.
-7. 표시: 학습자 A 는 `{name}` 그대로(국적·도시 고정 금지, `{city}`·`{lang}` 은 써도 된다). A 의 성별로 바뀌는 말은 `{남|여}` 로 한 벌에 쓴다(stanc{o|a}, sono arrivat{o|a}, pront{o|a}, caro → car{o|a}). 한국어 칸도 성별로 달라지면 같은 식. 실존 작품·브랜드·인물 금지, 12세 이상. 숫자는 글자로(quindici).
+7. 표시: 학습자 A 는 `{name}` 그대로(앱이 Alex·Stella 로 채움 — 한국 이름 금지, 「Vengo dalla Corea」 같은 출신 문장 금지, 국적·도시 고정 금지, `{city}`·`{lang}` 은 써도 된다). A 의 성별로 바뀌는 말은 `{남|여}` 로 한 벌에 쓴다(stanc{o|a}, sono arrivat{o|a}, pront{o|a}, caro → car{o|a}). 한국어 칸도 성별로 달라지면 같은 식. 실존 작품·브랜드·인물 금지, 12세 이상. 숫자는 글자로(quindici).
 8. 줄 형식: `화자 | 이탈리아어 | 한국어 | note | emotion=… | tags=…` (칸 구분은 앞뒤 공백 있는 ` | `). 채팅 편의 `at=`·`read=` 칸은 그대로 둔다.
    - 한국어 칸은 새 대사에 맞는 자연스러운 한국어 구어(번역투 금지), 말투도 맞춘다(Lei = 존댓말, tu = 반말). ` // ` 는 이탈리아어 칸에만. note 는 그 줄 핵심 하나 「x = 뜻」.
    - emotion: neutral polite stiff cheerful amused teasing excited surprised shout tsukkomi annoyed sad worried flustered shy gentle 중에서. 한 줄 안에서 감정이 바뀌면 대사를 ` // ` 로 나누고 감정도 같은 수만큼 `+` 로 잇는다(예: `Cosa? // Allora vieni con me. | … | emotion=surprised+gentle`).
