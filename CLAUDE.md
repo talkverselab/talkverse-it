@@ -216,3 +216,4 @@ adb -s R3CY20HDN2K install --user 0 -r <apk>
 - 언어감각 급 화면 이름 = **S1~S10**(`senseLabel`), 내부 id 는 `L<n>`. 무료는 S5 까지(`freeSenseLevels` 5, 앱 안 커리큘럼 rev 4).
 - 회화 단계 이름은 아직 「레벨 0~5」(커리큘럼 1~5단계) — L1~L4 네 단계로 옮기는 것은 사용자 확정 뒤.
 - 화면 열람 기록(12-01): `lib/usage_log.dart`(공용 원본 복사, 고치지 말 것)·`lib/services/usage.dart`. 화면 목록 `python3 tools/usage_catalog_it.py` → `tool/usage_catalog.json`, 편·급·잠금이 바뀌면 다시 내고 uk 에 알림.
+- L0 「자주 쓰는 문장」(12-02 사용자 지시, 검수 없이 바로 게시): `assets/data/sentences/l0_sentences_it.json` 200문장(하루 20 × 10일) + `lib/screens/l0_course_screen.dart`(2일차부터 누적 복습·달성률·칭찬). 무료, 화면 ID `l0/day<n>`. 문장을 바꾸면 화면 목록을 다시 낸다.

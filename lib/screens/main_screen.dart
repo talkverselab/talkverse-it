@@ -18,6 +18,7 @@ import 'dialogue_screen.dart';
 import 'episode_screen.dart';
 import 'grammar_lesson_screen.dart';
 import 'profile_screen.dart';
+import 'l0_course_screen.dart';
 import 'sense_course_screen.dart';
 import 'sentence_flashcard_screen.dart';
 import 'speaking_practice_screen.dart';
@@ -180,6 +181,8 @@ class HomeScreen extends StatelessWidget {
                 _MenuGrid(items: [
                   _MenuItem(label: tr('토크버스 커리큘럼'), sub: '1~5', badge: 'TV', color: AppColors.ai,
                       builder: (_) => const CurriculumScreen()),
+                  _MenuItem(label: tr('L0 자주 쓰는 문장'), sub: tr('200문장 · 하루 20'), badge: 'L0', color: AppColors.beni,
+                      builder: (_) => const L0CourseScreen()),
                   _MenuItem(label: tr('언어감각 익히기'), sub: 'S1~S10', badge: 'S', color: AppColors.ai,
                       builder: (_) => const SenseCourseScreen()),
                 ]),
@@ -667,6 +670,13 @@ class ExploreTab extends StatelessWidget {
                 subtitle: tr('주제·상황·레벨 → 나만의 1편 · 첫 편 무료'),
                 onTap: () => openPane(context, (_) => const CustomScriptScreen()),
               ),
+            _NavRow(
+              badge: 'L0',
+              color: AppColors.beni,
+              title: tr('L0 자주 쓰는 문장'),
+              subtitle: tr('200문장 · 하루 20문장 · 2일차부터 누적 복습'),
+              onTap: () => openPane(context, (_) => const L0CourseScreen()),
+            ),
             _NavRow(
               badge: 'S',
               color: AppColors.ai,
