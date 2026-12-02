@@ -22,7 +22,7 @@ void main() {
     expect(d.turns.first.tl, isNotEmpty);
     expect(d.turns.first.rd, isNotEmpty);
     // A = 학습자: 이름은 프로필(없으면 「나」), 목소리는 프로필 성별. B = 인물 성별.
-    expect(d.speakerName('A'), '나');
+    expect(d.speakerName('A'), 'Alex'); // 이름이 비면 기본 이름(남 Alex · 여 Stella)
     expect(d.speakerName('B'), 'Chiara');
     await LearnerPrefs.setGender('female');
     expect(d.voiceGender('A'), 'female');
