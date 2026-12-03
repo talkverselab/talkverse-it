@@ -1,6 +1,8 @@
 import '../services/dialogue_audio.dart';
 import 'package:flutter/material.dart';
 
+import 'dialogue_screen.dart';
+
 import '../core/l10n.dart';
 import '../core/pane.dart';
 import '../core/platform.dart';
@@ -372,7 +374,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
             }),
           ),
         TextButton.icon(
-          onPressed: () => setState(() => _picked.addAll(recommend(list, passed, _picked, _pickCount))),
+          onPressed: () => setState(() => _picked.addAll(recommend(list.where(Entitlement.dialogueOpen).toList(), passed, _picked, _pickCount))),
           icon: const Icon(Icons.auto_awesome, size: 16),
           label: Text(tr('추천으로 채우기')),
         ),
@@ -391,14 +393,16 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
         _card(
           selected: _picked.contains(d.id),
           onTap: () => setState(() {
-            if (_picked.contains(d.id)) {
+            if (!Entitlement.dialogueOpen(d)) {
+              Entitlement.showPaywall(context).then((_) => mounted ? setState(() {}) : null); // 잠긴 편은 코스에 넣지 않는다
+            } else if (_picked.contains(d.id)) {
               _picked.remove(d.id);
             } else if (_picked.length < _pickCount) {
               _picked.add(d.id);
             }
           }),
           child: Row(children: [
-            Icon(_picked.contains(d.id) ? Icons.check_box : Icons.check_box_outline_blank, color: _picked.contains(d.id) ? AppColors.beni : AppColors.muted),
+            Entitlement.dialogueOpen(d) ? Icon(_picked.contains(d.id) ? Icons.check_box : Icons.check_box_outline_blank, color: _picked.contains(d.id) ? AppColors.beni : AppColors.muted) : const LockBadge(size: 22),
             const SizedBox(width: 8),
             Text(d.emoji, style: const TextStyle(fontSize: 20)),
             const SizedBox(width: 8),
@@ -504,6 +508,8 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
 
   @override
   Widget build(BuildContext context) {
+    // 잠긴 편은 본문 대신 자물쇠 안내 — 정규과정으로 들어와도 열리지 않게(목록이 아니라 편을 여는 화면에서 막는다, 12-03)
+    if (!Entitlement.dialogueOpen(d)) return LockedDialogue(dialogue: d);
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(

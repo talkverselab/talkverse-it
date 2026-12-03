@@ -12,12 +12,12 @@
   },
   {
    "page": "r0_friends_a3",
-   "tier": "free",
+   "tier": "pro",
    "title": "커피는 네가 해"
   },
   {
    "page": "r0_friends_a4",
-   "tier": "free",
+   "tier": "pro",
    "title": "혼자 말하기 연습"
   },
   {
@@ -32,12 +32,12 @@
   },
   {
    "page": "r0_life_a3",
-   "tier": "free",
+   "tier": "pro",
    "title": "전부 분홍색"
   },
   {
    "page": "r0_life_a4",
-   "tier": "free",
+   "tier": "pro",
    "title": "다 끝났어"
   },
   {
@@ -52,12 +52,12 @@
   },
   {
    "page": "r0_love_a3",
-   "tier": "free",
+   "tier": "pro",
    "title": "안녕, 자기야"
   },
   {
    "page": "r0_love_a4",
-   "tier": "free",
+   "tier": "pro",
    "title": "너 말고, 루카"
   },
   {
@@ -72,17 +72,17 @@
   },
   {
    "page": "r1_friends_a2",
-   "tier": "free",
+   "tier": "pro",
    "title": "스쿠터는 줄리아네서 자는 중"
   },
   {
    "page": "r1_friends_a3",
-   "tier": "free",
+   "tier": "pro",
    "title": "엄마표 파스타"
   },
   {
    "page": "r1_friends_b1",
-   "tier": "free",
+   "tier": "pro",
    "title": "소금 커피"
   },
   {
@@ -92,7 +92,7 @@
   },
   {
    "page": "r1_life_a2",
-   "tier": "free",
+   "tier": "pro",
    "title": "바나나 초상화"
   },
   {
@@ -102,12 +102,12 @@
   },
   {
    "page": "r1_love_a2",
-   "tier": "free",
+   "tier": "pro",
    "title": "우리 저녁, 누가 먹었어?"
   },
   {
    "page": "r1_love_a3",
-   "tier": "free",
+   "tier": "pro",
    "title": "「금방 올게」"
   },
   {
@@ -117,7 +117,7 @@
   },
   {
    "page": "r1_survival_s2",
-   "tier": "free",
+   "tier": "pro",
    "title": "선생님도 한 시간"
   },
   {
@@ -132,7 +132,7 @@
   },
   {
    "page": "r2_friends_c1",
-   "tier": "pro",
+   "tier": "free",
    "title": "마르코네 앞에서"
   },
   {
@@ -152,7 +152,7 @@
   },
   {
    "page": "r2_life_c1",
-   "tier": "pro",
+   "tier": "free",
    "title": "오늘 저녁은 내가"
   },
   {
@@ -162,7 +162,7 @@
   },
   {
    "page": "r2_love_c1",
-   "tier": "pro",
+   "tier": "free",
    "title": "갤러리 절반"
   },
   {
@@ -182,17 +182,17 @@
   },
   {
    "page": "r2_travel_c1",
-   "tier": "pro",
+   "tier": "free",
    "title": "벌써 보고 싶어"
   },
   {
    "page": "r2_work_c1",
-   "tier": "pro",
+   "tier": "free",
    "title": "마르코 대신 출근"
   },
   {
    "page": "r3_friends_a1",
-   "tier": "pro",
+   "tier": "free",
    "title": "폰들은 어디 갔지?"
   },
   {
@@ -212,7 +212,7 @@
   },
   {
    "page": "r3_life_a1",
-   "tier": "pro",
+   "tier": "free",
    "title": "할머니 이름이 줄리아랑 마르코?"
   },
   {
@@ -222,7 +222,7 @@
   },
   {
    "page": "r3_love_a1",
-   "tier": "pro",
+   "tier": "free",
    "title": "내일 너희 뭐 해?"
   },
   {
@@ -237,7 +237,7 @@
   },
   {
    "page": "r3_survival_s1",
-   "tier": "pro",
+   "tier": "free",
    "title": "「네」라고 했을 뿐인데 (둘이서)"
   },
   {
@@ -247,17 +247,17 @@
   },
   {
    "page": "r3_travel_a1",
-   "tier": "pro",
+   "tier": "free",
    "title": "역 앞의 엄청 예쁜 여자들"
   },
   {
    "page": "r4_culture_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "일요일 점심의 스파게티"
   },
   {
    "page": "r4_friends_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "오토바이는 어디에"
   },
   {
@@ -267,12 +267,12 @@
   },
   {
    "page": "r4_life_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "엄마가 보낸 택배"
   },
   {
    "page": "r4_love_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "우산을 두고 온 이유"
   },
   {
@@ -282,7 +282,7 @@
   },
   {
    "page": "r4_travel_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "두 시간 잔 기차"
   },
   {

@@ -237,7 +237,7 @@ class _DialogueScreenState extends State<DialogueScreen> {
 
   @override
   Widget build(BuildContext context) {
-    if (!Entitlement.dialogueOpen(d)) return _Locked(dialogue: d);
+    if (!Entitlement.dialogueOpen(d)) return LockedDialogue(dialogue: d);
     final wide = isWide(context);
     return Scaffold(
       backgroundColor: AppColors.washi,
@@ -376,14 +376,14 @@ class _Bubble extends StatelessWidget {
 }
 
 /// 잠긴 편(이용권 필요, PAYWALL_SPEC §3) — 무엇인지 보여 주고 결제 화면으로.
-class _Locked extends StatefulWidget {
+class LockedDialogue extends StatefulWidget {
   final Dialogue dialogue;
-  const _Locked({required this.dialogue});
+  const LockedDialogue({super.key, required this.dialogue});
   @override
-  State<_Locked> createState() => _LockedState();
+  State<LockedDialogue> createState() => LockedDialogueState();
 }
 
-class _LockedState extends State<_Locked> {
+class LockedDialogueState extends State<LockedDialogue> {
   @override
   Widget build(BuildContext context) {
     final d = widget.dialogue;

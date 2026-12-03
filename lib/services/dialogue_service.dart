@@ -98,6 +98,9 @@ class Dialogue {
   final List<String> expressions;
   final List<DialogueTurn> turns;
   final String? art;
+
+  /// 이용권 없이 열리는 편(편 자료 `free` — 서버 원고로 바꿀 수 있다. 무료 = L1 절반·L2~L4 다섯 편씩, 12-03).
+  final bool free;
   const Dialogue({
     required this.id,
     required this.region,
@@ -111,6 +114,7 @@ class Dialogue {
     required this.expressions,
     required this.turns,
     this.art,
+    this.free = false,
   });
 
   /// 남자 인물(목소리 성별) — 고정 인물 `CHARACTERS.md`. 그 밖은 여자.
@@ -120,6 +124,7 @@ class Dialogue {
     final speakers = ((j['speakers'] as Map?) ?? const {}).map((k, v) => MapEntry(k.toString(), v.toString()));
     return Dialogue(
       id: j['id'] as String,
+      free: j['free'] == true,
       region: j['region'] as String? ?? 'R1',
       island: j['island'] as String? ?? '',
       kind: j['kind'] as String? ?? 'short',

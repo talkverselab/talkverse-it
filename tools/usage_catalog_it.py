@@ -6,11 +6,10 @@ import glob, json, os, re, sys
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 J = lambda p: json.load(open(p, encoding='utf-8'))
 cur = J(f'{R}/assets/curriculum_it.json')
-free_ids = {i for s in cur['stages'] if s.get('free') for i in s['dialogueIds']}
 pages = []
 add = lambda page, free, title: pages.append({'page': page, 'tier': 'free' if free else 'pro', 'title': title})
 for f in sorted(glob.glob(f'{R}/assets/data/dialogues/R*/*/*.json')):
-    d = J(f); add(d['id'], d['id'] in free_ids, d.get('title') or d['id'])
+    d = J(f); add(d['id'], d.get('free') is True, d.get('title') or d['id'])  # 무료 = 편 자료의 free 표시(12-03)
 for i, lv in enumerate(l for l in J(f'{R}/assets/data/grammar/sense_course.json')['levels'] if l.get('lessons')):
     for ls in lv['lessons']:
         add(f"sense/{ls['id']}", i < cur['freeSenseLevels'], f"S{lv['id'][1:]} {ls.get('title', '')}".strip())

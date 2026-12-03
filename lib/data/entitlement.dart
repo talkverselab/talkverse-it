@@ -27,9 +27,11 @@ class Entitlement {
     return _paid || (_cur.stageById(st)?.free ?? st == '1');
   }
 
-  /// 회화 편이 열려 있나 — 무료 단계에 든 편(커리큘럼 JSON 이 없으면 R0·R1) 또는 이용권.
+  /// 회화 편이 열려 있나 — 편 자료의 무료 표시(`free`) 또는 이용권. 표시가 하나도 없는 옛 원고면 무료 단계에 든 편.
   static bool dialogueOpen(Dialogue d) {
     if (_paid) return true;
+    // 편 자료에 무료 표시가 하나라도 있으면 그것이 기준(L1 절반·L2~L4 다섯 편씩, 12-03 전 언어 공통)
+    if (DialogueService.instance.all.any((x) => x.free)) return d.free;
     final st = _cur.stages;
     if (st.isEmpty) return d.region == 'R0' || d.region == 'R1';
     return st.any((s) => s.free && s.dialogueIds.contains(d.id));

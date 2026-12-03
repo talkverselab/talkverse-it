@@ -34,15 +34,17 @@ void main() {
     expect(c.freeSenseLevels, 5);
   });
 
-  test('이용권 없음: 1단계·R0·R1 회화·문법 1~2·언어감각 S1~S5 만 열림', () {
+  test('이용권 없음: 무료 표시가 있는 회화(L1 절반 13편·L2~L4 다섯 편씩)·문법 1~2·언어감각 S1~S5 만 열림', () {
     expect(Entitlement.stageOpen('1'), isTrue);
     expect(Entitlement.stageOpen('2'), isFalse);
     expect(Entitlement.stageOpen('5'), isFalse);
     final svc = DialogueService.instance;
-    expect(svc.list(region: 'R0').every(Entitlement.dialogueOpen), isTrue);
-    expect(svc.list(region: 'R1').every(Entitlement.dialogueOpen), isTrue);
-    expect(svc.list(region: 'R2').any(Entitlement.dialogueOpen), isFalse);
-    expect(svc.list(region: 'R5').any(Entitlement.dialogueOpen), isFalse);
+    int open(List<String> rs) => [for (final r in rs) ...svc.list(region: r)].where(Entitlement.dialogueOpen).length;
+    expect(open(['R0', 'R1']), 13); // L1 = 레벨 0·1, 26편의 절반
+    expect(open(['R2']), 5);
+    expect(open(['R3']), 5);
+    expect(open(['R4', 'R5']), 5);
+    expect(svc.list().where(Entitlement.dialogueOpen).every((d) => d.free), isTrue);
     expect(Entitlement.grammarStepOpen(2), isTrue);
     expect(Entitlement.grammarStepOpen(3), isFalse);
     expect(Entitlement.senseLevelOpen(5), isTrue);
