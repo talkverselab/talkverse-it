@@ -44,6 +44,7 @@ def current():
         + sorted(glob.glob(str(DATA / 'grammar/lesson[0-9]*.json')))  # 문법 스텝(2026-11-23 사용자 「DB업데이트 하면서 업뎃」)
     # 자주 쓰는 문장(L0)·주제 낱말 묶음도 서버 원고로(12-03 베트남어 체크리스트 1-3 — 앱은 ScriptSync 로 읽는다)
     paths += sorted(glob.glob(str(DATA / 'sentences/*.json'))) + sorted(glob.glob(str(DATA / 'vocab/*.json')))
+    paths += sorted(glob.glob(str(DATA / 'i18n/*.json')))  # 화면 문구 번역 묶음(12-03 화면 언어 21개 — tools/i18n/pack_ui.py 가 만든다)
     out = {}
     for p in paths:
         b = Path(p).read_bytes()

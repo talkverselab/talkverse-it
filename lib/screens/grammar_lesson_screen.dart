@@ -45,7 +45,7 @@ class GrammarLesson {
       final rel = 'grammar/lesson$i.json';
       if (sync.removed.contains(rel)) continue;
       try {
-        final d = json.decode(await sync.load(rel)) as Map<String, dynamic>;
+        final d = UiLang.deep(json.decode(await sync.load(rel))) as Map<String, dynamic>;
         final l = GrammarLesson(
           (d['lesson'] as num?)?.toInt() ?? i,
           d['title'] as String? ?? trf('문법 {0}', [i]),

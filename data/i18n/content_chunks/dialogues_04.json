@@ -1,0 +1,966 @@
+[
+{
+"ko": "커피 하실래요?",
+"it": "Vuole un caffè?"
+},
+{
+"ko": "여기, 내가 받을게.",
+"it": "Ecco, lo prendo."
+},
+{
+"ko": "Guardate = 보세요",
+"it": "Guardate mentre lo faccio."
+},
+{
+"ko": "만드는 동안 보세요.",
+"it": "Guardate mentre lo faccio."
+},
+{
+"ko": "보여 줘. 어제 다 안 마셨어.",
+"it": "Fammi vedere. Non l'hanno finita ieri."
+},
+{
+"ko": "ho messo = 넣었다(mettere 근과거)",
+"it": "Cosa? Ho messo troppo sale!"
+},
+{
+"ko": "뭐? 소금을 너무 많이 넣었어!",
+"it": "Cosa? Ho messo troppo sale!"
+},
+{
+"ko": "salato = 짠",
+"it": "È salato! Ma dai."
+},
+{
+"ko": "짜! 에이.",
+"it": "È salato! Ma dai."
+},
+{
+"ko": "할머니 이름이 줄리아랑 마르코?"
+},
+{
+"ko": "R1 「할머니 이름이 줄리아?」의 복수판. 이번엔 학습자와 키아라가 같이 새벽에 들어왔고, 식탁 위에 장미가 두 송이"
+},
+{
+"ko": "그래머2: R1 같은 문장을 복수로 — siete usciti/siamo usciti · le portate/le portiamo · nonna/nonne · ci piacciono (새 단어 0)"
+},
+{
+"ko": "안녕, 늦게 들어왔어?",
+"it": "Ehi, siete tornati tardi?"
+},
+{
+"ko": "siamo tornati / e = 들어온",
+"it": "Sì, siamo tornati insieme."
+},
+{
+"ko": "응, 같이 들어왔어.",
+"it": "Sì, siamo tornati insieme."
+},
+{
+"ko": "le rose = 장미들",
+"it": "Le rose sulla tavola?"
+},
+{
+"ko": "식탁 위 장미들?",
+"it": "Le rose sulla tavola?"
+},
+{
+"ko": "ci piacciono = 좋아해",
+"it": "Ci piacciono tanto, boh."
+},
+{
+"ko": "우리 정말 좋아해, 뭐.",
+"it": "Ci piacciono tanto, boh."
+},
+{
+"ko": "Le portate = 가져가",
+"it": "Le portate alle nonne?"
+},
+{
+"ko": "할머니들께 가져가?",
+"it": "Le portate alle nonne?"
+},
+{
+"ko": "le portiamo = 가져가",
+"it": "Sì, le portiamo alle nonne. Giulia e Marco!"
+},
+{
+"ko": "응, 할머니들께 가져가. 줄리아랑 마르코!",
+"it": "Sì, le portiamo alle nonne. Giulia e Marco!"
+},
+{
+"ko": "Va bene = 괜찮아",
+"it": "Va bene. Per le nonne."
+},
+{
+"ko": "괜찮아. 할머니들 위해.",
+"it": "Va bene. Per le nonne."
+},
+{
+"ko": "le nonne = 할머니들",
+"it": "Cosa? Le nonne?"
+},
+{
+"ko": "뭐? 할머니들?",
+"it": "Cosa? Le nonne?"
+},
+{
+"ko": "바나나 초상화 두 장"
+},
+{
+"ko": "R1 「바나나 초상화」의 복수판. 평일 오후 키아라의 작은 화실. 미대생 키아라가 학습자와 루카를 함께 그려 주겠다며 불렀다"
+},
+{
+"ko": "그래머2: R1 같은 문장을 복수로 — siete arrivati · vi aspetto · siamo pronti/sono pronta · ci disegni · non parlate · due banane · le porterò · vorremmo (새 단어 0) · 표현 Ehi · Ecco · Scusa"
+},
+{
+"ko": "siete arrivati = 너희 도착했어",
+"it": "Ehi, siete arrivati tardi?"
+},
+{
+"ko": "야, 너희 늦게 왔어?",
+"it": "Ehi, siete arrivati tardi?"
+},
+{
+"ko": "siamo = 우리는",
+"it": "Sì, siamo pronti adesso."
+},
+{
+"ko": "응, 우리 지금 준비됐어.",
+"it": "Sì, siamo pronti adesso."
+},
+{
+"ko": "vi = 너희를",
+"it": "Vi aspetto. Sono pronta. Ecco le banane."
+},
+{
+"ko": "너희 기다려. 나 준비됐어. 여기 바나나.",
+"it": "Vi aspetto. Sono pronta. Ecco le banane."
+},
+{
+"ko": "mi piacciono = 나는 좋아해",
+"it": "Mi piacciono le banane!"
+},
+{
+"ko": "나 바나나 좋아해!",
+"it": "Mi piacciono le banane!"
+},
+{
+"ko": "pure = ~도",
+"it": "A me pure. Prendo due banane."
+},
+{
+"ko": "나도. 바나나 두 개 가져.",
+"it": "A me pure. Prendo due banane."
+},
+{
+"ko": "le = 정관사 여성 복수",
+"it": "Le banane gialle sono belle!"
+},
+{
+"ko": "노란 바나나가 진짜 예뻐!",
+"it": "Le banane gialle sono belle!"
+},
+{
+"ko": "non parlate = 말하지 마",
+"it": "Scusa. Non parlate. Disegno solo le banane."
+},
+{
+"ko": "미안. 말하지 마. 바나나만 그릴게.",
+"it": "Scusa. Non parlate. Disegno solo le banane."
+},
+{
+"ko": "vorremmo = 우리는",
+"it": "Ma noi vorremmo parlare."
+},
+{
+"ko": "하지만 우리도 말하고 싶어.",
+"it": "Ma noi vorremmo parlare."
+},
+{
+"ko": "내일 너희 뭐 해?"
+},
+{
+"ko": "R1 「내일 뭐 해?」의 복수판. 해 질 녘 강변 벤치에 학습자와 루카가 앉아 있다. 줄리아가 한참 머뭇거리다 둘에게 먼저 말을 꺼낸다"
+},
+{
+"ko": "그래머2: R1 같은 문장을 복수로 — fate · passiamo · vi porterò · ci porti · vi piace · non sappiamo · voi mi guardate (새 단어 0) · 표현 Senti · Allora · Tranquilli"
+},
+{
+"ko": "fate = 너희 하다",
+"it": "Senti, voi cosa fate domani?"
+},
+{
+"ko": "들어봐, 너희 내일 뭐 해?",
+"it": "Senti, voi cosa fate domani?"
+},
+{
+"ko": "non sappiamo = 우리는 모르다",
+"it": "Non sappiamo. Non abbiamo piani."
+},
+{
+"ko": "몰라. 별 계획 없어.",
+"it": "Non sappiamo. Non abbiamo piani."
+},
+{
+"ko": "vi porterò = 너희를 데려갈게",
+"it": "Allora vi porterò in centro."
+},
+{
+"ko": "그럼 너희 시내로 데려갈게.",
+"it": "Allora vi porterò in centro."
+},
+{
+"ko": "ci = 우리를",
+"it": "Ci porti anche al fiume?"
+},
+{
+"ko": "강가에도 데려가 줄 거야?",
+"it": "Ci porti anche al fiume?"
+},
+{
+"ko": "vi piace = 너희는 좋아하다",
+"it": "Vi piace il fiume di sera?"
+},
+{
+"ko": "너희 저녁 강 좋아해?",
+"it": "Vi piace il fiume di sera?"
+},
+{
+"ko": "ci piace = 우리는 좋아하다",
+"it": "Sì, ci piace tanto."
+},
+{
+"ko": "응, 우리 정말 좋아해.",
+"it": "Sì, ci piace tanto."
+},
+{
+"ko": "passiamo = 우리 보내다",
+"it": "Tranquilli. Passiamo la sera insieme?"
+},
+{
+"ko": "걱정 마. 저녁 같이 보낼래?",
+"it": "Tranquilli. Passiamo la sera insieme?"
+},
+{
+"ko": "passiamo = 우리는 보내다",
+"it": "Passiamo la sera noi due. Oh, scusa Luca."
+},
+{
+"ko": "우리 둘만 저녁 보내자. 아, 미안 루카.",
+"it": "Passiamo la sera noi due. Oh, scusa Luca."
+},
+{
+"ko": "우리 저녁, 누가 먹었어? (어머님 오신 날)"
+},
+{
+"ko": "R1 「우리 저녁, 누가 먹었어?」의 존댓말판. 학습자가 하루 종일 저녁을 차려 놓고 줄리아와 줄리아 어머니를 초대했다. 룸메이트 루카는 나갔다고 했는데…"
+},
+{
+"ko": "그래머2: Lei 존댓말 — per Lei · Ha fatto (3인칭 = Lei 꼴) · mi scusi, voi — per voi · per noi (새 단어 0) · 표현 Ecco · Mamma mia · Lascia stare"
+},
+{
+"ko": "여기, 어머님께 저녁 차렸어요!",
+"it": "Ecco, ho fatto la cena per Lei!"
+},
+{
+"ko": "맙소사, 엄마 좋아하시겠네!",
+"it": "Mamma mia, mamma sarà contenta!"
+},
+{
+"ko": "per voi = 너희를 위해",
+"it": "Per voi e per noi."
+},
+{
+"ko": "두 분이랑 우리 거예요.",
+"it": "Per voi e per noi."
+},
+{
+"ko": "Ha fatto = 했다",
+"it": "Ha fatto tutto Lei?"
+},
+{
+"ko": "이거 다 혼자 하셨어요?",
+"it": "Ha fatto tutto Lei?"
+},
+{
+"ko": "l'ho mangiata = 내가 그걸 먹었다",
+"it": "Sono qui! Io l'ho mangiata! 😳"
+},
+{
+"ko": "나 여기 있어! 내가 먹었어! 😳",
+"it": "Sono qui! Io l'ho mangiata! 😳"
+},
+{
+"ko": "per Lei = 그분(Lei)을 위해",
+"it": "Cosa? Hai mangiato quella per Lei?"
+},
+{
+"ko": "뭐? 어머님 드릴 걸 먹었어?",
+"it": "Cosa? Hai mangiato quella per Lei?"
+},
+{
+"ko": "mi scusi = 실례합니다",
+"it": "Scusa. Mi scusi, signora."
+},
+{
+"ko": "미안. 아, 죄송합니다 어머님.",
+"it": "Scusa. Mi scusi, signora."
+},
+{
+"ko": "Lascia stare = 됐어",
+"it": "Lascia stare, è divertente."
+},
+{
+"ko": "됐어, 신경 쓰지 마. 웃기네.",
+"it": "Lascia stare, è divertente."
+},
+{
+"ko": "「금방 올게」 (둘이서)"
+},
+{
+"ko": "R1 「금방 올게」의 복수판. 학습자와 루카가 내일 루카 고향에 같이 내려가는 전날 밤, 줄리아와 키아라가 집 앞에서 머뭇거린다"
+},
+{
+"ko": "그래머2: R1 같은 문장을 복수로 — tornate/torniamo · siete pronti/siamo pronti · dite · possiamo · diteci · ci piace · ci piacete (새 단어 0) · 표현 Ehi · Allora · Certo"
+},
+{
+"ko": "tornate = 너희 돌아온다",
+"it": "Ehi, quando tornate?"
+},
+{
+"ko": "야, 언제 돌아와?",
+"it": "Ehi, quando tornate?"
+},
+{
+"ko": "abbiamo fatto = 우리가 했다",
+"it": "No, non abbiamo ancora fatto le valigie."
+},
+{
+"ko": "아니, 아직 짐 안 쌌어.",
+"it": "No, non abbiamo ancora fatto le valigie."
+},
+{
+"ko": "scappate = 너희 도망가",
+"it": "Allora, scappate senza di noi!"
+},
+{
+"ko": "그럼, 우리 없이 도망가!",
+"it": "Allora, scappate senza di noi!"
+},
+{
+"ko": "torniamo = 우리 돌아온다",
+"it": "Sì, torniamo tra due giorni."
+},
+{
+"ko": "응, 우리 이틀 뒤에 돌아와.",
+"it": "Sì, torniamo tra due giorni."
+},
+{
+"ko": "diteci = 우리에게 말해",
+"it": "Diteci quando tornate, ok?"
+},
+{
+"ko": "너희 언제 돌아오는지 말해, 알겠지?",
+"it": "Diteci quando tornate, ok?"
+},
+{
+"ko": "vi diciamo = 너희에게 말하다",
+"it": "Vi diciamo quando torniamo, dai."
+},
+{
+"ko": "돌아오는 날 바로 연락할게, 에이.",
+"it": "Vi diciamo quando torniamo, dai."
+},
+{
+"ko": "ci piacete = 우리가 너희를 좋아한다",
+"it": "Ci piacete tanto. Tornate presto, ok?"
+},
+{
+"ko": "우리 너희 정말 좋아해. 빨리 돌아와, 알겠지?",
+"it": "Ci piacete tanto. Tornate presto, ok?"
+},
+{
+"ko": "piacete = 너희를 좋아한다",
+"it": "Anche a noi piacete."
+},
+{
+"ko": "우리도 너희 좋아해.",
+"it": "Anche a noi piacete."
+},
+{
+"ko": "「네」라고 했을 뿐인데 (둘이서)"
+},
+{
+"ko": "R1 바 편의 복수판. 학습자와 키아라가 같이 바에 왔고, 마르코의 질문에 둘 다 「네」만 한다"
+},
+{
+"ko": "그래머2: 같은 문장을 복수로 — prendete·prendiamo · li volete · capite·capiamo (새 단어 0)"
+},
+{
+"ko": "prendete = 여러분 드시다",
+"it": "Prendete un caffè?"
+},
+{
+"ko": "커피 드시겠어요?",
+"it": "Prendete un caffè?"
+},
+{
+"ko": "due caffè = 커피 두 잔",
+"it": "Sì, due caffè, per favore!"
+},
+{
+"ko": "네, 커피 두 잔 주세요!",
+"it": "Sì, due caffè, per favore!"
+},
+{
+"ko": "li volete = 그것들을 여러분 원하다",
+"it": "Scusi, li volete con zucchero?"
+},
+{
+"ko": "실례합니다, 설탕 넣으실래요?",
+"it": "Scusi, li volete con zucchero?"
+},
+{
+"ko": "va bene = 괜찮다",
+"it": "Sì, va bene."
+},
+{
+"ko": "네, 괜찮아요.",
+"it": "Sì, va bene."
+},
+{
+"ko": "capite = 여러분 이해하다",
+"it": "Capite bene? Dite solo sì."
+},
+{
+"ko": "잘 이해하세요? 네만 하시네요.",
+"it": "Capite bene? Dite solo sì."
+},
+{
+"ko": "capiamo = 우리 이해하다",
+"it": "Sì, capiamo tutto!"
+},
+{
+"ko": "네, 우리 다 이해해요!",
+"it": "Sì, capiamo tutto!"
+},
+{
+"ko": "prendete = 너희 주문하다",
+"it": "Allora prendete tutto il menu?"
+},
+{
+"ko": "그럼 메뉴 전부 드시겠어요?",
+"it": "Allora prendete tutto il menu?"
+},
+{
+"ko": "solo = ~만",
+"it": "No, solo due caffè!"
+},
+{
+"ko": "아니, 커피 두 잔만요!",
+"it": "No, solo due caffè!"
+},
+{
+"ko": "선생님도 한 시간 (둘이서)"
+},
+{
+"ko": "R1 「선생님도 한 시간」의 복수판. 이번엔 학습자와 루카가 둘 다 머리가 아파서 브루니 선생님을 찾아왔다"
+},
+{
+"ko": "그래머2: R1 같은 문장을 복수로 — state/stiamo · abbiamo · avete fatto · abbiamo guardato i telefoni · avete dormito · guardate · paghiamo (새 단어 0) · 표현 Allora · Boh · Guardate"
+},
+{
+"ko": "state = 너희 상태다",
+"it": "Allora, come state oggi?"
+},
+{
+"ko": "그럼, 어디가 불편하세요?",
+"it": "Allora, come state oggi?"
+},
+{
+"ko": "stiamo = 우리는, abbiamo = 우리는 가지다",
+"it": "Stiamo male. Abbiamo mal di testa."
+},
+{
+"ko": "몸이 안 좋아요. 머리가 아파요.",
+"it": "Stiamo male. Abbiamo mal di testa."
+},
+{
+"ko": "avete fatto = 너희 했다",
+"it": "Avete fatto qualcosa ieri?"
+},
+{
+"ko": "어제 뭘 하셨나요?",
+"it": "Avete fatto qualcosa ieri?"
+},
+{
+"ko": "abbiamo guardato i telefoni = 우리는 휴대폰을 봤다",
+"it": "Abbiamo guardato i telefoni tutta la notte."
+},
+{
+"ko": "밤새 휴대폰을 봤어요.",
+"it": "Abbiamo guardato i telefoni tutta la notte."
+},
+{
+"ko": "avete dormito = 너희 잤다",
+"it": "Avete dormito poco allora?"
+},
+{
+"ko": "그럼 잠을 적게 주무셨나요?",
+"it": "Avete dormito poco allora?"
+},
+{
+"ko": "i = 정관사 남성 복수",
+"it": "Sì, i telefoni sono sempre accesi."
+},
+{
+"ko": "네, 휴대폰은 항상 켜져 있어요.",
+"it": "Sì, i telefoni sono sempre accesi."
+},
+{
+"ko": "guardate = 보세요",
+"it": "Boh, guardate. Anch'io ho guardato il telefono."
+},
+{
+"ko": "글쎄요, 보세요. 저도 휴대폰 봤어요.",
+"it": "Boh, guardate. Anch'io ho guardato il telefono."
+},
+{
+"ko": "Anche Lei? = 당신도요?",
+"it": "Anche Lei? Ma dai!"
+},
+{
+"ko": "선생님도요? 에이!",
+"it": "Anche Lei? Ma dai!"
+},
+{
+"ko": "역 앞의 엄청 예쁜 여자들"
+},
+{
+"ko": "R1 「역 앞의 엄청 예쁜 여자」의 복수판. 이번엔 학습자와 루카가 같이 로마에 도착했고, 마중 나온 줄리아와 키아라가 안 보인다"
+},
+{
+"ko": "그래머2: R1 같은 문장을 복수로 — siamo arrivati · bravi · siete · sappiamo·vediamo · due donne molto belle · fanno · ci guardano·ridono·vengono · guardate (새 단어 0) · 표현 Pronto · Che bello · Allora"
+},
+{
+"ko": "siamo arrivati = 우리 도착했다",
+"it": "Pronto, siamo arrivati noi!"
+},
+{
+"ko": "여보세요, 우리 도착했어!",
+"it": "Pronto, siamo arrivati noi!"
+},
+{
+"ko": "non vi vediamo = 너희를 안 보다",
+"it": "Che bello, siete bravi voi! Ma non vi vediamo."
+},
+{
+"ko": "정말 멋지네, 너희 잘했어! 그런데 안 보여.",
+"it": "Che bello, siete bravi voi! Ma non vi vediamo."
+},
+{
+"ko": "due donne molto belle = 엄청 예쁜 두 여자",
+"it": "Ma dove sono le due donne molto belle?"
+},
+{
+"ko": "그런데 그 엄청 예쁜 두 여자들은 어디 있어?",
+"it": "Ma dove sono le due donne molto belle?"
+},
+{
+"ko": "sappiamo = 우리 알다",
+"it": "Sappiamo noi, le vediamo anche!"
+},
+{
+"ko": "우리 알아, 우리도 보여!",
+"it": "Sappiamo noi, le vediamo anche!"
+},
+{
+"ko": "ci guardano = 우리를 그들이 보다",
+"it": "Ci guardano loro?"
+},
+{
+"ko": "그들이 우리 보고 있어?",
+"it": "Ci guardano loro?"
+},
+{
+"ko": "fanno = 그들이 하다",
+"it": "Allora, fanno così. Ci guardano e ridono, veniamo noi!"
+},
+{
+"ko": "그럼, 그렇게 해. 우리 보고 웃으면서 우리가 온다!",
+"it": "Allora, fanno così. Ci guardano e ridono, veniamo noi!"
+},
+{
+"ko": "le vedo = 그 여자들을 보다",
+"it": "Guardate, le vedo! Vengono qui!"
+},
+{
+"ko": "봐, 그 여자들 보여! 여기로 와!",
+"it": "Guardate, le vedo! Vengono qui!"
+},
+{
+"ko": "siamo = 우리이다",
+"it": "Sì, siamo noi le belle!"
+},
+{
+"ko": "응, 우리가 그 예쁜 여자들이야!",
+"it": "Sì, siamo noi le belle!"
+},
+{
+"ko": "일요일 점심의 스파게티"
+},
+{
+"ko": "일요일 점심, 줄리아네 집. 학습자는 한 시간 늦었고, 줄리아 어머니 모레티 부인이 스파게티를 내온다"
+},
+{
+"ko": "어려운 문법 3 조건법 과거(sarei venuto·avrei voluto·avrebbe dovuto) · 6 대과거(ti avevo detto·mi aveva detto) · 10 관계사 chi·di cui · 9 재귀 근과거 · 문화 일요일 점심·스파게티는 자르지 않는다 · 존댓말 Lei · 표현 Tranquillo·Mamma mia·Infatti"
+},
+{
+"ko": "ti avevo detto = 너에게 말했었다",
+"it": "Ti avevo detto di arrivare presto!"
+},
+{
+"ko": "너 일찍 오라고 말했었잖아!",
+"it": "Ti avevo detto di arrivare presto!"
+},
+{
+"ko": "mi sono sbagliato / a = 제가 착각했다",
+"it": "Mi sono sbagliato. Se avessi saputo, sarei venuto prima."
+},
+{
+"ko": "제가 착각했어요. 알았으면 더 일찍 왔을 텐데요.",
+"it": "Mi sono sbagliato. Se avessi saputo, sarei venuto prima."
+},
+{
+"ko": "chi = 누구",
+"it": "Chi arriva tardi, mangia freddo."
+},
+{
+"ko": "늦게 오는 사람은 찬 음식을 먹어요.",
+"it": "Chi arriva tardi, mangia freddo."
+},
+{
+"ko": "avrei voluto = 원했을 것이다",
+"it": "Avrei voluto arrivare in orario."
+},
+{
+"ko": "제때 오고 싶었는데.",
+"it": "Avrei voluto arrivare in orario."
+},
+{
+"ko": "di cui = 그것의",
+"it": "Infatti, è quello di cui mi aveva detto Giulia."
+},
+{
+"ko": "맞아요, 줄리아가 제게 말했던 그거예요.",
+"it": "Infatti, è quello di cui mi aveva detto Giulia."
+},
+{
+"ko": "mamma mia = 와",
+"it": "Mamma mia, che buono!"
+},
+{
+"ko": "와, 정말 맛있네요!",
+"it": "Mamma mia, che buono!"
+},
+{
+"ko": "내가 말했던 그 스파게티 자르지 마!",
+"it": "Non tagliare gli spaghetti di cui ti avevo parlato, dai!"
+},
+{
+"ko": "non lo sapevo = 그것을 몰랐다",
+"it": "Scusi, non lo sapevo."
+},
+{
+"ko": "실례합니다, 몰랐어요.",
+"it": "Scusi, non lo sapevo."
+},
+{
+"ko": "tranquillo / a = 걱정 마세요",
+"it": "Stia tranquillo, va bene così."
+},
+{
+"ko": "걱정 마세요, 이렇게 괜찮아요.",
+"it": "Stia tranquillo, va bene così."
+},
+{
+"ko": "avrei dovuto = 했어야 했다",
+"it": "Avrei dovuto ascoltare. Infatti li ho tagliati, scusi."
+},
+{
+"ko": "들었어야 했을 텐데요. 맞아요 제가 잘라 버렸어요, 실례합니다.",
+"it": "Avrei dovuto ascoltare. Infatti li ho tagliati, scusi."
+},
+{
+"ko": "우리가 전에 말하던 그거예요, 네.",
+"it": "È quello di cui parlavamo prima, sì."
+},
+{
+"ko": "에이, 자르지 말라고 내가 말했었잖아!",
+"it": "Ma dai, ti avevo detto di non tagliarlo!"
+},
+{
+"ko": "non l'avevo capito = 이해하지 못했다",
+"it": "Non l'avevo capito, scusi."
+},
+{
+"ko": "이해하지 못했어요, 실례합니다.",
+"it": "Non l'avevo capito, scusi."
+},
+{
+"ko": "원하는 사람은 더 가져요.",
+"it": "Chi vuole, ne prende ancora."
+},
+{
+"ko": "오토바이는 어디에"
+},
+{
+"ko": "일요일 아침 셰어하우스. 응원 팀이 이긴 다음 날, 루카가 오토바이를 도둑맞았다며 소리치고 키아라가 달려온다"
+},
+{
+"ko": "어려운 문법 2 접속법 과거 · 5 반과거/근과거 · 6 대과거 · 7 결합 대명사 glielo · 8 ne·ci · 9 재귀 근과거 · 10 관계사 chi · 표현 Boh·Ma dai·Non ci credo·Ecco"
+},
+{
+"ko": "non ci credo = 믿을 수가 없어",
+"it": "Non ci credo, me l'hanno rubata!"
+},
+{
+"ko": "믿을 수가 없어, 내 오토바이 훔쳐 갔어!",
+"it": "Non ci credo, me l'hanno rubata!"
+},
+{
+"ko": "너에게 잘 잠그라고 말했었잖아.",
+"it": "Ti avevo detto di chiuderla bene."
+},
+{
+"ko": "ci avevo messo = 거기에 넣어뒀었다",
+"it": "Boh, ci avevo messo la catena."
+},
+{
+"ko": "글쎄, 거기에 체인을 걸어뒀었어.",
+"it": "Boh, ci avevo messo la catena."
+},
+{
+"ko": "ha vinto = 이겼다",
+"it": "Ieri la squadra ha vinto e oggi perdi la moto."
+},
+{
+"ko": "어제 팀이 이겼고 오늘 오토바이를 잃네.",
+"it": "Ieri la squadra ha vinto e oggi perdi la moto."
+},
+{
+"ko": "l'avevo lasciata = 그것을 놔뒀었다",
+"it": "Ma dai, l'avevo lasciata proprio qui!"
+},
+{
+"ko": "야, 내가 바로 여기 놔뒀었잖아!",
+"it": "Ma dai, l'avevo lasciata proprio qui!"
+},
+{
+"ko": "speravo che = 바랐다",
+"it": "Speravo che nessuno l'avesse presa."
+},
+{
+"ko": "누가 가져간 게 아니길 바랐어.",
+"it": "Speravo che nessuno l'avesse presa."
+},
+{
+"ko": "네 생각엔 누가 가져간 것 같아?",
+"it": "Chi l'ha presa, secondo te?"
+},
+{
+"ko": "mi sono arrabbiato = 내가 화났다",
+"it": "Mi sono arrabbiato tantissimo."
+},
+{
+"ko": "나 엄청 화났어.",
+"it": "Mi sono arrabbiato tantissimo."
+},
+{
+"ko": "ecco = 자",
+"it": "Ecco, sempre la stessa storia."
+},
+{
+"ko": "자, 항상 똑같은 이야기.",
+"it": "Ecco, sempre la stessa storia."
+},
+{
+"ko": "믿기지 않아, 이렇게 사라져?",
+"it": "Non ci credo, è sparita così!"
+},
+{
+"ko": "ne abbiamo parlato = 그것에 대해 말했다",
+"it": "Ne abbiamo parlato ieri! L'avevi lasciata al bar."
+},
+{
+"ko": "우리가 어제 그것에 대해 말했잖아! 바에 두고 왔잖아.",
+"it": "Ne abbiamo parlato ieri! L'avevi lasciata al bar."
+},
+{
+"ko": "te l'avevo detto = 너에게 그것을 말했었다",
+"it": "Te l'avevo detto! Non mi hai ascoltato."
+},
+{
+"ko": "내가 너에게 말했었잖아! 안 들었잖아.",
+"it": "Te l'avevo detto! Non mi hai ascoltato."
+},
+{
+"ko": "tranquillo / a = 진정해",
+"it": "Tranquillo, la troviamo noi."
+},
+{
+"ko": "진정해, 우리가 찾아낼 거야.",
+"it": "Tranquillo, la troviamo noi."
+},
+{
+"ko": "누가 내게 돌려주든, 맥주 한 잔 줄게.",
+"it": "Chi me la riporta, gli do una birra."
+},
+{
+"ko": "다음 주 파티"
+},
+{
+"ko": "토요일 아침. 루카가 키아라 생일 파티에 늦었다며 학습자를 깨우고, 둘은 옷만 걸치고 마르코의 카페로 달려간다"
+},
+{
+"ko": "어려운 문법 9 재귀 근과거(mi sono svegliato·ci siamo vestiti) · 3 조건법 과거(te l'avrei detto·avrei preferito) · 4 가정문(se avessi letto) · 2 접속법 과거(mi dispiace che siate venuti) · 5 반과거 · 6 대과거 · 7 결합 대명사 · 8 ci · 표현 Boh·Dai·Tanti auguri"
+},
+{
+"ko": "mi sono svegliato = 내가 일어났다",
+"it": "Dai, mi sono svegliato tardi!"
+},
+{
+"ko": "야, 나 늦게 일어났어!",
+"it": "Dai, mi sono svegliato tardi!"
+},
+{
+"ko": "mi sono svegliato / a = 내가 일어났다",
+"it": "Anch'io mi sono svegliato ora."
+},
+{
+"ko": "나도 지금 일어났어.",
+"it": "Anch'io mi sono svegliato ora."
+},
+{
+"ko": "ci siamo vestiti = 우리가 옷을 입었다",
+"it": "Ci siamo vestiti in fretta!"
+},
+{
+"ko": "우리 급하게 옷 입었어!",
+"it": "Ci siamo vestiti in fretta!"
+},
+{
+"ko": "ci siamo dimenticati = 우리가 잊어버렸다",
+"it": "Boh, ci siamo dimenticati l'orario."
+},
+{
+"ko": "글쎄, 우리 시간을 잊어버렸어.",
+"it": "Boh, ci siamo dimenticati l'orario."
+},
+{
+"ko": "cosa prendete = 너희 무엇을 가지다",
+"it": "Ciao, cosa prendete voi?"
+},
+{
+"ko": "안녕, 뭐 줄까?",
+"it": "Ciao, cosa prendete voi?"
+},
+{
+"ko": "facevamo = 하고 있었다",
+"it": "Ieri facevamo i preparativi."
+},
+{
+"ko": "어제 우리 준비를 하고 있었어.",
+"it": "Ieri facevamo i preparativi."
+},
+{
+"ko": "mi dispiace che = 유감이다",
+"it": "Mi dispiace che siate venuti in pigiama."
+},
+{
+"ko": "너희 잠옷 차림으로 와서 미안해.",
+"it": "Mi dispiace che siate venuti in pigiama."
+},
+{
+"ko": "te l'avevo detto = 그것을 너에게 말했었다",
+"it": "Te l'avevo detto che è la prossima!"
+},
+{
+"ko": "내가 다음 주라고 말했었잖아!",
+"it": "Te l'avevo detto che è la prossima!"
+},
+{
+"ko": "se avessi letto = 만약 읽었더라면",
+"it": "Se avessi letto il messaggio, te l'avrei detto."
+},
+{
+"ko": "초대 메시지 제대로 읽었더라면, 너에게 말했을 거야.",
+"it": "Se avessi letto il messaggio, te l'avrei detto."
+},
+{
+"ko": "avrei preferito = 선호했을 것이다",
+"it": "Avrei preferito arrivare prima."
+},
+{
+"ko": "더 일찍 오는 게 나았을 텐데.",
+"it": "Avrei preferito arrivare prima."
+},
+{
+"ko": "ve lo do = 그것을 너희에게 주다",
+"it": "Ve lo do subito il caffè, ci penso io."
+},
+{
+"ko": "커피 바로 줄게, 내가 알아서 할게.",
+"it": "Ve lo do subito il caffè, ci penso io."
+},
+{
+"ko": "tanti auguri = 생일 축하",
+"it": "Tanti auguri? Cosa fate qui!"
+},
+{
+"ko": "생일 축하? 너희 여기서 뭐 해!",
+"it": "Tanti auguri? Cosa fate qui!"
+},
+{
+"ko": "siamo in ritardo = 우리 늦다",
+"it": "Scusa, siamo in ritardo."
+},
+{
+"ko": "미안, 우리 늦었어.",
+"it": "Scusa, siamo in ritardo."
+},
+{
+"ko": "boh = 글쎄",
+"it": "Boh, ma dai, siete un disastro!"
+},
+{
+"ko": "글쎄, 야, 너희 완전 엉망이야!",
+"it": "Boh, ma dai, siete un disastro!"
+},
+{
+"ko": "엄마가 보낸 택배"
+},
+{
+"ko": "토요일 아침 셰어하우스 문 앞. 옆집 갈리 아주머니가 루카 어머니가 보낸 택배를 들고 왔는데, 상자에서 치즈 냄새가 난다"
+},
+{
+"ko": "어려운 문법 1 접속법 현재(speriamo che sia·penso che sia·ce l'abbia) · 7 결합 대명사(ve lo·ce lo·gliene·gliel'ho) · 8 ne·ci · 5 반과거 · 존댓말 Lei · 표현 Ma dai·Figurati·Dai"
+},
+{
+"ko": "ve lo = 너희에게 그것을",
+"it": "Ma dai, ve lo consegno qui."
+},
+{
+"ko": "어머, 여기 드릴게요.",
+"it": "Ma dai, ve lo consegno qui."
+},
+{
+"ko": "ce lo = 여기에 그것을",
+"it": "Grazie. Ce lo lascia pure qui."
+},
+{
+"ko": "고마워요. 여기 그냥 두세요.",
+"it": "Grazie. Ce lo lascia pure qui."
+}
+]

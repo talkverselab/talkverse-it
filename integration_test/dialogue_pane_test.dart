@@ -40,7 +40,7 @@ void main() {
     appDb = AppDatabase();
     await SeedLoader(appDb).seedIfNeeded();
     await KoReadingPrefs.load();
-    await AppLangPrefs.load();
+    await UiLang.set('ko');
     await LearnerPrefs.load();
     await LearnerPrefs.setName(''); // 이름 묻는 창을 보기 위해 비운다(확인용)
     await AchievementService.instance.load();

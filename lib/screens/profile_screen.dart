@@ -1,3 +1,4 @@
+import 'ui_lang_select_screen.dart';
 import 'package:flutter/material.dart';
 
 import 'about_screen.dart';
@@ -80,8 +81,8 @@ class ProfileSections extends StatelessWidget {
             _SettingItem(
                 icon: Icons.language,
                 title: tr('언어 / Language'),
-                subtitle: '${AppLangPrefs.lang.value.label}  →  ${AppLangPrefs.peekNext().label}',
-                onTap: AppLangPrefs.next),
+                subtitle: UiLang.nameOf(UiLang.code),
+                onTap: () => openFull(context, (_) => const UiLangSelectScreen())),
             _SettingItem(
                 icon: Icons.record_voice_over_outlined,
                 title: tr('한글 독음 표시'),

@@ -1,0 +1,801 @@
+[
+{
+"ko": "L0 자주 쓰는 문장 — 이탈리아어 화자가 많이 쓰는 한 문장씩(회화 아님), 하루 20문장 누적 복습. 2026-12-02 사용자 지시로 검수 없이 바로 게시. 독음은 tools/rd_it.py 자동."
+},
+{
+"ko": "응, 알아.",
+"it": "Sì, lo so."
+},
+{
+"ko": "아니, 몰라.",
+"it": "No, non lo so."
+},
+{
+"ko": "뭐 해?",
+"it": "Che cosa fai?"
+},
+{
+"ko": "뭘 원해?",
+"it": "Che cosa vuoi?"
+},
+{
+"ko": "어떻게 지내?",
+"it": "Come stai?"
+},
+{
+"ko": "잘 지내, 너는?",
+"it": "Sto bene, e tu?"
+},
+{
+"ko": "다 괜찮아.",
+"it": "Va tutto bene."
+},
+{
+"ko": "이대로 좋아.",
+"it": "Va bene così."
+},
+{
+"ko": "사실이 아니야.",
+"it": "Non è vero."
+},
+{
+"ko": "진짜야, 내가 하는 말이야.",
+"it": "È vero, lo dico io."
+},
+{
+"ko": "무슨 일이야?",
+"it": "Che cosa c'è?"
+},
+{
+"ko": "이제 없어.",
+"it": "Non c'è più."
+},
+{
+"ko": "이리 와.",
+"it": "Vieni qui."
+},
+{
+"ko": "너랑 같이 갈게.",
+"it": "Vengo con te."
+},
+{
+"ko": "어디 가?",
+"it": "Dove vai?"
+},
+{
+"ko": "집에 가.",
+"it": "Vado a casa."
+},
+{
+"ko": "가자!",
+"it": "Andiamo!"
+},
+{
+"ko": "아직 몰라.",
+"it": "Non lo so ancora."
+},
+{
+"ko": "더는 원하지 않아.",
+"it": "Non voglio più."
+},
+{
+"ko": "나도 그거 원해.",
+"it": "Lo voglio anche io."
+},
+{
+"ko": "뭐라고 했어?",
+"it": "Che cosa hai detto?"
+},
+{
+"ko": "내가 말했잖아.",
+"it": "Te l'ho detto."
+},
+{
+"ko": "설마!",
+"it": "Non mi dire!"
+},
+{
+"ko": "다 말해 봐.",
+"it": "Dimmi tutto."
+},
+{
+"ko": "나중에 말해 줘.",
+"it": "Me lo dici dopo."
+},
+{
+"ko": "못 해.",
+"it": "Non posso."
+},
+{
+"ko": "나도 가도 돼?",
+"it": "Posso venire anche io?"
+},
+{
+"ko": "나를 위해 이것 좀 해 줄 수 있어?",
+"it": "Puoi fare questo per me?"
+},
+{
+"ko": "가야 해.",
+"it": "Devo andare."
+},
+{
+"ko": "이거 꼭 봐야 해.",
+"it": "Devi vedere questo."
+},
+{
+"ko": "내가 뭘 해야 해?",
+"it": "Che cosa devo fare?"
+},
+{
+"ko": "그렇게 하면 안 돼.",
+"it": "Non devi fare così."
+},
+{
+"ko": "내가 할게.",
+"it": "Lo faccio io."
+},
+{
+"ko": "내가 했어.",
+"it": "L'ho fatto io."
+},
+{
+"ko": "뭘 한 거야?",
+"it": "Che cosa hai fatto?"
+},
+{
+"ko": "아무것도 안 했어.",
+"it": "Non ho fatto niente."
+},
+{
+"ko": "하고 싶은 대로 해.",
+"it": "Fai come vuoi."
+},
+{
+"ko": "어떻게 하는 거야?",
+"it": "Come si fa?"
+},
+{
+"ko": "뭐라고 말해?",
+"it": "Come si dice?"
+},
+{
+"ko": "안 되는 일이야.",
+"it": "Non si può."
+},
+{
+"ko": "또 봐.",
+"it": "Ci vediamo."
+},
+{
+"ko": "이따 봐.",
+"it": "Ci vediamo dopo."
+},
+{
+"ko": "나도 있어.",
+"it": "Ci sono anche io."
+},
+{
+"ko": "여기 아무도 없어.",
+"it": "Non c'è nessuno qui."
+},
+{
+"ko": "누구야?",
+"it": "Chi è?"
+},
+{
+"ko": "그 여자분은 누구야?",
+"it": "Chi è lei?"
+},
+{
+"ko": "누가 너한테 그래?",
+"it": "Chi te l'ha detto?"
+},
+{
+"ko": "이게 뭐야?",
+"it": "Che cos'è questo?"
+},
+{
+"ko": "이건 내 거야.",
+"it": "Questo è mio."
+},
+{
+"ko": "이거 네 거야?",
+"it": "Questo è tuo?"
+},
+{
+"ko": "전부 그 사람 거야.",
+"it": "È tutto suo."
+},
+{
+"ko": "저건 내 거 아니야.",
+"it": "Quello non è mio."
+},
+{
+"ko": "왜 안 돼?",
+"it": "Perché no?"
+},
+{
+"ko": "왜 그러는 거야?",
+"it": "Perché lo fai?"
+},
+{
+"ko": "왜 나랑 안 가?",
+"it": "Perché non vieni con me?"
+},
+{
+"ko": "그냥 그래.",
+"it": "Perché sì."
+},
+{
+"ko": "왜인지 몰라.",
+"it": "Non so perché."
+},
+{
+"ko": "그런 줄 알아.",
+"it": "Lo so che è così."
+},
+{
+"ko": "너도 알잖아.",
+"it": "Lo sai anche tu."
+},
+{
+"ko": "내가 뭐라고 할지 알아?",
+"it": "Sai che cosa ti dico?"
+},
+{
+"ko": "네가 뭘 알아?",
+"it": "Che ne sai tu?"
+},
+{
+"ko": "혹시 모르지.",
+"it": "Non si sa mai."
+},
+{
+"ko": "봤어?",
+"it": "Hai visto?"
+},
+{
+"ko": "아무것도 못 봤어.",
+"it": "Non ho visto niente."
+},
+{
+"ko": "나 좀 보여 줘.",
+"it": "Fammi vedere."
+},
+{
+"ko": "뭘 할 수 있는지 보자.",
+"it": "Vediamo che cosa si può fare."
+},
+{
+"ko": "여기서 잘 보여.",
+"it": "Ci vedo bene da qui."
+},
+{
+"ko": "너 좋아 보인다.",
+"it": "Ti vedo bene."
+},
+{
+"ko": "너랑 여기 있을게.",
+"it": "Sto qui con te."
+},
+{
+"ko": "여기 있어.",
+"it": "Stai qui."
+},
+{
+"ko": "괜찮아?",
+"it": "Stai bene?"
+},
+{
+"ko": "여기선 이제 마음이 편치 않아.",
+"it": "Non sto più bene qui."
+},
+{
+"ko": "막 가려던 참이야.",
+"it": "Sto per andare."
+},
+{
+"ko": "어때?",
+"it": "Come va?"
+},
+{
+"ko": "어쩐 일로 여기 있어?",
+"it": "Come mai sei qui?"
+},
+{
+"ko": "네가 원하는 대로.",
+"it": "Come vuoi tu."
+},
+{
+"ko": "네 말대로야.",
+"it": "È come dici tu."
+},
+{
+"ko": "나도 너랑 같아.",
+"it": "Sono come te."
+},
+{
+"ko": "나야.",
+"it": "Sono io."
+},
+{
+"ko": "너야?",
+"it": "Sei tu?"
+},
+{
+"ko": "우린 너 때문에 여기 온 거야.",
+"it": "Siamo qui per te."
+},
+{
+"ko": "그 사람이랑 같이 있어.",
+"it": "Sono con lei."
+},
+{
+"ko": "나 여기 사람이야.",
+"it": "Sono di qui."
+},
+{
+"ko": "어디 출신이야?",
+"it": "Di dove sei?"
+},
+{
+"ko": "무슨 얘기를 하는 거야?",
+"it": "Di che cosa parli?"
+},
+{
+"ko": "이거 누구 거야?",
+"it": "Di chi è questo?"
+},
+{
+"ko": "너희 아버지 거야?",
+"it": "È di tuo padre?"
+},
+{
+"ko": "좋다!",
+"it": "Che bello!"
+},
+{
+"ko": "무슨 뜻이야?",
+"it": "Che cosa vuoi dire?"
+},
+{
+"ko": "내 얘긴, 그게 나한테 안 맞는다는 거야.",
+"it": "Voglio dire che non è per me."
+},
+{
+"ko": "뭐라고 말해야 할지.",
+"it": "Che ti devo dire?"
+},
+{
+"ko": "천만에요.",
+"it": "Non c'è di che."
+},
+{
+"ko": "너한테 줄 게 있어.",
+"it": "Ho una cosa per te."
+},
+{
+"ko": "할 일이 있어.",
+"it": "Ho da fare."
+},
+{
+"ko": "더 할 말 없어.",
+"it": "Non ho più niente da dire."
+},
+{
+"ko": "다 챙겼어?",
+"it": "Hai tutto?"
+},
+{
+"ko": "나한테 화났어?",
+"it": "Ce l'hai con me?"
+},
+{
+"ko": "너한테 화난 거 아니야.",
+"it": "Non ce l'ho con te."
+},
+{
+"ko": "해냈어!",
+"it": "Ce l'ho fatta!"
+},
+{
+"ko": "넌 할 수 있어.",
+"it": "Ce la puoi fare."
+},
+{
+"ko": "이탈리아에 집이 있어.",
+"it": "Ho una casa in Italia."
+},
+{
+"ko": "무엇을 도와 드릴까요?",
+"it": "Che cosa posso fare per lei?"
+},
+{
+"ko": "집에 있어.",
+"it": "Sono in casa."
+},
+{
+"ko": "가족이랑 이탈리아에 가.",
+"it": "Vado in Italia con i miei."
+},
+{
+"ko": "너희 집으로 갈게.",
+"it": "Vengo da te."
+},
+{
+"ko": "어디서 오는 거야?",
+"it": "Da dove vieni?"
+},
+{
+"ko": "나 혼자 할게.",
+"it": "Lo faccio da me."
+},
+{
+"ko": "너 못 본 지 오래됐다.",
+"it": "È da tanto che non ti vedo."
+},
+{
+"ko": "여기 볼 게 뭐가 있어?",
+"it": "Che cosa c'è da vedere qui?"
+},
+{
+"ko": "너 주려는 거야.",
+"it": "È per te."
+},
+{
+"ko": "난 괜찮아.",
+"it": "Per me va bene."
+},
+{
+"ko": "난 반대야.",
+"it": "Per me è no."
+},
+{
+"ko": "너를 위해 하는 거야.",
+"it": "Lo faccio per te."
+},
+{
+"ko": "그래서 내가 여기 있는 거야.",
+"it": "Per questo sono qui."
+},
+{
+"ko": "대체 뭐 하는 거야?",
+"it": "Ma che fai?"
+},
+{
+"ko": "무슨 소리야?",
+"it": "Ma che dici?"
+},
+{
+"ko": "아니야, 그런 게 아니야.",
+"it": "Ma no, non è così."
+},
+{
+"ko": "그럼, 너도 와.",
+"it": "Ma sì, vieni anche tu."
+},
+{
+"ko": "에이, 못 믿겠어.",
+"it": "Ma dai, non ci credo."
+},
+{
+"ko": "나도.",
+"it": "Anche io."
+},
+{
+"ko": "나도 그래.",
+"it": "Anche a me."
+},
+{
+"ko": "이것도 네 거야?",
+"it": "Anche questo è tuo?"
+},
+{
+"ko": "너도 우리랑 같이 갈래?",
+"it": "Vieni anche tu con noi?"
+},
+{
+"ko": "원하면 내가 갈게.",
+"it": "Se vuoi, vengo io."
+},
+{
+"ko": "할 수 있으면 그렇다고 해 줘.",
+"it": "Se puoi, dimmi di sì."
+},
+{
+"ko": "네가 그렇게 말한다면야.",
+"it": "Se lo dici tu."
+},
+{
+"ko": "갈 수 있을지 모르겠어.",
+"it": "Non so se posso venire."
+},
+{
+"ko": "만약 안 오면?",
+"it": "E se non viene?"
+},
+{
+"ko": "너는 여기서 뭐 해?",
+"it": "E tu che cosa fai qui?"
+},
+{
+"ko": "그래서?",
+"it": "E allora?"
+},
+{
+"ko": "그다음엔 뭐라고 했어?",
+"it": "E poi che cosa ha detto?"
+},
+{
+"ko": "너랑 나.",
+"it": "Io e te."
+},
+{
+"ko": "난 아니야.",
+"it": "Io no."
+},
+{
+"ko": "난 그래, 너는?",
+"it": "Io sì, e tu?"
+},
+{
+"ko": "난 그래.",
+"it": "A me sì."
+},
+{
+"ko": "너는 어때?",
+"it": "A te come va?"
+},
+{
+"ko": "그게 어디에 쓰는 거야?",
+"it": "A che cosa serve?"
+},
+{
+"ko": "가서 볼게.",
+"it": "Vado a vedere."
+},
+{
+"ko": "와서 봐!",
+"it": "Vieni a vedere!"
+},
+{
+"ko": "뭐 하고 싶어?",
+"it": "Che cosa vuoi fare?"
+},
+{
+"ko": "너랑 있고 싶어.",
+"it": "Voglio stare con te."
+},
+{
+"ko": "다 알고 싶어.",
+"it": "Voglio sapere tutto."
+},
+{
+"ko": "알고 싶지 않아.",
+"it": "Non voglio saperlo."
+},
+{
+"ko": "나랑 갈래?",
+"it": "Vuoi venire con me?"
+},
+{
+"ko": "널 아껴.",
+"it": "Ti voglio bene."
+},
+{
+"ko": "나 좋아해?",
+"it": "Mi vuoi bene?"
+},
+{
+"ko": "이 이상은 못 해.",
+"it": "Più di così non posso fare."
+},
+{
+"ko": "더는 못 참겠어.",
+"it": "Non ne posso più."
+},
+{
+"ko": "시간이 더 없어.",
+"it": "Non c'è più tempo."
+},
+{
+"ko": "조금 더 주세요.",
+"it": "Di più, per favore."
+},
+{
+"ko": "이것보다 더 좋아.",
+"it": "È più bello di così."
+},
+{
+"ko": "이보다 좋은 게 뭐가 있겠어?",
+"it": "Che c'è di più bello?"
+},
+{
+"ko": "여기 참 좋다.",
+"it": "Qui si sta bene."
+},
+{
+"ko": "너희 집에 와 있어.",
+"it": "Sono qui da te."
+},
+{
+"ko": "나한테 와.",
+"it": "Vieni qui da me."
+},
+{
+"ko": "여기서 뭐 하고 있어?",
+"it": "Che cosa ci fai qui?"
+},
+{
+"ko": "선생님 생각은 어떠세요?",
+"it": "Lei che cosa ne dice?"
+},
+{
+"ko": "선생님은 어떻게 지내세요?",
+"it": "Lei come sta?"
+},
+{
+"ko": "여기 분이세요?",
+"it": "Lei è di qui?"
+},
+{
+"ko": "그 사람은 몰라.",
+"it": "Lei non lo sa."
+},
+{
+"ko": "그 사람한테 말할게.",
+"it": "Lo dico a lei."
+},
+{
+"ko": "그 사람 아버지가 알아?",
+"it": "Suo padre lo sa?"
+},
+{
+"ko": "그 사람 거야, 내 거 아니야.",
+"it": "È suo, non mio."
+},
+{
+"ko": "네 것이 내 것보다 좋아.",
+"it": "Il tuo è più bello del mio."
+},
+{
+"ko": "너희 어머니 어떠셔?",
+"it": "Come sta tua madre?"
+},
+{
+"ko": "우리 아버지 안 계셔.",
+"it": "Mio padre non c'è."
+},
+{
+"ko": "우리 부모님은 잘 지내셔.",
+"it": "I miei stanno bene."
+},
+{
+"ko": "다들 여기 있어.",
+"it": "Sono tutti qui."
+},
+{
+"ko": "이게 다야?",
+"it": "È tutto qui?"
+},
+{
+"ko": "다 괜찮아?",
+"it": "Tutto bene?"
+},
+{
+"ko": "우선, 어떻게 지내?",
+"it": "Prima di tutto, come stai?"
+},
+{
+"ko": "누구랑 있어?",
+"it": "Con chi sei?"
+},
+{
+"ko": "나한테는 뭐든 말해도 돼.",
+"it": "Con me puoi dire tutto."
+},
+{
+"ko": "그 사람이랑 사귄 지 일 년 됐어.",
+"it": "Sto con lei da un anno."
+},
+{
+"ko": "할 짓이 아니야.",
+"it": "Non è una cosa da fare."
+},
+{
+"ko": "그건 하면 안 되는 일이야.",
+"it": "È una cosa che non si fa."
+},
+{
+"ko": "한 번에 하나씩.",
+"it": "Una cosa per volta."
+},
+{
+"ko": "하나만 말해 줘.",
+"it": "Dimmi una cosa."
+},
+{
+"ko": "뭘 할 줄 알아?",
+"it": "Che cosa sai fare?"
+},
+{
+"ko": "어디 가는지 알아?",
+"it": "Sai dove va?"
+},
+{
+"ko": "네가 여기 있는 줄 몰랐어.",
+"it": "Non sapevo che eri qui."
+},
+{
+"ko": "알려 줄게.",
+"it": "Te lo faccio sapere."
+},
+{
+"ko": "아닌 것 같아.",
+"it": "Mi sa di no."
+},
+{
+"ko": "그 사람 말이 맞는 것 같아.",
+"it": "Mi sa che ha ragione lei."
+},
+{
+"ko": "난 다 좋아.",
+"it": "Mi va bene tutto."
+},
+{
+"ko": "내키지 않아.",
+"it": "Non mi va."
+},
+{
+"ko": "어떻게 하는지 보여 줄래?",
+"it": "Mi fai vedere come si fa?"
+},
+{
+"ko": "어디 있는지 말해 줄 수 있어?",
+"it": "Mi puoi dire dove è?"
+},
+{
+"ko": "미안, 못 가.",
+"it": "Mi dispiace, non posso venire."
+},
+{
+"ko": "너한테 할 말이 있어.",
+"it": "Ti devo dire una cosa."
+},
+{
+"ko": "내가 보여 줄게.",
+"it": "Ti faccio vedere io."
+},
+{
+"ko": "안 된다니까.",
+"it": "Ti dico di no."
+},
+{
+"ko": "우리 집에 올래?",
+"it": "Ti va di venire da me?"
+},
+{
+"ko": "잘 지내는 게 보여.",
+"it": "Si vede che stai bene."
+},
+{
+"ko": "할 수 있는 만큼 하는 거지.",
+"it": "Si fa quello che si può."
+},
+{
+"ko": "네가 원하는 걸로.",
+"it": "Quello che vuoi tu."
+},
+{
+"ko": "네 말이 맞아.",
+"it": "Quello che dici è vero."
+},
+{
+"ko": "그건 내가 원하는 게 아니야.",
+"it": "Non è quello che voglio."
+},
+{
+"ko": "저 사람은 누구야?",
+"it": "E quello chi è?"
+}
+]

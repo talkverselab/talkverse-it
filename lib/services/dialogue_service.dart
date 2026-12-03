@@ -1,3 +1,4 @@
+import '../core/ui_lang.dart';
 import '../core/embed_env.dart';
 import 'dart:convert';
 
@@ -208,8 +209,17 @@ class DialogueService {
   final ValueNotifier<int> revision = ValueNotifier(0);
 
   /// 여러 화면이 동시에 불러도 한 번만 읽는다.
-  Future<void> ensureLoaded() => _loading ??= _load();
+  /// 화면 언어·뜻풀이 묶음이 바뀌었으면 다시 읽는다(뜻풀이를 그 언어로).
+  Future<void> ensureLoaded() {
+    if (_loading != null && _stamp != UiLang.stamp) {
+      _stamp = UiLang.stamp;
+      return _loading = _loading!.then((_) => _readAll()).then((_) => revision.value++);
+    }
+    return _loading ??= _load();
+  }
+
   Future<void>? _loading;
+  String _stamp = UiLang.stamp;
 
   Future<void> _load() async {
     _lastOpened = (await Prefs.getInstance()).getString(_prefLast);
@@ -239,7 +249,7 @@ class DialogueService {
     final next = <String, Dialogue>{};
     for (final rel in rels) {
       try {
-        final d = Dialogue.fromJson(json.decode(await sync.load(rel)) as Map<String, dynamic>);
+        final d = Dialogue.fromJson(UiLang.deep(json.decode(await sync.load(rel))) as Map<String, dynamic>);
         if (d.turns.isNotEmpty) next[d.id] = d;
       } catch (_) {}
     }

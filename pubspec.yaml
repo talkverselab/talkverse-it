@@ -101,6 +101,7 @@ flutter:
     - assets/data/grammar/
     - assets/data/sentences/
     - assets/data/vocab/
+    - assets/data/i18n/
     - assets/images/ipa/
 
 flutter_launcher_icons:

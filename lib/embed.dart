@@ -1,3 +1,4 @@
+import 'screens/ui_lang_select_screen.dart';
 import 'services/dialogue_audio.dart';
 import 'core/content_ready.dart';
 import 'package:flutter/material.dart';
@@ -42,7 +43,7 @@ Future<void> embedInit({bool standalone = false}) async {
   await SeedLoader(appDb).seedIfNeeded();
   ContentReady.check(); // 빈 메뉴 숨기기(기다리지 않음 — 다 읽으면 메뉴가 다시 그려진다)
   await KoReadingPrefs.load();
-  await AppLangPrefs.load();
+  await UiLang.init(); // 화면 언어(번역 묶음은 앱 안 것 — 서버 판은 아래에서 받은 뒤 다시 읽는다)
   await LearnerPrefs.load();
   await AchievementService.instance.load();
   Account.load(); // 저장된 로그인 표시 + 뒤에서 토큰 갱신(기다리지 않음)
@@ -63,7 +64,7 @@ Future<void> embedInit({bool standalone = false}) async {
   // 회화 원고는 켤 때마다 무조건 서버 판을 확인해 받는다 — 그림·음성 내려받기(선택·「나중에」)와 따로(일본어앱 빌드 114).
   // 느린 망에서는 startupWait 까지만 기다리고 앱을 연다(받기는 뒤에서 이어지고, 끝나면 회화 목록을 다시 읽는다).
   try {
-    await ScriptSync.instance.refresh().timeout(ScriptSync.startupWait);
+    if (await ScriptSync.instance.refresh().timeout(ScriptSync.startupWait)) await UiLang.reload();
   } catch (_) {}
   // 그림(장면 컷·단어 그림) 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(일본어앱 2026-11-04)
   final v = WidgetsBinding.instance.platformDispatcher.views.first;
@@ -86,10 +87,10 @@ class ItalianUniverseApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     // 표시 언어가 바뀌면 key 가 바뀌어 앱 전체가 새로 그려진다 (홈으로 돌아감).
-    return ValueListenableBuilder<AppLang>(
-      valueListenable: AppLangPrefs.lang,
+    return ValueListenableBuilder<int>(
+      valueListenable: UiLang.notifier,
       builder: (context, lang, _) => MaterialApp(
-        key: ValueKey(lang),
+        key: ValueKey('${UiLang.code}:$lang'),
         title: tr('이탈리아어유니버스'),
         debugShowCheckedModeBanner: false,
         theme: AppTheme.light(),
@@ -104,7 +105,8 @@ class ItalianUniverseApp extends StatelessWidget {
             child: child ?? const SizedBox.shrink(),
           );
         },
-        home: syncFirst ? const SyncScreen(next: MainScreen()) : const MainScreen(),
+        // 처음 켰으면 화면 언어부터 고른다(고르면 앱이 그 언어로 다시 그려져 본 화면으로 간다)
+        home: !UiLang.chosen ? UiLangSelectScreen(onDone: () {}) : (syncFirst ? const SyncScreen(next: MainScreen()) : const MainScreen()),
       ),
     );
   }

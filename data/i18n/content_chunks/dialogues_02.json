@@ -1,0 +1,960 @@
+[
+{
+"ko": "여기, 내가 가져갈게!",
+"it": "Ecco, lo prendo io!"
+},
+{
+"ko": "Senti = 들어",
+"it": "Senti! È per lui!"
+},
+{
+"ko": "들어! 그 사람 거야!",
+"it": "Senti! È per lui!"
+},
+{
+"ko": "scusa = 미안",
+"it": "Ah... scusa."
+},
+{
+"ko": "아... 미안.",
+"it": "Ah... scusa."
+},
+{
+"ko": "chiamalo / a = 불러",
+"it": "Dai, chiamalo."
+},
+{
+"ko": "에이, 불러.",
+"it": "Dai, chiamalo."
+},
+{
+"ko": "이 손은 무슨 뜻?"
+},
+{
+"ko": "마르코의 카페 테이블. 손짓이 큰 키아라가 손가락을 모아 흔드는 이탈리아식 손짓을 가르쳐 주는데, 학습자가 그 손을 마르코에게 해 버린다"
+},
+{
+"ko": "골격 단계 1·3·5·7·9 · 굴절 반복 vuol/vuoi · faccio/fai · capisci/ha capito · 표현 Senti · Guarda · Ecco · Vedi"
+},
+{
+"ko": "la = 그 (여)",
+"it": "Guarda la mano!"
+},
+{
+"ko": "손 봐!",
+"it": "Guarda la mano!"
+},
+{
+"ko": "vuoi dire = 뜻하다",
+"it": "Cosa vuoi dire?"
+},
+{
+"ko": "이렇게 해, 알겠지?",
+"it": "Faccio così, vedi?"
+},
+{
+"ko": "lo = 그것을",
+"it": "Lo faccio a Marco."
+},
+{
+"ko": "마르코한테 그거 해.",
+"it": "Lo faccio a Marco."
+},
+{
+"ko": "아니! 그렇게 안 해!",
+"it": "No! Non lo fai così!"
+},
+{
+"ko": "vuol dire = 뜻하다",
+"it": "Ma cosa vuol dire? È figo!"
+},
+{
+"ko": "근데 무슨 뜻이야? 멋져!",
+"it": "Ma cosa vuol dire? È figo!"
+},
+{
+"ko": "capisco = 이해하다",
+"it": "Non capisco. Vado."
+},
+{
+"ko": "모르겠어. 가.",
+"it": "Non capisco. Vado."
+},
+{
+"ko": "ha capito = 이해했다",
+"it": "Ha capito tutto!"
+},
+{
+"ko": "다 이해했어!",
+"it": "Ha capito tutto!"
+},
+{
+"ko": "젤라토 속에 폰?!"
+},
+{
+"ko": "토요일 오후 셰어하우스. 젤라토를 사 들고 놀러 온 키아라가 갑자기 폰이 없다고 난리다"
+},
+{
+"ko": "골격 단계 3·4·5·7·9·10 · 굴절 반복 chiamo/chiama · senti/sento · trovo/trovato · 표현 Mamma mia · Tranquilla · Dai · Ecco"
+},
+{
+"ko": "trovo = 찾다",
+"it": "Mamma mia, non trovo il telefono!"
+},
+{
+"ko": "맙소사, 폰을 못 찾겠어!",
+"it": "Mamma mia, non trovo il telefono!"
+},
+{
+"ko": "lo = 그것",
+"it": "Tranquilla, lo chiamo io."
+},
+{
+"ko": "진정해, 내가 전화할게.",
+"it": "Tranquilla, lo chiamo io."
+},
+{
+"ko": "sento = 듣다",
+"it": "Dai, chiama! Lo sento già!"
+},
+{
+"ko": "자, 전화해! 벌써 들려!",
+"it": "Dai, chiama! Lo sento già!"
+},
+{
+"ko": "뭐? 젤라토 봉지 안에?",
+"it": "Cosa? Nel sacchetto del gelato?"
+},
+{
+"ko": "so = 알다",
+"it": "Non so, ma lo sento!"
+},
+{
+"ko": "모르겠어, 근데 들려!",
+"it": "Non so, ma lo sento!"
+},
+{
+"ko": "trovato = 찾았다",
+"it": "Ecco! L'ho trovato nel sacchetto!"
+},
+{
+"ko": "여기! 봉지에서 찾았어!",
+"it": "Ecco! L'ho trovato nel sacchetto!"
+},
+{
+"ko": "lasciato = 뒀다",
+"it": "Oh no, l'ho lasciato nel gelato!"
+},
+{
+"ko": "아 안 돼, 젤라토에 뒀어!",
+"it": "Oh no, l'ho lasciato nel gelato!"
+},
+{
+"ko": "farò = 하겠다",
+"it": "Mamma mia, è nel gelato! Farò un altro."
+},
+{
+"ko": "맙소사, 젤라토 안에 있어! 새로 사올게.",
+"it": "Mamma mia, è nel gelato! Farò un altro."
+},
+{
+"ko": "스쿠터는 줄리아네서 자는 중"
+},
+{
+"ko": "밤 열 시 셰어하우스 현관. 룸메이트 루카의 스쿠터를 빌려 나갔던 학습자가 혼자 걸어서 돌아왔다"
+},
+{
+"ko": "골격 단계 1·5·6·7·9 · 굴절 반복 sono andato/vado · hai lasciato/ho lasciato · bellissimo/bello · 표현 Allora · Tranquillo"
+},
+{
+"ko": "hai lasciato = 두고 왔다",
+"it": "Hai lasciato lo scooter?"
+},
+{
+"ko": "스쿠터 두고 왔어?",
+"it": "Hai lasciato lo scooter?"
+},
+{
+"ko": "sono tornato = 돌아왔다",
+"it": "Sono tornato a piedi."
+},
+{
+"ko": "걸어서 돌아왔어.",
+"it": "Sono tornato a piedi."
+},
+{
+"ko": "l'hai lasciato = 두고 왔다",
+"it": "Dove l'hai lasciato?"
+},
+{
+"ko": "어디다 두고 왔어?",
+"it": "Dove l'hai lasciato?"
+},
+{
+"ko": "sono rimasto = 남아 있었다",
+"it": "Da Giulia... sono rimasto."
+},
+{
+"ko": "줄리아네... 거기 있었어.",
+"it": "Da Giulia... sono rimasto."
+},
+{
+"ko": "il = 그 (남)",
+"it": "Il mio scooter!"
+},
+{
+"ko": "내 스쿠터!",
+"it": "Il mio scooter!"
+},
+{
+"ko": "l'ho lasciato = 두고 왔다",
+"it": "L'ho lasciato lì."
+},
+{
+"ko": "거기 두고 왔어.",
+"it": "L'ho lasciato lì."
+},
+{
+"ko": "Tranquillo / a = 진정해",
+"it": "Tranquillo, vado io."
+},
+{
+"ko": "진정해, 내가 갈게.",
+"it": "Tranquillo, vado io."
+},
+{
+"ko": "sto = 있다",
+"it": "Allora, sto da Giulia."
+},
+{
+"ko": "그러면, 줄리아네 있어.",
+"it": "Allora, sto da Giulia."
+},
+{
+"ko": "엄마표 파스타"
+},
+{
+"ko": "토요일 셰어하우스. 오늘 여자애가 집에 온다며 들뜬 루카가 학습자를 내보내려 한다. 그런데 초인종이 울리고…"
+},
+{
+"ko": "골격 단계 1·2·3·9·10 · 굴절 반복 vado/vai/va · fai/farò · mangiare/mangio · 표현 Davvero · Dai · Senti · Allora"
+},
+{
+"ko": "viene = 오다",
+"it": "Viene la ragazza oggi."
+},
+{
+"ko": "오늘 여자애가 와.",
+"it": "Viene la ragazza oggi."
+},
+{
+"ko": "진짜? 긴장했어!",
+"it": "Davvero? Sei nervoso!"
+},
+{
+"ko": "들어, 너 나가.",
+"it": "Senti, esci tu."
+},
+{
+"ko": "에이, 나중에 갈게.",
+"it": "Dai, vado dopo."
+},
+{
+"ko": "farò = 할 것이다",
+"it": "Farò la pasta della mamma."
+},
+{
+"ko": "엄마표 파스타 할 거야.",
+"it": "Farò la pasta della mamma."
+},
+{
+"ko": "엄마야?",
+"it": "È la mamma?"
+},
+{
+"ko": "suona = 울리다",
+"it": "Sì! Suona! È la mamma!"
+},
+{
+"ko": "응! 초인종! 엄마야!",
+"it": "Sì! Suona! È la mamma!"
+},
+{
+"ko": "mangio = 먹다",
+"it": "Mangio anch'io?"
+},
+{
+"ko": "나도 먹어?",
+"it": "Mangio anch'io?"
+},
+{
+"ko": "소금 커피"
+},
+{
+"ko": "일요일 아침 마르코네 부엌. 바리스타 마르코에게 학습자가 커피는 자기가 만들겠다고 큰소리를 친다"
+},
+{
+"ko": "골격 단계 1·3·5·7·9·10 · 굴절 반복 farò/fare/fatta · sai/so · hai messo/ho messo · 표현 Fammi vedere · Ecco · Allora"
+},
+{
+"ko": "farò = 만들 거야",
+"it": "Farò io il caffè oggi."
+},
+{
+"ko": "오늘 내가 커피 만들게.",
+"it": "Farò io il caffè oggi."
+},
+{
+"ko": "sai = 알아",
+"it": "Sai fare il caffè?"
+},
+{
+"ko": "커피 만들 줄 알아?",
+"it": "Sai fare il caffè?"
+},
+{
+"ko": "so = 알아",
+"it": "Sì, so fare un caffè buono."
+},
+{
+"ko": "응, 맛있는 커피 만들 줄 알아.",
+"it": "Sì, so fare un caffè buono."
+},
+{
+"ko": "그럼 보여 줘 봐.",
+"it": "Allora fammi vedere, dai."
+},
+{
+"ko": "il caffè = 커피(남)",
+"it": "Metto il caffè nella tazzina."
+},
+{
+"ko": "작은 잔에 커피 넣어.",
+"it": "Metto il caffè nella tazzina."
+},
+{
+"ko": "hai messo = 넣었어",
+"it": "Senti. Hai messo il sale?"
+},
+{
+"ko": "들어 봐. 소금 넣었어?",
+"it": "Senti. Hai messo il sale?"
+},
+{
+"ko": "l'ho fatto = 그걸 만들었어",
+"it": "Ho messo il sale! L'ho fatto male."
+},
+{
+"ko": "소금 넣었어! 잘못 만들었어.",
+"it": "Ho messo il sale! L'ho fatto male."
+},
+{
+"ko": "Ecco = 봐",
+"it": "Ecco, l'hai fatto male."
+},
+{
+"ko": "봐, 잘못 만들었네.",
+"it": "Ecco, l'hai fatto male."
+},
+{
+"ko": "할머니 이름이 줄리아?"
+},
+{
+"ko": "일요일 아침 셰어하우스. 새벽 세 시에 들어온 학습자에게 룸메이트 루카가 꼬치꼬치 묻는다. 식탁 위에 장미 한 송이"
+},
+{
+"ko": "골격 단계 2·3·4·6·7·8 · 굴절 반복 sei uscito/sono uscito · porti/porto · era/c'è · 표현 Ehi · Boh · Va bene"
+},
+{
+"ko": "sei tornato / a = 들어왔어",
+"it": "Ehi, sei tornato tardi?"
+},
+{
+"ko": "야, 늦게 들어왔어?",
+"it": "Ehi, sei tornato tardi?"
+},
+{
+"ko": "sono uscito / a = 나갔었어",
+"it": "Boh, sono uscito con amici."
+},
+{
+"ko": "글쎄, 친구들이랑 나갔었어.",
+"it": "Boh, sono uscito con amici."
+},
+{
+"ko": "al bar = 바에",
+"it": "Al bar della piazza?"
+},
+{
+"ko": "광장 바에?",
+"it": "Al bar della piazza?"
+},
+{
+"ko": "c'è = 있어",
+"it": "No, c'è un posto nuovo."
+},
+{
+"ko": "아니, 새로운 곳이 있어.",
+"it": "No, c'è un posto nuovo."
+},
+{
+"ko": "di chi = 누구의",
+"it": "Di chi è la rosa?"
+},
+{
+"ko": "누구 장미야?",
+"it": "Di chi è la rosa?"
+},
+{
+"ko": "la = 그걸",
+"it": "No, è per la nonna."
+},
+{
+"ko": "아니, 할머니 거야.",
+"it": "No, è per la nonna."
+},
+{
+"ko": "era = 였어",
+"it": "Era di Giulia la rosa?"
+},
+{
+"ko": "줄리아의 장미였어?",
+"it": "Era di Giulia la rosa?"
+},
+{
+"ko": "della = 의",
+"it": "Va bene. È della nonna Giulia."
+},
+{
+"ko": "괜찮아. 줄리아 할머니 거야.",
+"it": "Va bene. È della nonna Giulia."
+},
+{
+"ko": "바나나 초상화"
+},
+{
+"ko": "평일 오후 키아라의 작은 화실. 미대생 키아라가 학습자를 그려 주겠다며 불렀다"
+},
+{
+"ko": "골격 단계 1·2·6·7·8·10 · 굴절 반복 disegni/disegno/disegnare · pronto/pronta · sono/sei/essere · 표현 Ehi · Ecco · Scusa"
+},
+{
+"ko": "sei arrivato / a = 도착했어",
+"it": "Ehi, sei arrivato presto?"
+},
+{
+"ko": "야, 일찍 도착했어?",
+"it": "Ehi, sei arrivato presto?"
+},
+{
+"ko": "sono = 이야; pronto / a = 준비된",
+"it": "Sì, sono pronto ora."
+},
+{
+"ko": "응, 지금 준비됐어.",
+"it": "Sì, sono pronto ora."
+},
+{
+"ko": "ti disegno = 너를 그려",
+"it": "Dai, fai il modello. Ti disegno io."
+},
+{
+"ko": "자, 모델 해 봐. 내가 그려 줄게.",
+"it": "Dai, fai il modello. Ti disegno io."
+},
+{
+"ko": "mi piace = 좋아해",
+"it": "Mi piace il tuo stile."
+},
+{
+"ko": "네 스타일 좋아.",
+"it": "Mi piace il tuo stile."
+},
+{
+"ko": "ti piace = 좋아해",
+"it": "Ti piace la banana?"
+},
+{
+"ko": "바나나 좋아해?",
+"it": "Ti piace la banana?"
+},
+{
+"ko": "la banana = 바나나(여)",
+"it": "La banana? Perché?"
+},
+{
+"ko": "바나나? 왜?",
+"it": "La banana? Perché?"
+},
+{
+"ko": "farò = 그릴 거야",
+"it": "Ecco, farò la banana. Scusa!"
+},
+{
+"ko": "봐, 바나나 그릴게. 미안!",
+"it": "Ecco, farò la banana. Scusa!"
+},
+{
+"ko": "vorrei = 원해요",
+"it": "Ma vorrei il mio ritratto."
+},
+{
+"ko": "그래도 내 초상화 원하는데.",
+"it": "Ma vorrei il mio ritratto."
+},
+{
+"ko": "내일 뭐 해?"
+},
+{
+"ko": "해 질 녘 강변 벤치. 줄리아가 한참 머뭇거리다 먼저 말을 꺼낸다"
+},
+{
+"ko": "골격 단계 3·7·8·9·10 · 표현 Senti · Allora · Tranquillo"
+},
+{
+"ko": "fai = 해",
+"it": "Senti, che fai domani?"
+},
+{
+"ko": "있잖아, 내일 뭐 해?",
+"it": "Senti, che fai domani?"
+},
+{
+"ko": "studio = 공부해",
+"it": "Studio un po' a casa."
+},
+{
+"ko": "집에서 좀 공부해.",
+"it": "Studio un po' a casa."
+},
+{
+"ko": "vorrei = 원하는데",
+"it": "Allora vorrei vederti."
+},
+{
+"ko": "그럼 너를 보고 싶어.",
+"it": "Allora vorrei vederti."
+},
+{
+"ko": "dove = 어디서",
+"it": "Dove ci vediamo domani?"
+},
+{
+"ko": "내일 어디서 봐?",
+"it": "Dove ci vediamo domani?"
+},
+{
+"ko": "여기 좋아해?",
+"it": "Ti piace questo posto?"
+},
+{
+"ko": "모르겠어, 글쎄.",
+"it": "Non so, boh."
+},
+{
+"ko": "guarda = 봐",
+"it": "Tranquillo, guarda il tramonto."
+},
+{
+"ko": "진정해, 노을 봐.",
+"it": "Tranquillo, guarda il tramonto."
+},
+{
+"ko": "좋아해... 아니, 그러니까 여기 있는 거.",
+"it": "Mi piace... cioè, stare qui."
+},
+{
+"ko": "우리 저녁, 누가 먹었어?"
+},
+{
+"ko": "셰어하우스 거실. 학습자가 하루 종일 저녁을 차려 놓고 줄리아를 초대했다. 룸메이트 루카는 나갔다고 했는데…"
+},
+{
+"ko": "골격 단계 1·2·4·5·10 · 굴절 반복 ho fatto/hai fatto · ho mangiato/hai mangiato · tutto/tutta · 표현 Ecco · Mamma mia · Lascia stare"
+},
+{
+"ko": "ho fatto = 만들었어",
+"it": "Ecco, ho fatto la cena per te."
+},
+{
+"ko": "봐, 널 위해 저녁 만들었어.",
+"it": "Ecco, ho fatto la cena per te."
+},
+{
+"ko": "hai fatto = 만들었어",
+"it": "Hai fatto tutto questo?"
+},
+{
+"ko": "이 모든 걸 만들었어?",
+"it": "Hai fatto tutto questo?"
+},
+{
+"ko": "la pasta = 파스타(여)",
+"it": "Sì, la pasta alla carbonara."
+},
+{
+"ko": "응, 카르보나라 파스타.",
+"it": "Sì, la pasta alla carbonara."
+},
+{
+"ko": "sono = 이야",
+"it": "Sono un po' in ritardo."
+},
+{
+"ko": "좀 늦었어.",
+"it": "Sono un po' in ritardo."
+},
+{
+"ko": "ho mangiato = 먹었어",
+"it": "Ho mangiato tutta la pasta!"
+},
+{
+"ko": "파스타 다 먹었어!",
+"it": "Ho mangiato tutta la pasta!"
+},
+{
+"ko": "hai mangiato = 먹었어",
+"it": "Hai mangiato tutta la cena?"
+},
+{
+"ko": "저녁 다 먹었어?",
+"it": "Hai mangiato tutta la cena?"
+},
+{
+"ko": "ho fame = 배고파",
+"it": "Sì, scusa... ho fame!"
+},
+{
+"ko": "응, 미안... 배고팠어!",
+"it": "Sì, scusa... ho fame!"
+},
+{
+"ko": "farò = 할 거야",
+"it": "Mamma mia. Lascia stare, farò io."
+},
+{
+"ko": "세상에. 됐어, 신경 쓰지 마, 내가 할게.",
+"it": "Mamma mia. Lascia stare, farò io."
+},
+{
+"ko": "「금방 올게」"
+},
+{
+"ko": "학습자가 고향에 돌아가기 전날 밤. 집 앞까지 바래다준 줄리아가 들어가지 않고 머뭇거린다"
+},
+{
+"ko": "골격 단계 2·3·8·9 · 성별판 sei pronto/pronta · 굴절 반복 torni/torno · dici/dire/dimmi · piace/piaci · 표현 Ehi · Allora · Certo"
+},
+{
+"ko": "torni = 돌아가다",
+"it": "Ehi, sei pronto? Torni domani?"
+},
+{
+"ko": "야, 준비됐어? 내일 돌아가?",
+"it": "Ehi, sei pronto? Torni domani?"
+},
+{
+"ko": "응, 내일 가. 슬퍼.",
+"it": "Sì, torno domani. Sono triste."
+},
+{
+"ko": "dici = 말하다",
+"it": "Allora, cosa dici? Torni o resti?"
+},
+{
+"ko": "그래서 뭐라고 해? 갈 거야, 남을 거야?",
+"it": "Allora, cosa dici? Torni o resti?"
+},
+{
+"ko": "당연히 가. 기쁘지 않아.",
+"it": "Certo che torno. Non sono contento."
+},
+{
+"ko": "dimmi = 말해 줘",
+"it": "Dimmi quando torni, per favore."
+},
+{
+"ko": "언제 오는지 말해 줘, 제발.",
+"it": "Dimmi quando torni, per favore."
+},
+{
+"ko": "dico = 말하다",
+"it": "Ti dico: torno in estate. Prometto."
+},
+{
+"ko": "말해 줄게: 여름에 와. 약속해.",
+"it": "Ti dico: torno in estate. Prometto."
+},
+{
+"ko": "piaci = 마음에 들다",
+"it": "Mi piaci tanto. Sono triste perché parti."
+},
+{
+"ko": "너 정말 좋아해. 떠나는 거 슬퍼.",
+"it": "Mi piaci tanto. Sono triste perché parti."
+},
+{
+"ko": "나도 너 좋아. 빨리 올게, 진짜.",
+"it": "Anche tu mi piaci. Torno presto, dai."
+},
+{
+"ko": "「네」라고 했을 뿐인데"
+},
+{
+"ko": "로마의 바. 처음 온 학습자에게 바리스타 마르코가 서서 마실지 앉아서 마실지 묻는데, 학습자는 못 알아듣고 전부 「네」로 답한다"
+},
+{
+"ko": "골격 단계 3·7·9 · 존댓말 Lei(prende·vuole·capisce) ↔ 나(prendo·capisco) · 표현 per favore · Scusi · Va bene"
+},
+{
+"ko": "prende = 드시나요",
+"it": "Prende il caffè al banco?"
+},
+{
+"ko": "카운터에서 드시겠어요?",
+"it": "Prende il caffè al banco?"
+},
+{
+"ko": "lo prendo = 그걸 마셔요",
+"it": "Sì, lo prendo, per favore."
+},
+{
+"ko": "네, 그거 마셔요, 부탁해요.",
+"it": "Sì, lo prendo, per favore."
+},
+{
+"ko": "lo vuole = 그걸 원하시나요",
+"it": "Lo vuole con zucchero?"
+},
+{
+"ko": "설탕 넣어서 드릴까요?",
+"it": "Lo vuole con zucchero?"
+},
+{
+"ko": "capisco = 알아요",
+"it": "Sì, capisco tutto."
+},
+{
+"ko": "네, 다 알아요.",
+"it": "Sì, capisco tutto."
+},
+{
+"ko": "vuole = 원하시나요",
+"it": "Capisce? Vuole anche un cornetto?"
+},
+{
+"ko": "이해하시나요? 크루아상도 드시겠어요?",
+"it": "Capisce? Vuole anche un cornetto?"
+},
+{
+"ko": "voglio = 원해요",
+"it": "Sì, voglio il cornetto."
+},
+{
+"ko": "네, 크루아상 원해요.",
+"it": "Sì, voglio il cornetto."
+},
+{
+"ko": "al tavolo = 테이블에",
+"it": "Allora sì a tutto. Va bene al tavolo?"
+},
+{
+"ko": "그럼 다 네로. 테이블로 괜찮아요?",
+"it": "Allora sì a tutto. Va bene al tavolo?"
+},
+{
+"ko": "prendo = 마셔요",
+"it": "Scusi? Prendo solo il caffè."
+},
+{
+"ko": "네? 커피만 마셔요.",
+"it": "Scusi? Prendo solo il caffè."
+},
+{
+"ko": "선생님도 한 시간"
+},
+{
+"ko": "월요일 아침 동네 병원. 머리가 아파서 온 학습자에게 브루니 선생님이 어젯밤 뭘 했는지 묻는다"
+},
+{
+"ko": "골격 단계 1·2·3·5·9 · 존댓말 Lei(sta·ha fatto·ha dormito·guardi) ↔ 나(sto·ho guardato·ho dormito) · 굴절 반복 sta/sto · ho guardato/guardi · ha dormito/ho dormito · 표현 Allora · Boh · Guardi"
+},
+{
+"ko": "sta = 지내세요",
+"it": "Allora, come sta oggi?"
+},
+{
+"ko": "그럼, 오늘 어떠세요?",
+"it": "Allora, come sta oggi?"
+},
+{
+"ko": "sto = 지내요",
+"it": "Sto male, ho mal di testa."
+},
+{
+"ko": "아파요, 머리가 아파요.",
+"it": "Sto male, ho mal di testa."
+},
+{
+"ko": "ha dormito = 주무셨어요",
+"it": "Ha dormito bene ieri?"
+},
+{
+"ko": "어제 잘 주무셨어요?",
+"it": "Ha dormito bene ieri?"
+},
+{
+"ko": "ho dormito = 잤어요",
+"it": "Boh, ho dormito un'ora."
+},
+{
+"ko": "글쎄요, 한 시간 잤어요.",
+"it": "Boh, ho dormito un'ora."
+},
+{
+"ko": "ha guardato = 보셨어요",
+"it": "Ha guardato la TV tutta la notte?"
+},
+{
+"ko": "밤새 TV 보셨어요?",
+"it": "Ha guardato la TV tutta la notte?"
+},
+{
+"ko": "ho guardato = 봤어요",
+"it": "Sì, ho guardato la serie sul telefono."
+},
+{
+"ko": "네, 폰으로 시리즈 봤어요.",
+"it": "Sì, ho guardato la serie sul telefono."
+},
+{
+"ko": "저도 한 시간 잤어요. 여기 보세요.",
+"it": "Anch'io ho dormito un'ora. Guardi qui."
+},
+{
+"ko": "guardi = 보세요",
+"it": "Guardi? Non capisco."
+},
+{
+"ko": "보세요? 모르겠어요.",
+"it": "Guardi? Non capisco."
+},
+{
+"ko": "역 앞의 엄청 예쁜 여자"
+},
+{
+"ko": "로마에 처음 놀러 온 학습자가 역 앞에서 마중 나오기로 한 줄리아에게 전화한다. 줄리아는 안 보이고, 웬 예쁜 여자가 자꾸 쳐다본다"
+},
+{
+"ko": "골격 단계 1·2·3·6·7·9 · 성별판 sono arrivato/arrivata · bravo/brava · 굴절 반복 bello/bella · sei/sono · guarda/guardi · 표현 Pronto · Che bello · Allora"
+},
+{
+"ko": "sono arrivato / a = 도착했어",
+"it": "Pronto, sono arrivato in stazione."
+},
+{
+"ko": "여보세요, 역에 도착했어.",
+"it": "Pronto, sono arrivato in stazione."
+},
+{
+"ko": "sono = 있어",
+"it": "Ciao, sono qui vicino."
+},
+{
+"ko": "안녕, 여기 근처에 있어.",
+"it": "Ciao, sono qui vicino."
+},
+{
+"ko": "una bella ragazza = 예쁜 여자(여)",
+"it": "C'è una bella ragazza."
+},
+{
+"ko": "예쁜 여자가 있어.",
+"it": "C'è una bella ragazza."
+},
+{
+"ko": "저쪽 봐, 와.",
+"it": "Guarda quella, vieni."
+},
+{
+"ko": "la guardo = 그녀를 봐",
+"it": "Sì, la guardo un po'."
+},
+{
+"ko": "응, 좀 봐.",
+"it": "Sì, la guardo un po'."
+},
+{
+"ko": "나야, 진짜! 신나네.",
+"it": "Sono io, dai! Che bello."
+},
+{
+"ko": "ti vedo = 너를 봐",
+"it": "Ti vedo ora."
+},
+{
+"ko": "이제 보인다.",
+"it": "Ti vedo ora."
+},
+{
+"ko": "sei = 이야; bravo / a = 잘한",
+"it": "Sei bravo a trovarmi."
+},
+{
+"ko": "나를 잘 찾았네.",
+"it": "Sei bravo a trovarmi."
+},
+{
+"ko": "첫 출근에 「엄마」"
+},
+{
+"ko": "학습자의 첫 아르바이트 날. 동네 식당 주인 네리 부인이 첫 일을 맡기고, 밥까지 챙겨 준다"
+},
+{
+"ko": "골격 단계 1·2·3·4·7·9 · 존댓말 Lei(è·può) ↔ 나(sono·posso) · 성별판 il nuovo ragazzo/la nuova ragazza · pronto/pronta · bravo/brava · 굴절 반복 è/sono · può/posso · portare/porto · 표현 Certo · Davvero · Scusi"
+},
+{
+"ko": "il nuovo ragazzo / la nuova ragazza = 새로운 남자 / 새로운 여자",
+"it": "Lei è il nuovo ragazzo?"
+},
+{
+"ko": "새로 온 분이세요?",
+"it": "Lei è il nuovo ragazzo?"
+},
+{
+"ko": "sono = 이에요",
+"it": "Sì, sono pronto."
+},
+{
+"ko": "네, 준비됐어요.",
+"it": "Sì, sono pronto."
+},
+{
+"ko": "접시를 테이블로 가져다 주실 수 있나요?",
+"it": "Può portare il piatto al tavolo?"
+},
+{
+"ko": "posso = 할 수 있어요",
+"it": "Certo, posso portarlo."
+},
+{
+"ko": "네, 제가 가져갈 수 있어요.",
+"it": "Certo, posso portarlo."
+},
+{
+"ko": "è = 이에요",
+"it": "È bravo, davvero. Prenda questo."
+},
+{
+"ko": "잘하시네요, 정말. 이거 드세요.",
+"it": "È bravo, davvero. Prenda questo."
+},
+{
+"ko": "mamma = 엄마",
+"it": "Grazie, mamma. Oddio, scusi."
+},
+{
+"ko": "고마워요, 엄마. 세상에, 실례합니다.",
+"it": "Grazie, mamma. Oddio, scusi."
+}
+]

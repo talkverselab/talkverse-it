@@ -28,17 +28,17 @@ const _kAsset = 'assets/data/grammar/sense_course.json';
 
 class SenseCourse {
   static Map<String, dynamic>? _cache;
-  static int _cacheRev = -1;
+  static String _cacheRev = '';
 
   /// 스텝(급) 목록·제목·순서·내용은 모두 이 파일에서 — 서버 원고가 있으면 그것([ScriptSync]). 화면은 틀만(2026-11-23 사용자 지시).
   /// 내용이 없는 스텝(회차 0개, 외울 대화에 문장 0줄)은 숨긴다 — 서버에 내용이 오면 저절로 나타남. 서버 판이 바뀌면 다시 읽는다.
   static Future<Map<String, dynamic>> load() async {
     final sync = ScriptSync.instance;
     await sync.init();
-    if (_cache != null && _cacheRev == sync.shownRev) return _cache!;
+    if (_cache != null && _cacheRev == '${sync.shownRev}:${UiLang.stamp}') return _cache!;
     // loadString 은 큰 파일을 다른 isolate 에서 풀어 위젯 테스트가 멈춘다 — 바이트로 읽어 여기서 푼다.
-    final d = json.decode(await sync.load(_kAsset.substring('assets/data/'.length))) as Map<String, dynamic>;
-    _cacheRev = sync.shownRev;
+    final d = UiLang.deep(json.decode(await sync.load(_kAsset.substring('assets/data/'.length)))) as Map<String, dynamic>;
+    _cacheRev = '${sync.shownRev}:${UiLang.stamp}';
     return _cache = visible(d);
   }
 

@@ -1,0 +1,734 @@
+[
+{
+"ko": "키아라는 재미있게 놀았어요.",
+"it": "Chiara si è divertita."
+},
+{
+"ko": "non 은 맨 앞에"
+},
+{
+"ko": "non ho visto, non è venuto. 조동사 앞에 non."
+},
+{
+"ko": "못 알아들었어요.",
+"it": "Non ho capito."
+},
+{
+"ko": "루카는 안 왔어요.",
+"it": "Luca non è venuto."
+},
+{
+"ko": "존댓말 Lei"
+},
+{
+"ko": "존댓말 Lei (Lei + 3인칭 동사, tu 로 말 놓기)"
+},
+{
+"ko": "일부러 존댓말 규칙을 설명하지 않았어요. 처음 만난 사람에게 하는 말을 통째로 외워요."
+},
+{
+"ko": "커피 {드시겠어요|1}?",
+"it": "{Lei|1} prende un caffè?"
+},
+{
+"ko": "네, 고마워요. 바리스타 {이세요|1}?",
+"it": "Sì, grazie. {Lei|1} è il barista?"
+},
+{
+"ko": "네. 이걸로 {추천드려요|2}.",
+"it": "Sì. {Le|2} consiglio questo."
+},
+{
+"ko": "좋아요. 진한 커피 {좋아하세요|2}?",
+"it": "Bene. {Le|2} piace il caffè forte?"
+},
+{
+"ko": "네, 근데 코르네토 {드시겠어요|1}?",
+"it": "Sì, ma {vuole|1} un cornetto?"
+},
+{
+"ko": "아니요, 고마워요. 로마 {분이세요|1}?",
+"it": "No, grazie. {Lei|1} è di Roma?"
+},
+{
+"ko": "네. 자, {말|3} 놓자.",
+"it": "Sì. Dai, ci diamo del {tu|3}."
+},
+{
+"ko": "좋아, 여기서 {오래 했어|3}?",
+"it": "Ok, {sei|3} qui da tanto?"
+},
+{
+"ko": "응, 그리고 {너|3} 자주 와?",
+"it": "Sì, e {tu|3} vieni spesso?"
+},
+{
+"ko": "응, 자주... 그리고 오늘 {운|3} 좋네!",
+"it": "Sì, spesso... e oggi {sei|3} fortunato!"
+},
+{
+"ko": "존댓말 Lei 는 「그녀」와 같은 말을 빌려 써요. 그래서 동사도 3인칭 — Lei prende (드세요), tu prendi (먹어)."
+},
+{
+"ko": "La·Le 는 존댓말의 「당신을·당신에게」. 글로 쓸 때 대문자로 써서 높임을 표시하기도 해요."
+},
+{
+"ko": "한국어처럼 어미가 바뀌는 게 아니라 인칭이 바뀌어요. darsi del tu = 말 놓기, 이탈리아에서는 꽤 빨리 놓아요."
+},
+{
+"ko": "존댓말 Lei 한눈에"
+},
+{
+"ko": "Lei + 3인칭 동사"
+},
+{
+"ko": "처음 만난 사람·가게·윗사람. 동사는 lui/lei 와 같은 꼴."
+},
+{
+"ko": "성함이 어떻게 되세요?",
+"it": "Come si chiama?"
+},
+{
+"ko": "이탈리아 분이세요?",
+"it": "Lei è italiano?"
+},
+{
+"ko": "tu  반말"
+},
+{
+"ko": "친구·가족·아이·또래. 동사 끝은 -i."
+},
+{
+"ko": "이름이 뭐야?",
+"it": "Come ti chiami?"
+},
+{
+"ko": "너 이탈리아 사람이야?",
+"it": "Sei italiano?"
+},
+{
+"ko": "La · Le  당신을 · 당신에게"
+},
+{
+"ko": "존댓말의 목적어. ti(너를·너에게) 자리에 La·Le."
+},
+{
+"ko": "감사합니다.",
+"it": "La ringrazio."
+},
+{
+"ko": "로마 마음에 드세요?",
+"it": "Le piace Roma?"
+},
+{
+"ko": "존댓말로 부를 때·권할 때. 반말이면 scusa · senti."
+},
+{
+"ko": "실례합니다, 역이 어디예요?",
+"it": "Scusi, dov'è la stazione?"
+},
+{
+"ko": "어서 앉으세요.",
+"it": "Prego, si accomodi."
+},
+{
+"ko": "ciao 는 반말 인사. 존댓말이면 buongiorno·buonasera, 헤어질 때 arrivederci."
+},
+{
+"ko": "안녕하세요, 부인.",
+"it": "Buongiorno, signora."
+},
+{
+"ko": "안녕히 계세요, 내일 봬요.",
+"it": "Arrivederci, a domani."
+},
+{
+"ko": "여럿에게는 voi"
+},
+{
+"ko": "여러 사람에게는 존댓말도 반말도 보통 voi."
+},
+{
+"ko": "뭘로 드시겠어요? (여러분)",
+"it": "Che cosa prendete?"
+},
+{
+"ko": "다들 준비됐어요?",
+"it": "Siete pronti?"
+},
+{
+"ko": "「좋아」는 거꾸로"
+},
+{
+"ko": "「좋아」는 거꾸로 (piacere·mancare)"
+},
+{
+"ko": "일부러 piacere 의 순서를 설명하지 않았어요. mi piace, ti manca 를 통째로 외우면 거꾸로가 자연스러워져요."
+},
+{
+"ko": "{너는|1} 이 젤라토 {좋아|2}?",
+"it": "{Ti|1} {piace|2} questo gelato?"
+},
+{
+"ko": "응, {나는|1} 정말 {좋아|2}.",
+"it": "Sì, {mi|1} {piace|2} tanto."
+},
+{
+"ko": "{나는|1} 딸기 {좋아해|2}.",
+"it": "{A me|1} {piacciono|2} le fragole."
+},
+{
+"ko": "{루카는|1} 로마 {그리워해|2}?",
+"it": "{A Luca|1} {manca|2} Roma?"
+},
+{
+"ko": "몰라, {나는|1} 걔 {보고 싶어|2}.",
+"it": "Boh, {mi|1} {manca|2} lui."
+},
+{
+"ko": "{너는|1} 마르코 바 {좋아|2}?",
+"it": "{Ti|1} {piace|2} il bar di Marco?"
+},
+{
+"ko": "응, 그리고 {마르코는|1} 너 {좋아해|2}.",
+"it": "Sì, e {a Marco|1} {piaci|2} tu."
+},
+{
+"ko": "천만에, {나는|1} 커피만 {좋아|2}.",
+"it": "Figurati, {mi|1} {piace|2} solo il caffè."
+},
+{
+"ko": "자, {너는|1} 젤라토 {그리워해|2}?",
+"it": "Dai, {ti|1} {manca|2} il gelato?"
+},
+{
+"ko": "아니, {나는|1} 이거 {좋아|2}... 근데 다 먹었어!",
+"it": "No, {a me|1} {piace|2} questo... ma è finito!"
+},
+{
+"ko": "piacere 는 「~가 ~에게 마음에 들다」. 좋아하는 대상이 주어라서 거꾸로예요 — mi piace il gelato = 젤라또가 나에게 좋다."
+},
+{
+"ko": "좋아하는 것이 여럿이면 piacciono (mi piacciono le fragole)."
+},
+{
+"ko": "mancare 도 같은 꼴 — mi manchi = 네가 나에게 없다 = 보고 싶어. tu le piaci = 너는 그녀에게 좋다 = 그녀가 너를 좋아해."
+},
+{
+"ko": "「좋아」는 거꾸로 한눈에"
+},
+{
+"ko": "mi piace + 하나·동사"
+},
+{
+"ko": "좋아하는 것이 하나이거나 「~하는 것」이면 piace."
+},
+{
+"ko": "커피 좋아해요.",
+"it": "Mi piace il caffè."
+},
+{
+"ko": "춤추는 거 좋아해요.",
+"it": "Mi piace ballare."
+},
+{
+"ko": "mi piacciono + 여럿"
+},
+{
+"ko": "좋아하는 것이 복수면 동사도 복수."
+},
+{
+"ko": "고양이 좋아해요.",
+"it": "Mi piacciono i gatti."
+},
+{
+"ko": "올리브 좋아해?",
+"it": "Ti piacciono le olive?"
+},
+{
+"ko": "강조하거나 이름을 말할 때. anche a me = 나도, neanche a me = 나도 아니야."
+},
+{
+"ko": "루카는 축구를 좋아해요.",
+"it": "A Luca piace il calcio."
+},
+{
+"ko": "나도!",
+"it": "Anche a me!"
+},
+{
+"ko": "「그립다·모자라다」. 그리운 대상이 주어."
+},
+{
+"ko": "집이 그리워요.",
+"it": "Mi manca casa."
+},
+{
+"ko": "네가 너무 보고 싶어.",
+"it": "Mi manchi tanto."
+},
+{
+"ko": "non mi piace  싫어"
+},
+{
+"ko": "non 은 mi 앞에. 「싫다」도 같은 꼴로."
+},
+{
+"ko": "추운 거 싫어요.",
+"it": "Non mi piace il freddo."
+},
+{
+"ko": "마음에 안 들어?",
+"it": "Non ti piace?"
+},
+{
+"ko": "지난 일은 essere"
+},
+{
+"ko": "과거는 è piaciuto/piaciuta — 좋아한 대상에 맞춰요."
+},
+{
+"ko": "영화 재미있었어?",
+"it": "Ti è piaciuto il film?"
+},
+{
+"ko": "저녁 맛있었어요.",
+"it": "Mi è piaciuta la cena."
+},
+{
+"ko": "대명사 lo·la·gli·ne·ci"
+},
+{
+"ko": "대명사 lo·la·gli·ne·ci (동사 앞에 붙는 작은 말)"
+},
+{
+"ko": "일부러 대명사 표를 보여 주지 않았어요. non lo trovo, ne compro uno 를 통째로 외워요."
+},
+{
+"ko": "{그걸|1} 못 찾겠어, 폰.",
+"it": "Non {lo|1} trovo, il telefono."
+},
+{
+"ko": "{그걸|1} 테이블 위에서 봤어.",
+"it": "{L'|1}ho visto sul tavolo."
+},
+{
+"ko": "{걔한테|2} 코르네토 가져오라고 했어?",
+"it": "{Gli|2} hai detto di portare i cornetti?"
+},
+{
+"ko": "응, {그중|3} 두 개 가져왔어.",
+"it": "Sì, {ne|3} ha presi due."
+},
+{
+"ko": "{거기|4} 지금 갈까?",
+"it": "{Ci|4} andiamo adesso?"
+},
+{
+"ko": "몰라, {그걸|1} 바로 전화할게.",
+"it": "Boh, {lo|1} chiamo subito."
+},
+{
+"ko": "{걔한테|2} 젤라토 좋아하지, 줄리아?",
+"it": "{Le|2} piace il gelato, a Giulia?"
+},
+{
+"ko": "응, {그중|3} 하나 사 올게.",
+"it": "Sì, {ne|3} compro uno."
+},
+{
+"ko": "{거기|4} 바에서 보자.",
+"it": "{Ci|4} vediamo al bar."
+},
+{
+"ko": "알겠어, {그걸|1} 내가 낼게... 근데 비싸!",
+"it": "Ok, {lo|1} pago io... ma è caro!"
+},
+{
+"ko": "한국어는 아는 말을 그냥 빼지만, 이탈리아어는 lo·la 같은 작은 대명사를 꼭 넣고, 동사 앞에 붙여요 (non lo trovo)."
+},
+{
+"ko": "lo·la = 그것을·그를·그녀를, gli = 그에게, le = 그녀에게."
+},
+{
+"ko": "ne = 「그중에 몇」(숫자와 함께), ci = 「거기에」. 한국어로는 둘 다 말하지 않는 경우가 많아요."
+},
+{
+"ko": "대명사 lo·la·gli·ne·ci 한눈에"
+},
+{
+"ko": "lo · la · li · le  ~을"
+},
+{
+"ko": "그것을·그를·그녀를·그것들을. 모음 앞에서 l'."
+},
+{
+"ko": "그 책? 오늘 밤에 읽을게.",
+"it": "Il libro? Lo leggo stasera."
+},
+{
+"ko": "피자는 내가 시킬게.",
+"it": "La pizza la prendo io."
+},
+{
+"ko": "gli · le  ~에게"
+},
+{
+"ko": "그에게 gli, 그녀에게 le. 여럿에게도 구어에서는 gli."
+},
+{
+"ko": "내일 그에게 전화할게.",
+"it": "Gli telefono domani."
+},
+{
+"ko": "그녀에게 좋다고 했어.",
+"it": "Le ho detto di sì."
+},
+{
+"ko": "나·너·우리·너희를(에게). ~을, ~에게 모양이 같아요."
+},
+{
+"ko": "오늘 밤에 나한테 전화할래?",
+"it": "Mi chiami stasera?"
+},
+{
+"ko": "여기서 너 기다릴게.",
+"it": "Ti aspetto qui."
+},
+{
+"ko": "ne  그중에 · 그것에 대해"
+},
+{
+"ko": "수량과 함께 쓰거나 di ~ 를 대신해요."
+},
+{
+"ko": "피자 몇 판? 두 판 주세요.",
+"it": "Quante pizze? Ne voglio due."
+},
+{
+"ko": "그 얘기는 나중에 하자.",
+"it": "Ne parliamo dopo."
+},
+{
+"ko": "ci  거기에"
+},
+{
+"ko": "a Roma·al mare 같은 장소를 대신해요."
+},
+{
+"ko": "로마 가? 응, 내일 가.",
+"it": "Vai a Roma? Sì, ci vado domani."
+},
+{
+"ko": "거기 있어? (듣고 있어?)",
+"it": "Ci sei?"
+},
+{
+"ko": "ce l'ho  있어"
+},
+{
+"ko": "「그거 있어?」에 대답할 때 ce l'ho / non ce l'ho."
+},
+{
+"ko": "열쇠 있어? 응, 있어.",
+"it": "Hai le chiavi? Sì, ce l'ho."
+},
+{
+"ko": "없어.",
+"it": "Non ce l'ho."
+},
+{
+"ko": "과거에서는 l'ho visto · l'ho vista"
+},
+{
+"ko": "lo·la 뒤 과거분사는 그 대명사의 성·수에 맞춰요."
+},
+{
+"ko": "줄리아? 어제 봤어.",
+"it": "Giulia? L'ho vista ieri."
+},
+{
+"ko": "사진? 보냈어.",
+"it": "Le foto? Le ho mandate."
+},
+{
+"ko": "그때는 그랬지"
+},
+{
+"ko": "그때는 그랬지 (반과거 vs 근과거)"
+},
+{
+"ko": "일부러 두 과거를 가르는 규칙을 설명하지 않았어요. 어린 시절 이야기를 통째로 외우면 감이 와요."
+},
+{
+"ko": "어릴 때 개 {있었어|1}.",
+"it": "Da piccola {avevo|1} un cane."
+},
+{
+"ko": "나도 항상 밖에 {있었어|1}.",
+"it": "Anch'io {ero|1} sempre fuori."
+},
+{
+"ko": "매일 공원에 {가곤 했어|1}.",
+"it": "{Andavo|1} al parco ogni giorno."
+},
+{
+"ko": "그러다 집에 {있기로 했어|2}.",
+"it": "Poi {ho deciso|2} di restare a casa."
+},
+{
+"ko": "어느 날 {뛰고 있었는데|1} {넘어졌어|2}.",
+"it": "Un giorno {correvo|1} e {sono caduta|2}."
+},
+{
+"ko": "엄마가 많이 {울었어|2}.",
+"it": "Mamma {ha pianto|2} tanto."
+},
+{
+"ko": "몰라, 난 아무 일로 {울곤 했어|1}.",
+"it": "Boh, io {piangevo|1} per niente."
+},
+{
+"ko": "그러다 엄마가 나한테 젤라토 {줬어|2}.",
+"it": "Poi mamma {ha dato|2} un gelato a me."
+},
+{
+"ko": "정말 운 {좋았네|1}.",
+"it": "{Eri|1} proprio fortunata."
+},
+{
+"ko": "응, 근데 젤라토가 {녹아 있었어|1}!",
+"it": "Sì, ma il gelato {era|1} sciolto!"
+},
+{
+"ko": "한국어는 둘 다 「-었-」이지만, 이탈리아어는 두 과거를 나눠요."
+},
+{
+"ko": "반과거(avevo·ero·andavo) = 그때의 배경·습관·묘사. 「~곤 했다」「~하고 있었다」에 가까워요."
+},
+{
+"ko": "근과거(sono caduta·ha dato) = 그 순간 딱 일어난 일. 「뛰고 있었는데(반과거) 넘어졌다(근과거)」."
+},
+{
+"ko": "그때는 그랬지 한눈에"
+},
+{
+"ko": "반과거 만들기  -avo · -evo · -ivo"
+},
+{
+"ko": "어릴 때 나는 말이 별로 없었어.",
+"it": "Da piccolo parlavo poco."
+},
+{
+"ko": "네가 전화했을 때 자고 있었어.",
+"it": "Dormivo quando hai chiamato."
+},
+{
+"ko": "가장 많이 쓰는 불규칙 반과거."
+},
+{
+"ko": "완전 녹초였어.",
+"it": "Ero stanco morto."
+},
+{
+"ko": "파티 어땠어?",
+"it": "Com'era la festa?"
+},
+{
+"ko": "습관  ~곤 했다"
+},
+{
+"ko": "ogni giorno·sempre·da piccolo 와 함께."
+},
+{
+"ko": "일요일마다 할머니 댁에서 밥을 먹곤 했어.",
+"it": "Ogni domenica mangiavamo dai nonni."
+},
+{
+"ko": "어릴 때 축구를 하곤 했어.",
+"it": "Da bambina giocavo a calcio."
+},
+{
+"ko": "배경 + 사건"
+},
+{
+"ko": "배경은 반과거, 그 사이에 일어난 일은 근과거."
+},
+{
+"ko": "요리하고 있는데 키아라가 왔어.",
+"it": "Mentre cucinavo, è arrivata Chiara."
+},
+{
+"ko": "비가 와서 택시를 탔어.",
+"it": "Pioveva e ho preso un taxi."
+},
+{
+"ko": "나이·날씨·기분은 반과거"
+},
+{
+"ko": "그때의 상태를 그릴 때."
+},
+{
+"ko": "스무 살이었어.",
+"it": "Avevo vent'anni."
+},
+{
+"ko": "추웠어.",
+"it": "Faceva freddo."
+},
+{
+"ko": "이야기의 첫마디 「옛날 옛적에」도 반과거."
+},
+{
+"ko": "옛날 옛적에 왕이 있었어요.",
+"it": "C'era una volta un re."
+},
+{
+"ko": "사람이 많았어.",
+"it": "C'era tanta gente."
+},
+{
+"ko": "생각·바람·가정"
+},
+{
+"ko": "생각·바람·가정 (조건법 vorrei·potrei, 접속법, se)"
+},
+{
+"ko": "일부러 조건법·접속법을 설명하지 않았어요. vorrei, penso che sia 를 통째로 외우는 게 가장 빨라요."
+},
+{
+"ko": "지금 젤라토 {먹고 싶어|1}.",
+"it": "{Vorrei|1} un gelato adesso."
+},
+{
+"ko": "바에 {갈 수도 있잖아|1}.",
+"it": "{Potremmo|1} andare al bar."
+},
+{
+"ko": "{닫은 것 같아|2}.",
+"it": "{Penso che|2} {sia|2} chiuso."
+},
+{
+"ko": "마르코가 {연 것 같아|2}.",
+"it": "{Credo che|2} Marco {abbia|2} aperto."
+},
+{
+"ko": "돈 {있으면|3} 갈 텐데.",
+"it": "{Se|3} {avessi|3} soldi, andrei."
+},
+{
+"ko": "내가 {낼 수도 있어|1}.",
+"it": "{Potrei|1} pagare io."
+},
+{
+"ko": "{좋을 텐데|1}, 그렇지?",
+"it": "{Sarebbe|1} bello, no?"
+},
+{
+"ko": "응, 루카도 {초대할 텐데|1}.",
+"it": "Sì, e {inviterei|1} anche Luca."
+},
+{
+"ko": "{오면|3} 늦게 와.",
+"it": "{Se|3} viene, arriva tardi."
+},
+{
+"ko": "그럼 여기 있자... 근데 젤라토 {먹고 싶어|1}!",
+"it": "Allora restiamo qui... ma {vorrei|1} il gelato!"
+},
+{
+"ko": "vorrei·potrei 는 voglio·posso 를 부드럽게 한 꼴(조건법). 한국어 「~하고 싶은데요」「~해도 될 텐데」."
+},
+{
+"ko": "penso che·credo che 뒤에는 접속법(sia·abbia·venga)이 와요. 한국어 「~인 것 같아」에 해당해요."
+},
+{
+"ko": "se + 현재 = 진짜 있을 수 있는 조건. se + avessi·fossi + 조건법 = 사실과 반대인 가정 「~라면 ~할 텐데」."
+},
+{
+"ko": "생각·바람·가정 한눈에"
+},
+{
+"ko": "vorrei  ~하고 싶은데요"
+},
+{
+"ko": "voglio 보다 공손. 주문·부탁에 늘 써요."
+},
+{
+"ko": "너랑 얘기하고 싶어.",
+"it": "Vorrei parlare con te."
+},
+{
+"ko": "potrei · potrebbe  ~해도 될까요"
+},
+{
+"ko": "부탁을 부드럽게."
+},
+{
+"ko": "다시 말씀해 주시겠어요?",
+"it": "Potrebbe ripetere?"
+},
+{
+"ko": "여기 앉아도 될까요?",
+"it": "Potrei sedermi qui?"
+},
+{
+"ko": "dovrei · sarebbe  ~해야 할 텐데 · ~일 텐데"
+},
+{
+"ko": "조언·추측."
+},
+{
+"ko": "너 잠 좀 더 자야겠다.",
+"it": "Dovresti dormire di più."
+},
+{
+"ko": "그럼 좋겠다!",
+"it": "Sarebbe bello!"
+},
+{
+"ko": "penso che + 접속법"
+},
+{
+"ko": "penso·credo·spero che 뒤는 sia·abbia·faccia."
+},
+{
+"ko": "사실인 것 같아.",
+"it": "Penso che sia vero."
+},
+{
+"ko": "잘 지내길 바라.",
+"it": "Spero che tu stia bene."
+},
+{
+"ko": "se + 현재  ~하면"
+},
+{
+"ko": "있을 수 있는 일. 뒤도 현재나 미래."
+},
+{
+"ko": "비 오면 집에 있자.",
+"it": "Se piove, restiamo a casa."
+},
+{
+"ko": "네가 원하면 나도 갈게.",
+"it": "Se vuoi, vengo anch'io."
+},
+{
+"ko": "se + 접속법 반과거 + 조건법"
+},
+{
+"ko": "사실과 반대인 가정 「~라면 ~할 텐데」."
+},
+{
+"ko": "시간 있으면 갈 텐데.",
+"it": "Se avessi tempo, verrei."
+},
+{
+"ko": "내가 너라면 할 거야.",
+"it": "Se fossi in te, lo farei."
+},
+{
+"ko": "핵심 동사 — 이탈리아어 콘텐츠 준비 중. persons = [io, tu, lui/lei, noi, voi, loro]"
+}
+]

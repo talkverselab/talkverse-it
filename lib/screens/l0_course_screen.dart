@@ -25,7 +25,7 @@ class L0Course {
   static const perDay = 20;
   static const _kDone = 'l0_done_days', _kKnown = 'l0_known';
   static List<List<L0Item>>? _cache;
-  static int _rev = -1;
+  static String _rev = '';
 
   static List<List<L0Item>> parse(String raw) => [
         for (final d in ((json.decode(raw) as Map<String, dynamic>)['days'] as List).cast<Map<String, dynamic>>())
@@ -38,9 +38,10 @@ class L0Course {
   static Future<List<List<L0Item>>> load() async {
     final sync = ScriptSync.instance;
     await sync.init();
-    if (_cache != null && _rev == sync.shownRev) return _cache!;
-    _rev = sync.shownRev;
-    return _cache = parse(await sync.load('sentences/l0_sentences_it.json'));
+    final stamp = '${sync.shownRev}:${UiLang.stamp}';
+    if (_cache != null && _rev == stamp) return _cache!;
+    _rev = stamp;
+    return _cache = parse(json.encode(UiLang.deep(json.decode(await sync.load('sentences/l0_sentences_it.json')))));
   }
 
   static Future<Set<int>> doneDays() async =>
