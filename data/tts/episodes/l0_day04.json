@@ -1,0 +1,189 @@
+{
+ "id": "l0_day04",
+ "speakers": {
+  "A": "Alex",
+  "B": "Giulia"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Che ne sai tu?",
+   "rd": "께 네 싸이 뚜?",
+   "ko": "네가 뭘 알아?",
+   "emotion": "neutral",
+   "sid": "s061"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Non si sa mai.",
+   "rd": "논 씨 싸 마이.",
+   "ko": "혹시 모르지.",
+   "emotion": "neutral",
+   "sid": "s062"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Hai visto?",
+   "rd": "아이 비스또?",
+   "ko": "봤어?",
+   "emotion": "neutral",
+   "sid": "s063"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Non ho visto niente.",
+   "rd": "논 오 비스또 니엔떼.",
+   "ko": "아무것도 못 봤어.",
+   "emotion": "neutral",
+   "sid": "s064"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Fammi vedere.",
+   "rd": "팜미 베데레.",
+   "ko": "나 좀 보여 줘.",
+   "emotion": "neutral",
+   "sid": "s065"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Vediamo che cosa si può fare.",
+   "rd": "베디아모 께 꼬자 씨 뿌오 파레.",
+   "ko": "뭘 할 수 있는지 보자.",
+   "emotion": "neutral",
+   "sid": "s066"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Ci vedo bene da qui.",
+   "rd": "치 베도 베네 다 뀌.",
+   "ko": "여기서 잘 보여.",
+   "emotion": "neutral",
+   "sid": "s067"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Ti vedo bene.",
+   "rd": "띠 베도 베네.",
+   "ko": "너 좋아 보인다.",
+   "emotion": "neutral",
+   "sid": "s068"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Sto qui con te.",
+   "rd": "스또 뀌 꼰 떼.",
+   "ko": "너랑 여기 있을게.",
+   "emotion": "neutral",
+   "sid": "s069"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Stai qui.",
+   "rd": "스따이 뀌.",
+   "ko": "여기 있어.",
+   "emotion": "neutral",
+   "sid": "s070"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Stai bene?",
+   "rd": "스따이 베네?",
+   "ko": "괜찮아?",
+   "emotion": "neutral",
+   "sid": "s071"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Non sto più bene qui.",
+   "rd": "논 스또 삐우 베네 뀌.",
+   "ko": "여기선 이제 마음이 편치 않아.",
+   "emotion": "neutral",
+   "sid": "s072"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Sto per andare.",
+   "rd": "스또 뻬르 안다레.",
+   "ko": "막 가려던 참이야.",
+   "emotion": "neutral",
+   "sid": "s073"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "it": "Come va?",
+   "rd": "꼬메 바?",
+   "ko": "어때?",
+   "emotion": "neutral",
+   "sid": "s074"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "it": "Come mai sei qui?",
+   "rd": "꼬메 마이 쎄이 뀌?",
+   "ko": "어쩐 일로 여기 있어?",
+   "emotion": "neutral",
+   "sid": "s075"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "it": "Come vuoi tu.",
+   "rd": "꼬메 부오이 뚜.",
+   "ko": "네가 원하는 대로.",
+   "emotion": "neutral",
+   "sid": "s076"
+  },
+  {
+   "num": 17,
+   "speaker": "B",
+   "it": "È come dici tu.",
+   "rd": "에 꼬메 디치 뚜.",
+   "ko": "네 말대로야.",
+   "emotion": "neutral",
+   "sid": "s077"
+  },
+  {
+   "num": 18,
+   "speaker": "B",
+   "it": "Sono come te.",
+   "rd": "쏘노 꼬메 떼.",
+   "ko": "나도 너랑 같아.",
+   "emotion": "neutral",
+   "sid": "s078"
+  },
+  {
+   "num": 19,
+   "speaker": "B",
+   "it": "Sono io.",
+   "rd": "쏘노 이오.",
+   "ko": "나야.",
+   "emotion": "neutral",
+   "sid": "s079"
+  },
+  {
+   "num": 20,
+   "speaker": "B",
+   "it": "Sei tu?",
+   "rd": "쎄이 뚜?",
+   "ko": "너야?",
+   "emotion": "neutral",
+   "sid": "s080"
+  }
+ ]
+}

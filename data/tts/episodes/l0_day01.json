@@ -1,0 +1,189 @@
+{
+ "id": "l0_day01",
+ "speakers": {
+  "A": "Alex",
+  "B": "Giulia"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Sì, lo so.",
+   "rd": "씨, 로 쏘.",
+   "ko": "응, 알아.",
+   "emotion": "neutral",
+   "sid": "s001"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "No, non lo so.",
+   "rd": "노, 논 로 쏘.",
+   "ko": "아니, 몰라.",
+   "emotion": "neutral",
+   "sid": "s002"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Che cosa fai?",
+   "rd": "께 꼬자 파이?",
+   "ko": "뭐 해?",
+   "emotion": "neutral",
+   "sid": "s003"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Che cosa vuoi?",
+   "rd": "께 꼬자 부오이?",
+   "ko": "뭘 원해?",
+   "emotion": "neutral",
+   "sid": "s004"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Come stai?",
+   "rd": "꼬메 스따이?",
+   "ko": "어떻게 지내?",
+   "emotion": "neutral",
+   "sid": "s005"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Sto bene, e tu?",
+   "rd": "스또 베네, 에 뚜?",
+   "ko": "잘 지내, 너는?",
+   "emotion": "neutral",
+   "sid": "s006"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Va tutto bene.",
+   "rd": "바 뚜또 베네.",
+   "ko": "다 괜찮아.",
+   "emotion": "neutral",
+   "sid": "s007"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Va bene così.",
+   "rd": "바 베네 꼬지.",
+   "ko": "이대로 좋아.",
+   "emotion": "neutral",
+   "sid": "s008"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Non è vero.",
+   "rd": "논 에 베로.",
+   "ko": "사실이 아니야.",
+   "emotion": "neutral",
+   "sid": "s009"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "È vero, lo dico io.",
+   "rd": "에 베로, 로 디꼬 이오.",
+   "ko": "진짜야, 내가 하는 말이야.",
+   "emotion": "neutral",
+   "sid": "s010"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Che cosa c'è?",
+   "rd": "께 꼬자 체?",
+   "ko": "무슨 일이야?",
+   "emotion": "neutral",
+   "sid": "s011"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Non c'è più.",
+   "rd": "논 체 삐우.",
+   "ko": "이제 없어.",
+   "emotion": "neutral",
+   "sid": "s012"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Vieni qui.",
+   "rd": "비에니 뀌.",
+   "ko": "이리 와.",
+   "emotion": "neutral",
+   "sid": "s013"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "it": "Vengo con te.",
+   "rd": "벵고 꼰 떼.",
+   "ko": "너랑 같이 갈게.",
+   "emotion": "neutral",
+   "sid": "s014"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "it": "Dove vai?",
+   "rd": "도베 바이?",
+   "ko": "어디 가?",
+   "emotion": "neutral",
+   "sid": "s015"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "it": "Vado a casa.",
+   "rd": "바도 아 까자.",
+   "ko": "집에 가.",
+   "emotion": "neutral",
+   "sid": "s016"
+  },
+  {
+   "num": 17,
+   "speaker": "B",
+   "it": "Andiamo!",
+   "rd": "안디아모!",
+   "ko": "가자!",
+   "emotion": "neutral",
+   "sid": "s017"
+  },
+  {
+   "num": 18,
+   "speaker": "B",
+   "it": "Non lo so ancora.",
+   "rd": "논 로 쏘 안꼬라.",
+   "ko": "아직 몰라.",
+   "emotion": "neutral",
+   "sid": "s018"
+  },
+  {
+   "num": 19,
+   "speaker": "B",
+   "it": "Non voglio più.",
+   "rd": "논 볼리오 삐우.",
+   "ko": "더는 원하지 않아.",
+   "emotion": "neutral",
+   "sid": "s019"
+  },
+  {
+   "num": 20,
+   "speaker": "B",
+   "it": "Lo voglio anche io.",
+   "rd": "로 볼리오 안께 이오.",
+   "ko": "나도 그거 원해.",
+   "emotion": "neutral",
+   "sid": "s020"
+  }
+ ]
+}

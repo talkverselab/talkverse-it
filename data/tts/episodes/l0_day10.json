@@ -1,0 +1,189 @@
+{
+ "id": "l0_day10",
+ "speakers": {
+  "A": "Alex",
+  "B": "Giulia"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Sai dove va?",
+   "rd": "싸이 도베 바?",
+   "ko": "어디 가는지 알아?",
+   "emotion": "neutral",
+   "sid": "s181"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Non sapevo che eri qui.",
+   "rd": "논 싸뻬보 께 에리 뀌.",
+   "ko": "네가 여기 있는 줄 몰랐어.",
+   "emotion": "neutral",
+   "sid": "s182"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Te lo faccio sapere.",
+   "rd": "떼 로 파쵸 싸뻬레.",
+   "ko": "알려 줄게.",
+   "emotion": "neutral",
+   "sid": "s183"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Mi sa di no.",
+   "rd": "미 싸 디 노.",
+   "ko": "아닌 것 같아.",
+   "emotion": "neutral",
+   "sid": "s184"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Mi sa che ha ragione lei.",
+   "rd": "미 싸 께 아 라조네 레이.",
+   "ko": "그 사람 말이 맞는 것 같아.",
+   "emotion": "neutral",
+   "sid": "s185"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Mi va bene tutto.",
+   "rd": "미 바 베네 뚜또.",
+   "ko": "난 다 좋아.",
+   "emotion": "neutral",
+   "sid": "s186"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Non mi va.",
+   "rd": "논 미 바.",
+   "ko": "내키지 않아.",
+   "emotion": "neutral",
+   "sid": "s187"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Mi fai vedere come si fa?",
+   "rd": "미 파이 베데레 꼬메 씨 파?",
+   "ko": "어떻게 하는지 보여 줄래?",
+   "emotion": "neutral",
+   "sid": "s188"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Mi puoi dire dove è?",
+   "rd": "미 뿌오이 디레 도베 에?",
+   "ko": "어디 있는지 말해 줄 수 있어?",
+   "emotion": "neutral",
+   "sid": "s189"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Mi dispiace, non posso venire.",
+   "rd": "미 디스삐아체, 논 뽀쏘 베니레.",
+   "ko": "미안, 못 가.",
+   "emotion": "neutral",
+   "sid": "s190"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Ti devo dire una cosa.",
+   "rd": "띠 데보 디레 우나 꼬자.",
+   "ko": "너한테 할 말이 있어.",
+   "emotion": "neutral",
+   "sid": "s191"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Ti faccio vedere io.",
+   "rd": "띠 파쵸 베데레 이오.",
+   "ko": "내가 보여 줄게.",
+   "emotion": "neutral",
+   "sid": "s192"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Ti dico di no.",
+   "rd": "띠 디꼬 디 노.",
+   "ko": "안 된다니까.",
+   "emotion": "neutral",
+   "sid": "s193"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "it": "Ti va di venire da me?",
+   "rd": "띠 바 디 베니레 다 메?",
+   "ko": "우리 집에 올래?",
+   "emotion": "neutral",
+   "sid": "s194"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "it": "Si vede che stai bene.",
+   "rd": "씨 베데 께 스따이 베네.",
+   "ko": "잘 지내는 게 보여.",
+   "emotion": "neutral",
+   "sid": "s195"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "it": "Si fa quello che si può.",
+   "rd": "씨 파 꿸로 께 씨 뿌오.",
+   "ko": "할 수 있는 만큼 하는 거지.",
+   "emotion": "neutral",
+   "sid": "s196"
+  },
+  {
+   "num": 17,
+   "speaker": "B",
+   "it": "Quello che vuoi tu.",
+   "rd": "꿸로 께 부오이 뚜.",
+   "ko": "네가 원하는 걸로.",
+   "emotion": "neutral",
+   "sid": "s197"
+  },
+  {
+   "num": 18,
+   "speaker": "B",
+   "it": "Quello che dici è vero.",
+   "rd": "꿸로 께 디치 에 베로.",
+   "ko": "네 말이 맞아.",
+   "emotion": "neutral",
+   "sid": "s198"
+  },
+  {
+   "num": 19,
+   "speaker": "B",
+   "it": "Non è quello che voglio.",
+   "rd": "논 에 꿸로 께 볼리오.",
+   "ko": "그건 내가 원하는 게 아니야.",
+   "emotion": "neutral",
+   "sid": "s199"
+  },
+  {
+   "num": 20,
+   "speaker": "B",
+   "it": "E quello chi è?",
+   "rd": "에 꿸로 끼 에?",
+   "ko": "저 사람은 누구야?",
+   "emotion": "neutral",
+   "sid": "s200"
+  }
+ ]
+}

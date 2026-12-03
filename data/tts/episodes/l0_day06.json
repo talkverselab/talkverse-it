@@ -1,0 +1,189 @@
+{
+ "id": "l0_day06",
+ "speakers": {
+  "A": "Alex",
+  "B": "Giulia"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Ho una casa in Italia.",
+   "rd": "오 우나 까자 인 이딸리아.",
+   "ko": "이탈리아에 집이 있어.",
+   "emotion": "neutral",
+   "sid": "s101"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Che cosa posso fare per lei?",
+   "rd": "께 꼬자 뽀쏘 파레 뻬르 레이?",
+   "ko": "무엇을 도와 드릴까요?",
+   "emotion": "neutral",
+   "sid": "s102"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Sono in casa.",
+   "rd": "쏘노 인 까자.",
+   "ko": "집에 있어.",
+   "emotion": "neutral",
+   "sid": "s103"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Vado in Italia con i miei.",
+   "rd": "바도 인 이딸리아 꼰 이 미에이.",
+   "ko": "가족이랑 이탈리아에 가.",
+   "emotion": "neutral",
+   "sid": "s104"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Vengo da te.",
+   "rd": "벵고 다 떼.",
+   "ko": "너희 집으로 갈게.",
+   "emotion": "neutral",
+   "sid": "s105"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Da dove vieni?",
+   "rd": "다 도베 비에니?",
+   "ko": "어디서 오는 거야?",
+   "emotion": "neutral",
+   "sid": "s106"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Lo faccio da me.",
+   "rd": "로 파쵸 다 메.",
+   "ko": "나 혼자 할게.",
+   "emotion": "neutral",
+   "sid": "s107"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "È da tanto che non ti vedo.",
+   "rd": "에 다 딴또 께 논 띠 베도.",
+   "ko": "너 못 본 지 오래됐다.",
+   "emotion": "neutral",
+   "sid": "s108"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Che cosa c'è da vedere qui?",
+   "rd": "께 꼬자 체 다 베데레 뀌?",
+   "ko": "여기 볼 게 뭐가 있어?",
+   "emotion": "neutral",
+   "sid": "s109"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "È per te.",
+   "rd": "에 뻬르 떼.",
+   "ko": "너 주려는 거야.",
+   "emotion": "neutral",
+   "sid": "s110"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Per me va bene.",
+   "rd": "뻬르 메 바 베네.",
+   "ko": "난 괜찮아.",
+   "emotion": "neutral",
+   "sid": "s111"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Per me è no.",
+   "rd": "뻬르 메 에 노.",
+   "ko": "난 반대야.",
+   "emotion": "neutral",
+   "sid": "s112"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Lo faccio per te.",
+   "rd": "로 파쵸 뻬르 떼.",
+   "ko": "너를 위해 하는 거야.",
+   "emotion": "neutral",
+   "sid": "s113"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "it": "Per questo sono qui.",
+   "rd": "뻬르 꿰스또 쏘노 뀌.",
+   "ko": "그래서 내가 여기 있는 거야.",
+   "emotion": "neutral",
+   "sid": "s114"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "it": "Ma che fai?",
+   "rd": "마 께 파이?",
+   "ko": "대체 뭐 하는 거야?",
+   "emotion": "neutral",
+   "sid": "s115"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "it": "Ma che dici?",
+   "rd": "마 께 디치?",
+   "ko": "무슨 소리야?",
+   "emotion": "neutral",
+   "sid": "s116"
+  },
+  {
+   "num": 17,
+   "speaker": "B",
+   "it": "Ma no, non è così.",
+   "rd": "마 노, 논 에 꼬지.",
+   "ko": "아니야, 그런 게 아니야.",
+   "emotion": "neutral",
+   "sid": "s117"
+  },
+  {
+   "num": 18,
+   "speaker": "B",
+   "it": "Ma sì, vieni anche tu.",
+   "rd": "마 씨, 비에니 안께 뚜.",
+   "ko": "그럼, 너도 와.",
+   "emotion": "neutral",
+   "sid": "s118"
+  },
+  {
+   "num": 19,
+   "speaker": "B",
+   "it": "Ma dai, non ci credo.",
+   "rd": "마 다이, 논 치 크레도.",
+   "ko": "에이, 못 믿겠어.",
+   "emotion": "neutral",
+   "sid": "s119"
+  },
+  {
+   "num": 20,
+   "speaker": "B",
+   "it": "Anche io.",
+   "rd": "안께 이오.",
+   "ko": "나도.",
+   "emotion": "neutral",
+   "sid": "s120"
+  }
+ ]
+}

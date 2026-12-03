@@ -1,0 +1,189 @@
+{
+ "id": "l0_day09",
+ "speakers": {
+  "A": "Alex",
+  "B": "Giulia"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Lei non lo sa.",
+   "rd": "레이 논 로 싸.",
+   "ko": "그 사람은 몰라.",
+   "emotion": "neutral",
+   "sid": "s161"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Lo dico a lei.",
+   "rd": "로 디꼬 아 레이.",
+   "ko": "그 사람한테 말할게.",
+   "emotion": "neutral",
+   "sid": "s162"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Suo padre lo sa?",
+   "rd": "쑤오 빠드레 로 싸?",
+   "ko": "그 사람 아버지가 알아?",
+   "emotion": "neutral",
+   "sid": "s163"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "È suo, non mio.",
+   "rd": "에 쑤오, 논 미오.",
+   "ko": "그 사람 거야, 내 거 아니야.",
+   "emotion": "neutral",
+   "sid": "s164"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Il tuo è più bello del mio.",
+   "rd": "일 뚜오 에 삐우 벨로 델 미오.",
+   "ko": "네 것이 내 것보다 좋아.",
+   "emotion": "neutral",
+   "sid": "s165"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Come sta tua madre?",
+   "rd": "꼬메 스따 뚜아 마드레?",
+   "ko": "너희 어머니 어떠셔?",
+   "emotion": "neutral",
+   "sid": "s166"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Mio padre non c'è.",
+   "rd": "미오 빠드레 논 체.",
+   "ko": "우리 아버지 안 계셔.",
+   "emotion": "neutral",
+   "sid": "s167"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "I miei stanno bene.",
+   "rd": "이 미에이 스딴노 베네.",
+   "ko": "우리 부모님은 잘 지내셔.",
+   "emotion": "neutral",
+   "sid": "s168"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Sono tutti qui.",
+   "rd": "쏘노 뚜띠 뀌.",
+   "ko": "다들 여기 있어.",
+   "emotion": "neutral",
+   "sid": "s169"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "È tutto qui?",
+   "rd": "에 뚜또 뀌?",
+   "ko": "이게 다야?",
+   "emotion": "neutral",
+   "sid": "s170"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Tutto bene?",
+   "rd": "뚜또 베네?",
+   "ko": "다 괜찮아?",
+   "emotion": "neutral",
+   "sid": "s171"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Prima di tutto, come stai?",
+   "rd": "프리마 디 뚜또, 꼬메 스따이?",
+   "ko": "우선, 어떻게 지내?",
+   "emotion": "neutral",
+   "sid": "s172"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Con chi sei?",
+   "rd": "꼰 끼 쎄이?",
+   "ko": "누구랑 있어?",
+   "emotion": "neutral",
+   "sid": "s173"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "it": "Con me puoi dire tutto.",
+   "rd": "꼰 메 뿌오이 디레 뚜또.",
+   "ko": "나한테는 뭐든 말해도 돼.",
+   "emotion": "neutral",
+   "sid": "s174"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "it": "Sto con lei da un anno.",
+   "rd": "스또 꼰 레이 다 운 안노.",
+   "ko": "그 사람이랑 사귄 지 일 년 됐어.",
+   "emotion": "neutral",
+   "sid": "s175"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "it": "Non è una cosa da fare.",
+   "rd": "논 에 우나 꼬자 다 파레.",
+   "ko": "할 짓이 아니야.",
+   "emotion": "neutral",
+   "sid": "s176"
+  },
+  {
+   "num": 17,
+   "speaker": "B",
+   "it": "È una cosa che non si fa.",
+   "rd": "에 우나 꼬자 께 논 씨 파.",
+   "ko": "그건 하면 안 되는 일이야.",
+   "emotion": "neutral",
+   "sid": "s177"
+  },
+  {
+   "num": 18,
+   "speaker": "B",
+   "it": "Una cosa per volta.",
+   "rd": "우나 꼬자 뻬르 볼따.",
+   "ko": "한 번에 하나씩.",
+   "emotion": "neutral",
+   "sid": "s178"
+  },
+  {
+   "num": 19,
+   "speaker": "B",
+   "it": "Dimmi una cosa.",
+   "rd": "딤미 우나 꼬자.",
+   "ko": "하나만 말해 줘.",
+   "emotion": "neutral",
+   "sid": "s179"
+  },
+  {
+   "num": 20,
+   "speaker": "B",
+   "it": "Che cosa sai fare?",
+   "rd": "께 꼬자 싸이 파레?",
+   "ko": "뭘 할 줄 알아?",
+   "emotion": "neutral",
+   "sid": "s180"
+  }
+ ]
+}

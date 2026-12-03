@@ -1,0 +1,189 @@
+{
+ "id": "l0_day08",
+ "speakers": {
+  "A": "Alex",
+  "B": "Giulia"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Che cosa vuoi fare?",
+   "rd": "께 꼬자 부오이 파레?",
+   "ko": "뭐 하고 싶어?",
+   "emotion": "neutral",
+   "sid": "s141"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Voglio stare con te.",
+   "rd": "볼리오 스따레 꼰 떼.",
+   "ko": "너랑 있고 싶어.",
+   "emotion": "neutral",
+   "sid": "s142"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Voglio sapere tutto.",
+   "rd": "볼리오 싸뻬레 뚜또.",
+   "ko": "다 알고 싶어.",
+   "emotion": "neutral",
+   "sid": "s143"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Non voglio saperlo.",
+   "rd": "논 볼리오 싸뻬를로.",
+   "ko": "알고 싶지 않아.",
+   "emotion": "neutral",
+   "sid": "s144"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Vuoi venire con me?",
+   "rd": "부오이 베니레 꼰 메?",
+   "ko": "나랑 갈래?",
+   "emotion": "neutral",
+   "sid": "s145"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Ti voglio bene.",
+   "rd": "띠 볼리오 베네.",
+   "ko": "널 아껴.",
+   "emotion": "neutral",
+   "sid": "s146"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Mi vuoi bene?",
+   "rd": "미 부오이 베네?",
+   "ko": "나 좋아해?",
+   "emotion": "neutral",
+   "sid": "s147"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Più di così non posso fare.",
+   "rd": "삐우 디 꼬지 논 뽀쏘 파레.",
+   "ko": "이 이상은 못 해.",
+   "emotion": "neutral",
+   "sid": "s148"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Non ne posso più.",
+   "rd": "논 네 뽀쏘 삐우.",
+   "ko": "더는 못 참겠어.",
+   "emotion": "neutral",
+   "sid": "s149"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Non c'è più tempo.",
+   "rd": "논 체 삐우 뗌뽀.",
+   "ko": "시간이 더 없어.",
+   "emotion": "neutral",
+   "sid": "s150"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Di più, per favore.",
+   "rd": "디 삐우, 뻬르 파보레.",
+   "ko": "조금 더 주세요.",
+   "emotion": "neutral",
+   "sid": "s151"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "È più bello di così.",
+   "rd": "에 삐우 벨로 디 꼬지.",
+   "ko": "이것보다 더 좋아.",
+   "emotion": "neutral",
+   "sid": "s152"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Che c'è di più bello?",
+   "rd": "께 체 디 삐우 벨로?",
+   "ko": "이보다 좋은 게 뭐가 있겠어?",
+   "emotion": "neutral",
+   "sid": "s153"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "it": "Qui si sta bene.",
+   "rd": "뀌 씨 스따 베네.",
+   "ko": "여기 참 좋다.",
+   "emotion": "neutral",
+   "sid": "s154"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "it": "Sono qui da te.",
+   "rd": "쏘노 뀌 다 떼.",
+   "ko": "너희 집에 와 있어.",
+   "emotion": "neutral",
+   "sid": "s155"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "it": "Vieni qui da me.",
+   "rd": "비에니 뀌 다 메.",
+   "ko": "나한테 와.",
+   "emotion": "neutral",
+   "sid": "s156"
+  },
+  {
+   "num": 17,
+   "speaker": "B",
+   "it": "Che cosa ci fai qui?",
+   "rd": "께 꼬자 치 파이 뀌?",
+   "ko": "여기서 뭐 하고 있어?",
+   "emotion": "neutral",
+   "sid": "s157"
+  },
+  {
+   "num": 18,
+   "speaker": "B",
+   "it": "Lei che cosa ne dice?",
+   "rd": "레이 께 꼬자 네 디체?",
+   "ko": "선생님 생각은 어떠세요?",
+   "emotion": "neutral",
+   "sid": "s158"
+  },
+  {
+   "num": 19,
+   "speaker": "B",
+   "it": "Lei come sta?",
+   "rd": "레이 꼬메 스따?",
+   "ko": "선생님은 어떻게 지내세요?",
+   "emotion": "neutral",
+   "sid": "s159"
+  },
+  {
+   "num": 20,
+   "speaker": "B",
+   "it": "Lei è di qui?",
+   "rd": "레이 에 디 뀌?",
+   "ko": "여기 분이세요?",
+   "emotion": "neutral",
+   "sid": "s160"
+  }
+ ]
+}

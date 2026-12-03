@@ -1,0 +1,189 @@
+{
+ "id": "l0_day05",
+ "speakers": {
+  "A": "Alex",
+  "B": "Giulia"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Siamo qui per te.",
+   "rd": "씨아모 뀌 뻬르 떼.",
+   "ko": "우린 너 때문에 여기 온 거야.",
+   "emotion": "neutral",
+   "sid": "s081"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Sono con lei.",
+   "rd": "쏘노 꼰 레이.",
+   "ko": "그 사람이랑 같이 있어.",
+   "emotion": "neutral",
+   "sid": "s082"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Sono di qui.",
+   "rd": "쏘노 디 뀌.",
+   "ko": "나 여기 사람이야.",
+   "emotion": "neutral",
+   "sid": "s083"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Di dove sei?",
+   "rd": "디 도베 쎄이?",
+   "ko": "어디 출신이야?",
+   "emotion": "neutral",
+   "sid": "s084"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Di che cosa parli?",
+   "rd": "디 께 꼬자 빠를리?",
+   "ko": "무슨 얘기를 하는 거야?",
+   "emotion": "neutral",
+   "sid": "s085"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Di chi è questo?",
+   "rd": "디 끼 에 꿰스또?",
+   "ko": "이거 누구 거야?",
+   "emotion": "neutral",
+   "sid": "s086"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "È di tuo padre?",
+   "rd": "에 디 뚜오 빠드레?",
+   "ko": "너희 아버지 거야?",
+   "emotion": "neutral",
+   "sid": "s087"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Che bello!",
+   "rd": "께 벨로!",
+   "ko": "좋다!",
+   "emotion": "neutral",
+   "sid": "s088"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Che cosa vuoi dire?",
+   "rd": "께 꼬자 부오이 디레?",
+   "ko": "무슨 뜻이야?",
+   "emotion": "neutral",
+   "sid": "s089"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Voglio dire che non è per me.",
+   "rd": "볼리오 디레 께 논 에 뻬르 메.",
+   "ko": "내 얘긴, 그게 나한테 안 맞는다는 거야.",
+   "emotion": "neutral",
+   "sid": "s090"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Che ti devo dire?",
+   "rd": "께 띠 데보 디레?",
+   "ko": "뭐라고 말해야 할지.",
+   "emotion": "neutral",
+   "sid": "s091"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Non c'è di che.",
+   "rd": "논 체 디 께.",
+   "ko": "천만에요.",
+   "emotion": "neutral",
+   "sid": "s092"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Ho una cosa per te.",
+   "rd": "오 우나 꼬자 뻬르 떼.",
+   "ko": "너한테 줄 게 있어.",
+   "emotion": "neutral",
+   "sid": "s093"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "it": "Ho da fare.",
+   "rd": "오 다 파레.",
+   "ko": "할 일이 있어.",
+   "emotion": "neutral",
+   "sid": "s094"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "it": "Non ho più niente da dire.",
+   "rd": "논 오 삐우 니엔떼 다 디레.",
+   "ko": "더 할 말 없어.",
+   "emotion": "neutral",
+   "sid": "s095"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "it": "Hai tutto?",
+   "rd": "아이 뚜또?",
+   "ko": "다 챙겼어?",
+   "emotion": "neutral",
+   "sid": "s096"
+  },
+  {
+   "num": 17,
+   "speaker": "B",
+   "it": "Ce l'hai con me?",
+   "rd": "체 라이 꼰 메?",
+   "ko": "나한테 화났어?",
+   "emotion": "neutral",
+   "sid": "s097"
+  },
+  {
+   "num": 18,
+   "speaker": "B",
+   "it": "Non ce l'ho con te.",
+   "rd": "논 체 로 꼰 떼.",
+   "ko": "너한테 화난 거 아니야.",
+   "emotion": "neutral",
+   "sid": "s098"
+  },
+  {
+   "num": 19,
+   "speaker": "B",
+   "it": "Ce l'ho fatta!",
+   "rd": "체 로 파따!",
+   "ko": "해냈어!",
+   "emotion": "neutral",
+   "sid": "s099"
+  },
+  {
+   "num": 20,
+   "speaker": "B",
+   "it": "Ce la puoi fare.",
+   "rd": "체 라 뿌오이 파레.",
+   "ko": "넌 할 수 있어.",
+   "emotion": "neutral",
+   "sid": "s100"
+  }
+ ]
+}

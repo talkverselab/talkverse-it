@@ -1,0 +1,189 @@
+{
+ "id": "l0_day07",
+ "speakers": {
+  "A": "Alex",
+  "B": "Giulia"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Anche a me.",
+   "rd": "안께 아 메.",
+   "ko": "나도 그래.",
+   "emotion": "neutral",
+   "sid": "s121"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Anche questo è tuo?",
+   "rd": "안께 꿰스또 에 뚜오?",
+   "ko": "이것도 네 거야?",
+   "emotion": "neutral",
+   "sid": "s122"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Vieni anche tu con noi?",
+   "rd": "비에니 안께 뚜 꼰 노이?",
+   "ko": "너도 우리랑 같이 갈래?",
+   "emotion": "neutral",
+   "sid": "s123"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Se vuoi, vengo io.",
+   "rd": "쎄 부오이, 벵고 이오.",
+   "ko": "원하면 내가 갈게.",
+   "emotion": "neutral",
+   "sid": "s124"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Se puoi, dimmi di sì.",
+   "rd": "쎄 뿌오이, 딤미 디 씨.",
+   "ko": "할 수 있으면 그렇다고 해 줘.",
+   "emotion": "neutral",
+   "sid": "s125"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Se lo dici tu.",
+   "rd": "쎄 로 디치 뚜.",
+   "ko": "네가 그렇게 말한다면야.",
+   "emotion": "neutral",
+   "sid": "s126"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Non so se posso venire.",
+   "rd": "논 쏘 쎄 뽀쏘 베니레.",
+   "ko": "갈 수 있을지 모르겠어.",
+   "emotion": "neutral",
+   "sid": "s127"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "E se non viene?",
+   "rd": "에 쎄 논 비에네?",
+   "ko": "만약 안 오면?",
+   "emotion": "neutral",
+   "sid": "s128"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "E tu che cosa fai qui?",
+   "rd": "에 뚜 께 꼬자 파이 뀌?",
+   "ko": "너는 여기서 뭐 해?",
+   "emotion": "neutral",
+   "sid": "s129"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "E allora?",
+   "rd": "에 알로라?",
+   "ko": "그래서?",
+   "emotion": "neutral",
+   "sid": "s130"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "E poi che cosa ha detto?",
+   "rd": "에 뽀이 께 꼬자 아 데또?",
+   "ko": "그다음엔 뭐라고 했어?",
+   "emotion": "neutral",
+   "sid": "s131"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Io e te.",
+   "rd": "이오 에 떼.",
+   "ko": "너랑 나.",
+   "emotion": "neutral",
+   "sid": "s132"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Io no.",
+   "rd": "이오 노.",
+   "ko": "난 아니야.",
+   "emotion": "neutral",
+   "sid": "s133"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "it": "Io sì, e tu?",
+   "rd": "이오 씨, 에 뚜?",
+   "ko": "난 그래, 너는?",
+   "emotion": "neutral",
+   "sid": "s134"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "it": "A me no.",
+   "rd": "아 메 노.",
+   "ko": "난 아니야.",
+   "emotion": "neutral",
+   "sid": "s135"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "it": "A me sì.",
+   "rd": "아 메 씨.",
+   "ko": "난 그래.",
+   "emotion": "neutral",
+   "sid": "s136"
+  },
+  {
+   "num": 17,
+   "speaker": "B",
+   "it": "A te come va?",
+   "rd": "아 떼 꼬메 바?",
+   "ko": "너는 어때?",
+   "emotion": "neutral",
+   "sid": "s137"
+  },
+  {
+   "num": 18,
+   "speaker": "B",
+   "it": "A che cosa serve?",
+   "rd": "아 께 꼬자 쎄르베?",
+   "ko": "그게 어디에 쓰는 거야?",
+   "emotion": "neutral",
+   "sid": "s138"
+  },
+  {
+   "num": 19,
+   "speaker": "B",
+   "it": "Vado a vedere.",
+   "rd": "바도 아 베데레.",
+   "ko": "가서 볼게.",
+   "emotion": "neutral",
+   "sid": "s139"
+  },
+  {
+   "num": 20,
+   "speaker": "B",
+   "it": "Vieni a vedere!",
+   "rd": "비에니 아 베데레!",
+   "ko": "와서 봐!",
+   "emotion": "neutral",
+   "sid": "s140"
+  }
+ ]
+}

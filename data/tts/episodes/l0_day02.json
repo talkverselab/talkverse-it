@@ -1,0 +1,189 @@
+{
+ "id": "l0_day02",
+ "speakers": {
+  "A": "Alex",
+  "B": "Giulia"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Che cosa hai detto?",
+   "rd": "께 꼬자 아이 데또?",
+   "ko": "뭐라고 했어?",
+   "emotion": "neutral",
+   "sid": "s021"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Te l'ho detto.",
+   "rd": "떼 로 데또.",
+   "ko": "내가 말했잖아.",
+   "emotion": "neutral",
+   "sid": "s022"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Non mi dire!",
+   "rd": "논 미 디레!",
+   "ko": "설마!",
+   "emotion": "neutral",
+   "sid": "s023"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Dimmi tutto.",
+   "rd": "딤미 뚜또.",
+   "ko": "다 말해 봐.",
+   "emotion": "neutral",
+   "sid": "s024"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Me lo dici dopo.",
+   "rd": "메 로 디치 도뽀.",
+   "ko": "나중에 말해 줘.",
+   "emotion": "neutral",
+   "sid": "s025"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Non posso.",
+   "rd": "논 뽀쏘.",
+   "ko": "못 해.",
+   "emotion": "neutral",
+   "sid": "s026"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Posso venire anche io?",
+   "rd": "뽀쏘 베니레 안께 이오?",
+   "ko": "나도 가도 돼?",
+   "emotion": "neutral",
+   "sid": "s027"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Puoi fare questo per me?",
+   "rd": "뿌오이 파레 꿰스또 뻬르 메?",
+   "ko": "나를 위해 이것 좀 해 줄 수 있어?",
+   "emotion": "neutral",
+   "sid": "s028"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Devo andare.",
+   "rd": "데보 안다레.",
+   "ko": "가야 해.",
+   "emotion": "neutral",
+   "sid": "s029"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Devi vedere questo.",
+   "rd": "데비 베데레 꿰스또.",
+   "ko": "이거 꼭 봐야 해.",
+   "emotion": "neutral",
+   "sid": "s030"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Che cosa devo fare?",
+   "rd": "께 꼬자 데보 파레?",
+   "ko": "내가 뭘 해야 해?",
+   "emotion": "neutral",
+   "sid": "s031"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Non devi fare così.",
+   "rd": "논 데비 파레 꼬지.",
+   "ko": "그렇게 하면 안 돼.",
+   "emotion": "neutral",
+   "sid": "s032"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Lo faccio io.",
+   "rd": "로 파쵸 이오.",
+   "ko": "내가 할게.",
+   "emotion": "neutral",
+   "sid": "s033"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "it": "L'ho fatto io.",
+   "rd": "로 파또 이오.",
+   "ko": "내가 했어.",
+   "emotion": "neutral",
+   "sid": "s034"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "it": "Che cosa hai fatto?",
+   "rd": "께 꼬자 아이 파또?",
+   "ko": "뭘 한 거야?",
+   "emotion": "neutral",
+   "sid": "s035"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "it": "Non ho fatto niente.",
+   "rd": "논 오 파또 니엔떼.",
+   "ko": "아무것도 안 했어.",
+   "emotion": "neutral",
+   "sid": "s036"
+  },
+  {
+   "num": 17,
+   "speaker": "B",
+   "it": "Fai come vuoi.",
+   "rd": "파이 꼬메 부오이.",
+   "ko": "하고 싶은 대로 해.",
+   "emotion": "neutral",
+   "sid": "s037"
+  },
+  {
+   "num": 18,
+   "speaker": "B",
+   "it": "Come si fa?",
+   "rd": "꼬메 씨 파?",
+   "ko": "어떻게 하는 거야?",
+   "emotion": "neutral",
+   "sid": "s038"
+  },
+  {
+   "num": 19,
+   "speaker": "B",
+   "it": "Come si dice?",
+   "rd": "꼬메 씨 디체?",
+   "ko": "뭐라고 말해?",
+   "emotion": "neutral",
+   "sid": "s039"
+  },
+  {
+   "num": 20,
+   "speaker": "B",
+   "it": "Non si può.",
+   "rd": "논 씨 뿌오.",
+   "ko": "안 되는 일이야.",
+   "emotion": "neutral",
+   "sid": "s040"
+  }
+ ]
+}

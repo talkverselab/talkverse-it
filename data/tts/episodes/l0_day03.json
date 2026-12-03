@@ -1,0 +1,189 @@
+{
+ "id": "l0_day03",
+ "speakers": {
+  "A": "Alex",
+  "B": "Giulia"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Ci vediamo.",
+   "rd": "치 베디아모.",
+   "ko": "또 봐.",
+   "emotion": "neutral",
+   "sid": "s041"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Ci vediamo dopo.",
+   "rd": "치 베디아모 도뽀.",
+   "ko": "이따 봐.",
+   "emotion": "neutral",
+   "sid": "s042"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Ci sono anche io.",
+   "rd": "치 쏘노 안께 이오.",
+   "ko": "나도 있어.",
+   "emotion": "neutral",
+   "sid": "s043"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Non c'è nessuno qui.",
+   "rd": "논 체 네쑤노 뀌.",
+   "ko": "여기 아무도 없어.",
+   "emotion": "neutral",
+   "sid": "s044"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Chi è?",
+   "rd": "끼 에?",
+   "ko": "누구야?",
+   "emotion": "neutral",
+   "sid": "s045"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Chi è lei?",
+   "rd": "끼 에 레이?",
+   "ko": "그 여자분은 누구야?",
+   "emotion": "neutral",
+   "sid": "s046"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Chi te l'ha detto?",
+   "rd": "끼 떼 라 데또?",
+   "ko": "누가 너한테 그래?",
+   "emotion": "neutral",
+   "sid": "s047"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Che cos'è questo?",
+   "rd": "께 꼬제 꿰스또?",
+   "ko": "이게 뭐야?",
+   "emotion": "neutral",
+   "sid": "s048"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Questo è mio.",
+   "rd": "꿰스또 에 미오.",
+   "ko": "이건 내 거야.",
+   "emotion": "neutral",
+   "sid": "s049"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Questo è tuo?",
+   "rd": "꿰스또 에 뚜오?",
+   "ko": "이거 네 거야?",
+   "emotion": "neutral",
+   "sid": "s050"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "È tutto suo.",
+   "rd": "에 뚜또 쑤오.",
+   "ko": "전부 그 사람 거야.",
+   "emotion": "neutral",
+   "sid": "s051"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Quello non è mio.",
+   "rd": "꿸로 논 에 미오.",
+   "ko": "저건 내 거 아니야.",
+   "emotion": "neutral",
+   "sid": "s052"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Perché no?",
+   "rd": "뻬르께 노?",
+   "ko": "왜 안 돼?",
+   "emotion": "neutral",
+   "sid": "s053"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "it": "Perché lo fai?",
+   "rd": "뻬르께 로 파이?",
+   "ko": "왜 그러는 거야?",
+   "emotion": "neutral",
+   "sid": "s054"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "it": "Perché non vieni con me?",
+   "rd": "뻬르께 논 비에니 꼰 메?",
+   "ko": "왜 나랑 안 가?",
+   "emotion": "neutral",
+   "sid": "s055"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "it": "Perché sì.",
+   "rd": "뻬르께 씨.",
+   "ko": "그냥 그래.",
+   "emotion": "neutral",
+   "sid": "s056"
+  },
+  {
+   "num": 17,
+   "speaker": "B",
+   "it": "Non so perché.",
+   "rd": "논 쏘 뻬르께.",
+   "ko": "왜인지 몰라.",
+   "emotion": "neutral",
+   "sid": "s057"
+  },
+  {
+   "num": 18,
+   "speaker": "B",
+   "it": "Lo so che è così.",
+   "rd": "로 쏘 께 에 꼬지.",
+   "ko": "그런 줄 알아.",
+   "emotion": "neutral",
+   "sid": "s058"
+  },
+  {
+   "num": 19,
+   "speaker": "B",
+   "it": "Lo sai anche tu.",
+   "rd": "로 싸이 안께 뚜.",
+   "ko": "너도 알잖아.",
+   "emotion": "neutral",
+   "sid": "s059"
+  },
+  {
+   "num": 20,
+   "speaker": "B",
+   "it": "Sai che cosa ti dico?",
+   "rd": "싸이 께 꼬자 띠 디꼬?",
+   "ko": "내가 뭐라고 할지 알아?",
+   "emotion": "neutral",
+   "sid": "s060"
+  }
+ ]
+}
