@@ -4,6 +4,7 @@
 // ignore_for_file: lines_longer_than_80_chars
 
 const Map<String, String> kDictEn = {
+  '건너뛰기': 'Skip',
   'L0 자주 쓰는 문장': "L0 Everyday sentences",
   '200문장 · 하루 20': "200 sentences · 20 a day",
   '200문장 · 하루 20문장 · 2일차부터 누적 복습': "200 sentences · 20 a day · cumulative review from day 2",
@@ -458,6 +459,7 @@ const Map<String, String> kDictEn = {
 };
 
 const Map<String, String> kDictJa = {
+  '건너뛰기': 'スキップ',
   'L0 자주 쓰는 문장': "L0 よく使う文",
   '200문장 · 하루 20': "200文 · 1日20文",
   '200문장 · 하루 20문장 · 2일차부터 누적 복습': "200文 · 1日20文 · 2日目から累積復習",
@@ -901,6 +903,7 @@ const Map<String, String> kDictJa = {
 };
 
 const Map<String, String> kDictZh = {
+  '건너뛰기': '跳过',
   'L0 자주 쓰는 문장': "L0 常用句子",
   '200문장 · 하루 20': "200句 · 每天20句",
   '200문장 · 하루 20문장 · 2일차부터 누적 복습': "200句 · 每天20句 · 第2天起累计复习",
