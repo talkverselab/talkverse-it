@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / 'assets/data'
 HAN = re.compile('[가-힣]')
 LAT = re.compile('[a-zA-Zà-ùÀ-Ù]')
-SKIP = {'rd', 'rd_f', 'lemmas', 'lemmas_f', 'id', 'it', 'it_f'}
+SKIP = {'rd', 'rd_f', 'lemmas', 'lemmas_f', 'id', 'it', 'it_f', 'goal', 'purpose', 'domain'}  # goal·purpose·domain 은 화면에 안 나오는 제작 메모
 CTX = ('it', 'tl', 'tx', 'word', 'text', 'answer', 'q')
 AREAS = ['sentences', 'grammar', 'vocab', 'dialogues']
 N = 250
@@ -52,6 +52,8 @@ def main():
     for a in AREAS:
         out = []
         for p in sorted(glob.glob(str(DATA / a / '**/*.json'), recursive=True)):
+            if Path(p).name == '_meta.json':
+                continue
             walk(json.loads(Path(p).read_text(encoding='utf-8')), out)
         rows = []
         for ko, it in out:

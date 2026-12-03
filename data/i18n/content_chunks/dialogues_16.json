@@ -1,0 +1,982 @@
+[
+{
+"ko": "febbre = 열, sete = 목마름",
+"it": "Ho trentotto gradi di febbre. E una sete terribile."
+},
+{
+"ko": "그럼 마셔. 의사한테는 전화했어?",
+"it": "Bevi, allora. Hai chiamato il dottore?"
+},
+{
+"ko": "dottore = 의사",
+"it": "Bevi, allora. Hai chiamato il dottore?"
+},
+{
+"ko": "응. 심각한 병은 아니래.",
+"it": "Sì. Dice che non è una malattia grave."
+},
+{
+"ko": "malattia = 병",
+"it": "Sì. Dice che non è una malattia grave."
+},
+{
+"ko": "다행이다. 그 아프다던 이는?",
+"it": "Meno male. E quel dente che ti faceva male?"
+},
+{
+"ko": "dente = 이, 치아",
+"it": "Meno male. E quel dente che ti faceva male?"
+},
+{
+"ko": "사흘 전에 뽑았어. 무슨 이런 한 주가 다 있냐?",
+"it": "Me lo sono tolto tre giorni fa. Che settimana, eh?"
+},
+{
+"ko": "me lo sono tolto = 뽑았다(재귀 근과거)",
+"it": "Me lo sono tolto tre giorni fa. Che settimana, eh?"
+},
+{
+"ko": "불쌍해라! 그래도 이제 담배는 끊겠네.",
+"it": "Povero te! Almeno adesso smetterai di fumare."
+},
+{
+"ko": "smettere di fumare = 담배를 끊다",
+"it": "Povero te! Almeno adesso smetterai di fumare."
+},
+{
+"ko": "지금은 생각도 없어. 진짜야.",
+"it": "Adesso non ne ho nemmeno voglia. Giuro."
+},
+{
+"ko": "non ne ho voglia = 그럴 마음이 없다",
+"it": "Adesso non ne ho nemmeno voglia. Giuro."
+},
+{
+"ko": "잘했어. 있잖아, 창문 열고 청소 좀 할게.",
+"it": "Bravo. Senti, apro la finestra e pulisco un po'."
+},
+{
+"ko": "pulire = 청소하다",
+"it": "Bravo. Senti, apro la finestra e pulisco un po'."
+},
+{
+"ko": "아냐, 멀리 있어! 옮을 위험이 있어.",
+"it": "No, stai lontano! C'è il rischio di prenderla."
+},
+{
+"ko": "rischio = 위험",
+"it": "No, stai lontano! C'è il rischio di prenderla."
+},
+{
+"ko": "상관없어. 금방 나을 거야, 두고 봐.",
+"it": "Non importa. Vedrai che ti rimetterai presto."
+},
+{
+"ko": "rimettersi = 회복하다",
+"it": "Non importa. Vedrai che ti rimetterai presto."
+},
+{
+"ko": "일요일엔 멀쩡해질 거야. 피자는 내가 쏜다.",
+"it": "Domenica sarò in forma: la pizza la offro io."
+},
+{
+"ko": "essere in forma = 컨디션이 좋다",
+"it": "Domenica sarò in forma: la pizza la offro io."
+},
+{
+"ko": "지는 사람이 쏘기"
+},
+{
+"ko": "마르코의 바에서 축구 중계를 보며 내기를 한다"
+},
+{
+"ko": "지는 사람이 다 쏘는 거야.",
+"it": "Chi perde paga da bere a tutti."
+},
+{
+"ko": "다친 것 같은데.",
+"it": "Mi sa che si è fatto male."
+},
+{
+"ko": "내가 뭐랬어!",
+"it": "Te l'avevo detto!"
+},
+{
+"ko": "말도 안 돼.",
+"it": "Non ci credo."
+},
+{
+"ko": "사람마다 팔자가 있는 거지.",
+"it": "Ognuno ha il suo destino."
+},
+{
+"ko": "꿈도 꾸지 마.",
+"it": "Neanche per sogno."
+},
+{
+"ko": "자, {name}, 내기할까? 오늘은 우리가 이겨.",
+"it": "Allora, {name}, vuoi scommettere? Stasera vinciamo noi."
+},
+{
+"ko": "scommettere = 내기하다",
+"it": "Allora, {name}, vuoi scommettere? Stasera vinciamo noi."
+},
+{
+"ko": "콜. 지는 사람이 다 쏘는 거야.",
+"it": "Ci sto. Chi perde paga da bere a tutti."
+},
+{
+"ko": "ci sto = 콜, 좋아",
+"it": "Ci sto. Chi perde paga da bere a tutti."
+},
+{
+"ko": "우리 십 번 봐, 사자처럼 뛰잖아!",
+"it": "Guarda il nostro numero dieci: gioca come un leone!"
+},
+{
+"ko": "leone = 사자",
+"it": "Guarda il nostro numero dieci: gioca come un leone!"
+},
+{
+"ko": "응, 근데 저쪽은 괴물이야. 저 달리기 좀 봐!",
+"it": "Sì, ma l'altro è una bestia. Guarda che corsa!"
+},
+{
+"ko": "bestia = 짐승, 괴물 같은 사람",
+"it": "Sì, ma l'altro è una bestia. Guarda che corsa!"
+},
+{
+"ko": "아니! 심한 반칙이잖아! 저 심판 바보 아냐!",
+"it": "No! Brutto fallo! Quell'arbitro è un idiota!"
+},
+{
+"ko": "brutto fallo = 심한 반칙",
+"it": "No! Brutto fallo! Quell'arbitro è un idiota!"
+},
+{
+"ko": "진정해! 너희 십 번, 다친 것 같은데.",
+"it": "Calma! Mi sa che si è fatto male, il vostro dieci."
+},
+{
+"ko": "mi sa che = ~인 것 같다",
+"it": "Calma! Mi sa che si è fatto male, il vostro dieci."
+},
+{
+"ko": "망할 반칙! 걔 없으면 지옥이겠네.",
+"it": "Maledetto fallo! Senza di lui sarà un inferno."
+},
+{
+"ko": "maledetto = 망할, 저주받은",
+"it": "Maledetto fallo! Senza di lui sarà un inferno."
+},
+{
+"ko": "오히려 반대지. 이제 죽기 살기로 덤빌걸.",
+"it": "Al contrario: adesso tenteranno il tutto per tutto."
+},
+{
+"ko": "tentare il tutto per tutto = 모든 걸 걸다",
+"it": "Al contrario: adesso tenteranno il tutto per tutto."
+},
+{
+"ko": "그래? 잠깐... 골! 내가 뭐랬어!",
+"it": "Dici? Aspetta... Gol! Te l'avevo detto!"
+},
+{
+"ko": "Te l'avevo detto = 내가 말했잖아",
+"it": "Dici? Aspetta... Gol! Te l'avevo detto!"
+},
+{
+"ko": "말도 안 돼. 마지막 순간에 승리를 따내다니.",
+"it": "Non ci credo. Avete ottenuto la vittoria all'ultimo minuto."
+},
+{
+"ko": "ottenere la vittoria = 승리를 얻다",
+"it": "Non ci credo. Avete ottenuto la vittoria all'ultimo minuto."
+},
+{
+"ko": "사람마다 팔자가 있는 거지. 네 팔자는 계산이야.",
+"it": "Ognuno ha il suo destino. Il tuo è pagare."
+},
+{
+"ko": "ognuno = 각자",
+"it": "Ognuno ha il suo destino. Il tuo è pagare."
+},
+{
+"ko": "알았어, 알았어. 근데 계산은 나눠서 하는 거지?",
+"it": "Va bene, va bene. Ma il conto lo dividiamo?"
+},
+{
+"ko": "dividere il conto = 나눠서 내다",
+"it": "Va bene, va bene. Ma il conto lo dividiamo?"
+},
+{
+"ko": "꿈도 꾸지 마. 네가 졌으니 네가 내.",
+"it": "Neanche per sogno. Hai perso, paghi tu."
+},
+{
+"ko": "neanche per sogno = 꿈도 꾸지 마",
+"it": "Neanche per sogno. Hai perso, paghi tu."
+},
+{
+"ko": "폰들은 어디 갔지?"
+},
+{
+"ko": "R1 「폰은 어디 갔지?」의 복수판. 이번엔 키아라와 줄리아가 젤라토를 사 들고 같이 놀러 왔고, 둘 다 폰이 없다고 난리다"
+},
+{
+"ko": "Tranquille = 걱정 마",
+"it": "Li chiamo. Tranquille."
+},
+{
+"ko": "내가 전화할게. 걱정 마.",
+"it": "Li chiamo. Tranquille."
+},
+{
+"ko": "에이, 냉장고에 넣었어?",
+"it": "Dai, li abbiamo messi nel frigo?"
+},
+{
+"ko": "Negli = 안에",
+"it": "Negli zaini? Non li vedo."
+},
+{
+"ko": "가방들에? 안 보여.",
+"it": "Negli zaini? Non li vedo."
+},
+{
+"ko": "Aspettate = 잠깐만",
+"it": "Aspettate, dove sono andati?"
+},
+{
+"ko": "잠깐만, 어디로 갔어?",
+"it": "Aspettate, dove sono andati?"
+},
+{
+"ko": "젤라토를 위에 뒀어? 여기, 밑에!",
+"it": "Abbiamo messo i gelati sopra? Ecco, sotto!"
+},
+{
+"ko": "visti = 본",
+"it": "No! Non li abbiamo visti!"
+},
+{
+"ko": "아니! 못 봤어!",
+"it": "No! Non li abbiamo visti!"
+},
+{
+"ko": "Vorremmo = 갖고 싶어",
+"it": "Vorremmo i nostri! Sono qui sotto i gelati. 😂"
+},
+{
+"ko": "우리 거 갖고 싶어! 여기 젤라토 밑에 있어. 😂",
+"it": "Vorremmo i nostri! Sono qui sotto i gelati. 😂"
+},
+{
+"ko": "스쿠터는 줄리아네서 자는 중 (둘이서)"
+},
+{
+"ko": "R1 「스쿠터는 줄리아네서 자는 중」의 복수판. 학습자와 키아라가 루카의 스쿠터를 둘이 타고 나갔다가 둘 다 걸어서 돌아왔다"
+},
+{
+"ko": "그럼, 스쿠터 탔어?",
+"it": "Allora, avete preso lo scooter?"
+},
+{
+"ko": "andati / e = 간",
+"it": "Sì, siamo andati in centro!"
+},
+{
+"ko": "응, 시내로 갔어!",
+"it": "Sì, siamo andati in centro!"
+},
+{
+"ko": "avete lasciato = 너희 두고 왔다",
+"it": "L'avete lasciato da qualche parte?"
+},
+{
+"ko": "어디 두고 왔어?",
+"it": "L'avete lasciato da qualche parte?"
+},
+{
+"ko": "tornati / e = 돌아온",
+"it": "No, siamo tornati a piedi."
+},
+{
+"ko": "아니, 걸어서 돌아왔어.",
+"it": "No, siamo tornati a piedi."
+},
+{
+"ko": "l'avete lasciato = 너희가 그걸 두었다",
+"it": "Lo scooter? Dove l'avete lasciato?"
+},
+{
+"ko": "스쿠터? 어디 두고 왔어?",
+"it": "Lo scooter? Dove l'avete lasciato?"
+},
+{
+"ko": "lasciato = 둔",
+"it": "L'abbiamo lasciato lì."
+},
+{
+"ko": "Tranquilli / e = 걱정 마",
+"it": "Tranquilli, va bene."
+},
+{
+"ko": "걱정 마, 괜찮아.",
+"it": "Tranquilli, va bene."
+},
+{
+"ko": "da Giulia = 줄리아네 집에서",
+"it": "Ma dai, dorme da Giulia!"
+},
+{
+"ko": "에이, 줄리아네서 자고 있어!",
+"it": "Ma dai, dorme da Giulia!"
+},
+{
+"ko": "엄마표 파스타 (둘이서)"
+},
+{
+"ko": "R1 「엄마표 파스타」의 복수판. 이번엔 루카와 마르코가 여자애 둘을 집에 부르고, 학습자를 내보내려 한다. 그런데 초인종이 울리고…"
+},
+{
+"ko": "에이, 여자애 둘이 와!",
+"it": "Dai, vengono due ragazze!"
+},
+{
+"ko": "진짜? 그럼 나가자.",
+"it": "Davvero? Allora usciamo."
+},
+{
+"ko": "Ti preghiamo = 제발",
+"it": "Ti preghiamo, vai via."
+},
+{
+"ko": "제발, 나가.",
+"it": "Ti preghiamo, vai via."
+},
+{
+"ko": "Fate = 만들",
+"it": "Fate la pasta?"
+},
+{
+"ko": "파스타 만들 거야?",
+"it": "Fate la pasta?"
+},
+{
+"ko": "Faremo = 할 거야",
+"it": "Faremo quella delle nostre madri."
+},
+{
+"ko": "우리 엄마들 걸로 할 거야.",
+"it": "Faremo quella delle nostre madri."
+},
+{
+"ko": "Sono = 이다",
+"it": "Sono belle le ragazze?"
+},
+{
+"ko": "여자애들 예뻐?",
+"it": "Sono belle le ragazze?"
+},
+{
+"ko": "Sentite = 들려",
+"it": "Sentite? Sono le nostre madri!"
+},
+{
+"ko": "들려? 우리 엄마들이야!",
+"it": "Sentite? Sono le nostre madri!"
+},
+{
+"ko": "le vostre madri = 너희 엄마들",
+"it": "Cosa? Le vostre madri?"
+},
+{
+"ko": "뭐? 너희 엄마들?",
+"it": "Cosa? Le vostre madri?"
+},
+{
+"ko": "소금 커피 (할아버지 앞에서)"
+},
+{
+"ko": "R1 「소금 커피」의 존댓말·복수판. 일요일 아침 마르코네 부엌. 은퇴한 바리스타인 마르코의 할아버지 브루노에게 학습자가 커피를 만들어 드리겠다고 큰소리를 친다"
+},
+{
+"ko": "그럼, 할아버지께 커피 만들어 드릴게요!",
+"it": "Allora, faccio il caffè per Lei!"
+},
+{
+"ko": "hanno detto = 말했다",
+"it": "I miei amici hanno detto che il tuo caffè è buono."
+},
+{
+"ko": "내 친구들이 네 커피가 맛있다고 했어.",
+"it": "I miei amici hanno detto che il tuo caffè è buono."
+},
+{
+"ko": "Vuole = (Lei) 원하세요",
+"it": "Vuole un caffè?"
+},
+{
+"ko": "커피 하실래요?",
+"it": "Vuole un caffè?"
+},
+{
+"ko": "여기, 내가 받을게.",
+"it": "Ecco, lo prendo."
+},
+{
+"ko": "Guardate = 보세요",
+"it": "Guardate mentre lo faccio."
+},
+{
+"ko": "만드는 동안 보세요.",
+"it": "Guardate mentre lo faccio."
+},
+{
+"ko": "보여 줘. 어제 다 안 마셨어.",
+"it": "Fammi vedere. Non l'hanno finita ieri."
+},
+{
+"ko": "ho messo = 넣었다(mettere 근과거)",
+"it": "Cosa? Ho messo troppo sale!"
+},
+{
+"ko": "뭐? 소금을 너무 많이 넣었어!",
+"it": "Cosa? Ho messo troppo sale!"
+},
+{
+"ko": "salato = 짠",
+"it": "È salato! Ma dai."
+},
+{
+"ko": "짜! 에이.",
+"it": "È salato! Ma dai."
+},
+{
+"ko": "시장 과일 가게"
+},
+{
+"ko": "아침 시장, 저녁거리를 사러 과일 가게 앞에 선다."
+},
+{
+"ko": "오늘 저녁거리 장 보는 중이에요.",
+"it": "Faccio la spesa per una cena stasera."
+},
+{
+"ko": "두 명이에요.",
+"it": "Siamo in due."
+},
+{
+"ko": "다 못 먹을 거예요.",
+"it": "Non riusciremo a mangiarle tutte."
+},
+{
+"ko": "얼마 드리면 돼요?",
+"it": "Quanto le devo?"
+},
+{
+"ko": "장사 정말 잘하시네요.",
+"it": "Lei sa proprio fare il suo mestiere."
+},
+{
+"ko": "안녕하세요! 오늘 다 싱싱해요, 이 색 좀 보세요!",
+"it": "Buongiorno! Oggi è tutto fresco, guardi che colori!"
+},
+{
+"ko": "fresco = 신선한",
+"it": "Buongiorno! Oggi è tutto fresco, guardi che colori!"
+},
+{
+"ko": "안녕하세요. 오늘 저녁거리 장 보는 중이에요.",
+"it": "Buongiorno. Faccio la spesa per una cena stasera."
+},
+{
+"ko": "fare la spesa = 장을 보다",
+"it": "Buongiorno. Faccio la spesa per una cena stasera."
+},
+{
+"ko": "이건 오늘 아침 시골에서 왔어요. 좀 드릴까요?",
+"it": "Queste sono arrivate stamattina dalla campagna. Ne vuole?"
+},
+{
+"ko": "ne vuole = 좀 원하세요(ne)",
+"it": "Queste sono arrivate stamattina dalla campagna. Ne vuole?"
+},
+{
+"ko": "네, 근데 반 킬로만요. 두 명이라서요.",
+"it": "Sì, ma solo mezzo chilo. Siamo in due."
+},
+{
+"ko": "siamo in due = 두 명이다",
+"it": "Sì, ma solo mezzo chilo. Siamo in due."
+},
+{
+"ko": "둘이요? 그럼 몇 개 더 넣어 드릴게요.",
+"it": "In due? Allora gliene metto qualcuna in più."
+},
+{
+"ko": "in più = 더, 추가로",
+"it": "In due? Allora gliene metto qualcuna in più."
+},
+{
+"ko": "아니에요, 괜찮아요! 다 못 먹을 거예요.",
+"it": "No, no, grazie! Non riusciremo a mangiarle tutte."
+},
+{
+"ko": "non riusciremo = 못 할 거다(미래)",
+"it": "No, no, grazie! Non riusciremo a mangiarle tutte."
+},
+{
+"ko": "다 드실 거예요, 드실 거예요. 엄청 달아요, 두고 보세요.",
+"it": "Le mangerete, le mangerete. Sono dolcissime, vedrà."
+},
+{
+"ko": "vedrà = 보실 거예요(Lei 미래)",
+"it": "Le mangerete, le mangerete. Sono dolcissime, vedrà."
+},
+{
+"ko": "알았어요, 넘어갔네요. 얼마 드리면 돼요?",
+"it": "Va bene, mi ha convinto. Quanto le devo?"
+},
+{
+"ko": "quanto le devo = 얼마 드리면 돼요",
+"it": "Va bene, mi ha convinto. Quanto le devo?"
+},
+{
+"ko": "3유로요. 근데 손님한텐 2유로 50.",
+"it": "Tre euro. Ma per Lei, due e cinquanta."
+},
+{
+"ko": "per Lei = 손님에게는",
+"it": "Tre euro. Ma per Lei, due e cinquanta."
+},
+{
+"ko": "정말요? 근데 왜 저한테만요?",
+"it": "Davvero? E perché proprio per me?"
+},
+{
+"ko": "proprio = 바로, 하필",
+"it": "Davvero? E perché proprio per me?"
+},
+{
+"ko": "내일 또 오셔서 더 사 가실 거니까요.",
+"it": "Perché domani ritorna e ne compra di più."
+},
+{
+"ko": "ritorna = 돌아오다",
+"it": "Perché domani ritorna e ne compra di più."
+},
+{
+"ko": "mestiere = 직업, 일",
+"it": "Lei sa proprio fare il suo mestiere."
+},
+{
+"ko": "제가 여기서 사십 년째거든요?",
+"it": "Sono quarant'anni che sto qui, sa?"
+},
+{
+"ko": "sono quarant'anni che = ~한 지 40년이다",
+"it": "Sono quarant'anni che sto qui, sa?"
+},
+{
+"ko": "구멍 난 가방"
+},
+{
+"ko": "지난주에 산 가방에 구멍이 나서 가게에 교환하러 간다."
+},
+{
+"ko": "가능하면 교환하고 싶은데요.",
+"it": "Vorrei fare un cambio, se è possibile."
+},
+{
+"ko": "이 색은 더 없어요.",
+"it": "Di questo colore non ne abbiamo più."
+},
+{
+"ko": "아쉽네요.",
+"it": "Che peccato."
+},
+{
+"ko": "좋아요, 이걸로 할게요.",
+"it": "Va bene, prendo questa."
+},
+{
+"ko": "안녕하세요. 이 가방 지난주에 샀는데요.",
+"it": "Buongiorno. Ho comprato questa borsa la settimana scorsa."
+},
+{
+"ko": "la settimana scorsa = 지난주",
+"it": "Buongiorno. Ho comprato questa borsa la settimana scorsa."
+},
+{
+"ko": "mi ricordo di = ~를 기억하다",
+"it": "Sì, mi ricordo di Lei. C'è qualche problema?"
+},
+{
+"ko": "여기 밑에 보세요. 벌써 구멍이 났어요.",
+"it": "Guardi qui, sotto. C'è già un buco."
+},
+{
+"ko": "buco = 구멍",
+"it": "Guardi qui, sotto. C'è già un buco."
+},
+{
+"ko": "어머, 그러네요. 정말 죄송해요.",
+"it": "Ah, ha ragione. Mi dispiace tantissimo."
+},
+{
+"ko": "ha ragione = 맞아요(Lei)",
+"it": "Ah, ha ragione. Mi dispiace tantissimo."
+},
+{
+"ko": "fare un cambio = 교환하다",
+"it": "Vorrei fare un cambio, se è possibile."
+},
+{
+"ko": "물론이죠. 근데 이 색은 더 없어요.",
+"it": "Certamente. Però di questo colore non ne abbiamo più."
+},
+{
+"ko": "non ne abbiamo più = 더는 없다(ne)",
+"it": "Certamente. Però di questo colore non ne abbiamo più."
+},
+{
+"ko": "아쉽네요. 딱 찾던 색이었는데.",
+"it": "Che peccato. Era proprio il colore che cercavo."
+},
+{
+"ko": "che peccato = 아쉽다",
+"it": "Che peccato. Era proprio il colore che cercavo."
+},
+{
+"ko": "주문해 드릴 수 있어요. 일주일 뒤에 올 거예요.",
+"it": "Gliela posso ordinare. Arriverà tra una settimana."
+},
+{
+"ko": "arriverà = 올 거예요(미래)",
+"it": "Gliela posso ordinare. Arriverà tra una settimana."
+},
+{
+"ko": "일주일요? 사흘 뒤에 휴가 떠나는데요.",
+"it": "Una settimana? Tra tre giorni parto per le vacanze."
+},
+{
+"ko": "partire per = ~로 떠나다",
+"it": "Una settimana? Tra tre giorni parto per le vacanze."
+},
+{
+"ko": "그럼 옆에 있는 파란 거 어떠세요. 비슷해요.",
+"it": "Allora potrebbe prendere quella blu, qui accanto. È simile."
+},
+{
+"ko": "potrebbe = ~하실 수 있어요(조건법)",
+"it": "Allora potrebbe prendere quella blu, qui accanto. È simile."
+},
+{
+"ko": "음, 좀 작네요. 큰 책 들어가요?",
+"it": "Mmh, è un po' più piccola. Ci entra un libro grande?"
+},
+{
+"ko": "ci entra = 거기 들어가다(ci)",
+"it": "Mmh, è un po' più piccola. Ci entra un libro grande?"
+},
+{
+"ko": "고양이도 들어가요, 보세요.",
+"it": "Ci entra anche un gatto, guardi."
+},
+{
+"ko": "우리 고양이는 싫어할걸요. 좋아요, 이걸로 할게요.",
+"it": "Il mio gatto non sarebbe d'accordo. Va bene, prendo questa."
+},
+{
+"ko": "sarebbe d'accordo = 동의할 것이다(조건법)",
+"it": "Il mio gatto non sarebbe d'accordo. Va bene, prendo questa."
+},
+{
+"ko": "벼룩시장 흥정"
+},
+{
+"ko": "일요일 아침 벼룩시장, 오래된 작은 그림 하나가 눈에 들어온다."
+},
+{
+"ko": "예술은 크기로 사는 게 아니에요.",
+"it": "L'arte non si compra a metri."
+},
+{
+"ko": "더는 안 돼요.",
+"it": "Di più non posso."
+},
+{
+"ko": "70, 마지막 가격이에요.",
+"it": "Settanta, ultimo prezzo."
+},
+{
+"ko": "저 망하게 하시려고요?",
+"it": "Mi vuole rovinare?"
+},
+{
+"ko": "가족 추억이 담긴 거면 안 살게요.",
+"it": "Se è un ricordo di famiglia, non lo prendo."
+},
+{
+"ko": "그럼 합의 본 거죠.",
+"it": "Allora siamo d'accordo."
+},
+{
+"ko": "저기요, 저 밑에 있는 작은 그림 얼마예요?",
+"it": "Scusi, quanto costa quel quadro piccolo in basso?"
+},
+{
+"ko": "in basso = 아래쪽에",
+"it": "Scusi, quanto costa quel quadro piccolo in basso?"
+},
+{
+"ko": "저거요? 오래된 거예요. 100유로요.",
+"it": "Quello? È antico, sa. Cento euro."
+},
+{
+"ko": "antico = 오래된, 옛날의",
+"it": "Quello? È antico, sa. Cento euro."
+},
+{
+"ko": "100유로요? 책만 한데요!",
+"it": "Cento? Ma è grande come un libro!"
+},
+{
+"ko": "grande come = ~만 한",
+"it": "Cento? Ma è grande come un libro!"
+},
+{
+"ko": "a metri = 미터 단위로",
+"it": "L'arte non si compra a metri, sa."
+},
+{
+"ko": "맞아요. 근데 제 지갑은 크기로 사거든요.",
+"it": "Giusto. Ma il mio portafoglio sì."
+},
+{
+"ko": "하, 그거 좋네요! 좋아요, 손님께는 80.",
+"it": "Ah, questa è buona! Va bene, per Lei ottanta."
+},
+{
+"ko": "50유로 정도 있는데요. 더는 안 돼요.",
+"it": "Ne avrei cinquanta. Di più non posso."
+},
+{
+"ko": "ne avrei = 그만큼 있을 텐데(ne+조건법)",
+"it": "Ne avrei cinquanta. Di più non posso."
+},
+{
+"ko": "50? 저 망하게 하시려고요? 70, 마지막 가격이에요.",
+"it": "Cinquanta? Mi vuole rovinare? Settanta, ultimo prezzo."
+},
+{
+"ko": "60, 그럼 저 낡은 모자도 살게요.",
+"it": "Sessanta, e prendo anche quel cappello vecchio."
+},
+{
+"ko": "cappello = 모자",
+"it": "Sessanta, e prendo anche quel cappello vecchio."
+},
+{
+"ko": "모자요? 할아버지 거였는데, 그래도 좋아요.",
+"it": "Il cappello? Era di mio nonno, però va bene."
+},
+{
+"ko": "però = 그래도, 하지만",
+"it": "Il cappello? Era di mio nonno, però va bene."
+},
+{
+"ko": "ricordo = 추억, 기억",
+"it": "Se è un ricordo di famiglia, non lo prendo."
+},
+{
+"ko": "걱정 마세요, 우리 할아버지는 서른 개나 있었어요.",
+"it": "Non si preoccupi, mio nonno ne aveva trenta."
+},
+{
+"ko": "ne aveva trenta = 그걸 서른 개 갖고 있었다(ne)",
+"it": "Non si preoccupi, mio nonno ne aveva trenta."
+},
+{
+"ko": "그럼 합의 본 거죠. 둘 다 해서 60.",
+"it": "Allora siamo d'accordo. Sessanta per tutti e due."
+},
+{
+"ko": "친척들 선물"
+},
+{
+"ko": "로마를 떠나기 전, 키아라와 기념품 가게를 돈다."
+},
+{
+"ko": "오후 내내 걸리겠다.",
+"it": "Ci vorrà tutto il pomeriggio."
+},
+{
+"ko": "근데 너무 비싸지 않게.",
+"it": "Ma non troppo caro."
+},
+{
+"ko": "깨질 거야.",
+"it": "Si romperanno."
+},
+{
+"ko": "절대 안 쓸 거야.",
+"it": "Non se lo metterà mai."
+},
+{
+"ko": "알았어, 살게.",
+"it": "Va bene, lo prendo."
+},
+{
+"ko": "좋은 생각이다!",
+"it": "Ottima idea!"
+},
+{
+"ko": "자, 누구 선물 사야 돼?",
+"it": "Allora, per chi devi comprare i regali?"
+},
+{
+"ko": "regali = 선물",
+"it": "Allora, per chi devi comprare i regali?"
+},
+{
+"ko": "친척 전부. 적어도 열다섯 명이야.",
+"it": "Per tutti i parenti. Sono almeno quindici."
+},
+{
+"ko": "parenti = 친척",
+"it": "Per tutti i parenti. Sono almeno quindici."
+},
+{
+"ko": "열다섯? 그럼 오후 내내 걸리겠다.",
+"it": "Quindici? Allora ci vorrà tutto il pomeriggio."
+},
+{
+"ko": "ci vorrà = 걸릴 거다(volerci 미래)",
+"it": "Quindici? Allora ci vorrà tutto il pomeriggio."
+},
+{
+"ko": "이모한테는 로마다운 거. 근데 너무 비싸지 않게.",
+"it": "Per mia zia, qualcosa di romano. Ma non troppo caro."
+},
+{
+"ko": "romano = 로마의",
+"it": "Per mia zia, qualcosa di romano. Ma non troppo caro."
+},
+{
+"ko": "이 수제 접시들 봐! 색 좀 봐!",
+"it": "Guarda questi piatti fatti a mano! Che colori!"
+},
+{
+"ko": "fatti a mano = 손으로 만든",
+"it": "Guarda questi piatti fatti a mano! Che colori!"
+},
+{
+"ko": "예쁘다, 근데 비행기에 어떻게 들고 가? 깨질 거야.",
+"it": "Belli, ma come li porto in aereo? Si romperanno."
+},
+{
+"ko": "si romperanno = 깨질 거다(재귀 미래)",
+"it": "Belli, ma come li porto in aereo? Si romperanno."
+},
+{
+"ko": "그러네. 그럼 사촌한테는 이 모자?",
+"it": "Hai ragione. Allora per tuo cugino questo cappello?"
+},
+{
+"ko": "앞에 «로마»라고 쓰인 거? 절대 안 쓸 거야.",
+"it": "Con «Roma» scritto davanti? Non se lo metterà mai."
+},
+{
+"ko": "non se lo metterà = 안 쓸 거다(재귀 미래)",
+"it": "Con «Roma» scritto davanti? Non se lo metterà mai."
+},
+{
+"ko": "에이, 선물이잖아. 좀 구려야 제맛이지.",
+"it": "Eh, ma è un regalo. Deve fare un po' schifo."
+},
+{
+"ko": "fare schifo = 별로다, 구리다",
+"it": "Eh, ma è un regalo. Deve fare un po' schifo."
+},
+{
+"ko": "무슨 소리야! 알았어, 살게. 얼마야?",
+"it": "Ma che dici! Va bene, lo prendo. Quanto costa?"
+},
+{
+"ko": "quanto costa = 얼마야",
+"it": "Ma che dici! Va bene, lo prendo. Quanto costa?"
+},
+{
+"ko": "9유로. 엄마한테는 뭐 선물해?",
+"it": "Nove euro. E a tua madre cosa regali?"
+},
+{
+"ko": "regali = 선물하다",
+"it": "Nove euro. E a tua madre cosa regali?"
+},
+{
+"ko": "엄마는 커피를 엄청 좋아해. 로마 커피 사 갈 거야.",
+"it": "Lei adora il caffè. Le porterò un caffè romano."
+},
+{
+"ko": "le porterò = 그녀에게 가져갈 거다(미래)",
+"it": "Lei adora il caffè. Le porterò un caffè romano."
+},
+{
+"ko": "좋은 생각이다! 마르코네서 사자, 거기가 더 맛있어.",
+"it": "Ottima idea! Lo compriamo da Marco, è più buono."
+},
+{
+"ko": "da Marco = 마르코네 가게에서",
+"it": "Ottima idea! Lo compriamo da Marco, è più buono."
+},
+{
+"ko": "그리고 잘하면 너한테 젤라토도 하나 주고, 그치?",
+"it": "E magari lui ti offre anche un gelato, vero?"
+},
+{
+"ko": "magari = 혹시, 어쩌면",
+"it": "E magari lui ti offre anche un gelato, vero?"
+},
+{
+"ko": "맛집은 마르코에게"
+},
+{
+"ko": "친구들이 놀러 오는 날 저녁을 어디서 먹을지 바리스타 마르코에게 묻는다."
+},
+{
+"ko": "저녁 어디 데려가지?",
+"it": "Dove li porto a cena?"
+},
+{
+"ko": "유명한 데 갈래, 맛있는 데 갈래?",
+"it": "Volete un posto famoso o un posto buono?"
+},
+{
+"ko": "그게 같은 거 아니야?",
+"it": "Non è la stessa cosa?"
+},
+{
+"ko": "여섯 명일 거야.",
+"it": "Saremo in sei."
+},
+{
+"ko": "거기 내가 전화할게.",
+"it": "Ci telefono io."
+},
+{
+"ko": "아, 그래서 이 도시 최고구나!",
+"it": "Ecco perché è la migliore della città!"
+},
+{
+"ko": "마르코, 일요일에 친구들 와. 저녁 어디 데려가지?",
+"it": "Marco, domenica vengono degli amici. Dove li porto a cena?"
+},
+{
+"ko": "li porto = 그들을 데려가다",
+"it": "Marco, domenica vengono degli amici. Dove li porto a cena?"
+}
+]

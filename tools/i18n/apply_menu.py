@@ -8,10 +8,8 @@ ROOT = Path(__file__).resolve().parents[2]
 MENU = Path.home() / 'talkverse/_shared/menu'
 KEEP = {
     '일',        # 이 앱에서는 일요일(요일 띠). 표 = '일(work)'
-    '대상어',    # 「배우는 말」 쪽 카드 표시 → 이탈리아어. 표 = object
     '한국어',    # 「뜻」 쪽 카드·뜻 보기 칩. 표 = Korean
     '{0}묶음',   # 차례(몇 번째 묶음). 표 = 개수
-    '최상급',    # 회화 단계 이름(가장 높은 단계). 표 = 문법 용어 superlative
     '묶음', '편', '턴',  # 숫자 뒤 단위(소문자·복수). 표 = 첫 글자 대문자 단수
 }
 PH = re.compile(r'\{\d+\}')
