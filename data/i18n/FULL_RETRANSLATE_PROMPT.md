@@ -1,0 +1,10 @@
+Translate an app's UI strings from Korean into the target language named in your task — a full, fresh translation by you of every string. Working directory: /Users/talkverse/talkverse/it (an Italian-learning app). Read first: `data/i18n/TRANSLATE_BRIEF.md` (rules) and `data/i18n/KEY_NOTES.md` (meaning of short/ambiguous keys — follow it; grep `lib/` for a Korean key when its use is unclear). Source: `data/i18n/ui_src.json` → `{"s": [573 Korean strings]}`. The finished English translation `data/i18n/tr/en.json` is a reliable cross-check for meaning and term decisions (read-only).
+
+Procedure (CODE = your language code):
+1. In scratch dir `/private/tmp/claude-501/-Users-talkverse-talkverse-it/f0a71682-148b-42aa-af25-84d424cf960c/scratchpad/full_CODE/`, print the source with index numbers (with the English alongside) and translate ALL 573 strings yourself, writing your translations as JSON lists by index (chunks of ~100). Do not open any existing translation in your language while doing this.
+2. Only after your own full list exists: compare it with the earlier draft `data/i18n/tr_review/CODE.json` (read-only). Where they differ, decide deliberately which is better (correct meaning, natural UI wording, consistent terminology, short enough for buttons) and keep the better one; terminology must end up consistent across the whole file.
+3. Write `data/i18n/tr/CODE.json` as `{"s": {korean: translation}}` in source order, keys taken from the source by index (never retyped), ensure_ascii=False, indent=0.
+4. Self-check: JSON loads; key list identical to the source; `{n}` placeholder multiset identical per string; no Hangul (가-힣ㄱ-ㅎㅏ-ㅣ) in any value; newline count preserved; no empty values; no stray characters from other scripts.
+Only write that one tr file and scratch files. No git.
+
+Report briefly (in Korean): counts (identical to draft / yours kept / draft kept), your term choices for 이용권, 편, 회화, 턴, 묶음, 구간, 단계, 레벨, 언어감각, 독음, the seven weekday labels, and the self-check result.
