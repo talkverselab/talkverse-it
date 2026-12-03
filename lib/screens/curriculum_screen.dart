@@ -1,3 +1,4 @@
+import '../services/dialogue_audio.dart';
 import 'package:flutter/material.dart';
 
 import '../core/l10n.dart';
@@ -473,7 +474,7 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
     for (final t in d.turns) {
       if (_stop || !mounted) break;
       setState(() => _playing = t.num);
-      await TtsService.instance.speakAsWait(t.tl, gender: d.voiceGender(t.speaker));
+      await speakTurn(d, t, wait: true);
     }
     if (mounted) setState(() => _playing = null);
   }
@@ -484,7 +485,7 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
     _stop = false;
     final t = d.turns[i];
     setState(() => _playing = t.num);
-    await TtsService.instance.speakAsWait(t.tl, gender: d.voiceGender(t.speaker));
+    await speakTurn(d, t, wait: true);
     if (mounted && _playing == t.num) setState(() => _playing = null);
   }
 

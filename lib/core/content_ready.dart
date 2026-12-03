@@ -1,10 +1,9 @@
+import '../services/script_sync.dart';
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
-import 'package:flutter/services.dart' show rootBundle;
 
 import '../embed.dart';
-import 'embed_env.dart';
 
 /// 내용이 있을 때만 메뉴를 보인다(2026-11-22 심사 정리 — 빈 화면·「준비 중」 자리표시는 미완성 앱으로 보인다).
 /// 지금 단어장(`words`)·주제별 단어·표현은 비어 있다(§11) → 「절벽 단어」「단어」「표현」「단어 카드」가 숨는다. 데이터가 생기면 저절로 보인다.
@@ -35,7 +34,7 @@ class ContentReady {
 
   static Future<bool> _hasThemes(String asset) async {
     try {
-      final d = json.decode(await rootBundle.loadString(assetPath(asset))) as Map<String, dynamic>;
+      final d = json.decode(await ScriptSync.instance.loadAsset(asset)) as Map<String, dynamic>;
       return ((d['themes'] as List?) ?? const []).isNotEmpty;
     } catch (_) {
       return false;

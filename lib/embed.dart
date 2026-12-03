@@ -1,3 +1,4 @@
+import 'services/dialogue_audio.dart';
 import 'core/content_ready.dart';
 import 'package:flutter/material.dart';
 
@@ -46,6 +47,7 @@ Future<void> embedInit({bool standalone = false}) async {
   await AchievementService.instance.load();
   Account.load(); // 저장된 로그인 표시 + 뒤에서 토큰 갱신(기다리지 않음)
   Usage.init(); // 화면 열람 기록(기다리지 않음)
+  DialogueAudio.ensureLoaded(); // 회화 녹음 목록(기다리지 않음 — 없으면 기기 음성)
   // 통합 앱이면 결제 스트림은 공용 결제가 넘겨준다(Purchase.onPurchaseUpdates).
   Purchase.ownStream = standalone;
   // 상품 ID = PAYWALL_SPEC §1. 가격은 스토어에서 받은 값만 보인다(코드에 원화 없음, 11-23).

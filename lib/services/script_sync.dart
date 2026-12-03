@@ -100,6 +100,13 @@ class ScriptSync {
     return utf8.decode((await rootBundle.load(assetPath('assets/data/$rel'))).buffer.asUint8List());
   }
 
+  /// 앱 자산 경로(`assets/data/…`)로 읽는다 — 서버 원고가 있으면 그것. 그 밖의 자산은 앱 안 것.
+  Future<String> loadAsset(String asset) async {
+    const pre = 'assets/data/';
+    if (asset.startsWith(pre)) return load(asset.substring(pre.length));
+    return utf8.decode((await rootBundle.load(assetPath(asset))).buffer.asUint8List());
+  }
+
   /// 서버 판을 확인하고 바뀐 파일을 받는다. 무엇이든 바뀌었으면 true(읽어 둔 원고를 다시 읽을 것).
   /// 동시에 두 번 불러도 한 번만 돈다(앱 시작 때 기다리는 호출 + 회화를 읽은 뒤의 호출).
   /// 이번 실행에서 서버 목록을 한 번 확인했으면 다시 묻지 않는다.

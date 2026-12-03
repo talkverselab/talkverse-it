@@ -117,7 +117,11 @@ class TtsService {
     await c.future.timeout(Duration(milliseconds: 2500 + text.length * 120), onTimeout: () {});
   }
 
+  /// 녹음 재생기도 함께 멈춘다([DialogueAudio] 가 건다) — 화면들은 지금처럼 이 stop 만 부르면 된다.
+  static void Function()? alsoStop;
+
   Future<void> stop() async {
+    alsoStop?.call();
     await _tts.stop();
     _finish();
   }

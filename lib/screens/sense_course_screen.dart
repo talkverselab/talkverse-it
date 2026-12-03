@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:flutter/material.dart';
 import '../services/script_sync.dart';
+import 'package:http/http.dart' as http;
 import 'package:video_player/video_player.dart';
 
 import '../core/l10n.dart';
@@ -385,7 +386,9 @@ class _Memorize extends StatelessWidget {
     const tlStyle = TextStyle(fontSize: 19, fontWeight: FontWeight.w800, color: AppColors.sumi, height: 1.45);
     const koStyle = TextStyle(fontSize: 14, color: AppColors.sumi, height: 1.45);
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-      if (video.isNotEmpty) ...[LessonVideo(url: video), const SizedBox(height: 12)], // 영상이 없으면 칸을 숨김(11-22 심사 정리)
+      // 영상 자리 = 원고의 video(서버 파일 이름 「sense_L3」 또는 전체 주소)가 먼저, 없으면 회차 id 에서(sense_L<급>.mp4).
+      // 서버에 올리기만 하면 새 빌드 없이 보이고, 없으면 칸째 숨긴다(베트남어앱 방식, 12-03).
+      ServerLessonVideo(key: ValueKey('sense-video-${lesson['id']}-$video'), lessonId: (lesson['id'] as String?) ?? '', video: video),
       Container(
         padding: const EdgeInsets.all(12),
         decoration: BoxDecoration(color: AppColors.washiDeep, borderRadius: BorderRadius.circular(10)),
@@ -428,6 +431,69 @@ class _Memorize extends StatelessWidget {
           ),
       ],
     ]);
+  }
+}
+
+/// 서버의 정해진 자리(`video/it/sense_L<급>.mp4`)에 영상이 있으면 보여 준다 — 없으면 아무것도 안 그린다.
+/// 재생 주소에 파일 지문을 붙여, 영상을 바꿔 올리면 옛 영상이 남지 않는다.
+class ServerLessonVideo extends StatefulWidget {
+  final String lessonId; // 'L3-talk'
+  final String video; // 원고의 video — 서버 파일 이름 또는 전체 주소(비면 id 에서)
+  const ServerLessonVideo({super.key, required this.lessonId, this.video = ''});
+
+  static const root = 'https://auth.talkverse.uk/art/video/it/';
+
+  /// 테스트용: 서버에 묻는 일을 바꿔 끼움(주소 → 응답 머리, 없으면 null).
+  @visibleForTesting
+  static Future<Map<String, String>?> Function(String url)? headOverride;
+
+  static String? urlFor(String lessonId, [String video = '']) {
+    if (video.startsWith('http')) return video;
+    if (video.isNotEmpty) return '$root${video.endsWith('.mp4') ? video : '$video.mp4'}';
+    final m = RegExp(r'^L(\d+)').firstMatch(lessonId);
+    return m == null ? null : '${root}sense_L${m.group(1)}.mp4';
+  }
+
+  /// 재생 주소 — 파일 지문(etag, 없으면 크기)을 붙인다.
+  static String stamped(String url, Map<String, String> headers) {
+    final tag = (headers['etag'] ?? headers['content-length'] ?? '').replaceAll(RegExp(r'[^A-Za-z0-9]'), '');
+    return tag.isEmpty ? url : '$url?v=${tag.length > 12 ? tag.substring(0, 12) : tag}';
+  }
+
+  @override
+  State<ServerLessonVideo> createState() => _ServerLessonVideoState();
+}
+
+class _ServerLessonVideoState extends State<ServerLessonVideo> {
+  String? _url;
+
+  @override
+  void initState() {
+    super.initState();
+    final u = ServerLessonVideo.urlFor(widget.lessonId, widget.video);
+    if (u == null) return;
+    () async {
+      try {
+        // 서버가 영상을 오래 캐시로 내려 주므로, 물어볼 때는 시각을 붙여 캐시를 피한다.
+        final ask = '$u?t=${DateTime.now().millisecondsSinceEpoch ~/ 60000}';
+        final over = ServerLessonVideo.headOverride;
+        Map<String, String>? h;
+        if (over != null) {
+          h = await over(ask);
+        } else {
+          final r = await http.head(Uri.parse(ask)).timeout(const Duration(seconds: 6));
+          if (r.statusCode == 200) h = r.headers;
+        }
+        if (h != null && mounted) setState(() => _url = ServerLessonVideo.stamped(u, h!));
+      } catch (_) {}
+    }();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final url = _url;
+    if (url == null) return const SizedBox.shrink();
+    return Padding(padding: const EdgeInsets.only(bottom: 12), child: LessonVideo(url: url));
   }
 }
 

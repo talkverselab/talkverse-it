@@ -1,3 +1,4 @@
+import '../services/dialogue_audio.dart';
 import 'package:flutter/material.dart';
 
 import '../core/l10n.dart';
@@ -101,7 +102,7 @@ class _DialogueCardScreenState extends State<DialogueCardScreen> {
           padding: EdgeInsets.fromLTRB(16, 6, 16, 20 + bottomInset(context)),
           child: Row(children: [
             _Btn(icon: Icons.close, label: tr('틀렸어요'), color: AppColors.beni, filled: true, onTap: () => _mark(false)),
-            _Btn(icon: Icons.volume_up, label: tr('듣기'), color: AppColors.sumi, filled: true, onTap: () => TtsService.instance.speakAs(t.tl.replaceAll(RegExp(r'\([^)]*\)'), '').replaceAll(RegExp(r'\{[a-z_]+\}'), ''), gender: d.voiceGender(t.speaker))),
+            _Btn(icon: Icons.volume_up, label: tr('듣기'), color: AppColors.sumi, filled: true, onTap: () => speakTurn(d, t)),
             _Btn(icon: Icons.check, label: tr('맞았어요'), color: AppColors.beni, filled: true, onTap: () => _mark(true)),
           ]),
         ),

@@ -66,7 +66,10 @@
 "dialogues/R5/travel/r5_travel_b1.json": "aff3f4dfb23a",
 "dialogues/R5/work/r5_work_b1.json": "be80f1099d90",
 "grammar/lesson1.json": "043289c539f3",
-"grammar/sense_course.json": "bec472aa7a1c"
+"grammar/sense_course.json": "bec472aa7a1c",
+"sentences/l0_sentences_it.json": "baa892bcb243",
+"vocab/travel_expressions.json": "c734d2006a91",
+"vocab/travel_words.json": "a6f8b93f8615"
 },
-"rev": 6
+"rev": 7
 }
