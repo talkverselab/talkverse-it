@@ -44,6 +44,8 @@ void main() {
     final m = L0Audio.index('{"base":"https://x/","items":[{"episode":"l0_day1","turn":1,"voice":"f","key":"audio/it/l0/a.mp4","text":"Sì, lo so."},{"episode":"r1_life_a1","turn":1,"voice":"f","key":"audio/it/b.mp4","text":"Ciao!"}]}');
     expect(m[L0Audio.norm('sì lo so')], 'https://x/audio/it/l0/a.mp4');
     expect(m.length, 1);
+    final m2 = L0Audio.index('{"items":[{"episode":"sense_s1","turn":1,"voice":"f","key":"audio/it/sense_s1/01_f.mp4","text":"Un caffè, per favore."},{"episode":"gram_l1","turn":1,"voice":"f","key":"g.mp4","text":"Sono qui."}]}');
+    expect(m2.length, 2); // 언어감각·문법 강의 예문도 같은 방식
   });
 
   test('달성률 한마디는 낮아도 칭찬', () {

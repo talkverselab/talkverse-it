@@ -1,3 +1,4 @@
+import '../services/l0_audio.dart';
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
@@ -6,7 +7,6 @@ import '../core/theme.dart';
 import '../data/entitlement.dart';
 import '../services/usage.dart';
 import '../services/ko_reading.dart';
-import '../services/tts_service.dart';
 import '../widgets/spanish_decor.dart';
 import 'grammar_test_screen.dart';
 import '../core/platform.dart';
@@ -222,7 +222,7 @@ class _PatternCard extends StatelessWidget {
           const BandDivider(height: 3),
           for (final ex in examples)
             InkWell(
-              onTap: () => TtsService.instance.speak('${ex['tl'] ?? ''}'),
+              onTap: () => L0Audio.speak('${ex['tl'] ?? ''}'),
               child: Padding(
                 padding: const EdgeInsets.symmetric(vertical: 8),
                 child: Row(

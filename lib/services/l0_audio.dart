@@ -6,7 +6,8 @@ import 'package:http/http.dart' as http;
 import 'audio_service.dart';
 import 'tts_service.dart';
 
-/// 「자주 쓰는 문장」의 녹음 — 서버 음성 목록(`/art/it/audio/manifest`)에서 편 id 가 `l0_` 로 시작하는 줄을 문장 글자로 찾는다(베트남어앱 방식).
+/// 한 문장짜리 자료(「자주 쓰는 문장」·언어감각 예문·문법 강의 예문)의 녹음 — 서버 음성 목록(`/art/it/audio/manifest`)에서
+/// 편 id 가 `l0_`·`sense_`·`gram_` 으로 시작하는 줄을 문장 글자로 찾는다(베트남어앱 방식).
 /// 녹음이 있으면 녹음, 없거나 실패하면 기기 TTS. 서버에 음성이 올라오면 새 빌드 없이 저절로 쓴다.
 class L0Audio {
   L0Audio._();
@@ -14,6 +15,7 @@ class L0Audio {
   static Map<String, String>? _byText;
   static Future<void>? _loading;
   static final AudioPlayer _player = AudioPlayer();
+  static final _phrase = RegExp(r'^(l0|sense|gram)_');
 
   static String norm(String s) => s.toLowerCase().replaceAll(RegExp(r'[^\p{L}\p{N}]+', unicode: true), '');
 
@@ -23,7 +25,7 @@ class L0Audio {
     final base = j['base'] as String? ?? 'https://auth.talkverse.uk/art/';
     final out = <String, String>{};
     for (final x in (j['items'] as List? ?? const [])) {
-      if (x is! Map || !'${x['episode']}'.startsWith('l0_') || x['key'] == null || x['text'] == null) continue;
+      if (x is! Map || !_phrase.hasMatch('${x['episode']}') || x['key'] == null || x['text'] == null) continue;
       final k = norm('${x['text']}');
       if (!out.containsKey(k) || x['voice'] == 'f') out[k] = '$base${x['key']}';
     }
@@ -42,6 +44,7 @@ class L0Audio {
   static String? urlOf(String text) => _byText?[norm(text)];
 
   static Future<void> speak(String text) async {
+    if (_byText == null) ensureLoaded().ignore(); // 첫 누름은 기기 음성, 목록이 오면 다음부터 녹음
     final url = urlOf(text);
     if (url != null) {
       try {

@@ -1,3 +1,4 @@
+import '../services/l0_audio.dart';
 import '../services/achievements.dart';
 import 'dart:convert';
 
@@ -14,7 +15,6 @@ import '../core/theme.dart';
 import '../data/entitlement.dart';
 import '../services/usage.dart';
 import '../services/ko_reading.dart';
-import '../services/tts_service.dart';
 
 /// 화면 이름: 언어감각 급은 S1~S10(세션, 사용자 2026-11-29). 내부 id·영상 주소는 `L<n>` 그대로.
 String senseLabel(String id) => id.replaceFirst(RegExp(r'^L'), 'S');
@@ -341,7 +341,7 @@ class _Point extends StatelessWidget {
               IconButton(
                 tooltip: tr('듣기'),
                 icon: const Icon(Icons.volume_up, color: AppColors.beni, size: 22),
-                onPressed: () => TtsService.instance.speak(s['it'] as String),
+                onPressed: () => L0Audio.speak(plainMarked(s['it'] as String)),
               ),
             ]),
           ),
@@ -418,7 +418,7 @@ class _Memorize extends StatelessWidget {
             IconButton(
               tooltip: tr('듣기'),
               icon: const Icon(Icons.volume_up, color: AppColors.beni, size: 22),
-              onPressed: () => TtsService.instance.speak(plainMarked(sentences[i]['it'] as String)),
+              onPressed: () => L0Audio.speak(plainMarked(sentences[i]['it'] as String)),
             ),
           ]),
         ),
