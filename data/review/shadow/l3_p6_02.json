@@ -1,9 +1,10 @@
 {
  "id": "l3_p6_02",
+ "written_by": "c",
  "level": "L3",
  "part": 6,
  "day": 2,
- "draft": true,
+ "draft": false,
  "title": "구멍 난 가방",
  "emoji": "👜",
  "scene": "지난주에 산 가방에 구멍이 나서 가게에 교환하러 간다.",
@@ -176,5 +177,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

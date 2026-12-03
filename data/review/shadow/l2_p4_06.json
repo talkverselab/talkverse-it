@@ -1,9 +1,10 @@
 {
  "id": "l2_p4_06",
+ "written_by": "c",
  "level": "L2",
  "part": 4,
  "day": 6,
- "draft": true,
+ "draft": false,
  "title": "또 전쟁 영화야?",
  "emoji": "🎬",
  "scene": "셰어하우스 거실, 루카가 팝콘을 들고 소파에 앉아 텔레비전을 가리킨다.",
@@ -41,7 +42,7 @@
   {
    "it": "In guerra paga sempre il popolo.",
    "def_it": "dici che i problemi della guerra cadono sulla gente semplice",
-   "ko": "전쟁에서 당하는 건 늘 백성이지.",
+   "ko": "전쟁에서 당하는 건 늘 평범한 사람들이지.",
    "turn": 9
   },
   {
@@ -137,7 +138,7 @@
    "speaker": "B",
    "it": "Eh sì. In guerra paga sempre il popolo.",
    "rd": "",
-   "ko": "그러게. 전쟁에서 당하는 건 늘 백성이지.",
+   "ko": "그러게. 전쟁에서 당하는 건 늘 평범한 사람들이지.",
    "note": "popolo = 백성, 국민",
    "emotion": "sad",
    "lemmas": []
@@ -172,5 +173,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

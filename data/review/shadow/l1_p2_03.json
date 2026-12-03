@@ -1,9 +1,10 @@
 {
  "id": "l1_p2_03",
+ "written_by": "c",
  "level": "L1",
  "part": 2,
  "day": 3,
- "draft": true,
+ "draft": false,
  "title": "밤 산책",
  "emoji": "🧥",
  "scene": "저녁 먹고 강가를 걷는데 바람이 차다. 줄리아가 몸을 움츠린다.",
@@ -155,5 +156,6 @@
    "emotion": "gentle",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

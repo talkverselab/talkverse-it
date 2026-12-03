@@ -1,9 +1,10 @@
 {
  "id": "l1_p5_04",
+ "written_by": "c",
  "level": "L1",
  "part": 5,
  "day": 4,
- "draft": true,
+ "draft": false,
  "title": "줄리아의 집들이",
  "emoji": "🏠",
  "scene": "줄리아가 새 집으로 이사한 날 저녁, 학습자가 제일 먼저 도착한다",
@@ -39,7 +40,7 @@
    "turn": 4
   },
   {
-   "it": "Niente di grande. Aprilo!",
+   "it": "Niente di che. Aprilo!",
    "def_it": "è una piccola cosa",
    "ko": "별거 아니야. 열어 봐!",
    "turn": 5
@@ -95,10 +96,10 @@
   {
    "num": 5,
    "speaker": "A",
-   "it": "Niente di grande. Aprilo!",
+   "it": "Niente di che. Aprilo!",
    "rd": "",
    "ko": "별거 아니야. 열어 봐!",
-   "note": "niente di grande = 별거 아니야",
+   "note": "niente di che = 별거 아니야",
    "emotion": "gentle",
    "lemmas": []
   },
@@ -152,5 +153,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

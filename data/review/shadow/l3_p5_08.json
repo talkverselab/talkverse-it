@@ -1,9 +1,10 @@
 {
  "id": "l3_p5_08",
+ "written_by": "c",
  "level": "L3",
  "part": 5,
  "day": 8,
- "draft": true,
+ "draft": false,
  "title": "지역 신문사 인턴 첫날",
  "emoji": "📰",
  "scene": "지역 신문사 인턴 첫날, 선배 기자와 시장 기자회견에 갈 준비를 한다",
@@ -182,5 +183,6 @@
    "emotion": "gentle",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

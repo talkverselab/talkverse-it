@@ -1,9 +1,10 @@
 {
  "id": "l1_p3_03",
+ "written_by": "c",
  "level": "L1",
  "part": 3,
  "day": 3,
- "draft": true,
+ "draft": false,
  "title": "돌아온 마르코",
  "emoji": "☕",
  "scene": "한 달 동안 소식이 없던 마르코가 어느 날 아침 바에 다시 서 있다.",
@@ -23,7 +24,7 @@
   {
    "it": "Eccomi qua.",
    "def_it": "dici che sei arrivato, che sei qui",
-   "ko": "나 여기 있어.",
+   "ko": "나 왔어.",
    "turn": 2
   },
   {
@@ -152,5 +153,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

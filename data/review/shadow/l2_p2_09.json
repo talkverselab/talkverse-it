@@ -1,9 +1,10 @@
 {
  "id": "l2_p2_09",
+ "written_by": "c",
  "level": "L2",
  "part": 2,
  "day": 9,
- "draft": true,
+ "draft": false,
  "title": "부모님 댁 점심 작전",
  "emoji": "🍝",
  "scene": "일요일 아침. 줄리아의 부모님 댁에 처음 점심 먹으러 가기 직전.",
@@ -53,7 +54,7 @@
   {
    "it": "Per me è un onore.",
    "def_it": "sono molto contento e fiero di questa cosa",
-   "ko": "저한텐 영광이죠.",
+   "ko": "나한텐 영광이지.",
    "turn": 12
   }
  ],
@@ -165,8 +166,8 @@
    "it_f": "Brava. E quando beviamo, dici «Alla salute!»",
    "rd": "",
    "rd_f": "",
-   "ko": "잘했어. 그리고 건배할 땐 「알라 살루테!」 하는 거야.",
-   "ko_f": "잘했어. 그리고 건배할 땐 「알라 살루테!」 하는 거야.",
+   "ko": "그렇지. 그리고 건배할 땐 「알라 살루테!」 하는 거야.",
+   "ko_f": "그렇지. 그리고 건배할 땐 「알라 살루테!」 하는 거야.",
    "note": "salute = 건강",
    "emotion": "cheerful",
    "lemmas": []
@@ -181,5 +182,6 @@
    "emotion": "shy",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

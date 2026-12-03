@@ -1,9 +1,10 @@
 {
  "id": "l2_p3_05",
+ "written_by": "c",
  "level": "L2",
  "part": 3,
  "day": 5,
- "draft": true,
+ "draft": false,
  "title": "오십 유로만 빌려줘",
  "emoji": "💶",
  "scene": "집 부엌에서 룸메이트 루카가 조심스럽게 돈을 빌려 달라고 한다.",
@@ -41,7 +42,7 @@
   {
    "it": "È una cosa seria.",
    "def_it": "una cosa è importante, non è uno scherzo",
-   "ko": "진지한 일이네.",
+   "ko": "중요한 일이네.",
    "turn": 8
   },
   {
@@ -127,7 +128,7 @@
    "speaker": "A",
    "it": "Ah, allora è una cosa seria. Cosa le prendi?",
    "rd": "",
-   "ko": "아, 그럼 진지한 일이네. 뭐 사 줄 건데?",
+   "ko": "아, 그럼 중요한 일이네. 뭐 사 줄 건데?",
    "note": "le prendi = 그녀에게 사 주다",
    "emotion": "cheerful",
    "lemmas": []
@@ -175,5 +176,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

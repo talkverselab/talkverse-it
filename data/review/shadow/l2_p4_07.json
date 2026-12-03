@@ -1,9 +1,10 @@
 {
  "id": "l2_p4_07",
+ "written_by": "c",
  "level": "L2",
  "part": 4,
  "day": 7,
- "draft": true,
+ "draft": false,
  "title": "범인은 누구일까",
  "emoji": "🕵️",
  "scene": "바에서 만난 키아라가 어젯밤 본 범죄 드라마 마지막 회 이야기를 꺼낸다.",
@@ -172,5 +173,6 @@
    "emotion": "cheerful",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

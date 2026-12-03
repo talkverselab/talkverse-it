@@ -1,9 +1,10 @@
 {
  "id": "l1_p3_05",
+ "written_by": "c",
  "level": "L1",
  "part": 3,
  "day": 5,
- "draft": true,
+ "draft": false,
  "title": "지갑을 두고 왔어",
  "emoji": "👛",
  "scene": "바에서 계산하려는데 지갑이 없다. 옆에 있던 키아라가 웃는다.",
@@ -152,5 +153,6 @@
    "emotion": "excited",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

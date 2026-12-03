@@ -1,9 +1,10 @@
 {
  "id": "l3_p3_02",
+ "written_by": "c",
  "level": "L3",
  "part": 3,
  "day": 2,
- "draft": true,
+ "draft": false,
  "title": "열쇠를 두고 나왔다",
  "emoji": "🔑",
  "scene": "집 밖에 갇힌 날, 축구 경기장에 있는 룸메이트 루카에게 전화를 건다",
@@ -208,5 +209,6 @@
    "emotion": "cheerful",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

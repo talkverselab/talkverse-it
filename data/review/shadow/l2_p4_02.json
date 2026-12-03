@@ -1,9 +1,10 @@
 {
  "id": "l2_p4_02",
+ "written_by": "c",
  "level": "L2",
  "part": 4,
  "day": 2,
- "draft": true,
+ "draft": false,
  "title": "키아라의 피아노",
  "emoji": "🎹",
  "scene": "키아라의 집, 저녁. 키아라가 다시 배우기 시작한 피아노를 들려준다.",
@@ -172,5 +173,6 @@
    "emotion": "gentle",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

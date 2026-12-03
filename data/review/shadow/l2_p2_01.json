@@ -1,9 +1,10 @@
 {
  "id": "l2_p2_01",
+ "written_by": "c",
  "level": "L2",
  "part": 2,
  "day": 1,
- "draft": true,
+ "draft": false,
  "title": "오늘 저녁 시간 있어?",
  "emoji": "🎬",
  "scene": "바에서 줄리아를 만난 김에, 광장 영화관에서 하는 영화를 같이 보자고 말을 꺼낸다.",
@@ -182,5 +183,6 @@
    ],
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

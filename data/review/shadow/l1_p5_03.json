@@ -1,9 +1,10 @@
 {
  "id": "l1_p5_03",
+ "written_by": "c",
  "level": "L1",
  "part": 5,
  "day": 3,
- "draft": true,
+ "draft": false,
  "title": "퇴근 후 한잔",
  "emoji": "🍷",
  "scene": "저녁 일곱 시 사무실, 동료 다비데가 가방을 메며 묻는다",
@@ -29,7 +30,7 @@
    "turn": 2
   },
   {
-   "it": "Pure io. Che giorno, oggi!",
+   "it": "Pure io. Che giornata, oggi!",
    "def_it": "anche per me oggi è stato pesante",
    "ko": "나도. 오늘 진짜 무슨 날이냐!",
    "turn": 3
@@ -86,10 +87,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "it": "Pure io. Che giorno, oggi!",
+   "it": "Pure io. Che giornata, oggi!",
    "rd": "",
    "ko": "나도. 오늘 진짜 무슨 날이냐!",
-   "note": "che giorno = 무슨 날이야",
+   "note": "che giornata = 무슨 하루가 이래",
    "emotion": "annoyed",
    "lemmas": []
   },
@@ -163,5 +164,6 @@
    "emotion": "flustered",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

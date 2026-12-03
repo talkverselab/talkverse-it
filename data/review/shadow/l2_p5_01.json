@@ -1,9 +1,10 @@
 {
  "id": "l2_p5_01",
+ "written_by": "c",
  "level": "L2",
  "part": 5,
  "day": 1,
- "draft": true,
+ "draft": false,
  "title": "성적이 나온 날",
  "emoji": "📝",
  "scene": "대학 복도. 학습자와 키아라가 같이 본 시험의 점수가 게시판에 붙었다.",
@@ -77,7 +78,7 @@
    "speaker": "B",
    "it": "Dai, lo guardo io. Sei il numero sette?",
    "rd": "",
-   "ko": "이리 와, 내가 볼게. 너 7번이지?",
+   "ko": "에이, 내가 볼게. 너 7번이지?",
    "note": "lo guardo io = 내가 볼게",
    "emotion": "cheerful",
    "lemmas": []
@@ -182,5 +183,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

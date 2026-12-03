@@ -1,9 +1,10 @@
 {
  "id": "l2_p6_07",
+ "written_by": "c",
  "level": "L2",
  "part": 6,
  "day": 7,
- "draft": true,
+ "draft": false,
  "title": "말고기는 좀…",
  "emoji": "🍝",
  "scene": "시골 마을의 작은 식당, 저녁에 혼자 들어가 마당 자리를 부탁한다.",
@@ -167,10 +168,11 @@
    "speaker": "A",
    "it": "Perfetto. E al cavallo dica buonanotte da parte mia!",
    "rd": "",
-   "ko": "좋아요. 그리고 그 말한테 제 대신 잘 자라고 전해 주세요!",
-   "note": "da parte mia = 내 대신",
+   "ko": "좋아요. 그리고 그 말한테 저 대신 잘 자라고 전해 주세요!",
+   "note": "da parte mia = 나 대신",
    "emotion": "teasing",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

@@ -1,9 +1,10 @@
 {
  "id": "l3_p6_07",
+ "written_by": "c",
  "level": "L3",
  "part": 6,
  "day": 7,
- "draft": true,
+ "draft": false,
  "title": "네 가지 맛",
  "emoji": "🍨",
  "scene": "키아라가 이 도시 최고라며 학습자를 단골 젤라토 가게로 데려간다.",
@@ -192,5 +193,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

@@ -1,9 +1,10 @@
 {
  "id": "l2_p4_01",
+ "written_by": "c",
  "level": "L2",
  "part": 4,
  "day": 1,
- "draft": true,
+ "draft": false,
  "title": "경기를 놓친 루카",
  "emoji": "⚽",
  "scene": "셰어하우스 거실, 아침. 루카가 어젯밤 축구 경기를 보다 잠들어 결과를 모른다.",
@@ -172,5 +173,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

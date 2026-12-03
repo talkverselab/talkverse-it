@@ -1,9 +1,10 @@
 {
  "id": "l3_p2_05",
+ "written_by": "c",
  "level": "L3",
  "part": 2,
  "day": 5,
- "draft": true,
+ "draft": false,
  "title": "강가에서 화해",
  "emoji": "🌅",
  "scene": "어제 크게 다툰 뒤, 해 질 녘 강가에서 줄리아를 다시 만난다",
@@ -58,7 +59,7 @@
    "it": "Ciao. Pensavo che non saresti venuta.",
    "rd": "",
    "ko": "안녕. 안 올 줄 알았어.",
-   "note": "saresti venuta = 왔을 거다(조건법 과거)",
+   "note": "saresti venuta = 올 거라고(조건법 과거 — 과거에서 본 미래)",
    "emotion": "worried",
    "lemmas": []
   },
@@ -208,5 +209,6 @@
    "emotion": "teasing",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

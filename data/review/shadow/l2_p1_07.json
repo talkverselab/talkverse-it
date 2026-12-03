@@ -1,9 +1,10 @@
 {
  "id": "l2_p1_07",
+ "written_by": "c",
  "level": "L2",
  "part": 1,
  "day": 7,
- "draft": true,
+ "draft": false,
  "title": "결혼식에서 생긴 말실수",
  "emoji": "💒",
  "scene": "옛 저택에서 열린 동료의 결혼식 피로연, 처음 보는 하객 엘레나가 말을 건다.",
@@ -17,7 +18,7 @@
   {
    "it": "Questa villa è meravigliosa, vero?",
    "def_it": "dici che il posto è bellissimo e chiedi se l'altro è d'accordo",
-   "ko": "이 저택 정말 멋지죠?",
+   "ko": "이 저택 정말 멋지지?",
    "turn": 4
   },
   {
@@ -178,5 +179,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

@@ -1,9 +1,10 @@
 {
  "id": "l3_p4_05",
+ "written_by": "c",
  "level": "L3",
  "part": 4,
  "day": 5,
- "draft": true,
+ "draft": false,
  "title": "일요일엔 산으로",
  "emoji": "⛰️",
  "scene": "단골 바에서 바리스타 마르코가 일요일에 가게를 닫고 산에 간다고 한다.",
@@ -192,5 +193,6 @@
    "emotion": "tsukkomi",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

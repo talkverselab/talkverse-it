@@ -1,9 +1,10 @@
 {
  "id": "l3_p5_06",
+ "written_by": "c",
  "level": "L3",
  "part": 5,
  "day": 6,
- "draft": true,
+ "draft": false,
  "title": "내일 발표",
  "emoji": "📊",
  "scene": "다음 날 프로젝트 발표가 있는 학습자를 줄리아가 연습시켜 준다.",
@@ -182,5 +183,6 @@
    "emotion": "cheerful",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

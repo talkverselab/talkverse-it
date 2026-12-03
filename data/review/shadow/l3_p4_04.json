@@ -1,9 +1,10 @@
 {
  "id": "l3_p4_04",
+ "written_by": "c",
  "level": "L3",
  "part": 4,
  "day": 4,
- "draft": true,
+ "draft": false,
  "title": "말 없는 연극",
  "emoji": "🎭",
  "scene": "키아라가 일요일 저녁 공연 표가 두 장 생겼다며 학습자에게 같이 가자고 한다.",
@@ -182,5 +183,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

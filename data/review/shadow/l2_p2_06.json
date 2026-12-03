@@ -1,9 +1,10 @@
 {
  "id": "l2_p2_06",
+ "written_by": "c",
  "level": "L2",
  "part": 2,
  "day": 6,
- "draft": true,
+ "draft": false,
  "title": "전 남자친구의 편지",
  "emoji": "💌",
  "scene": "카페에서 만난 줄리아의 표정이 어둡다. 가방에서 편지 한 통을 꺼낸다.",
@@ -175,5 +176,6 @@
    "emotion": "cheerful",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

@@ -1,9 +1,10 @@
 {
  "id": "l3_p2_07",
+ "written_by": "c",
  "level": "L3",
  "part": 2,
  "day": 7,
- "draft": true,
+ "draft": false,
  "title": "할머니 댁 일요일 점심",
  "emoji": "🍷",
  "scene": "사귄 지 한 달, 줄리아가 할머니 댁 일요일 점심에 같이 가자고 한다",
@@ -208,5 +209,6 @@
    "emotion": "flustered",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

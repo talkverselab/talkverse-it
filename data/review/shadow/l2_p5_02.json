@@ -1,9 +1,10 @@
 {
  "id": "l2_p5_02",
+ "written_by": "c",
  "level": "L2",
  "part": 5,
  "day": 2,
- "draft": true,
+ "draft": false,
  "title": "돈 먹는 커피 머신",
  "emoji": "🏢",
  "scene": "사무실 복도 커피 자판기 앞. 동료 사라가 또 동전을 잃었다.",
@@ -172,5 +173,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

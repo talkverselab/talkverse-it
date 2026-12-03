@@ -1,9 +1,10 @@
 {
  "id": "l2_p6_06",
+ "written_by": "c",
  "level": "L2",
  "part": 6,
  "day": 6,
- "draft": true,
+ "draft": false,
  "title": "벼룩시장의 금시계",
  "emoji": "⌚",
  "scene": "일요일 아침 벼룩시장, 낡은 물건이 가득한 좌판 앞에서 걸음을 멈춘다.",
@@ -172,5 +173,6 @@
    "emotion": "cheerful",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

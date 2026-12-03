@@ -1,9 +1,10 @@
 {
  "id": "l1_p3_04",
+ "written_by": "c",
  "level": "L1",
  "part": 3,
  "day": 4,
- "draft": true,
+ "draft": false,
  "title": "테이블 좀 같이 들어 줘",
  "emoji": "🪑",
  "scene": "중고로 산 큰 테이블이 건물 1층에 와 있다. 룸메이트 루카에게 도움을 청한다.",
@@ -152,5 +153,6 @@
    "emotion": "excited",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

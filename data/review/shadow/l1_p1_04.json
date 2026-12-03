@@ -1,9 +1,10 @@
 {
  "id": "l1_p1_04",
+ "written_by": "c",
  "level": "L1",
  "part": 1,
  "day": 4,
- "draft": true,
+ "draft": false,
  "title": "기차 옆자리",
  "emoji": "🚆",
  "scene": "로마행 기차에서 빈자리를 묻다가 옆자리 줄리아와 이야기가 시작된다.",
@@ -17,7 +18,7 @@
   {
    "it": "È libero qui?",
    "def_it": "chiedi se un posto è vuoto e puoi sederti",
-   "ko": "여기 자리 있어요?",
+   "ko": "여기 자리 비었어?",
    "turn": 1
   },
   {
@@ -57,7 +58,7 @@
    "speaker": "A",
    "it": "Scusa, è libero qui?",
    "rd": "",
-   "ko": "저기, 여기 자리 있어?",
+   "ko": "저기, 여기 자리 비었어?",
    "note": "libero = 빈",
    "emotion": "shy",
    "lemmas": []
@@ -155,5 +156,6 @@
    "emotion": "teasing",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

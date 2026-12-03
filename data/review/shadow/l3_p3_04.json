@@ -1,9 +1,10 @@
 {
  "id": "l3_p3_04",
+ "written_by": "c",
  "level": "L3",
  "part": 3,
  "day": 4,
- "draft": true,
+ "draft": false,
  "title": "고양이 좀 봐 줄래?",
  "emoji": "🐱",
  "scene": "휴가 가는 동안 고양이 밥을 부탁하러 단골 바의 마르코를 찾아간다",
@@ -65,9 +66,9 @@
   {
    "num": 2,
    "speaker": "B",
-   "it": "Più strano dei miei clienti? Impossibile. Dimmi.",
+   "it": "Peggio dei miei clienti? Impossibile. Dimmi.",
    "rd": "",
-   "ko": "내 손님들보다 이상한 거? 그럴 리가. 말해 봐.",
+   "ko": "내 손님들보다 더하겠어? 그럴 리가. 말해 봐.",
    "note": "dimmi = 말해 봐",
    "emotion": "amused",
    "lemmas": []
@@ -195,5 +196,6 @@
    "emotion": "tsukkomi",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

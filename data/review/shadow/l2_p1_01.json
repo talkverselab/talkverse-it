@@ -1,9 +1,10 @@
 {
  "id": "l2_p1_01",
+ "written_by": "c",
  "level": "L2",
  "part": 1,
  "day": 1,
- "draft": true,
+ "draft": false,
  "title": "위층 아주머니와 노래하는 개",
  "emoji": "🐕",
  "scene": "이사 온 다음 날 아침, 아파트 계단에서 위층에 사는 아주머니를 처음 만난다.",
@@ -130,7 +131,7 @@
    "speaker": "A",
    "it": "Ah, ecco. E stasera Lei esce di nuovo?",
    "rd": "",
-   "ko": "아, 그렇구나. 오늘 저녁에도 나가세요?",
+   "ko": "아, 그렇군요. 오늘 저녁에도 나가세요?",
    "note": "di nuovo = 또",
    "emotion": "teasing",
    "lemmas": []
@@ -150,7 +151,7 @@
    "speaker": "A",
    "it": "Nessun problema. Se vuole, posso tenerlo io.",
    "rd": "",
-   "ko": "괜찮아요. 원하시면 제가 맡아 줄게요.",
+   "ko": "괜찮아요. 원하시면 제가 맡아 드릴게요.",
    "note": "tenerlo = 그 애를 맡다",
    "emotion": "gentle",
    "lemmas": []
@@ -175,5 +176,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

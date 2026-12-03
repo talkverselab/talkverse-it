@@ -1,9 +1,10 @@
 {
  "id": "l3_p5_03",
+ "written_by": "c",
  "level": "L3",
  "part": 5,
  "day": 3,
- "draft": true,
+ "draft": false,
  "title": "퇴근 뒤 한잔",
  "emoji": "🍹",
  "scene": "퇴근길, 지친 얼굴로 마르코의 바에 들른다.",
@@ -188,5 +189,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

@@ -1,9 +1,10 @@
 {
  "id": "l1_p6_02",
+ "written_by": "c",
  "level": "L1",
  "part": 6,
  "day": 2,
- "draft": true,
+ "draft": false,
  "title": "시장에서 흥정하기",
  "emoji": "🍅",
  "scene": "아침 시장 과일 가게, 빨갛게 익은 토마토가 쌓여 있다",
@@ -152,5 +153,6 @@
    "emotion": "cheerful",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

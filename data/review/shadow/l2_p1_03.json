@@ -1,9 +1,10 @@
 {
  "id": "l2_p1_03",
+ "written_by": "c",
  "level": "L2",
  "part": 1,
  "day": 3,
- "draft": true,
+ "draft": false,
  "title": "바닷가에서 사진 한 장",
  "emoji": "📸",
  "scene": "여행 둘째 날 아침 바닷가, 지나가던 또래(키아라)에게 사진을 부탁한다.",
@@ -107,7 +108,7 @@
    "speaker": "A",
    "it": "Fammi vedere. Ma guarda, il cane sembra felice!",
    "rd": "",
-   "ko": "보여 줘. 어머, 개가 행복해 보여!",
+   "ko": "보여 줘. 이것 봐, 개가 행복해 보여!",
    "note": "Fammi vedere = 보여 줘",
    "emotion": "amused",
    "lemmas": []
@@ -185,5 +186,6 @@
    "emotion": "teasing",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

@@ -1,0 +1,35 @@
+l2_p1_01	turn 8 ko	아, 그렇구나. 오늘 저녁에도 나가세요?	아, 그렇군요. 오늘 저녁에도 나가세요?	Lei 줄인데 반말 섞임
+l2_p1_01	turn 10 ko	괜찮아요. 원하시면 제가 맡아 줄게요.	괜찮아요. 원하시면 제가 맡아 드릴게요.	어른께 하는 말 — 높임 맞춤
+l2_p1_02	turn 9 ko	일곱 살. 나한테 휴대폰 쓰는 법을 가르쳐 줬어요.	일곱 살이요. 나한테 휴대폰 쓰는 법을 가르쳐 줬어요.	Lei 줄 — 반말 토막을 존댓말로
+l2_p1_03	turn 5 ko	보여 줘. 어머, 개가 행복해 보여!	보여 줘. 이것 봐, 개가 행복해 보여!	학습자 줄(남녀 공용)에 여성 말투 「어머」
+l2_p1_04	turn 10 ko	그럼 가방이 당신보다 공부를 더 하네요! 이리 와요, 모셔다드릴게요.	그럼 가방이 주인보다 공부를 더 하네요! 이리 와요, 모셔다드릴게요.	「당신보다」 번역투
+l2_p1_05	turn 7 it	Marco?! Senza il bar dietro non sembri tu!	Marco?! Fuori dal bar non sembri tu!	「senza il bar dietro」 원어민이 안 쓰는 말(바 밖에서 = fuori dal bar)
+l2_p1_05	turn 12 ko	이미 늦었어! 다 들었거든. 다들한테 말해야지.	이미 늦었어! 다 들었거든. 모두한테 말해야지.	「다들한테」 어색
+l2_p1_09	turn 1 it	{name}, vieni! Ti faccio incontrare un po' di gente.	{name}, vieni! Ti faccio conoscere un po' di gente.	소개하다 = far conoscere (far incontrare 는 직역투)
+l2_p1_09	turn 1 note	incontrare = 만나다	far conoscere = 소개하다	본문 고침에 맞춤
+l2_p2_08	turn 10 ko	그걸로는 날 못 넘겨, 알지.	그런 말로는 나 설득 못 해, 알지.	「못 넘겨」 뜻이 안 통함(convincere = 설득하다)
+l2_p2_09	turn 11 ko	잘했어. 그리고 건배할 땐 「알라 살루테!」 하는 거야.	그렇지. 그리고 건배할 땐 「알라 살루테!」 하는 거야.	아직 안 한 일에 「잘했어」 — Bravo = 그렇지
+l2_p2_09	turn 11 ko_f	잘했어. 그리고 건배할 땐 「알라 살루테!」 하는 거야.	그렇지. 그리고 건배할 땐 「알라 살루테!」 하는 거야.	위와 같음(여성판)
+l2_p3_03	turn 2 it	Sara! Quanto tempo! Dalla scuola di lingua!	Sara! Quanto tempo! Dalla scuola di lingue!	어학원 = scuola di lingue
+l2_p3_04	turn 8 ko	어머, 이거 진지한 일이네!	어머, 이거 보통 일이 아니네!	「진지한 일」 번역투
+l2_p3_05	turn 8 ko	아, 그럼 진지한 일이네. 뭐 사 줄 건데?	아, 그럼 중요한 일이네. 뭐 사 줄 건데?	「진지한 일」 번역투
+l2_p3_06	turn 5 ko	경찰이 날 세웠어. 서류가 하나도 없었어!	경찰이 날 세웠어. 신분증도 면허증도 없었어!	documenti = 신분증·면허증(「서류」 오역)
+l2_p3_09	turn 12 it	Ok. Il tempo di togliere le scarpe buone.	Ok. Il tempo di togliermi le scarpe buone.	자기 신발을 벗다 = togliersi
+l2_p3_09	turn 12 note	togliere = 벗다, 빼다	togliersi = 벗다	본문 고침에 맞춤
+l2_p4_03	turn 7 it	Come no? Raccontami tutto!	Ma come? Raccontami tutto!	「Come no?」 는 「물론이지」 뜻 — 되묻는 말은 Ma come?
+l2_p4_03	turn 7 ko	왜 몰라? 다 얘기해 봐!	아니, 왜? 다 얘기해 봐!	본문 고침에 맞춤
+l2_p4_03	turn 12 it	La prossima volta vieni tu. Gridiamo insieme.	La prossima volta vieni anche tu. Gridiamo insieme.	「vieni tu」 = 네가 (대신) 와 — 「너도 와」 는 anche tu
+l2_p4_03	turn 12 note	vieni tu = 너도 와	vieni anche tu = 너도 와	본문 고침에 맞춤
+l2_p4_06	turn 9 ko	그러게. 전쟁에서 당하는 건 늘 백성이지.	그러게. 전쟁에서 당하는 건 늘 평범한 사람들이지.	「백성」 옛말투
+l2_p4_08	turn 5 it	Boh. Io guardo meglio il maresciallo.	Boh. Tu guarda bene il maresciallo.	「Io guardo meglio」 뜻이 안 통함(조건법 없이 자연스럽게 명령형으로)
+l2_p4_08	turn 5 ko	글쎄. 나라면 헌병 상사를 잘 보겠어.	글쎄. 헌병 상사를 잘 봐 봐.	본문 고침에 맞춤
+l2_p4_09	turn 11 it	Esatto. Ancora tre sale, poi ti offro io.	Esatto. Ancora tre sale, poi te lo offro io.	「ti offro io」 목적어 빠짐(커피를 = lo)
+l2_p1_07	key「Questa villa è meravigliosa, vero?」ko	이 저택 정말 멋지죠?	이 저택 정말 멋지지?	tu 줄인데 존댓말
+l2_p1_09	key「Ti faccio incontrare un po' di gente.」it	Ti faccio incontrare un po' di gente.	Ti faccio conoscere un po' di gente.	본문 고침에 맞춤
+l2_p2_02	key「Il tavolo ci aspetta.」ko	테이블이 우리를 기다려.	테이블 잡아 놨어.	직역투 — 본문 뜻과 맞춤
+l2_p2_09	key「Per me è un onore.」ko	저한텐 영광이죠.	나한텐 영광이지.	tu 줄인데 존댓말
+l2_p3_05	key「È una cosa seria.」ko	진지한 일이네.	중요한 일이네.	「진지한 일」 번역투, 본문과 맞춤
+l2_p4_05	key「Faceva caldo, tutto qui!」def_it	c'era caldo, non c'è altro da dire	faceva caldo e basta, non c'è altro da dire	「c'era caldo」 틀린 말(faceva caldo)
+l2_p4_06	key「In guerra paga sempre il popolo.」ko	전쟁에서 당하는 건 늘 백성이지.	전쟁에서 당하는 건 늘 평범한 사람들이지.	「백성」 옛말투, 본문과 맞춤
+l2_p4_09	key「Ti offro io.」it	Ti offro io.	Te lo offro io.	본문 고침에 맞춤
+l2_p4_09	key「Te lo offro io.」def_it	pago io per te	lo pago io per te	본문 고침에 맞춤

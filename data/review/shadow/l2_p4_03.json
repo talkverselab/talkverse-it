@@ -1,9 +1,10 @@
 {
  "id": "l2_p4_03",
+ "written_by": "c",
  "level": "L2",
  "part": 4,
  "day": 3,
- "draft": true,
+ "draft": false,
  "title": "나 빼고 본 영화",
  "emoji": "🎬",
  "scene": "아침 바. 학습자가 어젯밤 혼자 영화관에 간 걸 줄리아가 알아챘다.",
@@ -118,9 +119,9 @@
   {
    "num": 7,
    "speaker": "B",
-   "it": "Come no? Raccontami tutto!",
+   "it": "Ma come? Raccontami tutto!",
    "rd": "",
-   "ko": "왜 몰라? 다 얘기해 봐!",
+   "ko": "아니, 왜? 다 얘기해 봐!",
    "note": "raccontami = 나한테 얘기해",
    "emotion": "excited",
    "lemmas": []
@@ -168,12 +169,13 @@
   {
    "num": 12,
    "speaker": "A",
-   "it": "La prossima volta vieni tu. Gridiamo insieme.",
+   "it": "La prossima volta vieni anche tu. Gridiamo insieme.",
    "rd": "",
    "ko": "다음엔 너도 와. 같이 소리 지르자.",
-   "note": "vieni tu = 너도 와",
+   "note": "vieni anche tu = 너도 와",
    "emotion": "cheerful",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

@@ -1,9 +1,10 @@
 {
  "id": "l3_p5_07",
+ "written_by": "c",
  "level": "L3",
  "part": 5,
  "day": 7,
- "draft": true,
+ "draft": false,
  "title": "방과 후 교실 첫날",
  "emoji": "🧒",
  "scene": "방과 후 교실 아르바이트 첫날, 동료 파올라가 아이들을 소개한다",
@@ -138,10 +139,10 @@
   {
    "num": 9,
    "speaker": "B",
-   "it": "Poi c'è Anna: ha interesse per tutto e pone mille domande.",
+   "it": "Poi c'è Anna: ha interesse per tutto e fa mille domande.",
    "rd": "",
    "ko": "그리고 안나가 있어. 뭐든 관심이 많고 질문을 천 개씩 해.",
-   "note": "porre una domanda = 질문을 하다",
+   "note": "fare una domanda = 질문을 하다",
    "emotion": "amused",
    "lemmas": []
   },
@@ -195,5 +196,6 @@
    "emotion": "flustered",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

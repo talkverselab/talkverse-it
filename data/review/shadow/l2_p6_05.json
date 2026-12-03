@@ -1,9 +1,10 @@
 {
  "id": "l2_p6_05",
+ "written_by": "c",
  "level": "L2",
  "part": 6,
  "day": 5,
- "draft": true,
+ "draft": false,
  "title": "마르코가 추천한 집",
  "emoji": "🍝",
  "scene": "골목 안 작은 식당, 저녁. 마르코가 추천한 곳에 학습자와 줄리아가 왔다.",
@@ -173,5 +174,6 @@
    "emotion": "teasing",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

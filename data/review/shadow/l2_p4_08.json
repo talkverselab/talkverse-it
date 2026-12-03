@@ -1,9 +1,10 @@
 {
  "id": "l2_p4_08",
+ "written_by": "c",
  "level": "L2",
  "part": 4,
  "day": 8,
- "draft": true,
+ "draft": false,
  "title": "범인은 말하지 마",
  "emoji": "🕵️",
  "scene": "마르코의 바. 학습자가 아직 다 못 본 수사 드라마 얘기를 마르코가 꺼낸다.",
@@ -98,9 +99,9 @@
   {
    "num": 5,
    "speaker": "B",
-   "it": "Boh. Io guardo meglio il maresciallo.",
+   "it": "Boh. Tu guarda bene il maresciallo.",
    "rd": "",
-   "ko": "글쎄. 나라면 헌병 상사를 잘 보겠어.",
+   "ko": "글쎄. 헌병 상사를 잘 봐 봐.",
    "note": "maresciallo = (헌병) 상사",
    "emotion": "amused",
    "lemmas": []
@@ -175,5 +176,6 @@
    "emotion": "shout",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

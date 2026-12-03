@@ -1,9 +1,10 @@
 {
  "id": "l3_p2_02",
+ "written_by": "c",
  "level": "L3",
  "part": 2,
  "day": 2,
- "draft": true,
+ "draft": false,
  "title": "첫 데이트 다음 날 아침 전화",
  "emoji": "📞",
  "scene": "첫 데이트 다음 날 아침, 줄리아의 전화에 잠이 깬다",
@@ -47,7 +48,7 @@
   {
    "it": "Ecco, così mi piaci.",
    "def_it": "si dice quando l'altra persona fa la scelta giusta",
-   "ko": "그래, 그래서 네가 좋아.",
+   "ko": "그래, 그렇게 나와야지.",
    "turn": 13
   }
  ],
@@ -121,7 +122,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "it": "Quattro. Ma chi li conta?",
+   "it": "Quattro. Ma chi le conta?",
    "rd": "",
    "ko": "네 번. 근데 누가 세니?",
    "note": "contare = 세다",
@@ -183,7 +184,7 @@
    "speaker": "B",
    "it": "Ecco, così mi piaci. Allora ci sentiamo stasera?",
    "rd": "",
-   "ko": "그래, 그래서 네가 좋아. 그럼 저녁에 통화할까?",
+   "ko": "그래, 그렇게 나와야지. 그럼 저녁에 통화할까?",
    "note": "ci sentiamo = 연락하자",
    "emotion": "shy",
    "lemmas": []
@@ -198,5 +199,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

@@ -1,9 +1,10 @@
 {
  "id": "l2_p1_09",
+ "written_by": "c",
  "level": "L2",
  "part": 1,
  "day": 9,
- "draft": true,
+ "draft": false,
  "title": "혼자 춤추는 집주인",
  "emoji": "🕺",
  "scene": "키아라가 데려간 토요일 홈파티. 아는 사람이 하나도 없다.",
@@ -45,7 +46,7 @@
    "turn": 11
   },
   {
-   "it": "Ti faccio incontrare un po' di gente.",
+   "it": "Ti faccio conoscere un po' di gente.",
    "def_it": "ti presento alcune persone",
    "ko": "사람들 좀 소개해 줄게.",
    "turn": 1
@@ -55,10 +56,10 @@
   {
    "num": 1,
    "speaker": "B",
-   "it": "{name}, vieni! Ti faccio incontrare un po' di gente.",
+   "it": "{name}, vieni! Ti faccio conoscere un po' di gente.",
    "rd": "",
    "ko": "{name}, 이리 와! 사람들 좀 소개해 줄게.",
-   "note": "incontrare = 만나다",
+   "note": "far conoscere = 소개하다",
    "emotion": "excited",
    "lemmas": []
   },
@@ -172,5 +173,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

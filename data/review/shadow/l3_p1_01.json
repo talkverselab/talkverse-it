@@ -1,9 +1,10 @@
 {
  "id": "l3_p1_01",
+ "written_by": "c",
  "level": "L3",
  "part": 1,
  "day": 1,
- "draft": true,
+ "draft": false,
  "title": "계단에서 만난 새 이웃",
  "emoji": "🐈",
  "scene": "이사 다음 날, 계단으로 달아난 고양이를 아래층 할머니가 붙잡아 준다",
@@ -188,5 +189,6 @@
    "emotion": "teasing",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

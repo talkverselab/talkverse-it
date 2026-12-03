@@ -1,9 +1,10 @@
 {
  "id": "l3_p3_09",
+ "written_by": "c",
  "level": "L3",
  "part": 3,
  "day": 9,
- "draft": true,
+ "draft": false,
  "title": "지는 사람이 쏘기",
  "emoji": "⚽",
  "scene": "마르코의 바에서 축구 중계를 보며 내기를 한다",
@@ -21,8 +22,8 @@
    "turn": 2
   },
   {
-   "it": "Mi sa che è ferito.",
-   "def_it": "penso che si è fatto male",
+   "it": "Mi sa che si è fatto male.",
+   "def_it": "penso che adesso ha dolore e non può più giocare",
    "ko": "다친 것 같은데.",
    "turn": 6
   },
@@ -95,17 +96,17 @@
   {
    "num": 5,
    "speaker": "B",
-   "it": "No! Fallo sporco! Quell'arbitro è un idiota!",
+   "it": "No! Brutto fallo! Quell'arbitro è un idiota!",
    "rd": "",
-   "ko": "아니! 더러운 반칙이잖아! 저 심판 바보 아냐!",
-   "note": "fallo sporco = 더러운 반칙",
+   "ko": "아니! 심한 반칙이잖아! 저 심판 바보 아냐!",
+   "note": "brutto fallo = 심한 반칙",
    "emotion": "shout",
    "lemmas": []
   },
   {
    "num": 6,
    "speaker": "A",
-   "it": "Calma! Mi sa che è ferito, il vostro dieci.",
+   "it": "Calma! Mi sa che si è fatto male, il vostro dieci.",
    "rd": "",
    "ko": "진정해! 너희 십 번, 다친 것 같은데.",
    "note": "mi sa che = ~인 것 같다",
@@ -182,5 +183,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

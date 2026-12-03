@@ -1,9 +1,10 @@
 {
  "id": "l3_p4_02",
+ "written_by": "c",
  "level": "L3",
  "part": 4,
  "day": 2,
- "draft": true,
+ "draft": false,
  "title": "반칙이잖아!",
  "emoji": "⚽",
  "scene": "거실에서 루카와 함께 텔레비전으로 축구 경기를 본다.",
@@ -192,5 +193,6 @@
    "emotion": "cheerful",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

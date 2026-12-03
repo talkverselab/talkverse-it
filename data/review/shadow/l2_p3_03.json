@@ -1,9 +1,10 @@
 {
  "id": "l2_p3_03",
+ "written_by": "c",
  "level": "L2",
  "part": 3,
  "day": 3,
- "draft": true,
+ "draft": false,
  "title": "시장에서 다시 만난 어학원 친구",
  "emoji": "🍅",
  "scene": "토요일 아침 시장에서, 일 년 넘게 연락이 끊겼던 어학원 친구 사라와 마주친다.",
@@ -65,7 +66,7 @@
   {
    "num": 2,
    "speaker": "A",
-   "it": "Sara! Quanto tempo! Dalla scuola di lingua!",
+   "it": "Sara! Quanto tempo! Dalla scuola di lingue!",
    "rd": "",
    "ko": "사라! 오랜만이다! 어학원 이후 처음이지!",
    "note": "Quanto tempo! = 오랜만이야!",
@@ -178,5 +179,6 @@
    "emotion": "cheerful",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

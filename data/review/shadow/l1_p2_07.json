@@ -1,9 +1,10 @@
 {
  "id": "l1_p2_07",
+ "written_by": "c",
  "level": "L1",
  "part": 2,
  "day": 7,
- "draft": true,
+ "draft": false,
  "title": "아까 그 남자 누구야?",
  "emoji": "🤨",
  "scene": "줄리아가 낯선 남자의 차에서 내리는 걸 봤다. 괜히 신경이 쓰인다.",
@@ -165,5 +166,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

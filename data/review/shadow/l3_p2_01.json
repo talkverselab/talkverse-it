@@ -1,9 +1,10 @@
 {
  "id": "l3_p2_01",
+ "written_by": "c",
  "level": "L3",
  "part": 2,
  "day": 1,
- "draft": true,
+ "draft": false,
  "title": "광장 공연에 같이 갈래?",
  "emoji": "💌",
  "scene": "광장 분수 앞에서, 일요일 저녁 공연에 줄리아를 처음으로 데이트 신청한다",
@@ -35,7 +36,7 @@
   {
    "it": "Anzi, ci speravo da un po'.",
    "def_it": "lo desideravo già da tempo",
-   "ko": "사실 좀 전부터 기다렸어.",
+   "ko": "사실 전부터 바라고 있었어.",
    "turn": 12
   },
   {
@@ -176,7 +177,7 @@
    "speaker": "B",
    "it": "Va bene, ci sto. Anzi, ci speravo da un po'.",
    "rd": "",
-   "ko": "좋아, 갈게. 사실 좀 전부터 기다렸어.",
+   "ko": "좋아, 갈게. 사실 전부터 바라고 있었어.",
    "note": "ci speravo = 그걸 바랐다",
    "emotion": "shy",
    "lemmas": []
@@ -201,5 +202,6 @@
    "emotion": "teasing",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

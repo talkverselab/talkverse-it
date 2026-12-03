@@ -1,9 +1,10 @@
 {
  "id": "l2_p2_03",
+ "written_by": "c",
  "level": "L2",
  "part": 2,
  "day": 3,
- "draft": true,
+ "draft": false,
  "title": "읽고 답 안 한 메시지",
  "emoji": "💬",
  "scene": "하루 종일 답장이 없던 줄리아가 저녁에 바에 한 시간 늦게 나타난다.",
@@ -184,5 +185,6 @@
    "emotion": "shy",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

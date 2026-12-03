@@ -1,9 +1,10 @@
 {
  "id": "l2_p3_07",
+ "written_by": "c",
  "level": "L2",
  "part": 3,
  "day": 7,
- "draft": true,
+ "draft": false,
  "title": "키아라의 부자 되기 계획",
  "emoji": "💰",
  "scene": "젤라토 가게 앞, 키아라가 스케치북을 들고 눈을 반짝이며 달려온다.",
@@ -172,5 +173,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

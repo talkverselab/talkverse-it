@@ -1,9 +1,10 @@
 {
  "id": "l2_p1_05",
+ "written_by": "c",
  "level": "L2",
  "part": 1,
  "day": 5,
- "draft": true,
+ "draft": false,
  "title": "키아라 생일 파티의 낯선 얼굴",
  "emoji": "🎉",
  "scene": "아는 사람이 거의 없는 키아라의 생일 파티, 키아라가 누군가를 소개해 주는데 어딘가 낯익다.",
@@ -125,7 +126,7 @@
   {
    "num": 7,
    "speaker": "A",
-   "it": "Marco?! Senza il bar dietro non sembri tu!",
+   "it": "Marco?! Fuori dal bar non sembri tu!",
    "rd": "",
    "ko": "마르코?! 바 밖에서 보니까 딴사람 같아!",
    "note": "sembrare = ~같아 보이다",
@@ -177,10 +178,11 @@
    "speaker": "B",
    "it": "Troppo tardi! L'ho sentito. Lo racconto a tutti.",
    "rd": "",
-   "ko": "이미 늦었어! 다 들었거든. 다들한테 말해야지.",
+   "ko": "이미 늦었어! 다 들었거든. 모두한테 말해야지.",
    "note": "raccontare = 이야기하다",
    "emotion": "teasing",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

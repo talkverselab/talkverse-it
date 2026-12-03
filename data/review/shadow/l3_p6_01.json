@@ -1,9 +1,10 @@
 {
  "id": "l3_p6_01",
+ "written_by": "c",
  "level": "L3",
  "part": 6,
  "day": 1,
- "draft": true,
+ "draft": false,
  "title": "시장 과일 가게",
  "emoji": "🍑",
  "scene": "아침 시장, 저녁거리를 사러 과일 가게 앞에 선다.",
@@ -111,7 +112,7 @@
    "speaker": "B",
    "it": "Le mangerete, le mangerete. Sono dolcissime, vedrà.",
    "rd": "",
-   "ko": "다 드실 거예요, 드실 거예요. 엄청 달아요, 보세요.",
+   "ko": "다 드실 거예요, 드실 거예요. 엄청 달아요, 두고 보세요.",
    "note": "vedrà = 보실 거예요(Lei 미래)",
    "emotion": "amused",
    "lemmas": []
@@ -179,5 +180,6 @@
    "emotion": "cheerful",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

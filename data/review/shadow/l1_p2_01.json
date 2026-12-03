@@ -1,9 +1,10 @@
 {
  "id": "l1_p2_01",
+ "written_by": "c",
  "level": "L1",
  "part": 2,
  "day": 1,
- "draft": true,
+ "draft": false,
  "title": "내일 저녁 시간 있어?",
  "emoji": "🌙",
  "scene": "줄리아에게 용기 내서 내일 저녁 같이 먹자고 말한다.",
@@ -29,7 +30,7 @@
   {
    "it": "Forse sì.",
    "def_it": "rispondi di sì, ma con un po' di timidezza",
-   "ko": "아마도… 응.",
+   "ko": "그럴지도.",
    "turn": 5
   },
   {
@@ -97,7 +98,7 @@
    "speaker": "A",
    "it": "Ma no… o forse sì.",
    "rd": "",
-   "ko": "아니… 아님 아마도 응.",
+   "ko": "아니… 아님, 그럴지도.",
    "note": "forse = 아마",
    "emotion": "flustered",
    "lemmas": []
@@ -152,5 +153,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

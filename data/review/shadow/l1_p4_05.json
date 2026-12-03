@@ -1,9 +1,10 @@
 {
  "id": "l1_p4_05",
+ "written_by": "c",
  "level": "L1",
  "part": 4,
  "day": 5,
- "draft": true,
+ "draft": false,
  "title": "루카의 요리",
  "emoji": "🍝",
  "scene": "셰어하우스 부엌, 요리라곤 안 하던 룸메이트 루카가 냄비 앞에 서 있다",
@@ -77,7 +78,7 @@
    "speaker": "A",
    "it": "Tu? Ma tu non fai mai niente!",
    "rd": "",
-   "ko": "너가? 너 맨날 아무것도 안 하잖아!",
+   "ko": "네가? 너 맨날 아무것도 안 하잖아!",
    "note": "non fai mai niente = 아무것도 안 해",
    "emotion": "tsukkomi",
    "lemmas": []
@@ -152,5 +153,6 @@
    "emotion": "cheerful",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

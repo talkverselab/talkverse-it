@@ -1,9 +1,10 @@
 {
  "id": "l3_p4_07",
+ "written_by": "c",
  "level": "L3",
  "part": 4,
  "day": 7,
- "draft": true,
+ "draft": false,
  "title": "범죄 드라마 스포 금지",
  "emoji": "🔍",
  "scene": "키아라가 어젯밤 본 범죄 드라마 이야기를 참지 못하고 꺼낸다",
@@ -57,7 +58,7 @@
    "speaker": "B",
    "it": "Hai visto l'ultimo episodio? Io non ho dormito!",
    "rd": "",
-   "ko": "마지막 회 봤어? 나 잠을 못 잤어!",
+   "ko": "최신 회 봤어? 나 잠을 못 잤어!",
    "note": "episodio = (드라마) 회",
    "emotion": "excited",
    "lemmas": []
@@ -185,5 +186,6 @@
    "emotion": "cheerful",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

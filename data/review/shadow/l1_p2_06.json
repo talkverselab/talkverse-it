@@ -1,9 +1,10 @@
 {
  "id": "l1_p2_06",
+ "written_by": "c",
  "level": "L1",
  "part": 2,
  "day": 6,
- "draft": true,
+ "draft": false,
  "title": "화해의 빵",
  "emoji": "🥐",
  "scene": "다툰 다음 날 아침, 줄리아 집 앞에 빵 봉지를 들고 서 있다.",
@@ -152,5 +153,6 @@
    "emotion": "teasing",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

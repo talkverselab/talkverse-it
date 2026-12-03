@@ -1,9 +1,10 @@
 {
  "id": "l3_p1_05",
+ "written_by": "c",
  "level": "L3",
  "part": 1,
  "day": 5,
- "draft": true,
+ "draft": false,
  "title": "생일 파티에서 사촌을 소개받다",
  "emoji": "🎂",
  "scene": "키아라의 생일 파티에 도착해 선물을 건네고, 키아라의 사촌 파올로를 소개받는다",
@@ -23,7 +24,7 @@
   },
   {
    "it": "Ma non dovevi!",
-   "def_it": "si dice quando si riceve un regalo che non si aspettava",
+   "def_it": "si dice quando si riceve un regalo che non ci si aspettava",
    "ko": "뭘 이런 걸 다!",
    "turn": 3
   },
@@ -99,7 +100,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "it": "Che carino! Ah, ti presento mio cugino Paolo.",
+   "it": "Che carini! Ah, ti presento mio cugino Paolo.",
    "rd": "",
    "ko": "너무 예쁘다! 아, 내 사촌 파올로 소개할게.",
    "note": "ti presento = 소개할게",
@@ -199,5 +200,6 @@
    "emotion": "tsukkomi",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

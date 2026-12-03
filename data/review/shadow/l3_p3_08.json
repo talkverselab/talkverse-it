@@ -1,9 +1,10 @@
 {
  "id": "l3_p3_08",
+ "written_by": "c",
  "level": "L3",
  "part": 3,
  "day": 8,
- "draft": true,
+ "draft": false,
  "title": "아픈 루카의 방",
  "emoji": "🤒",
  "scene": "감기로 누워 있는 룸메이트 루카에게 따뜻한 마실 것을 들고 간다",
@@ -81,10 +82,10 @@
   {
    "num": 3,
    "speaker": "A",
-   "it": "Si vede! Hai il naso rosso e la pelle bianca.",
+   "it": "Si vede! Hai il naso rosso e la faccia bianca.",
    "rd": "",
    "ko": "딱 보이네! 코는 빨갛고 얼굴은 하얗다.",
-   "note": "naso = 코, pelle = 피부",
+   "note": "naso = 코, faccia = 얼굴",
    "emotion": "teasing",
    "lemmas": []
   },
@@ -175,6 +176,9 @@
    "rd": "",
    "ko": "아냐, 멀리 있어! 옮을 위험이 있어.",
    "note": "rischio = 위험",
+   "it_f": "No, stai lontana! C'è il rischio di prenderla.",
+   "rd_f": "",
+   "ko_f": "아냐, 멀리 있어! 옮을 위험이 있어.",
    "emotion": "worried",
    "lemmas": []
   },
@@ -198,5 +202,6 @@
    "emotion": "cheerful",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

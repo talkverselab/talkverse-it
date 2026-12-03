@@ -1,9 +1,10 @@
 {
  "id": "l2_p6_01",
+ "written_by": "c",
  "level": "L2",
  "part": 6,
  "day": 1,
- "draft": true,
+ "draft": false,
  "title": "맞는 사이즈, 안 맞는 가격",
  "emoji": "👟",
  "scene": "시내 신발 가게. 학습자가 마음에 드는 신발을 신어 본다.",
@@ -188,5 +189,6 @@
    ],
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

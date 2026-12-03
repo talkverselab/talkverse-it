@@ -1,9 +1,10 @@
 {
  "id": "l1_p5_02",
+ "written_by": "c",
  "level": "L1",
  "part": 5,
  "day": 2,
- "draft": true,
+ "draft": false,
  "title": "첫 출근",
  "emoji": "💼",
  "scene": "새 사무실 첫날 아침, 옆자리 동료 사라가 먼저 인사한다",
@@ -130,7 +131,7 @@
    "speaker": "A",
    "it": "È sempre la prima cosa che chiedo.",
    "rd": "",
-   "ko": "그게 늘 제일 먼저 묻는 거야.",
+   "ko": "난 어딜 가나 그것부터 물어봐.",
    "note": "la prima cosa = 첫 번째 것",
    "emotion": "teasing",
    "lemmas": []
@@ -155,5 +156,6 @@
    "emotion": "excited",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

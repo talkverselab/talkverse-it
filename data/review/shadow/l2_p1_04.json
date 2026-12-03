@@ -1,9 +1,10 @@
 {
  "id": "l2_p1_04",
+ "written_by": "c",
  "level": "L2",
  "part": 1,
  "day": 4,
- "draft": true,
+ "draft": false,
  "title": "호텔은 어디에",
  "emoji": "🧳",
  "scene": "캐리어를 끌고 골목에서 헤매다가 동네 아저씨에게 호텔 가는 길을 묻는다.",
@@ -147,7 +148,7 @@
    "speaker": "B",
    "it": "Allora la valigia studia più di Lei! Venga, La accompagno io.",
    "rd": "",
-   "ko": "그럼 가방이 당신보다 공부를 더 하네요! 이리 와요, 모셔다드릴게요.",
+   "ko": "그럼 가방이 주인보다 공부를 더 하네요! 이리 와요, 모셔다드릴게요.",
    "note": "La accompagno = 당신을 모셔다드리다",
    "emotion": "amused",
    "lemmas": []
@@ -172,5 +173,6 @@
    "emotion": "cheerful",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

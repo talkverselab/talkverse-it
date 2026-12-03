@@ -1,9 +1,10 @@
 {
  "id": "l1_p6_01",
+ "written_by": "c",
  "level": "L1",
  "part": 6,
  "day": 1,
- "draft": true,
+ "draft": false,
  "title": "이 재킷 입어 봐도 돼요?",
  "emoji": "🧥",
  "scene": "시내 옷 가게, 학습자가 걸려 있는 재킷을 집어 든다",
@@ -152,5 +153,6 @@
    "emotion": "cheerful",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

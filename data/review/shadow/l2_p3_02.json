@@ -1,9 +1,10 @@
 {
  "id": "l2_p3_02",
+ "written_by": "c",
  "level": "L2",
  "part": 3,
  "day": 2,
- "draft": true,
+ "draft": false,
  "title": "열쇠 두고 나간 룸메이트",
  "emoji": "🔑",
  "scene": "저녁에 바에 있는데 룸메이트 루카에게서 전화가 온다. 열쇠 없이 문밖에 갇혔다.",
@@ -172,5 +173,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

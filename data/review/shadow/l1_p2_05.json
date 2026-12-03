@@ -1,9 +1,10 @@
 {
  "id": "l1_p2_05",
+ "written_by": "c",
  "level": "L1",
  "part": 2,
  "day": 5,
- "draft": true,
+ "draft": false,
  "title": "어젯밤엔 왜 연락 안 했어?",
  "emoji": "😤",
  "scene": "어젯밤 약속을 잊고 잠들어 버렸다. 줄리아가 화가 나 있다.",
@@ -68,10 +69,13 @@
   {
    "num": 2,
    "speaker": "A",
-   "it": "A casa. Ho dormito presto.",
+   "it": "A casa. Sono andato a letto presto.",
    "rd": "",
-   "ko": "집에. 일찍 잠들었어.",
+   "ko": "집에. 일찍 잤어.",
    "note": "presto = 일찍",
+   "it_f": "A casa. Sono andata a letto presto.",
+   "rd_f": "",
+   "ko_f": "집에. 일찍 잤어.",
    "emotion": "flustered",
    "lemmas": []
   },
@@ -158,5 +162,6 @@
    "emotion": "shy",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

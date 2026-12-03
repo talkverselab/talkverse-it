@@ -1,9 +1,10 @@
 {
  "id": "l1_p4_02",
+ "written_by": "c",
  "level": "L1",
  "part": 4,
  "day": 2,
- "draft": true,
+ "draft": false,
  "title": "이 노래 뭐야?",
  "emoji": "🎵",
  "scene": "키아라의 방, 크게 틀어 둔 음악이 계단까지 들린다",
@@ -108,7 +109,7 @@
    "it": "Ah, è troppo? Scusa, scusa!",
    "rd": "",
    "ko": "아, 너무 커? 미안 미안!",
-   "note": "è troppo? = 너무해?",
+   "note": "è troppo? = 너무 커?(지나쳐?)",
    "emotion": "flustered",
    "lemmas": []
   },
@@ -152,5 +153,6 @@
    "emotion": "excited",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

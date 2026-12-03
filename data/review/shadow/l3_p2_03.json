@@ -1,9 +1,10 @@
 {
  "id": "l3_p2_03",
+ "written_by": "c",
  "level": "L3",
  "part": 2,
  "day": 3,
- "draft": true,
+ "draft": false,
  "title": "그 여자 누구야?",
  "emoji": "😤",
  "scene": "시내에서 다른 여자와 있는 걸 본 줄리아가 시치미를 떼며 묻는다 — 알고 보니 사촌",
@@ -202,10 +203,11 @@
    "speaker": "A",
    "it": "Ti piacerà. È simpatica, ma non quanto te.",
    "rd": "",
-   "ko": "마음에 들 거야. 착한데, 너만큼은 아니야.",
+   "ko": "마음에 들 거야. 성격 좋아, 너만큼은 아니지만.",
    "note": "ti piacerà = 마음에 들 거야(미래)",
    "emotion": "gentle",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

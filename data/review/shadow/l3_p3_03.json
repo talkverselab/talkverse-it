@@ -1,9 +1,10 @@
 {
  "id": "l3_p3_03",
+ "written_by": "c",
  "level": "L3",
  "part": 3,
  "day": 3,
- "draft": true,
+ "draft": false,
  "title": "5년 만에 만난 친구",
  "emoji": "🤗",
  "scene": "예전 어학 강좌에서 친했던 엘레나와 바에서 5년 만에 다시 만난다",
@@ -123,7 +124,7 @@
    "speaker": "B",
    "it": "Quasi. Però adesso ho una notizia: mi sono sposata!",
    "rd": "",
-   "ko": "비슷해. 근데 지금 소식 있어. 나 결혼했어!",
+   "ko": "비슷해. 근데 나 소식 하나 있어. 나 결혼했어!",
    "note": "mi sono sposata = 결혼했다",
    "emotion": "excited",
    "lemmas": []
@@ -198,5 +199,6 @@
    "emotion": "teasing",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

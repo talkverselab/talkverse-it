@@ -1,9 +1,10 @@
 {
  "id": "l1_p4_03",
+ "written_by": "c",
  "level": "L1",
  "part": 4,
  "day": 3,
- "draft": true,
+ "draft": false,
  "title": "영화 보러 갈래?",
  "emoji": "🎬",
  "scene": "저녁 약속 전, 줄리아가 영화를 보자고 전화한다",
@@ -137,13 +138,13 @@
    "speaker": "B",
    "it": "Bravo! E io porto qualcosa da mangiare.",
    "rd": "",
-   "ko": "잘했어! 난 먹을 거 가져갈게.",
+   "ko": "좋아! 난 먹을 거 가져갈게.",
    "note": "qualcosa da mangiare = 먹을 것",
    "emotion": "excited",
    "lemmas": [],
    "it_f": "Brava! E io porto qualcosa da mangiare.",
    "rd_f": "",
-   "ko_f": "잘했어! 난 먹을 거 가져갈게."
+   "ko_f": "좋아! 난 먹을 거 가져갈게."
   },
   {
    "num": 10,
@@ -155,5 +156,6 @@
    "emotion": "teasing",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

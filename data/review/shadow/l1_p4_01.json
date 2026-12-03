@@ -1,9 +1,10 @@
 {
  "id": "l1_p4_01",
+ "written_by": "c",
  "level": "L1",
  "part": 4,
  "day": 1,
- "draft": true,
+ "draft": false,
  "title": "오늘 저녁 축구 경기",
  "emoji": "⚽",
  "scene": "셰어하우스 거실, 룸메이트 루카가 저녁 경기를 같이 보자고 조른다",
@@ -152,5 +153,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

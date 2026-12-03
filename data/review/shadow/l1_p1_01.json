@@ -1,9 +1,10 @@
 {
  "id": "l1_p1_01",
+ "written_by": "c",
  "level": "L1",
  "part": 1,
  "day": 1,
- "draft": true,
+ "draft": false,
  "title": "계단에서 만난 새 이웃",
  "emoji": "🏠",
  "scene": "이사 온 지 이틀, 아파트 계단에서 아래층 이웃 아주머니를 만난다.",
@@ -151,5 +152,6 @@
    "emotion": "teasing",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

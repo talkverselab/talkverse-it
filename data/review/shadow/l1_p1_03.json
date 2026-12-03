@@ -1,9 +1,10 @@
 {
  "id": "l1_p1_03",
+ "written_by": "c",
  "level": "L1",
  "part": 1,
  "day": 3,
- "draft": true,
+ "draft": false,
  "title": "역이 어느 쪽이에요?",
  "emoji": "🚉",
  "scene": "기차 시간이 다가오는데 길을 잃어 지나가던 아저씨에게 역을 묻는다.",
@@ -152,5 +153,6 @@
    "emotion": "cheerful",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

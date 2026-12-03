@@ -1,9 +1,10 @@
 {
  "id": "l2_p5_08",
+ "written_by": "c",
  "level": "L2",
  "part": 5,
  "day": 8,
- "draft": true,
+ "draft": false,
  "title": "호텔 알바 첫날",
  "emoji": "🛎️",
  "scene": "작은 호텔 복도. 아르바이트 첫날, 선배 다비데가 일을 가르쳐 준다.",
@@ -172,5 +173,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

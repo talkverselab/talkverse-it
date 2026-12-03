@@ -1,9 +1,10 @@
 {
  "id": "l2_p6_03",
+ "written_by": "c",
  "level": "L2",
  "part": 6,
  "day": 3,
- "draft": true,
+ "draft": false,
  "title": "살아 있는 생선",
  "emoji": "🐟",
  "scene": "아침 시장 생선 가게. 학습자가 값을 깎아 보려 한다.",
@@ -175,5 +176,6 @@
    "emotion": "flustered",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

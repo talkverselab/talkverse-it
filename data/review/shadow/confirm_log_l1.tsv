@@ -1,0 +1,29 @@
+l1_p1_02	turn 3 it	Eh, senza lavoro sono un altro uomo.	Eh, fuori dal lavoro sono un altro uomo.	senza lavoro 는 '실직해서'로 읽힘
+l1_p1_04	turn 1 ko	저기, 여기 자리 있어?	저기, 여기 자리 비었어?	'자리 있어?'는 임자 있냐는 뜻이라 대답(응, 앉아)과 어긋남
+l1_p1_04	key「È libero qui?」ko	여기 자리 있어요?	여기 자리 비었어?	tu 줄인데 존댓말 + '자리 있어요'는 뜻이 반대로 읽힘
+l1_p2_01	turn 5 ko	아니… 아님 아마도 응.	아니… 아님, 그럴지도.	번역투
+l1_p2_01	key「Forse sì.」ko	아마도… 응.	그럴지도.	번역투, 본문 뜻과 맞춤
+l1_p2_04	turn 10 it_f/ko_f	(없음)	Che lenta! Poi però mi scrivi, eh? / 느리긴! 대신 나중에 연락해, 알았지?	lento 는 학습자를 가리킴 — 여성판 빠짐
+l1_p2_05	turn 2 it	A casa. Ho dormito presto.	A casa. Sono andato a letto presto.	'일찍 잤다'는 ho dormito presto 로 말하지 않음
+l1_p2_05	turn 2 ko	집에. 일찍 잠들었어.	집에. 일찍 잤어.	고친 이탈리아어에 맞춤
+l1_p2_05	turn 2 it_f/ko_f	(없음)	A casa. Sono andata a letto presto. / 집에. 일찍 잤어.	고친 줄에 성별 어미가 생김
+l1_p3_01	turn 8 ko	그거 아니야! 음, 가끔은.	아니거든! 음, 가끔은.	번역투
+l1_p3_01	turn 6 note	come = 뭐라고?	come «quasi»? = '거의'라니?	note 뜻이 문맥과 다름
+l1_p3_01	key「Non è vero!」ko	그거 아니야!	아니거든!	번역투
+l1_p3_03	key「Eccomi qua.」ko	나 여기 있어.	나 왔어.	돌아왔을 때 하는 말 — 본문 뜻과 맞춤
+l1_p3_06	turn 10 ko	알았어. 근데 여섯 시엔 말 안 시키기다!	알았어. 근데 여섯 시엔 나 말 안 한다!	non parlo = 내가 말 안 한다(오역)
+l1_p4_02	turn 6 note	è troppo? = 너무해?	è troppo? = 너무 커?(지나쳐?)	note 뜻이 문맥과 다름
+l1_p4_03	turn 9 ko	잘했어! 난 먹을 거 가져갈게.	좋아! 난 먹을 거 가져갈게.	아직 안 한 일에 '잘했어'는 어색
+l1_p4_03	turn 9 ko_f	잘했어! 난 먹을 거 가져갈게.	좋아! 난 먹을 거 가져갈게.	아직 안 한 일에 '잘했어'는 어색
+l1_p4_05	turn 3 ko	너가? 너 맨날 아무것도 안 하잖아!	네가? 너 맨날 아무것도 안 하잖아!	맞춤법(너가→네가)
+l1_p5_02	turn 8 ko	그게 늘 제일 먼저 묻는 거야.	난 어딜 가나 그것부터 물어봐.	번역투
+l1_p5_03	turn 3 it	Pure io. Che giorno, oggi!	Pure io. Che giornata, oggi!	하루가 어땠는지 감탄은 giornata(che giorno 는 '무슨 요일')
+l1_p5_03	turn 3 note	che giorno = 무슨 날이야	che giornata = 무슨 하루가 이래	고친 줄에 맞춤
+l1_p5_03	key「Pure io. Che giorno, oggi!」it	Pure io. Che giorno, oggi!	Pure io. Che giornata, oggi!	본문 고침에 맞춤
+l1_p5_04	turn 5 it	Niente di grande. Aprilo!	Niente di che. Aprilo!	niente di grande 는 안 쓰는 말 — 굳은 표현은 niente di che
+l1_p5_04	turn 5 note	niente di grande = 별거 아니야	niente di che = 별거 아니야	고친 줄에 맞춤
+l1_p5_04	key「Niente di grande. Aprilo!」it	Niente di grande. Aprilo!	Niente di che. Aprilo!	본문 고침에 맞춤
+l1_p6_03	turn 7 ko	다행이다! 신어 봐도 돼요?	다행이네요! 신어 봐도 돼요?	Lei 장면 존댓말 통일
+l1_p6_03	key「Meno male! Posso provarle?」ko	다행이다! 신어 봐도 돼요?	다행이네요! 신어 봐도 돼요?	Lei 장면 존댓말 통일
+l1_p6_07	turn 9 it	Visto? Di queste cose ne so.	Visto? Di queste cose ne so qualcosa.	ne so 만으로는 문장이 끊김 — ne so qualcosa(좀 안다)
+l1_p6_07	turn 9 note	ne so = 그거에 대해 안다	ne so qualcosa = 그건 좀 안다	고친 줄에 맞춤

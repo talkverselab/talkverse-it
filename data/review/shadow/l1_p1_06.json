@@ -1,9 +1,10 @@
 {
  "id": "l1_p1_06",
+ "written_by": "c",
  "level": "L1",
  "part": 1,
  "day": 6,
- "draft": true,
+ "draft": false,
  "title": "옆집에 간 내 택배",
  "emoji": "📦",
  "scene": "옆집 할아버지가 잘못 배달된 내 소포를 들고 문을 두드린다.",
@@ -152,5 +153,6 @@
    "emotion": "cheerful",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

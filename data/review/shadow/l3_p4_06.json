@@ -1,9 +1,10 @@
 {
  "id": "l3_p4_06",
+ "written_by": "c",
  "level": "L3",
  "part": 4,
  "day": 6,
- "draft": true,
+ "draft": false,
  "title": "새 집 꾸미기",
  "emoji": "🪴",
  "scene": "키아라가 학습자의 새 아파트에 처음 놀러 와서 집을 둘러본다.",
@@ -182,7 +183,7 @@
   {
    "num": 13,
    "speaker": "B",
-   "it": "Un po'? Sembra un gatto con nove gambe!",
+   "it": "Un po'? Sembra un gatto con nove zampe!",
    "rd": "",
    "ko": "좀? 다리 아홉 개 달린 고양이 같은데!",
    "note": "sembra = ~처럼 보인다",
@@ -199,5 +200,6 @@
    "emotion": "tsukkomi",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

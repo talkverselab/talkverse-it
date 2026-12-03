@@ -1,9 +1,10 @@
 {
  "id": "l1_p6_06",
+ "written_by": "c",
  "level": "L1",
  "part": 6,
  "day": 6,
- "draft": true,
+ "draft": false,
  "title": "트라토리아에서 주문하기",
  "emoji": "🍽️",
  "scene": "저녁 트라토리아, 혼자 온 학습자에게 웨이터가 다가온다",
@@ -145,5 +146,6 @@
    "emotion": "teasing",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

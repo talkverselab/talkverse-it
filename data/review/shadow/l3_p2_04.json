@@ -1,9 +1,10 @@
 {
  "id": "l3_p2_04",
+ "written_by": "c",
  "level": "L3",
  "part": 2,
  "day": 4,
- "draft": true,
+ "draft": false,
  "title": "또 늦었어",
  "emoji": "⏰",
  "scene": "레스토랑에서 40분을 기다린 줄리아, 이번 달만 세 번째 지각에 화가 났다",
@@ -205,5 +206,6 @@
    "emotion": "gentle",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

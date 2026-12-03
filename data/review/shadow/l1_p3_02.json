@@ -1,9 +1,10 @@
 {
  "id": "l1_p3_02",
+ "written_by": "c",
  "level": "L1",
  "part": 3,
  "day": 2,
- "draft": true,
+ "draft": false,
  "title": "어디야?",
  "emoji": "📞",
  "scene": "축구 보러 오기로 한 시간, 룸메이트 루카에게서 전화가 온다.",
@@ -152,5 +153,6 @@
    "emotion": "flustered",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

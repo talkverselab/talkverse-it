@@ -1,9 +1,10 @@
 {
  "id": "l1_p6_03",
+ "written_by": "c",
  "level": "L1",
  "part": 6,
  "day": 3,
- "draft": true,
+ "draft": false,
  "title": "신발 바꾸러 왔어요",
  "emoji": "👟",
  "scene": "이틀 전에 신발을 산 가게, 학습자가 상자를 들고 다시 들어온다",
@@ -35,7 +36,7 @@
   {
    "it": "Meno male! Posso provarle?",
    "def_it": "chiedi di metterle prima",
-   "ko": "다행이다! 신어 봐도 돼요?",
+   "ko": "다행이네요! 신어 봐도 돼요?",
    "turn": 7
   },
   {
@@ -117,7 +118,7 @@
    "speaker": "A",
    "it": "Meno male! Posso provarle?",
    "rd": "",
-   "ko": "다행이다! 신어 봐도 돼요?",
+   "ko": "다행이네요! 신어 봐도 돼요?",
    "note": "provarle = 그걸 신어 보다",
    "emotion": "cheerful",
    "lemmas": []
@@ -152,5 +153,6 @@
    "emotion": "cheerful",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

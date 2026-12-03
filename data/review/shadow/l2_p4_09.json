@@ -1,9 +1,10 @@
 {
  "id": "l2_p4_09",
+ "written_by": "c",
  "level": "L2",
  "part": 4,
  "day": 9,
- "draft": true,
+ "draft": false,
  "title": "미술관보다 커피",
  "emoji": "🖼️",
  "scene": "미술관 전시실. 미대생 키아라가 그림 앞에서 열변을 토한다.",
@@ -45,8 +46,8 @@
    "turn": 8
   },
   {
-   "it": "Ti offro io.",
-   "def_it": "pago io per te",
+   "it": "Te lo offro io.",
+   "def_it": "lo pago io per te",
    "ko": "내가 살게.",
    "turn": 11
   }
@@ -155,7 +156,7 @@
   {
    "num": 11,
    "speaker": "B",
-   "it": "Esatto. Ancora tre sale, poi ti offro io.",
+   "it": "Esatto. Ancora tre sale, poi te lo offro io.",
    "rd": "",
    "ko": "정답. 전시실 세 개만 더, 그다음엔 내가 살게.",
    "note": "sala = 전시실",
@@ -172,5 +173,6 @@
    "emotion": "excited",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

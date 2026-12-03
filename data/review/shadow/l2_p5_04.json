@@ -1,9 +1,10 @@
 {
  "id": "l2_p5_04",
+ "written_by": "c",
  "level": "L2",
  "part": 5,
  "day": 4,
- "draft": true,
+ "draft": false,
  "title": "바리스타 알바 첫날",
  "emoji": "☕",
  "scene": "아침 일곱 시, 마르코의 바. 학습자의 아르바이트 첫날이다.",
@@ -175,5 +176,6 @@
    "emotion": "shy",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

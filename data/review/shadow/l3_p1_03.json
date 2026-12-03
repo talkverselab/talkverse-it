@@ -1,9 +1,10 @@
 {
  "id": "l3_p1_03",
+ "written_by": "c",
  "level": "L3",
  "part": 1,
  "day": 3,
- "draft": true,
+ "draft": false,
  "title": "섬으로 가는 배에서",
  "emoji": "⛴️",
  "scene": "여름 섬으로 가는 배에서 옆자리 여행자 사라와 이야기를 나눈다",
@@ -195,5 +196,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

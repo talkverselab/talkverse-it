@@ -1,9 +1,10 @@
 {
  "id": "l2_p5_06",
+ "written_by": "c",
  "level": "L2",
  "part": 5,
  "day": 6,
- "draft": true,
+ "draft": false,
  "title": "하루 쉬어도 될까요",
  "emoji": "🗂️",
  "scene": "사무실, 어깨 검진 때문에 휴가를 내려고 소장님 방 문을 두드린다.",
@@ -178,5 +179,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

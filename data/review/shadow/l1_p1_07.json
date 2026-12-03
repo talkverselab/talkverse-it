@@ -1,9 +1,10 @@
 {
  "id": "l1_p1_07",
+ "written_by": "c",
  "level": "L1",
  "part": 1,
  "day": 7,
- "draft": true,
+ "draft": false,
  "title": "광장에서 오랜만에",
  "emoji": "👋",
  "scene": "몇 달 만에 광장에서 줄리아와 마주친다.",
@@ -151,5 +152,6 @@
    "emotion": "teasing",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

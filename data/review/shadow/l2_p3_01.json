@@ -1,9 +1,10 @@
 {
  "id": "l2_p3_01",
+ "written_by": "c",
  "level": "L2",
  "part": 3,
  "day": 1,
- "draft": true,
+ "draft": false,
  "title": "루카의 어릴 적 친구",
  "emoji": "🍺",
  "scene": "경기 시작 전 동네 바, 루카가 어릴 때부터 친구인 마테오를 소개해 준다.",
@@ -176,5 +177,6 @@
    "emotion": "excited",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

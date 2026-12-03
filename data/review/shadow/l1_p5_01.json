@@ -1,9 +1,10 @@
 {
  "id": "l1_p5_01",
+ "written_by": "c",
  "level": "L1",
  "part": 5,
  "day": 1,
- "draft": true,
+ "draft": false,
  "title": "시험 전날 밤",
  "emoji": "📚",
  "scene": "시험 전날 저녁, 줄리아가 공부하는지 보러 들른다",
@@ -155,5 +156,6 @@
    "emotion": "shy",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

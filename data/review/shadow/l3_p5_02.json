@@ -1,9 +1,10 @@
 {
  "id": "l3_p5_02",
+ "written_by": "c",
  "level": "L3",
  "part": 5,
  "day": 2,
- "draft": true,
+ "draft": false,
  "title": "첫 출근",
  "emoji": "💼",
  "scene": "회사 첫날, 같은 팀 동료 파올라가 먼저 말을 건다.",
@@ -165,7 +166,7 @@
   {
    "num": 12,
    "speaker": "A",
-   "it": "Va bene. E per le vacanze come funziona il sistema?",
+   "it": "Va bene. E per le vacanze come funziona?",
    "rd": "",
    "ko": "알았어. 그리고 휴가는 어떤 식으로 돼?",
    "note": "come funziona = 어떻게 돌아가",
@@ -192,5 +193,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

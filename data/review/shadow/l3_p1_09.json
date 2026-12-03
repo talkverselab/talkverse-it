@@ -1,9 +1,10 @@
 {
  "id": "l3_p1_09",
+ "written_by": "c",
  "level": "L3",
  "part": 1,
  "day": 9,
- "draft": true,
+ "draft": false,
  "title": "성당 앞 장터의 어르신",
  "emoji": "⛪",
  "scene": "작은 마을 성당 앞 자선 장터에서 마을 토박이 어르신을 만난다",
@@ -55,11 +56,11 @@
   {
    "num": 1,
    "speaker": "B",
-   "it": "Venga, figliolo! È il mercato di carità della chiesa.",
+   "it": "Venga, figliolo! È il mercatino di beneficenza della chiesa.",
    "rd": "",
    "ko": "이리 와요, 젊은이! 성당 자선 장터예요.",
    "note": "figliolo = 얘야, 젊은이(어른이 다정하게)",
-   "it_f": "Venga, figliola! È il mercato di carità della chiesa.",
+   "it_f": "Venga, figliola! È il mercatino di beneficenza della chiesa.",
    "rd_f": "",
    "ko_f": "이리 와요, 아가씨! 성당 자선 장터예요.",
    "emotion": "cheerful",
@@ -185,5 +186,6 @@
    "emotion": "teasing",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

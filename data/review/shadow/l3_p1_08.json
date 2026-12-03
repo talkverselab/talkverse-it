@@ -1,9 +1,10 @@
 {
  "id": "l3_p1_08",
+ "written_by": "c",
  "level": "L3",
  "part": 1,
  "day": 8,
- "draft": true,
+ "draft": false,
  "title": "택시 기사님과 호텔까지",
  "emoji": "🚕",
  "scene": "기차가 갑자기 멈춰서 택시를 타고 호텔로 가며 기사와 이야기한다",
@@ -100,7 +101,7 @@
    "speaker": "B",
    "it": "Mi scusi! Sarà per come parla italiano.",
    "rd": "",
-   "ko": "죄송해요! 이탈리아어 하시는 게 그래서 그런가 봐요.",
+   "ko": "죄송해요! 이탈리아어 말투 때문인가 봐요.",
    "note": "sarà = 아마 ~일 거예요(추측의 미래)",
    "emotion": "flustered",
    "lemmas": []
@@ -185,5 +186,6 @@
    "emotion": "cheerful",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

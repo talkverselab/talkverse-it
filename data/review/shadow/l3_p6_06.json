@@ -1,9 +1,10 @@
 {
  "id": "l3_p6_06",
+ "written_by": "c",
  "level": "L3",
  "part": 6,
  "day": 6,
- "draft": true,
+ "draft": false,
  "title": "오늘의 첫 요리",
  "emoji": "🍷",
  "scene": "동네 식당에서 혼자 저녁을 먹으며 종업원에게 추천을 받는다.",
@@ -178,5 +179,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

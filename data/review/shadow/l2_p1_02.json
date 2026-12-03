@@ -1,9 +1,10 @@
 {
  "id": "l2_p1_02",
+ "written_by": "c",
  "level": "L2",
  "part": 1,
  "day": 2,
- "draft": true,
+ "draft": false,
  "title": "늦는 기차, 옆자리 할아버지",
  "emoji": "🚆",
  "scene": "출발이 늦어지는 기차 안, 옆자리에 앉은 할아버지와 이야기를 나눈다.",
@@ -140,7 +141,7 @@
    "speaker": "B",
    "it": "Sette. Mi ha insegnato a usare il cellulare.",
    "rd": "",
-   "ko": "일곱 살. 나한테 휴대폰 쓰는 법을 가르쳐 줬어요.",
+   "ko": "일곱 살이요. 나한테 휴대폰 쓰는 법을 가르쳐 줬어요.",
    "note": "insegnare a ~ = ~하는 법을 가르치다",
    "emotion": "excited",
    "lemmas": []
@@ -175,5 +176,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

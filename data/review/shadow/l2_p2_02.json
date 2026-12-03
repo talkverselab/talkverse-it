@@ -1,9 +1,10 @@
 {
  "id": "l2_p2_02",
+ "written_by": "c",
  "level": "L2",
  "part": 2,
  "day": 2,
- "draft": true,
+ "draft": false,
  "title": "이십 분 늦은 첫 데이트",
  "emoji": "🌹",
  "scene": "첫 데이트 날 저녁 광장, 이십 분 늦게 뛰어온 학습자를 줄리아가 기다리고 있다.",
@@ -47,7 +48,7 @@
   {
    "it": "Il tavolo ci aspetta.",
    "def_it": "c'è un posto pronto per voi al ristorante",
-   "ko": "테이블이 우리를 기다려.",
+   "ko": "테이블 잡아 놨어.",
    "turn": 11
   }
  ],
@@ -191,5 +192,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

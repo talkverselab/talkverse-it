@@ -1,9 +1,10 @@
 {
  "id": "l1_p1_02",
+ "written_by": "c",
  "level": "L1",
  "part": 1,
  "day": 2,
- "draft": true,
+ "draft": false,
  "title": "쉬는 날의 마르코",
  "emoji": "😮",
  "scene": "일요일 오전 거리에서 단골 바의 바리스타 마르코와 딱 마주친다.",
@@ -75,7 +76,7 @@
   {
    "num": 3,
    "speaker": "B",
-   "it": "Eh, senza lavoro sono un altro uomo.",
+   "it": "Eh, fuori dal lavoro sono un altro uomo.",
    "rd": "",
    "ko": "하하, 일 안 하면 딴사람이지.",
    "note": "un altro uomo = 딴사람",
@@ -142,5 +143,6 @@
    "emotion": "tsukkomi",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

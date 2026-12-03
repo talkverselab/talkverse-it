@@ -1,9 +1,10 @@
 {
  "id": "l2_p4_05",
+ "written_by": "c",
  "level": "L2",
  "part": 4,
  "day": 5,
- "draft": true,
+ "draft": false,
  "title": "다들 본 내 사진",
  "emoji": "📱",
  "scene": "대학 앞 광장. 키아라가 어젯밤 파티 사진을 학습자에게 묻지 않고 친구들에게 보냈다.",
@@ -16,7 +17,7 @@
  "key_expressions": [
   {
    "it": "Faceva caldo, tutto qui!",
-   "def_it": "c'era caldo, non c'è altro da dire",
+   "def_it": "faceva caldo e basta, non c'è altro da dire",
    "ko": "더워서 그런 거야, 그게 다야!",
    "turn": 5
   },
@@ -178,5 +179,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

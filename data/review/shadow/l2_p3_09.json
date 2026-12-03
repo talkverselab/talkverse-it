@@ -1,9 +1,10 @@
 {
  "id": "l2_p3_09",
+ "written_by": "c",
  "level": "L2",
  "part": 3,
  "day": 9,
- "draft": true,
+ "draft": false,
  "title": "풋살장의 구멍",
  "emoji": "⚽",
  "scene": "저녁, 셰어하우스 현관. 루카가 풋살 한 자리가 비었다며 학습자를 끌고 간다.",
@@ -171,12 +172,13 @@
   {
    "num": 12,
    "speaker": "A",
-   "it": "Ok. Il tempo di togliere le scarpe buone.",
+   "it": "Ok. Il tempo di togliermi le scarpe buone.",
    "rd": "",
    "ko": "알았어. 좋은 신발 벗을 시간만 줘.",
-   "note": "togliere = 벗다, 빼다",
+   "note": "togliersi = 벗다",
    "emotion": "cheerful",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

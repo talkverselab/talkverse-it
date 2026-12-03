@@ -1,9 +1,10 @@
 {
  "id": "l3_p1_02",
+ "written_by": "c",
  "level": "L3",
  "part": 1,
  "day": 2,
- "draft": true,
+ "draft": false,
  "title": "기차역에서 다시 만난 줄리아",
  "emoji": "🚉",
  "scene": "연착된 기차를 기다리다 산에서 막 돌아온 줄리아와 마주친다",
@@ -192,5 +193,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

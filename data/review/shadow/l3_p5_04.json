@@ -1,9 +1,10 @@
 {
  "id": "l3_p5_04",
+ "written_by": "c",
  "level": "L3",
  "part": 5,
  "day": 4,
- "draft": true,
+ "draft": false,
  "title": "오후 아르바이트 면접",
  "emoji": "🍦",
  "scene": "젤라토 가게 문에 붙은 구인 안내를 보고 들어가 주인과 이야기한다.",
@@ -67,7 +68,7 @@
    "speaker": "A",
    "it": "Sì, esatto. Ho visto il cartello sulla porta.",
    "rd": "",
-   "ko": "네, 안녕하세요. 문에 붙은 안내문 봤어요.",
+   "ko": "네, 맞아요. 문에 붙은 안내문 봤어요.",
    "note": "cartello = 안내문, 표지",
    "emotion": "polite",
    "lemmas": []
@@ -182,5 +183,6 @@
    "emotion": "cheerful",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

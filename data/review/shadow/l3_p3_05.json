@@ -1,9 +1,10 @@
 {
  "id": "l3_p3_05",
+ "written_by": "c",
  "level": "L3",
  "part": 3,
  "day": 5,
- "draft": true,
+ "draft": false,
  "title": "루카의 돈 부탁",
  "emoji": "💸",
  "scene": "룸메이트 루카가 심각한 얼굴로 돈 얘기를 꺼낸다 — 지난번 빚도 아직 남았는데",
@@ -195,5 +196,6 @@
    "emotion": "tsukkomi",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

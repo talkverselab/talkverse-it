@@ -1,9 +1,10 @@
 {
  "id": "l1_p2_04",
+ "written_by": "c",
  "level": "L1",
  "part": 2,
  "day": 4,
- "draft": true,
+ "draft": false,
  "title": "번호 좀 알려 줄래?",
  "emoji": "📱",
  "scene": "처음 만난 날 헤어지기 전, 줄리아에게 전화번호를 묻는다.",
@@ -149,8 +150,12 @@
    "rd": "",
    "ko": "느리긴! 대신 나중에 연락해, 알았지?",
    "note": "lento = 느린",
+   "it_f": "Che lenta! Poi però mi scrivi, eh?",
+   "rd_f": "",
+   "ko_f": "느리긴! 대신 나중에 연락해, 알았지?",
    "emotion": "teasing",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

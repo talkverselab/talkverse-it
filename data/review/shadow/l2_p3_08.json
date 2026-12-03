@@ -1,9 +1,10 @@
 {
  "id": "l2_p3_08",
+ "written_by": "c",
  "level": "L2",
  "part": 3,
  "day": 8,
- "draft": true,
+ "draft": false,
  "title": "사흘 동안 연락 두절",
  "emoji": "📵",
  "scene": "셰어하우스 부엌. 사흘 만에 나타난 루카를 학습자가 붙잡는다.",
@@ -172,5 +173,6 @@
    "emotion": "cheerful",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

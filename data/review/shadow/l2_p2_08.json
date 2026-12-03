@@ -1,9 +1,10 @@
 {
  "id": "l2_p2_08",
+ "written_by": "c",
  "level": "L2",
  "part": 2,
  "day": 8,
- "draft": true,
+ "draft": false,
  "title": "꿈에서만 한 키스",
  "emoji": "💭",
  "scene": "젤라토 가게 앞 벤치. 키아라가 학습자의 표정이 이상하다는 걸 알아챈다.",
@@ -150,7 +151,7 @@
    "speaker": "A",
    "it": "Così non mi puoi convincere, sai.",
    "rd": "",
-   "ko": "그걸로는 날 못 넘겨, 알지.",
+   "ko": "그런 말로는 나 설득 못 해, 알지.",
    "note": "convincere = 설득하다",
    "emotion": "stiff",
    "lemmas": []
@@ -175,5 +176,6 @@
    "emotion": "excited",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

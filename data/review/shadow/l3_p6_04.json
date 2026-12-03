@@ -1,9 +1,10 @@
 {
  "id": "l3_p6_04",
+ "written_by": "c",
  "level": "L3",
  "part": 6,
  "day": 4,
- "draft": true,
+ "draft": false,
  "title": "친척들 선물",
  "emoji": "🎁",
  "scene": "로마를 떠나기 전, 키아라와 기념품 가게를 돈다.",
@@ -187,10 +188,11 @@
    "speaker": "A",
    "it": "E magari lui ti offre anche un gelato, vero?",
    "rd": "",
-   "ko": "그리고 혹시 너한테 젤라토도 사 주겠지, 그치?",
+   "ko": "그리고 잘하면 너한테 젤라토도 하나 주고, 그치?",
    "note": "magari = 혹시, 어쩌면",
    "emotion": "teasing",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

@@ -1,9 +1,10 @@
 {
  "id": "l2_p6_04",
+ "written_by": "c",
  "level": "L2",
  "part": 6,
  "day": 4,
- "draft": true,
+ "draft": false,
  "title": "삼촌 선물 고르기",
  "emoji": "🧲",
  "scene": "광장 옆 기념품 가게. 학습자가 키아라와 가족에게 줄 선물을 고른다.",
@@ -28,7 +29,7 @@
   },
   {
    "it": "Lo beve tutto il giorno.",
-   "def_it": "dalla mattina alla sera",
+   "def_it": "beve caffè dalla mattina alla sera",
    "ko": "하루 종일 드셔.",
    "turn": 5
   },
@@ -172,5 +173,6 @@
    "emotion": "tsukkomi",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

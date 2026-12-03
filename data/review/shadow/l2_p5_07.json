@@ -1,9 +1,10 @@
 {
  "id": "l2_p5_07",
+ "written_by": "c",
  "level": "L2",
  "part": 5,
  "day": 7,
- "draft": true,
+ "draft": false,
  "title": "출석과 올라가다",
  "emoji": "📚",
  "scene": "이탈리아어 수업 시간. 학습자가 막 들어오자마자 선생님이 출석을 부른다.",
@@ -181,5 +182,6 @@
    "emotion": "cheerful",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

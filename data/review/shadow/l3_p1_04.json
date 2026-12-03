@@ -1,9 +1,10 @@
 {
  "id": "l3_p1_04",
+ "written_by": "c",
  "level": "L3",
  "part": 1,
  "day": 4,
- "draft": true,
+ "draft": false,
  "title": "극장 가는 길을 묻다",
  "emoji": "🎭",
  "scene": "좁은 옛 골목에서 길을 잃고, 지나가던 할아버지에게 극장 가는 길을 묻는다",
@@ -195,5 +196,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

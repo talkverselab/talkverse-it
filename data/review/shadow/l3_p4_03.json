@@ -1,9 +1,10 @@
 {
  "id": "l3_p4_03",
+ "written_by": "c",
  "level": "L3",
  "part": 4,
  "day": 3,
- "draft": true,
+ "draft": false,
  "title": "할머니 소스",
  "emoji": "🍝",
  "scene": "일요일 오전, 줄리아가 자기 집 부엌에서 할머니의 소스 만드는 법을 가르쳐 준다.",
@@ -198,5 +199,6 @@
    "emotion": "cheerful",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

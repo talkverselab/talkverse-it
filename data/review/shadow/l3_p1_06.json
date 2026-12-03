@@ -1,9 +1,10 @@
 {
  "id": "l3_p1_06",
+ "written_by": "c",
  "level": "L3",
  "part": 1,
  "day": 6,
- "draft": true,
+ "draft": false,
  "title": "요리 수업 첫날",
  "emoji": "🍝",
  "scene": "요리 강좌 첫날, 늦을까 봐 뛰어 들어온 엘레나와 옆자리가 된다",
@@ -87,11 +88,11 @@
    "speaker": "A",
    "it": "Anch'io. Sono arrivato venti minuti prima, per paura.",
    "rd": "",
-   "ko": "나도. 무서워서 20분 일찍 왔어.",
+   "ko": "나도. 늦을까 봐 20분 일찍 왔어.",
    "note": "per paura = 걱정돼서",
    "it_f": "Anch'io. Sono arrivata venti minuti prima, per paura.",
    "rd_f": "",
-   "ko_f": "나도. 무서워서 20분 일찍 왔어.",
+   "ko_f": "나도. 늦을까 봐 20분 일찍 왔어.",
    "emotion": "amused",
    "lemmas": []
   },
@@ -195,5 +196,6 @@
    "emotion": "flustered",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

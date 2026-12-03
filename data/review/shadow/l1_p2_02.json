@@ -1,9 +1,10 @@
 {
  "id": "l1_p2_02",
+ "written_by": "c",
  "level": "L1",
  "part": 2,
  "day": 2,
- "draft": true,
+ "draft": false,
  "title": "늦은 사람",
  "emoji": "⏰",
  "scene": "첫 데이트에 늦게 도착했다. 줄리아가 팔짱을 끼고 기다리고 있다.",
@@ -155,5 +156,6 @@
    "emotion": "cheerful",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

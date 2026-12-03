@@ -1,9 +1,10 @@
 {
  "id": "l3_p3_06",
+ "written_by": "c",
  "level": "L3",
  "part": 3,
  "day": 6,
- "draft": true,
+ "draft": false,
  "title": "키아라의 이삿날",
  "emoji": "🖼️",
  "scene": "키아라의 이삿날, 엘리베이터 없는 5층까지 커다란 그림을 들고 계단을 오른다",
@@ -198,5 +199,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

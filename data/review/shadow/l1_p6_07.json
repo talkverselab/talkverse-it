@@ -1,9 +1,10 @@
 {
  "id": "l1_p6_07",
+ "written_by": "c",
  "level": "L1",
  "part": 6,
  "day": 7,
- "draft": true,
+ "draft": false,
  "title": "젤라토 맛 고르기",
  "emoji": "🍦",
  "scene": "광장 젤라토 가게 앞, 맛이 너무 많아 학습자가 망설인다",
@@ -138,10 +139,10 @@
   {
    "num": 9,
    "speaker": "B",
-   "it": "Visto? Di queste cose ne so.",
+   "it": "Visto? Di queste cose ne so qualcosa.",
    "rd": "",
    "ko": "봤지? 이런 건 내가 좀 알아.",
-   "note": "ne so = 그거에 대해 안다",
+   "note": "ne so qualcosa = 그건 좀 안다",
    "emotion": "teasing",
    "lemmas": []
   },
@@ -155,5 +156,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

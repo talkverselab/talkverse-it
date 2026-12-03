@@ -1,9 +1,10 @@
 {
  "id": "l1_p3_01",
+ "written_by": "c",
  "level": "L1",
  "part": 3,
  "day": 1,
- "draft": true,
+ "draft": false,
  "title": "줄리아의 단짝",
  "emoji": "🍹",
  "scene": "아페리티보 자리에서 줄리아의 단짝 키아라를 처음 만난다.",
@@ -35,7 +36,7 @@
   {
    "it": "Non è vero!",
    "def_it": "dici che una cosa è falsa",
-   "ko": "그거 아니야!",
+   "ko": "아니거든!",
    "turn": 8
   },
   {
@@ -108,7 +109,7 @@
    "it": "Come «quasi»?",
    "rd": "",
    "ko": "「거의」는 또 뭐야?",
-   "note": "come = 뭐라고?",
+   "note": "come «quasi»? = '거의'라니?",
    "emotion": "tsukkomi",
    "lemmas": []
   },
@@ -127,7 +128,7 @@
    "speaker": "A",
    "it": "Non è vero! Be', a volte.",
    "rd": "",
-   "ko": "그거 아니야! 음, 가끔은.",
+   "ko": "아니거든! 음, 가끔은.",
    "note": "a volte = 가끔",
    "emotion": "flustered",
    "lemmas": []
@@ -152,5 +153,6 @@
    "emotion": "cheerful",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

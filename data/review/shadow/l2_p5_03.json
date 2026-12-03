@@ -1,9 +1,10 @@
 {
  "id": "l2_p5_03",
+ "written_by": "c",
  "level": "L2",
  "part": 5,
  "day": 3,
- "draft": true,
+ "draft": false,
  "title": "퇴근 뒤 한잔",
  "emoji": "🍹",
  "scene": "퇴근 뒤 광장의 바. 줄리아와 학습자가 힘든 하루를 털어놓는다.",
@@ -178,5 +179,6 @@
    "emotion": "cheerful",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

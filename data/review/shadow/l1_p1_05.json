@@ -1,9 +1,10 @@
 {
  "id": "l1_p1_05",
+ "written_by": "c",
  "level": "L1",
  "part": 1,
  "day": 5,
- "draft": true,
+ "draft": false,
  "title": "생일 파티 문 앞에서",
  "emoji": "🎉",
  "scene": "줄리아를 따라 키아라의 집 파티에 왔는데, 문을 연 건 처음 보는 키아라다.",
@@ -155,5 +156,6 @@
    "emotion": "teasing",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

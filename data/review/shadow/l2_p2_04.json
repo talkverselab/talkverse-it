@@ -1,9 +1,10 @@
 {
  "id": "l2_p2_04",
+ "written_by": "c",
  "level": "L2",
  "part": 2,
  "day": 4,
- "draft": true,
+ "draft": false,
  "title": "축구냐 할머니 저녁이냐",
  "emoji": "⚽",
  "scene": "줄리아 할머니 댁 저녁 약속이 있는 날, 학습자가 루카와 축구 경기를 보러 가겠다고 해서 다툰다.",
@@ -175,5 +176,6 @@
    "emotion": "excited",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

@@ -1,9 +1,10 @@
 {
  "id": "l2_p2_07",
+ "written_by": "c",
  "level": "L2",
  "part": 2,
  "day": 7,
- "draft": true,
+ "draft": false,
  "title": "달밤의 보트",
  "emoji": "🌙",
  "scene": "여름밤, 줄리아와 호수에서 작은 보트를 빌려 탔다. 달이 유난히 밝다.",
@@ -181,5 +182,6 @@
    "emotion": "shy",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

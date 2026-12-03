@@ -1,9 +1,10 @@
 {
  "id": "l1_p5_06",
+ "written_by": "c",
  "level": "L1",
  "part": 5,
  "day": 6,
- "draft": true,
+ "draft": false,
  "title": "오늘 좀 일찍 가도 될까요",
  "emoji": "🕔",
  "scene": "오후 사무실, 학습자가 상사에게 조심스럽게 조퇴를 묻는다",
@@ -146,5 +147,6 @@
    "emotion": "teasing",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

@@ -1,9 +1,10 @@
 {
  "id": "l1_p3_07",
+ "written_by": "c",
  "level": "L1",
  "part": 3,
  "day": 7,
- "draft": true,
+ "draft": false,
  "title": "빌린 돈 갚기",
  "emoji": "💶",
  "scene": "어젯밤 저녁값을 루카가 냈다. 오늘 집에서 돈을 내민다.",
@@ -155,5 +156,6 @@
    "emotion": "teasing",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

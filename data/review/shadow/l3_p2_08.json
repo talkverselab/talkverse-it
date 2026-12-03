@@ -1,9 +1,10 @@
 {
  "id": "l3_p2_08",
+ "written_by": "c",
  "level": "L3",
  "part": 2,
  "day": 8,
- "draft": true,
+ "draft": false,
  "title": "그 전화, 누구였어?",
  "emoji": "📱",
  "scene": "저녁 내내 한숨만 쉬는 줄리아, 알고 보니 전 남자친구의 전화였다",
@@ -198,5 +199,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

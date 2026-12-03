@@ -1,9 +1,10 @@
 {
  "id": "l3_p6_05",
+ "written_by": "c",
  "level": "L3",
  "part": 6,
  "day": 5,
- "draft": true,
+ "draft": false,
  "title": "맛집은 마르코에게",
  "emoji": "🍖",
  "scene": "친구들이 놀러 오는 날 저녁을 어디서 먹을지 바리스타 마르코에게 묻는다.",
@@ -198,5 +199,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

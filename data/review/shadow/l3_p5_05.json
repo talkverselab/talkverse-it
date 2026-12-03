@@ -1,9 +1,10 @@
 {
  "id": "l3_p5_05",
+ "written_by": "c",
  "level": "L3",
  "part": 5,
  "day": 5,
- "draft": true,
+ "draft": false,
  "title": "집들이 준비",
  "emoji": "🏠",
  "scene": "토요일 집들이를 앞두고 룸메이트 루카가 손님을 너무 많이 불렀다는 걸 알게 된다.",
@@ -47,7 +48,7 @@
   {
    "it": "Non voglio lavare niente dopo.",
    "def_it": "vuol dire che dopo la festa non vuoi pulire",
-   "ko": "끝나고 아무것도 안 씻을 거야.",
+   "ko": "끝나고 설거지 안 할 거야.",
    "turn": 12
   }
  ],
@@ -170,7 +171,7 @@
    "speaker": "B",
    "it": "Di carta, eh. Non voglio lavare niente dopo.",
    "rd": "",
-   "ko": "종이로, 알았지. 끝나고 아무것도 안 씻을 거야.",
+   "ko": "종이로, 알았지. 끝나고 설거지 안 할 거야.",
    "note": "lavare = 씻다",
    "emotion": "teasing",
    "lemmas": []
@@ -180,7 +181,7 @@
    "speaker": "A",
    "it": "Certo, perché di solito lavi tutto tu.",
    "rd": "",
-   "ko": "그래, 평소엔 네가 다 씻으니까.",
+   "ko": "그래, 평소엔 네가 설거지 다 하니까.",
    "note": "di solito = 평소에",
    "emotion": "tsukkomi",
    "lemmas": []
@@ -190,10 +191,11 @@
    "speaker": "B",
    "it": "Appunto. Perciò stavolta non lava nessuno.",
    "rd": "",
-   "ko": "그러니까. 그래서 이번엔 아무도 안 씻는다고.",
+   "ko": "그러니까. 그래서 이번엔 아무도 설거지 안 한다고.",
    "note": "perciò = 그래서",
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

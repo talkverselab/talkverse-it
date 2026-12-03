@@ -1,9 +1,10 @@
 {
  "id": "l3_p4_08",
+ "written_by": "c",
  "level": "L3",
  "part": 4,
  "day": 8,
- "draft": true,
+ "draft": false,
  "title": "루카의 새 게임",
  "emoji": "🎮",
  "scene": "루카가 새로 산 판타지 게임을 보여 주고, 한 판 해 보라고 한다",
@@ -191,5 +192,6 @@
    "emotion": "teasing",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

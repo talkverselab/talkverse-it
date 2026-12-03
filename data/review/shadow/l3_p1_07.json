@@ -1,9 +1,10 @@
 {
  "id": "l3_p1_07",
+ "written_by": "c",
  "level": "L3",
  "part": 1,
  "day": 7,
- "draft": true,
+ "draft": false,
  "title": "동네 바에서 마르코와 첫 대화",
  "emoji": "☕",
  "scene": "이사 온 지 일주일, 아래층 바에 처음 들어가 바리스타 마르코와 인사한다",
@@ -57,11 +58,11 @@
    "speaker": "B",
    "it": "Buongiorno! Non ti ho mai visto qui. Sei nuovo?",
    "rd": "",
-   "ko": "안녕하세요! 여기서 처음 보는데. 새로 왔어?",
+   "ko": "어서 와! 여기서 처음 보는데. 새로 왔어?",
    "note": "nuovo = 새로 온",
    "it_f": "Buongiorno! Non ti ho mai vista qui. Sei nuova?",
    "rd_f": "",
-   "ko_f": "안녕하세요! 여기서 처음 보는데. 새로 왔어?",
+   "ko_f": "어서 와! 여기서 처음 보는데. 새로 왔어?",
    "emotion": "neutral",
    "lemmas": []
   },
@@ -201,5 +202,6 @@
    "emotion": "gentle",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

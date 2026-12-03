@@ -1,9 +1,10 @@
 {
  "id": "l1_p4_06",
+ "written_by": "c",
  "level": "L1",
  "part": 4,
  "day": 6,
- "draft": true,
+ "draft": false,
  "title": "사진 먼저!",
  "emoji": "📸",
  "scene": "광장 벤치, 젤라토를 먹으려는 순간 키아라가 휴대폰을 든다",
@@ -152,5 +153,6 @@
    "emotion": "tsukkomi",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

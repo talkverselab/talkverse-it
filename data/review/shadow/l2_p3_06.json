@@ -1,9 +1,10 @@
 {
  "id": "l2_p3_06",
+ "written_by": "c",
  "level": "L2",
  "part": 3,
  "day": 6,
- "draft": true,
+ "draft": false,
  "title": "루카의 대형 사고",
  "emoji": "🚓",
  "scene": "저녁 무렵, 루카가 다급한 목소리로 전화를 걸어 온다.",
@@ -97,7 +98,7 @@
    "speaker": "B",
    "it": "Mi ha fermato un poliziotto. Non avevo i documenti!",
    "rd": "",
-   "ko": "경찰이 날 세웠어. 서류가 하나도 없었어!",
+   "ko": "경찰이 날 세웠어. 신분증도 면허증도 없었어!",
    "note": "documenti = 신분증, 서류",
    "emotion": "flustered",
    "lemmas": []
@@ -172,5 +173,6 @@
    "emotion": "annoyed",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

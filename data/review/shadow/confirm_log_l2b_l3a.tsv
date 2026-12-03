@@ -1,0 +1,22 @@
+l2_p5_01	turn 3 ko	이리 와, 내가 볼게. 너 7번이지?	에이, 내가 볼게. 너 7번이지?	Dai 는 재촉하는 말이지 「이리 와」가 아님
+l2_p6_02	turn 11 ko	아뇨, 친구가요. 근데 걔가 알면 안 돼요, 비밀이에요!	아뇨, 친구가요. 근데 그 친구는 알면 안 돼요, 비밀이에요!	점원에게 하는 존댓말에 「걔」는 어색
+l2_p6_02	key「Ma non lo deve sapere!」ko	근데 걔가 알면 안 돼요!	근데 그 친구는 알면 안 돼요!	본문 뜻과 맞춤
+l2_p6_04	key「Lo beve tutto il giorno.」def_it	dalla mattina alla sera	beve caffè dalla mattina alla sera	풀이가 문장 뒷부분만 설명해 표현 전체 뜻이 안 됨
+l2_p6_07	turn 12 ko	좋아요. 그리고 그 말한테 제 대신 잘 자라고 전해 주세요!	좋아요. 그리고 그 말한테 저 대신 잘 자라고 전해 주세요!	「제 대신」은 틀린 한국어
+l2_p6_07	turn 12 note	da parte mia = 내 대신	da parte mia = 나 대신	「내 대신」은 틀린 한국어
+l3_p1_05	turn 5 it	Che carino! Ah, ti presento mio cugino Paolo.	Che carini! Ah, ti presento mio cugino Paolo.	선물(colori, 복수)을 보고 하는 말 — 단수 carino 는 학습자를 가리키는 말로 읽혀 여성판이 필요해짐, ko 「예쁘다」와도 맞춤
+l3_p1_05	key「Ma non dovevi!」def_it	si dice quando si riceve un regalo che non si aspettava	si dice quando si riceve un regalo che non ci si aspettava	비인칭 재귀는 ci si aspettava 가 맞음
+l3_p1_06	turn 4 ko	나도. 무서워서 20분 일찍 왔어.	나도. 늦을까 봐 20분 일찍 왔어.	per paura 직역투(뭐가 무서운지 안 드러남)
+l3_p1_06	turn 4 ko_f	나도. 무서워서 20분 일찍 왔어.	나도. 늦을까 봐 20분 일찍 왔어.	per paura 직역투
+l3_p1_07	turn 1 ko	안녕하세요! 여기서 처음 보는데. 새로 왔어?	어서 와! 여기서 처음 보는데. 새로 왔어?	tu 로 말하는 줄에 존댓말·반말이 섞임
+l3_p1_07	turn 1 ko_f	안녕하세요! 여기서 처음 보는데. 새로 왔어?	어서 와! 여기서 처음 보는데. 새로 왔어?	tu 로 말하는 줄에 존댓말·반말이 섞임
+l3_p1_08	turn 5 ko	죄송해요! 이탈리아어 하시는 게 그래서 그런가 봐요.	죄송해요! 이탈리아어 말투 때문인가 봐요.	뜻이 안 통하는 번역투
+l3_p1_09	turn 1 it	Venga, figliolo! È il mercato di carità della chiesa.	Venga, figliolo! È il mercatino di beneficenza della chiesa.	「mercato di carità」는 안 쓰는 말(직역) — 자선 장터 = mercatino di beneficenza
+l3_p1_09	turn 1 it_f	Venga, figliola! È il mercato di carità della chiesa.	Venga, figliola! È il mercatino di beneficenza della chiesa.	위와 같음(여성판)
+l3_p2_01	turn 12 ko	좋아, 갈게. 사실 좀 전부터 기다렸어.	좋아, 갈게. 사실 전부터 바라고 있었어.	da un po' = 꽤 전부터 — 「좀 전」은 방금이라는 뜻이라 오역
+l3_p2_01	key「Anzi, ci speravo da un po'.」ko	사실 좀 전부터 기다렸어.	사실 전부터 바라고 있었어.	본문과 같은 오역
+l3_p2_02	turn 7 it	Quattro. Ma chi li conta?	Quattro. Ma chi le conta?	세는 것은 횟수(le volte) — 대명사 성 일치
+l3_p2_02	turn 13 ko	그래, 그래서 네가 좋아. 그럼 저녁에 통화할까?	그래, 그렇게 나와야지. 그럼 저녁에 통화할까?	così mi piaci = 그래야 마음에 든다 — 「그래서 네가 좋아」는 오역
+l3_p2_02	key「Ecco, così mi piaci.」ko	그래, 그래서 네가 좋아.	그래, 그렇게 나와야지.	본문과 같은 오역
+l3_p2_03	turn 14 ko	마음에 들 거야. 착한데, 너만큼은 아니야.	마음에 들 거야. 성격 좋아, 너만큼은 아니지만.	simpatica 는 「착한」이 아니라 호감 가는·성격 좋은
+l3_p2_05	turn 1 note	saresti venuta = 왔을 거다(조건법 과거)	saresti venuta = 올 거라고(조건법 과거 — 과거에서 본 미래)	이 문장에서는 「왔을 거다」가 아니라 과거 시점의 미래

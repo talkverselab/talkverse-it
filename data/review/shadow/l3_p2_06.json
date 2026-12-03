@@ -1,9 +1,10 @@
 {
  "id": "l3_p2_06",
+ "written_by": "c",
  "level": "L3",
  "part": 2,
  "day": 6,
- "draft": true,
+ "draft": false,
  "title": "이틀 연락 없던 사이",
  "emoji": "🛒",
  "scene": "이틀 동안 연락을 못 한 뒤 장 보러 간 가게에서 줄리아와 마주친다 — 줄리아는 관심 없는 척한다",
@@ -218,5 +219,6 @@
    ],
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

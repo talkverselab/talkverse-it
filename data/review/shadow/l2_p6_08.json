@@ -1,9 +1,10 @@
 {
  "id": "l2_p6_08",
+ "written_by": "c",
  "level": "L2",
  "part": 6,
  "day": 8,
- "draft": true,
+ "draft": false,
  "title": "와인만 빼고 다 포함",
  "emoji": "🍷",
  "scene": "동네 트라토리아. 혼자 저녁을 먹으러 온 학습자를 웨이터가 맞는다.",
@@ -175,5 +176,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

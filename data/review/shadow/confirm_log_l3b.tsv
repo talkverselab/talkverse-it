@@ -1,0 +1,26 @@
+l3_p3_03	turn 7 ko	비슷해. 근데 지금 소식 있어. 나 결혼했어!	비슷해. 근데 나 소식 하나 있어. 나 결혼했어!	번역투(지금 소식 있어)
+l3_p3_04	turn 2 it	Più strano dei miei clienti? Impossibile. Dimmi.	Peggio dei miei clienti? Impossibile. Dimmi.	앞줄에 strano 가 없어 말이 안 이어짐(귀찮게 해서 미안 → 손님들보다 더하겠어?)
+l3_p3_04	turn 2 ko	내 손님들보다 이상한 거? 그럴 리가. 말해 봐.	내 손님들보다 더하겠어? 그럴 리가. 말해 봐.	it 고침에 맞춤
+l3_p3_08	turn 3 it	Si vede! Hai il naso rosso e la pelle bianca.	Si vede! Hai il naso rosso e la faccia bianca.	아파서 창백한 얼굴은 pelle bianca 라 하지 않음(피부색 뜻)
+l3_p3_08	turn 3 note	naso = 코, pelle = 피부	naso = 코, faccia = 얼굴	it 고침에 맞춤
+l3_p3_08	turn 12 it_f/ko_f	(없음)	No, stai lontana! C'è il rischio di prenderla. / 아냐, 멀리 있어! 옮을 위험이 있어.	학습자 성별이 드러나는 줄(lontano)인데 여성판 없음
+l3_p3_09	turn 5 it	No! Fallo sporco! Quell'arbitro è un idiota!	No! Brutto fallo! Quell'arbitro è un idiota!	fallo sporco 는 안 쓰는 말 — brutto fallo
+l3_p3_09	turn 5 ko	아니! 더러운 반칙이잖아! 저 심판 바보 아냐!	아니! 심한 반칙이잖아! 저 심판 바보 아냐!	it 고침에 맞춤
+l3_p3_09	turn 5 note	fallo sporco = 더러운 반칙	brutto fallo = 심한 반칙	it 고침에 맞춤
+l3_p3_09	turn 6 it	Calma! Mi sa che è ferito, il vostro dieci.	Calma! Mi sa che si è fatto male, il vostro dieci.	선수가 다친 건 ferito(부상병·상처)가 아니라 farsi male
+l3_p3_09	key_expressions(turn 6).def_it	penso che si è fatto male	penso che adesso ha dolore e non può più giocare	핵심 표현 고침에 맞춰 풀이도(같은 말 되풀이 피함)
+l3_p3_09	key_expressions(turn 6).it	Mi sa che è ferito.	Mi sa che si è fatto male.	턴 6 고침에 맞춤
+l3_p4_06	turn 13 it	Un po'? Sembra un gatto con nove gambe!	Un po'? Sembra un gatto con nove zampe!	동물 다리는 zampe
+l3_p4_07	turn 1 ko	마지막 회 봤어? 나 잠을 못 잤어!	최신 회 봤어? 나 잠을 못 잤어!	ultimo = 가장 최근 회(뒤에 볼 편이 더 남음), 마지막 회 아님
+l3_p5_02	turn 12 it	Va bene. E per le vacanze come funziona il sistema?	Va bene. E per le vacanze come funziona?	il sistema 군더더기 — 원어민은 «per le vacanze come funziona?»
+l3_p5_04	turn 2 ko	네, 안녕하세요. 문에 붙은 안내문 봤어요.	네, 맞아요. 문에 붙은 안내문 봤어요.	Sì, esatto 오역
+l3_p5_05	turn 12 ko	종이로, 알았지. 끝나고 아무것도 안 씻을 거야.	종이로, 알았지. 끝나고 설거지 안 할 거야.	그릇 얘기 — «안 씻는다»는 몸을 안 씻는 뜻으로 들림
+l3_p5_05	key_expressions(turn 12).ko	끝나고 아무것도 안 씻을 거야.	끝나고 설거지 안 할 거야.	턴 12 ko 와 맞춤
+l3_p5_05	turn 13 ko	그래, 평소엔 네가 다 씻으니까.	그래, 평소엔 네가 설거지 다 하니까.	위와 같음
+l3_p5_05	turn 14 ko	그러니까. 그래서 이번엔 아무도 안 씻는다고.	그러니까. 그래서 이번엔 아무도 설거지 안 한다고.	위와 같음
+l3_p5_07	turn 9 it	Poi c'è Anna: ha interesse per tutto e pone mille domande.	Poi c'è Anna: ha interesse per tutto e fa mille domande.	porre domande 는 글말 — 일상에선 fare mille domande
+l3_p5_07	turn 9 note	porre una domanda = 질문을 하다	fare una domanda = 질문을 하다	it 고침에 맞춤
+l3_p6_01	turn 7 ko	다 드실 거예요, 드실 거예요. 엄청 달아요, 보세요.	다 드실 거예요, 드실 거예요. 엄청 달아요, 두고 보세요.	vedrà = 두고 보세요(지금 보라는 뜻 아님)
+l3_p6_03	turn 10 it	Il cappello? Era di mio nonno, eppure va bene.	Il cappello? Era di mio nonno, però va bene.	eppure(그런데도)는 이 자리에 안 맞음 — però
+l3_p6_03	turn 10 note	eppure = 그래도, 그런데도	però = 그래도, 하지만	it 고침에 맞춤
+l3_p6_04	turn 14 ko	그리고 혹시 너한테 젤라토도 사 주겠지, 그치?	그리고 잘하면 너한테 젤라토도 하나 주고, 그치?	«혹시 ~겠지» 어색한 번역투

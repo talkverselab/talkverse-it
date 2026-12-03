@@ -1,9 +1,10 @@
 {
  "id": "l2_p1_08",
+ "written_by": "c",
  "level": "L2",
  "part": 1,
  "day": 8,
- "draft": true,
+ "draft": false,
  "title": "넘어진 자전거 아저씨",
  "emoji": "🚲",
  "scene": "집 앞 길. 차를 피하다 자전거에서 넘어진 아저씨에게 학습자가 다가간다.",
@@ -172,5 +173,6 @@
    "emotion": "amused",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

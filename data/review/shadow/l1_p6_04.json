@@ -1,9 +1,10 @@
 {
  "id": "l1_p6_04",
+ "written_by": "c",
  "level": "L1",
  "part": 6,
  "day": 4,
- "draft": true,
+ "draft": false,
  "title": "엄마 선물 고르기",
  "emoji": "🎁",
  "scene": "골목 기념품 가게, 줄리아가 엄마 선물 고르는 것을 도와준다",
@@ -152,5 +153,6 @@
    "emotion": "excited",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

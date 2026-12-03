@@ -1,9 +1,10 @@
 {
  "id": "l3_p3_07",
+ "written_by": "c",
  "level": "L3",
  "part": 3,
  "day": 7,
- "draft": true,
+ "draft": false,
  "title": "줄리아 깜짝 생일 파티 작전",
  "emoji": "🎉",
  "scene": "키아라와 줄리아의 깜짝 파티를 준비하는데, 하필 그때 줄리아에게서 전화가 온다",
@@ -206,5 +207,6 @@
    ],
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }

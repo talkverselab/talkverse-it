@@ -1,9 +1,10 @@
 {
  "id": "l2_p5_05",
+ "written_by": "c",
  "level": "L2",
  "part": 5,
  "day": 5,
- "draft": true,
+ "draft": false,
  "title": "줄리아의 집들이",
  "emoji": "🏠",
  "scene": "줄리아가 이사한 작은 집. 학습자가 선물을 들고 집들이에 왔다.",
@@ -172,5 +173,6 @@
    "emotion": "excited",
    "lemmas": []
   }
- ]
+ ],
+ "confirmed": "2026-12-04"
 }
