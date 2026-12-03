@@ -1,3 +1,4 @@
+import 'achievement_screen.dart';
 import 'package:flutter/material.dart';
 
 import 'alphabet_screen.dart';
@@ -45,6 +46,7 @@ class _MainScreenState extends State<MainScreen> {
         (Icons.menu_book_outlined, Icons.menu_book, tr('배우기')),
         (Icons.style_outlined, Icons.style, tr('복습')),
         (Icons.explore_outlined, Icons.explore, tr('탐색')),
+        (Icons.emoji_events_outlined, Icons.emoji_events, tr('달성률')),
         (Icons.person_outline, Icons.person, tr('프로필')),
       ];
 
@@ -52,7 +54,7 @@ class _MainScreenState extends State<MainScreen> {
   Widget build(BuildContext context) {
     final stack = IndexedStack(
       index: _index,
-      children: const [HomeScreen(), ReviewTab(), ExploreTab(), MeTab()],
+      children: [HomeScreen(onAchievements: () => setState(() => _index = 3)), const ReviewTab(), const ExploreTab(), const AchievementTab(), const MeTab()],
     );
     // 폰(한 화면): 하단 탭 + 내용 전체 화면
     if (!isWide(context)) {
@@ -148,7 +150,8 @@ Widget _section(String title) => Padding(
 
 /// 배우기: 인사 → 오늘의 컷/이어서 읽기 → 회화 · 기초 · 단어 메뉴(이 앱의 기존 메뉴 13개 그대로).
 class HomeScreen extends StatelessWidget {
-  const HomeScreen({super.key});
+  final VoidCallback? onAchievements; // 달성률 요약을 누르면 달성률 탭으로
+  const HomeScreen({super.key, this.onAchievements});
 
   @override
   Widget build(BuildContext context) {
@@ -174,6 +177,7 @@ class HomeScreen extends StatelessWidget {
                   style: const TextStyle(fontSize: 13, color: AppColors.tintaLight, fontWeight: FontWeight.w500),
                 ),
                 const SizedBox(height: 16),
+                AchSummaryCard(onTap: onAchievements),
                 const _HomeTodayCut(),
                 const SizedBox(height: 12),
                 const CurriculumHomeCard(), // 토크버스 커리큘럼(2026-11-22 전 언어 공통, CURRICULUM_SPEC)

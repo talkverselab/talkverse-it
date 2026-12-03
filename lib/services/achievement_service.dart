@@ -1,3 +1,4 @@
+import 'achievements.dart';
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
@@ -66,6 +67,7 @@ class AchievementService {
       _episodes[id] = today;
       _bump('episodes');
       await _save();
+      await Achieve.touch();
     }
     return first;
   }

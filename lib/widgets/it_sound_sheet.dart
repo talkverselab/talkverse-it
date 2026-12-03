@@ -1,3 +1,4 @@
+import '../services/achievements.dart';
 import '../core/embed_env.dart';
 import 'dart:async';
 
@@ -40,7 +41,11 @@ class _ItSoundSheetState extends State<ItSoundSheet> {
     _autoPlay = Timer(const Duration(seconds: 1), _play);
   }
 
-  void _play() => TtsService.instance.speak(widget.sound.say);
+  void _play() {
+    TtsService.instance.speak(widget.sound.say);
+    final g = kItSoundGroups.where((g) => g.sounds.contains(widget.sound)).firstOrNull;
+    if (g != null) Achieve.mark('alpha', '${g.name}/${widget.sound.label}');
+  }
 
   @override
   void dispose() {

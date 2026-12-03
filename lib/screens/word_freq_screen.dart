@@ -1,3 +1,4 @@
+import '../services/achievements.dart';
 import 'package:drift/drift.dart' hide Column;
 import 'package:flutter/material.dart';
 
@@ -291,7 +292,10 @@ class _WordTile extends StatelessWidget {
   Widget build(BuildContext context) {
     final conv = w.region == 'C';
     return InkWell(
-      onTap: () => TtsService.instance.speak(w.word),
+      onTap: () {
+        TtsService.instance.speak(w.word);
+        if (w.region != 'C') Achieve.mark('cliff_word', w.word);
+      },
       child: Container(
         decoration: BoxDecoration(
           color: AppColors.washi,

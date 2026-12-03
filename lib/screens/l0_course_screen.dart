@@ -1,3 +1,4 @@
+import '../services/achievements.dart';
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
@@ -49,6 +50,7 @@ class L0Course {
     final p = await Prefs.getInstance();
     final s = (p.getStringList(_kDone) ?? <String>[]).toSet()..add('$day');
     await p.setStringList(_kDone, s.toList());
+    await Achieve.touch();
   }
 
   static Future<Set<String>> known() async => ((await Prefs.getInstance()).getStringList(_kKnown) ?? const <String>[]).toSet();

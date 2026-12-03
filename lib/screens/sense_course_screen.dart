@@ -1,3 +1,4 @@
+import '../services/achievements.dart';
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
@@ -59,6 +60,7 @@ class SenseCourse {
     final p = await Prefs.getInstance();
     final s = (p.getStringList(_kDoneKey) ?? <String>[]).toSet()..add(id);
     await p.setStringList(_kDoneKey, s.toList());
+    await Achieve.touch();
   }
 
   /// 모든 회차를 순서대로 (레벨, 회차) 쌍으로.

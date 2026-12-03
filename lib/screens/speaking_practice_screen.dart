@@ -1,3 +1,4 @@
+import '../services/achievements.dart';
 import 'dart:async';
 
 import 'package:drift/drift.dart' hide Column;
@@ -319,6 +320,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
       final key = 'speak_best_${turn.id}';
       if ((prefs.getInt(key) ?? 0) < widget.stage) {
         await prefs.setInt(key, widget.stage);
+        await Achieve.touch();
       }
     }
     _results.add(_Result(turn, pass, _heard));
