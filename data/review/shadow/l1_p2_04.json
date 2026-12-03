@@ -1,0 +1,156 @@
+{
+ "id": "l1_p2_04",
+ "level": "L1",
+ "part": 2,
+ "day": 4,
+ "draft": true,
+ "title": "번호 좀 알려 줄래?",
+ "emoji": "📱",
+ "scene": "처음 만난 날 헤어지기 전, 줄리아에게 전화번호를 묻는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Posso avere il tuo numero?",
+   "def_it": "chiedi il numero di telefono",
+   "ko": "번호 좀 알려 줄래?",
+   "turn": 1
+  },
+  {
+   "it": "Solo per questo?",
+   "def_it": "chiedi se c'è anche un'altra ragione",
+   "ko": "그것 때문만이야?",
+   "turn": 4
+  },
+  {
+   "it": "Non solo.",
+   "def_it": "dici che c'è anche dell'altro",
+   "ko": "그것만은 아니고.",
+   "turn": 5
+  },
+  {
+   "it": "Ci devo pensare.",
+   "def_it": "dici che non rispondi subito",
+   "ko": "생각 좀 해 볼게.",
+   "turn": 6
+  },
+  {
+   "it": "Più piano!",
+   "def_it": "chiedi di parlare o fare più lento",
+   "ko": "천천히!",
+   "turn": 9
+  },
+  {
+   "it": "Poi però mi scrivi, eh?",
+   "def_it": "chiedi all'altro di mandarti un messaggio dopo",
+   "ko": "대신 나중에 연락해, 알았지?",
+   "turn": 10
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Senti, posso avere il tuo numero?",
+   "rd": "",
+   "ko": "저기, 번호 좀 알려 줄래?",
+   "note": "numero = 번호",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Il mio numero? E perché?",
+   "rd": "",
+   "ko": "내 번호? 왜?",
+   "note": "perché = 왜",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Per… chiederti dove mangiare!",
+   "rd": "",
+   "ko": "그… 맛집 물어보려고!",
+   "note": "dove mangiare = 어디서 먹을지",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Ah, solo per questo?",
+   "rd": "",
+   "ko": "아, 그것 때문만이야?",
+   "note": "solo = ~만",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Be', non solo.",
+   "rd": "",
+   "ko": "음, 그것만은 아니고.",
+   "note": "non solo = ~만은 아니다",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Allora… ci devo pensare.",
+   "rd": "",
+   "ko": "그럼… 생각 좀 해 볼게.",
+   "note": "pensarci = 생각해 보다",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Ok, aspetto. Ho tempo.",
+   "rd": "",
+   "ko": "그래, 기다릴게. 시간 많아.",
+   "note": "aspettare = 기다리다",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Ecco, scrivi: tre, tre, otto…",
+   "rd": "",
+   "ko": "자, 적어: 삼, 삼, 팔…",
+   "note": "scrivi = 적어",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Aspetta, aspetta! Più piano!",
+   "rd": "",
+   "ko": "잠깐, 잠깐! 천천히!",
+   "note": "piano = 천천히",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Che lento! Poi però mi scrivi, eh?",
+   "rd": "",
+   "ko": "느리긴! 대신 나중에 연락해, 알았지?",
+   "note": "lento = 느린",
+   "emotion": "teasing",
+   "lemmas": []
+  }
+ ]
+}

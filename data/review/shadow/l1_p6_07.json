@@ -1,0 +1,159 @@
+{
+ "id": "l1_p6_07",
+ "level": "L1",
+ "part": 6,
+ "day": 7,
+ "draft": true,
+ "title": "젤라토 맛 고르기",
+ "emoji": "🍦",
+ "scene": "광장 젤라토 가게 앞, 맛이 너무 많아 학습자가 망설인다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chiara"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Non lo so. Sono troppi!",
+   "def_it": "ci sono troppe cose, non so scegliere",
+   "ko": "모르겠어. 너무 많아!",
+   "turn": 2
+  },
+  {
+   "it": "Io prendo sempre gli stessi tre.",
+   "def_it": "ogni volta prendo le stesse cose",
+   "ko": "난 맨날 같은 세 가지.",
+   "turn": 3
+  },
+  {
+   "it": "Dai, aiutami.",
+   "def_it": "chiedi aiuto con simpatia",
+   "ko": "에이, 도와줘.",
+   "turn": 6
+  },
+  {
+   "it": "Prova questo. È il più buono del mondo.",
+   "def_it": "per me non c'è niente di meglio",
+   "ko": "이거 먹어 봐. 세상에서 제일 맛있어.",
+   "turn": 7
+  },
+  {
+   "it": "Mmm... hai ragione!",
+   "def_it": "quello che dici è giusto",
+   "ko": "음... 네 말이 맞네!",
+   "turn": 8
+  },
+  {
+   "it": "Allora oggi paghi tu, che sai tutto!",
+   "def_it": "per scherzo: chi sa tutto paga",
+   "ko": "그럼 오늘은 다 아는 네가 내!",
+   "turn": 10
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Allora, tu che gelato prendi?",
+   "rd": "",
+   "ko": "그래서, 넌 무슨 젤라토 먹을 거야?",
+   "note": "il gelato = 젤라토",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Non lo so. Sono troppi!",
+   "rd": "",
+   "ko": "모르겠어. 너무 많아!",
+   "note": "sono troppi = 너무 많다",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Io prendo sempre gli stessi tre.",
+   "rd": "",
+   "ko": "난 맨날 같은 세 가지.",
+   "note": "gli stessi = 같은 것들",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Solo tre? Pensavo dieci.",
+   "rd": "",
+   "ko": "세 개만? 열 개인 줄 알았는데.",
+   "note": "pensavo = ~인 줄 알았어",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Ah, ah. Bravo, bravo.",
+   "rd": "",
+   "ko": "하, 하. 잘났다 잘났어.",
+   "note": "bravo = 잘했다(비꼬기)",
+   "emotion": "annoyed",
+   "lemmas": [],
+   "it_f": "Ah, ah. Brava, brava.",
+   "rd_f": "",
+   "ko_f": "하, 하. 잘났다 잘났어."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Dai, aiutami. Cosa è buono qui?",
+   "rd": "",
+   "ko": "에이, 도와줘. 여기 뭐가 맛있어?",
+   "note": "aiutami = 도와줘",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Prova questo. È il più buono del mondo.",
+   "rd": "",
+   "ko": "이거 먹어 봐. 세상에서 제일 맛있어.",
+   "note": "il più buono = 제일 맛있는",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Mmm... hai ragione!",
+   "rd": "",
+   "ko": "음... 네 말이 맞네!",
+   "note": "hai ragione = 네 말이 맞아",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Visto? Di queste cose ne so.",
+   "rd": "",
+   "ko": "봤지? 이런 건 내가 좀 알아.",
+   "note": "ne so = 그거에 대해 안다",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Allora oggi paghi tu, che sai tutto!",
+   "rd": "",
+   "ko": "그럼 오늘은 다 아는 네가 내!",
+   "note": "paghi tu = 네가 내",
+   "emotion": "amused",
+   "lemmas": []
+  }
+ ]
+}

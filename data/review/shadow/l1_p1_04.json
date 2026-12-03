@@ -1,0 +1,159 @@
+{
+ "id": "l1_p1_04",
+ "level": "L1",
+ "part": 1,
+ "day": 4,
+ "draft": true,
+ "title": "기차 옆자리",
+ "emoji": "🚆",
+ "scene": "로마행 기차에서 빈자리를 묻다가 옆자리 줄리아와 이야기가 시작된다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "È libero qui?",
+   "def_it": "chiedi se un posto è vuoto e puoi sederti",
+   "ko": "여기 자리 있어요?",
+   "turn": 1
+  },
+  {
+   "it": "È la prima volta.",
+   "def_it": "dici che non hai mai fatto una cosa prima",
+   "ko": "처음이야.",
+   "turn": 3
+  },
+  {
+   "it": "Che fortuna!",
+   "def_it": "si dice quando succede una cosa bella per caso",
+   "ko": "운 좋다!",
+   "turn": 5
+  },
+  {
+   "it": "Questo lo so fare.",
+   "def_it": "dici che una cosa per te è facile",
+   "ko": "그건 자신 있지.",
+   "turn": 7
+  },
+  {
+   "it": "Sei troppo buona.",
+   "def_it": "dici grazie a una persona molto gentile",
+   "ko": "너 진짜 착하다.",
+   "turn": 9
+  },
+  {
+   "it": "Poi però mi dici com'è!",
+   "def_it": "chiedi di raccontare dopo come è andata",
+   "ko": "나중에 어땠는지 말해 줘!",
+   "turn": 10
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Scusa, è libero qui?",
+   "rd": "",
+   "ko": "저기, 여기 자리 있어?",
+   "note": "libero = 빈",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Sì, prego! Vai a Roma?",
+   "rd": "",
+   "ko": "응, 앉아! 로마 가?",
+   "note": "prego = 그러세요",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Sì! È la prima volta.",
+   "rd": "",
+   "ko": "응! 처음 가 봐.",
+   "note": "la prima volta = 처음",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Davvero? Io sono di Roma.",
+   "rd": "",
+   "ko": "진짜? 나 로마 사람이야.",
+   "note": "essere di = ~ 출신",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Che fortuna! Cosa devo vedere?",
+   "rd": "",
+   "ko": "운 좋다! 뭘 봐야 돼?",
+   "note": "fortuna = 행운",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Tutto! Ma prima devi mangiare bene.",
+   "rd": "",
+   "ko": "다! 근데 먼저 잘 먹어야 돼.",
+   "note": "prima = 먼저",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Ah, questo lo so fare.",
+   "rd": "",
+   "ko": "아, 그건 자신 있지.",
+   "note": "lo so fare = 할 줄 알아",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Bravo! Ti scrivo qualche posto buono.",
+   "rd": "",
+   "ko": "좋아! 맛있는 데 몇 군데 적어 줄게.",
+   "note": "qualche posto = 몇 군데",
+   "it_f": "Brava! Ti scrivo qualche posto buono.",
+   "rd_f": "",
+   "ko_f": "좋아! 맛있는 데 몇 군데 적어 줄게.",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Davvero? Sei troppo buona.",
+   "rd": "",
+   "ko": "정말? 너 진짜 착하다.",
+   "note": "troppo buona = 너무 착한",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Ma va! Poi però mi dici com'è!",
+   "rd": "",
+   "ko": "아냐! 대신 나중에 어땠는지 말해 줘!",
+   "note": "ma va = 에이, 아니야",
+   "emotion": "teasing",
+   "lemmas": []
+  }
+ ]
+}

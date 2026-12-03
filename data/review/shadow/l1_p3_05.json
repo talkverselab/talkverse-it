@@ -1,0 +1,156 @@
+{
+ "id": "l1_p3_05",
+ "level": "L1",
+ "part": 3,
+ "day": 5,
+ "draft": true,
+ "title": "지갑을 두고 왔어",
+ "emoji": "👛",
+ "scene": "바에서 계산하려는데 지갑이 없다. 옆에 있던 키아라가 웃는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chiara"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Non trovo il portafoglio!",
+   "def_it": "dici che non sai dov'è il tuo portafoglio",
+   "ko": "지갑이 없어!",
+   "turn": 1
+  },
+  {
+   "it": "L'hai perso?",
+   "def_it": "chiedi se l'altro non ha più una cosa",
+   "ko": "잃어버렸어?",
+   "turn": 2
+  },
+  {
+   "it": "Ci penso io.",
+   "def_it": "dici che fai tu, l'altro non deve preoccuparsi",
+   "ko": "내가 알아서 할게.",
+   "turn": 4
+  },
+  {
+   "it": "Domani ti do i soldi.",
+   "def_it": "prometti di restituire i soldi domani",
+   "ko": "내일 돈 줄게.",
+   "turn": 5
+  },
+  {
+   "it": "Ci tengo.",
+   "def_it": "dici che per te una cosa è importante",
+   "ko": "나한텐 중요해.",
+   "turn": 7
+  },
+  {
+   "it": "Come vuoi.",
+   "def_it": "dici che va bene come dice l'altro",
+   "ko": "마음대로 해.",
+   "turn": 8
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Oh no… non trovo il portafoglio!",
+   "rd": "",
+   "ko": "아 안 돼… 지갑이 없어!",
+   "note": "portafoglio = 지갑",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Ma dai! L'hai perso?",
+   "rd": "",
+   "ko": "말도 안 돼! 잃어버렸어?",
+   "note": "perdere = 잃어버리다",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "No, l'ho lasciato a casa, credo.",
+   "rd": "",
+   "ko": "아니, 집에 두고 온 것 같아.",
+   "note": "lasciare = 두고 오다",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Va bene, ci penso io.",
+   "rd": "",
+   "ko": "괜찮아, 내가 낼게.",
+   "note": "ci penso io = 내가 알아서 할게",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Sei sicura? Domani ti do i soldi.",
+   "rd": "",
+   "ko": "진짜? 내일 돈 줄게.",
+   "note": "soldi = 돈",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Ma no, sono pochi soldi.",
+   "rd": "",
+   "ko": "아냐, 얼마 안 돼.",
+   "note": "pochi soldi = 적은 돈",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "No, no. Ci tengo.",
+   "rd": "",
+   "ko": "아니, 아니. 꼭 갚을래.",
+   "note": "tenerci = 신경 쓰다, 중요하다",
+   "emotion": "stiff",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Come vuoi. Ma allora voglio un gelato!",
+   "rd": "",
+   "ko": "마음대로 해. 대신 젤라토 사 줘!",
+   "note": "gelato = 젤라토",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Va bene, ti porto un gelato.",
+   "rd": "",
+   "ko": "알았어, 젤라토 사 줄게.",
+   "note": "portare = 가져다주다",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Grande, eh! Molto grande!",
+   "rd": "",
+   "ko": "큰 걸로! 아주 큰 걸로!",
+   "note": "grande = 큰",
+   "emotion": "excited",
+   "lemmas": []
+  }
+ ]
+}

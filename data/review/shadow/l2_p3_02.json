@@ -1,0 +1,176 @@
+{
+ "id": "l2_p3_02",
+ "level": "L2",
+ "part": 3,
+ "day": 2,
+ "draft": true,
+ "title": "열쇠 두고 나간 룸메이트",
+ "emoji": "🔑",
+ "scene": "저녁에 바에 있는데 룸메이트 루카에게서 전화가 온다. 열쇠 없이 문밖에 갇혔다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Luca"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Ho dimenticato le chiavi.",
+   "def_it": "sei uscito senza le chiavi di casa",
+   "ko": "열쇠를 놓고 나왔어.",
+   "turn": 3
+  },
+  {
+   "it": "È la terza volta questo mese!",
+   "def_it": "succede di nuovo, troppe volte",
+   "ko": "이번 달에 세 번째야!",
+   "turn": 4
+  },
+  {
+   "it": "Arrivo tra venti minuti.",
+   "def_it": "dici quando arrivi",
+   "ko": "이십 분 뒤에 갈게.",
+   "turn": 6
+  },
+  {
+   "it": "Ho appena ordinato da mangiare.",
+   "def_it": "hai chiesto il cibo proprio adesso",
+   "ko": "방금 음식 시켰어.",
+   "turn": 8
+  },
+  {
+   "it": "Sto morendo di fame.",
+   "def_it": "hai tantissima fame",
+   "ko": "배고파 죽겠어.",
+   "turn": 9
+  },
+  {
+   "it": "Ti offro il caffè domani.",
+   "def_it": "dici che domani paghi tu il caffè",
+   "ko": "내일 커피 살게.",
+   "turn": 11
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Pronto, {name}? Sei a casa?",
+   "rd": "",
+   "ko": "여보세요, {name}? 집이야?",
+   "note": "Pronto? = 여보세요?",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "No, sono al bar con Chiara. Perché?",
+   "rd": "",
+   "ko": "아니, 키아라랑 바에 있어. 왜?",
+   "note": "al bar = 바에",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Ho dimenticato le chiavi. Sono chiuso fuori.",
+   "rd": "",
+   "ko": "열쇠를 놓고 나왔어. 밖에 갇혔어.",
+   "note": "chiuso fuori = 밖에 갇힌",
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Di nuovo? È la terza volta questo mese!",
+   "rd": "",
+   "ko": "또? 이번 달에 세 번째야!",
+   "note": "di nuovo = 또",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Lo so, lo so. E qui fuori fa un freddo incredibile.",
+   "rd": "",
+   "ko": "알아, 알아. 그리고 밖이 엄청 추워.",
+   "note": "fa freddo = 춥다",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Va bene, arrivo tra venti minuti.",
+   "rd": "",
+   "ko": "알았어, 이십 분 뒤에 갈게.",
+   "note": "tra venti minuti = 이십 분 뒤에",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Venti? Non puoi correre un po'?",
+   "rd": "",
+   "ko": "이십 분? 좀 뛰어올 순 없어?",
+   "note": "correre = 뛰다",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Senti, ho appena ordinato da mangiare.",
+   "rd": "",
+   "ko": "야, 나 방금 음식 시켰거든.",
+   "note": "ordinare = 주문하다",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Allora portami qualcosa. Sto morendo di fame.",
+   "rd": "",
+   "ko": "그럼 나도 뭐 좀 갖다줘. 배고파 죽겠어.",
+   "note": "morire di fame = 배고파 죽겠다",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Resti fuori di casa e vuoi anche la cena?",
+   "rd": "",
+   "ko": "집에도 못 들어가면서 저녁까지 챙겨 달라고?",
+   "note": "restare fuori = 밖에 있다",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Dai, ti offro il caffè domani. Promesso.",
+   "rd": "",
+   "ko": "에이, 내일 커피 살게. 약속.",
+   "note": "offrire = 사 주다",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Il caffè, e domani fai le chiavi nuove.",
+   "rd": "",
+   "ko": "커피 사고, 내일 열쇠도 새로 맞춰.",
+   "note": "fare le chiavi = 열쇠를 맞추다",
+   "emotion": "amused",
+   "lemmas": []
+  }
+ ]
+}

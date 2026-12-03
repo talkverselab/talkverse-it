@@ -1,0 +1,212 @@
+{
+ "id": "l3_p2_07",
+ "level": "L3",
+ "part": 2,
+ "day": 7,
+ "draft": true,
+ "title": "할머니 댁 일요일 점심",
+ "emoji": "🍷",
+ "scene": "사귄 지 한 달, 줄리아가 할머니 댁 일요일 점심에 같이 가자고 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Vuole conoscerti.",
+   "def_it": "desidera incontrarti per la prima volta",
+   "ko": "너 보고 싶대.",
+   "turn": 1
+  },
+  {
+   "it": "E cosa le porto?",
+   "def_it": "si chiede quale regalo portare a una persona",
+   "ko": "뭘 사 가지?",
+   "turn": 4
+  },
+  {
+   "it": "Si offenderebbe, li fa sempre lei.",
+   "def_it": "le darebbe fastidio, perché è lei che li prepara",
+   "ko": "서운해하실걸, 늘 직접 만드시거든.",
+   "turn": 5
+  },
+  {
+   "it": "Così mi fai diventare nervoso.",
+   "def_it": "le tue parole mi mettono agitazione",
+   "ko": "그러니까 나 긴장되잖아.",
+   "turn": 8
+  },
+  {
+   "it": "Mangia due piatti e sei a posto.",
+   "def_it": "basta fare questa cosa e va tutto bene",
+   "ko": "두 접시 먹으면 끝이야.",
+   "turn": 9
+  },
+  {
+   "it": "Per te, questo e altro.",
+   "def_it": "per te farei anche di più",
+   "ko": "너를 위해서라면 뭐든지.",
+   "turn": 10
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Domenica mia nonna fa il pranzo. Vuole conoscerti.",
+   "rd": "",
+   "ko": "일요일에 우리 할머니가 점심 차리셔. 너 보고 싶대.",
+   "note": "conoscerti = 너를 만나 보다",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Tua nonna? Di già? Stiamo insieme da un mese!",
+   "rd": "",
+   "ko": "할머니? 벌써? 우리 사귄 지 한 달인데!",
+   "note": "stare insieme = 사귀다",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Appunto. Per lei un mese è quasi un matrimonio.",
+   "rd": "",
+   "ko": "그러니까. 할머니한텐 한 달이면 거의 결혼이야.",
+   "note": "appunto = 바로 그거야",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Mamma mia. E cosa le porto? Fiori? Un dolce?",
+   "rd": "",
+   "ko": "세상에. 뭘 사 가지? 꽃? 디저트?",
+   "note": "cosa le porto = 뭘 가져가지",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Niente dolci. Si offenderebbe, li fa sempre lei.",
+   "rd": "",
+   "ko": "디저트는 안 돼. 서운해하실걸, 늘 직접 만드시거든.",
+   "note": "si offenderebbe = 기분 상해할 거다(조건법)",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Allora dei fiori. E di cosa parleremo?",
+   "rd": "",
+   "ko": "그럼 꽃. 그리고 무슨 얘기 하지?",
+   "note": "parleremo = 얘기할 거야(미래)",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Di mangiare, soprattutto. E ti farà mille domande.",
+   "rd": "",
+   "ko": "먹는 얘기, 주로. 그리고 질문을 엄청 하실 거야.",
+   "note": "mille domande = 질문 폭탄",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Così mi fai diventare nervoso.",
+   "rd": "",
+   "ko": "그러니까 나 긴장되잖아.",
+   "note": "nervoso = 긴장한",
+   "it_f": "Così mi fai diventare nervosa.",
+   "rd_f": "",
+   "ko_f": "그러니까 나 긴장되잖아.",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Tranquillo. Mangia due piatti e sei a posto.",
+   "rd": "",
+   "ko": "걱정 마. 두 접시 먹으면 끝이야.",
+   "note": "sei a posto = 된 거야",
+   "it_f": "Tranquilla. Mangia due piatti e sei a posto.",
+   "rd_f": "",
+   "ko_f": "걱정 마. 두 접시 먹으면 끝이야.",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Due piatti? Ce la farò. Per te, questo e altro.",
+   "rd": "",
+   "ko": "두 접시? 할 수 있어. 너를 위해서라면 뭐든지.",
+   "note": "ce la farò = 해낼 거야(미래)",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Che dolce. Però ti avverto: ci saranno anche i miei cugini.",
+   "rd": "",
+   "ko": "귀엽긴. 근데 미리 말하는데, 내 사촌들도 올 거야.",
+   "note": "ci saranno = 있을 거야(미래)",
+   "emotion": "shy",
+   "segs": [
+    [
+     "shy",
+     "Che dolce."
+    ],
+    [
+     "teasing",
+     "Però ti avverto: ci saranno anche i miei cugini."
+    ]
+   ],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Quanti ne hai, di cugini?",
+   "rd": "",
+   "ko": "사촌이 몇 명인데?",
+   "note": "quanti ne hai = 몇 명 있어",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Nove. E tutti vorranno sapere le tue intenzioni.",
+   "rd": "",
+   "ko": "아홉. 그리고 다들 네 속셈이 뭔지 알고 싶어 할 거야.",
+   "note": "intenzione = 의도",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "it": "Le mie intenzioni? Ma sono serie, naturalmente!",
+   "rd": "",
+   "ko": "내 속셈? 당연히 진지하지!",
+   "note": "naturalmente = 당연히",
+   "emotion": "flustered",
+   "lemmas": []
+  }
+ ]
+}

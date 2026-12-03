@@ -1,0 +1,179 @@
+{
+ "id": "l2_p3_05",
+ "level": "L2",
+ "part": 3,
+ "day": 5,
+ "draft": true,
+ "title": "오십 유로만 빌려줘",
+ "emoji": "💶",
+ "scene": "집 부엌에서 룸메이트 루카가 조심스럽게 돈을 빌려 달라고 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Luca"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Posso chiederti una cosa?",
+   "def_it": "vuoi fare una domanda o chiedere un aiuto",
+   "ko": "하나 물어봐도 돼?",
+   "turn": 1
+  },
+  {
+   "it": "Mi presti cinquanta euro?",
+   "def_it": "chiedi soldi che poi ridai",
+   "ko": "오십 유로만 빌려줄래?",
+   "turn": 3
+  },
+  {
+   "it": "Te li rendo la prossima settimana.",
+   "def_it": "prometti di ridare i soldi presto",
+   "ko": "다음 주에 갚을게.",
+   "turn": 3
+  },
+  {
+   "it": "A cosa ti servono?",
+   "def_it": "chiedi perché una persona ha bisogno di una cosa",
+   "ko": "어디에 쓰려고?",
+   "turn": 6
+  },
+  {
+   "it": "È una cosa seria.",
+   "def_it": "una cosa è importante, non è uno scherzo",
+   "ko": "진지한 일이네.",
+   "turn": 8
+  },
+  {
+   "it": "Sei il migliore!",
+   "def_it": "dici che una persona è la più brava",
+   "ko": "네가 최고야!",
+   "turn": 11
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "{name}, posso chiederti una cosa un po' strana?",
+   "rd": "",
+   "ko": "{name}, 좀 이상한 거 하나 물어봐도 돼?",
+   "note": "strano = 이상한",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Quando inizi così, ho paura. Dimmi.",
+   "rd": "",
+   "ko": "네가 그렇게 시작하면 무서워. 말해 봐.",
+   "note": "iniziare = 시작하다",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Mi presti cinquanta euro? Te li rendo la prossima settimana.",
+   "rd": "",
+   "ko": "오십 유로만 빌려줄래? 다음 주에 갚을게.",
+   "note": "te li rendo = 너한테 그걸 돌려줄게",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Come i venti euro di due settimane fa?",
+   "rd": "",
+   "ko": "이 주 전에 빌려 간 이십 유로처럼?",
+   "note": "fa = ~전에",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Ah, quelli! Li ho dimenticati, scusa.",
+   "rd": "",
+   "ko": "아, 그거! 잊어버렸어, 미안.",
+   "note": "dimenticare = 잊다",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "E stavolta a cosa ti servono?",
+   "rd": "",
+   "ko": "그래서 이번엔 어디에 쓰려고?",
+   "note": "servire a = ~에 필요하다",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "È il compleanno di mia sorella. Voglio comprarle un regalo.",
+   "rd": "",
+   "ko": "우리 누나 생일이야. 선물 사 주고 싶어.",
+   "note": "comprarle = 그녀에게 사 주다",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Ah, allora è una cosa seria. Cosa le prendi?",
+   "rd": "",
+   "ko": "아, 그럼 진지한 일이네. 뭐 사 줄 건데?",
+   "note": "le prendi = 그녀에게 사 주다",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Un vestito rosso. L'ha visto in centro e le piace tanto.",
+   "rd": "",
+   "ko": "빨간 원피스. 시내에서 봤는데 엄청 마음에 들어 해.",
+   "note": "le piace = 그녀 마음에 들다",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Va bene, ecco i soldi. Ma scrivo tutto, eh.",
+   "rd": "",
+   "ko": "알았어, 여기 돈. 근데 다 적어 둔다.",
+   "note": "scrivere = 적다",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Sei il migliore! Anzi, ti presento mia sorella.",
+   "it_f": "Sei la migliore! Anzi, ti presento mia sorella.",
+   "rd": "",
+   "rd_f": "",
+   "ko": "네가 최고야! 아니 그보다, 우리 누나 소개해 줄게.",
+   "ko_f": "네가 최고야! 아니 그보다, 우리 누나 소개해 줄게.",
+   "note": "anzi = 아니 그보다",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "No, grazie. Poi chiede soldi anche lei!",
+   "rd": "",
+   "ko": "됐어. 그러다 누나도 돈 빌려 달라고 하겠지!",
+   "note": "anche lei = 그녀도",
+   "emotion": "amused",
+   "lemmas": []
+  }
+ ]
+}

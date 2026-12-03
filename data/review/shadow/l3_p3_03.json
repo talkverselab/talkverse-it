@@ -1,0 +1,202 @@
+{
+ "id": "l3_p3_03",
+ "level": "L3",
+ "part": 3,
+ "day": 3,
+ "draft": true,
+ "title": "5년 만에 만난 친구",
+ "emoji": "🤗",
+ "scene": "예전 어학 강좌에서 친했던 엘레나와 바에서 5년 만에 다시 만난다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Elena"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Quanto tempo!",
+   "def_it": "si dice quando si rivede una persona dopo molto tempo",
+   "ko": "진짜 오랜만이다!",
+   "turn": 1
+  },
+  {
+   "it": "Ma perché ci siamo persi di vista?",
+   "def_it": "perché non ci siamo più sentiti né visti?",
+   "ko": "우리 왜 연락이 끊겼지?",
+   "turn": 4
+  },
+  {
+   "it": "Colpa mia.",
+   "def_it": "si dice per ammettere di aver sbagliato",
+   "ko": "내 탓이야.",
+   "turn": 5
+  },
+  {
+   "it": "Mi sono sposata!",
+   "def_it": "si annuncia di essersi sposati",
+   "ko": "나 결혼했어!",
+   "turn": 7
+  },
+  {
+   "it": "Dovremmo vederci più spesso.",
+   "def_it": "sarebbe bello incontrarci più volte",
+   "ko": "우리 더 자주 봐야겠다.",
+   "turn": 12
+  },
+  {
+   "it": "Ci conto!",
+   "def_it": "si dice per dire che si aspetta davvero quella cosa",
+   "ko": "꼭이야!",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "{name}! Quanto tempo! Non sei cambiato per niente.",
+   "rd": "",
+   "ko": "{name}! 진짜 오랜만이다! 하나도 안 변했네.",
+   "note": "quanto tempo = 오랜만이다",
+   "it_f": "{name}! Quanto tempo! Non sei cambiata per niente.",
+   "rd_f": "",
+   "ko_f": "{name}! 진짜 오랜만이다! 하나도 안 변했네.",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Elena! Ma quanti anni sono passati? Tre? Quattro?",
+   "rd": "",
+   "ko": "엘레나! 몇 년 지났지? 3년? 4년?",
+   "note": "sono passati = 지났다",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Quasi cinque. Che bel ricordo, quel corso.",
+   "rd": "",
+   "ko": "거의 5년. 그 강좌 좋은 추억이야.",
+   "note": "ricordo = 추억",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Mamma mia. Ma perché ci siamo persi di vista?",
+   "rd": "",
+   "ko": "세상에. 근데 우리 왜 연락이 끊겼지?",
+   "note": "perdersi di vista = 연락이 끊기다",
+   "it_f": "Mamma mia. Ma perché ci siamo perse di vista?",
+   "rd_f": "",
+   "ko_f": "세상에. 근데 우리 왜 연락이 끊겼지?",
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Colpa mia. Ho cambiato tre numeri di telefono.",
+   "rd": "",
+   "ko": "내 탓이야. 전화번호를 세 번이나 바꿨어.",
+   "note": "colpa mia = 내 탓이야",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Tre numeri? Ma cosa sei, una spia?",
+   "rd": "",
+   "ko": "세 번? 뭐야, 너 스파이야?",
+   "note": "spia = 스파이",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Quasi. Però adesso ho una notizia: mi sono sposata!",
+   "rd": "",
+   "ko": "비슷해. 근데 지금 소식 있어. 나 결혼했어!",
+   "note": "mi sono sposata = 결혼했다",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Non ci credo! E con chi? Lo conosco?",
+   "rd": "",
+   "ko": "말도 안 돼! 누구랑? 내가 아는 사람이야?",
+   "note": "non ci credo = 믿기지 않아",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Forse sì. Ti ricordi Paolo, l'ingegnere del corso?",
+   "rd": "",
+   "ko": "아마 알걸. 강좌에 있던 엔지니어 파올로 기억나?",
+   "note": "ingegnere = 엔지니어",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Quello che dormiva a ogni lezione?",
+   "rd": "",
+   "ko": "수업마다 자던 그 사람?",
+   "note": "lezione = 수업",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Proprio lui. Adesso dorme solo davanti alla televisione.",
+   "rd": "",
+   "ko": "바로 그 사람. 이제는 텔레비전 앞에서만 자.",
+   "note": "proprio lui = 바로 그 사람",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Che bella notizia, davvero. Dovremmo vederci più spesso.",
+   "rd": "",
+   "ko": "진짜 좋은 소식이다. 우리 더 자주 봐야겠다.",
+   "note": "dovremmo = ~해야겠다(조건법)",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Allora la settimana prossima vieni a cena da noi. Ci conto!",
+   "rd": "",
+   "ko": "그럼 다음 주에 우리 집에 저녁 먹으러 와. 꼭이야!",
+   "note": "ci conto = 믿을게, 꼭이야",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "it": "Ci sarò. Ma questa volta non cambiare numero!",
+   "rd": "",
+   "ko": "갈게. 근데 이번엔 번호 바꾸지 마!",
+   "note": "ci sarò = 갈게(미래)",
+   "emotion": "teasing",
+   "lemmas": []
+  }
+ ]
+}

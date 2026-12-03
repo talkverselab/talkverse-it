@@ -1,0 +1,159 @@
+{
+ "id": "l1_p2_02",
+ "level": "L1",
+ "part": 2,
+ "day": 2,
+ "draft": true,
+ "title": "늦은 사람",
+ "emoji": "⏰",
+ "scene": "첫 데이트에 늦게 도착했다. 줄리아가 팔짱을 끼고 기다리고 있다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Ti aspetto da venti minuti!",
+   "def_it": "dici da quanto tempo aspetti",
+   "ko": "20분째 기다리고 있잖아!",
+   "turn": 1
+  },
+  {
+   "it": "C'era un problema.",
+   "def_it": "dici che è successa una cosa",
+   "ko": "일이 좀 있었어.",
+   "turn": 2
+  },
+  {
+   "it": "E chiamarmi, no?",
+   "def_it": "dici che l'altro doveva telefonare",
+   "ko": "그럼 전화라도 하든가!",
+   "turn": 5
+  },
+  {
+   "it": "Non lo faccio più.",
+   "def_it": "prometti di non fare di nuovo una cosa",
+   "ko": "다신 안 그럴게.",
+   "turn": 6
+  },
+  {
+   "it": "Per questa volta.",
+   "def_it": "dici che perdoni, ma solo adesso",
+   "ko": "이번만이야.",
+   "turn": 7
+  },
+  {
+   "it": "Adesso fai il bravo?",
+   "def_it": "dici, scherzando, che l'altro vuole sembrare buono",
+   "ko": "이제 와서 착한 척이야?",
+   "turn": 9
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Eccoti! Ti aspetto da venti minuti!",
+   "rd": "",
+   "ko": "드디어 왔네! 20분째 기다렸잖아!",
+   "note": "eccoti = 너 왔구나",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Scusa, scusa! C'era un problema.",
+   "rd": "",
+   "ko": "미안, 미안! 일이 좀 있었어.",
+   "note": "c'era = ~이 있었다",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Che problema? Sentiamo.",
+   "rd": "",
+   "ko": "무슨 일? 어디 들어나 보자.",
+   "note": "sentiamo = 들어 보자",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Non trovavo la strada.",
+   "rd": "",
+   "ko": "길을 못 찾았어.",
+   "note": "strada = 길",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "E chiamarmi, no?",
+   "rd": "",
+   "ko": "그럼 전화라도 하든가!",
+   "note": "chiamare = 전화하다",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Hai ragione. Non lo faccio più.",
+   "rd": "",
+   "ko": "네 말이 맞아. 다신 안 그럴게.",
+   "note": "avere ragione = 말이 맞다",
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Va bene, per questa volta.",
+   "rd": "",
+   "ko": "알았어, 이번만이야.",
+   "note": "per questa volta = 이번만",
+   "emotion": "stiff",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Sei molto bella, sai?",
+   "rd": "",
+   "ko": "너 진짜 예쁘다, 알아?",
+   "note": "bello = 예쁜",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Ah, adesso fai il bravo?",
+   "rd": "",
+   "ko": "아, 이제 와서 착한 척이야?",
+   "note": "fare il bravo = 착하게 굴다",
+   "it_f": "Ah, adesso fai la brava?",
+   "rd_f": "",
+   "ko_f": "아, 이제 와서 착한 척이야?",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Sempre! Andiamo?",
+   "rd": "",
+   "ko": "나 원래 착해! 갈까?",
+   "note": "andiamo = 가자",
+   "emotion": "cheerful",
+   "lemmas": []
+  }
+ ]
+}

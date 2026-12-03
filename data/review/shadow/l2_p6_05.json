@@ -1,0 +1,177 @@
+{
+ "id": "l2_p6_05",
+ "level": "L2",
+ "part": 6,
+ "day": 5,
+ "draft": true,
+ "title": "마르코가 추천한 집",
+ "emoji": "🍝",
+ "scene": "골목 안 작은 식당, 저녁. 마르코가 추천한 곳에 학습자와 줄리아가 왔다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia",
+  "C": "Cameriere"
+ },
+ "register": "mixed",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Avete già deciso?",
+   "def_it": "chiedi se i clienti sanno già cosa prendere",
+   "ko": "정하셨어요?",
+   "turn": 4
+  },
+  {
+   "it": "Che cosa ci consiglia?",
+   "def_it": "chiedi al cameriere la cosa migliore da prendere",
+   "ko": "뭘 추천하세요?",
+   "turn": 5
+  },
+  {
+   "it": "Guarda chi c'è in cucina!",
+   "def_it": "guarda la persona che sta in cucina",
+   "ko": "부엌에 누가 있는지 봐!",
+   "turn": 8
+  },
+  {
+   "it": "Cosa ci fa lì?",
+   "def_it": "chiedi perché una persona è in quel posto",
+   "ko": "저기서 뭐 하는 거야?",
+   "turn": 9
+  },
+  {
+   "it": "Ecco perché!",
+   "def_it": "adesso capisco il motivo",
+   "ko": "어쩐지!",
+   "turn": 11
+  },
+  {
+   "it": "È vuoto, però.",
+   "def_it": "non c'è nessuno",
+   "ko": "근데 텅 비었어.",
+   "turn": 3
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Allora, è questo il posto di Marco?",
+   "rd": "",
+   "ko": "그래서, 여기가 마르코가 말한 데야?",
+   "note": "il posto = 곳",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Sì. Ha detto che qui si mangia benissimo.",
+   "rd": "",
+   "ko": "응. 여기 엄청 맛있대.",
+   "note": "si mangia = (여기서) 먹다",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Speriamo. È vuoto, però.",
+   "rd": "",
+   "ko": "그러길 바라야지. 근데 텅 비었어.",
+   "note": "speriamo = 그러길 바라자",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "it": "Salve! Avete già deciso?",
+   "rd": "",
+   "ko": "어서 오세요! 정하셨어요?",
+   "note": "avete deciso = 정하셨어요",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Non ancora. Che cosa ci consiglia?",
+   "rd": "",
+   "ko": "아직요. 뭘 추천하세요?",
+   "note": "ci consiglia = 우리에게 추천하다",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "it": "Il pesce di oggi. L'ha preso mio padre stamattina.",
+   "rd": "",
+   "ko": "오늘 생선이요. 아버지가 오늘 아침에 잡으셨어요.",
+   "note": "l'ha preso = 그걸 잡았다",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Allora due, per favore. E un po' di pane.",
+   "rd": "",
+   "ko": "그럼 두 개 주세요. 빵도 좀요.",
+   "note": "un po' di = 조금의",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Giulia, guarda chi c'è in cucina!",
+   "rd": "",
+   "ko": "줄리아, 부엌에 누가 있는지 봐!",
+   "note": "guarda chi c'è = 누가 있는지 봐",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Ma è Marco! Cosa ci fa lì?",
+   "rd": "",
+   "ko": "마르코잖아! 저기서 뭐 하는 거야?",
+   "note": "cosa ci fa = 거기서 뭐 해",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "it": "È mio fratello. È un posto di famiglia.",
+   "rd": "",
+   "ko": "제 형이에요. 가족이 하는 가게예요.",
+   "note": "di famiglia = 가족의",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Ecco perché ha detto \"si mangia benissimo\"!",
+   "rd": "",
+   "ko": "어쩐지 '엄청 맛있다'고 하더라!",
+   "note": "ecco perché = 어쩐지",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Vabbè, se il pesce è buono, lo perdoniamo.",
+   "rd": "",
+   "ko": "뭐, 생선만 맛있으면 봐주자.",
+   "note": "lo perdoniamo = 그를 용서하자",
+   "emotion": "teasing",
+   "lemmas": []
+  }
+ ]
+}

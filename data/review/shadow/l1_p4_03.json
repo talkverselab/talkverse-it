@@ -1,0 +1,159 @@
+{
+ "id": "l1_p4_03",
+ "level": "L1",
+ "part": 4,
+ "day": 3,
+ "draft": true,
+ "title": "영화 보러 갈래?",
+ "emoji": "🎬",
+ "scene": "저녁 약속 전, 줄리아가 영화를 보자고 전화한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "{name}, ti va un film questa sera?",
+   "def_it": "ti va = hai voglia di",
+   "ko": "오늘 저녁에 영화 볼래?",
+   "turn": 1
+  },
+  {
+   "it": "Dai, ti piacerà, vedrai.",
+   "def_it": "sono sicura che ti piace, lo vedi tu stesso",
+   "ko": "에이, 좋아할 거야, 두고 봐.",
+   "turn": 5
+  },
+  {
+   "it": "A che ora?",
+   "def_it": "si usa per chiedere l'ora di un appuntamento",
+   "ko": "몇 시에?",
+   "turn": 6
+  },
+  {
+   "it": "Ci vediamo lì?",
+   "def_it": "ci troviamo in quel posto",
+   "ko": "거기서 볼까?",
+   "turn": 7
+  },
+  {
+   "it": "Prendo io i posti.",
+   "def_it": "penso io a trovare due posti",
+   "ko": "자리는 내가 잡을게.",
+   "turn": 8
+  },
+  {
+   "it": "Però se piangi, non ti conosco.",
+   "def_it": "per scherzo: faccio finta di non essere con te",
+   "ko": "근데 너 울면 나 너 모르는 사람이다.",
+   "turn": 10
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "{name}, ti va un film questa sera?",
+   "rd": "",
+   "ko": "{name}, 오늘 저녁에 영화 볼래?",
+   "note": "ti va ~? = ~ 할래?",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Sì, dai! Che film?",
+   "rd": "",
+   "ko": "좋아! 무슨 영화?",
+   "note": "dai = 좋아, 그래(맞장구)",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Una storia d'amore. Molto bella.",
+   "rd": "",
+   "ko": "사랑 이야기야. 엄청 좋대.",
+   "note": "storia d'amore = 사랑 이야기",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Ancora una storia d'amore?",
+   "rd": "",
+   "ko": "또 사랑 이야기야?",
+   "note": "ancora = 또",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Dai, ti piacerà, vedrai.",
+   "rd": "",
+   "ko": "에이, 좋아할 거야, 두고 봐.",
+   "note": "vedrai = 두고 봐, 보게 될 거야",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Va bene. A che ora?",
+   "rd": "",
+   "ko": "알았어. 몇 시에?",
+   "note": "a che ora = 몇 시에",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Alle nove. Ci vediamo lì?",
+   "rd": "",
+   "ko": "아홉 시. 거기서 볼까?",
+   "note": "ci vediamo = 만나자",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Ok. Prendo io i posti.",
+   "rd": "",
+   "ko": "좋아. 자리는 내가 잡을게.",
+   "note": "prendere i posti = 자리를 잡다",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Bravo! E io porto qualcosa da mangiare.",
+   "rd": "",
+   "ko": "잘했어! 난 먹을 거 가져갈게.",
+   "note": "qualcosa da mangiare = 먹을 것",
+   "emotion": "excited",
+   "lemmas": [],
+   "it_f": "Brava! E io porto qualcosa da mangiare.",
+   "rd_f": "",
+   "ko_f": "잘했어! 난 먹을 거 가져갈게."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Però se piangi, non ti conosco.",
+   "rd": "",
+   "ko": "근데 너 울면 나 너 모르는 사람이다.",
+   "note": "piangere = 울다",
+   "emotion": "teasing",
+   "lemmas": []
+  }
+ ]
+}

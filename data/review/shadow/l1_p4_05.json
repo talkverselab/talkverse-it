@@ -1,0 +1,156 @@
+{
+ "id": "l1_p4_05",
+ "level": "L1",
+ "part": 4,
+ "day": 5,
+ "draft": true,
+ "title": "루카의 요리",
+ "emoji": "🍝",
+ "scene": "셰어하우스 부엌, 요리라곤 안 하던 룸메이트 루카가 냄비 앞에 서 있다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Luca"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Faccio da mangiare.",
+   "def_it": "preparo il pranzo o la cena",
+   "ko": "밥 하는 중이야.",
+   "turn": 2
+  },
+  {
+   "it": "E cosa ci metti?",
+   "def_it": "chiedi cosa c'è dentro",
+   "ko": "그래서 뭐 넣어?",
+   "turn": 5
+  },
+  {
+   "it": "Un po' di tutto.",
+   "def_it": "tante cose diverse, ma poco di ognuna",
+   "ko": "이것저것 다.",
+   "turn": 6
+  },
+  {
+   "it": "Mmm... non è male!",
+   "def_it": "è abbastanza buono",
+   "ko": "음... 나쁘지 않네!",
+   "turn": 7
+  },
+  {
+   "it": "Ne prendo ancora.",
+   "def_it": "voglio mangiarne di più",
+   "ko": "더 먹을게.",
+   "turn": 9
+  },
+  {
+   "it": "Ecco! Lo sapevo.",
+   "def_it": "avevo ragione io, era chiaro",
+   "ko": "거봐! 그럴 줄 알았어.",
+   "turn": 10
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Luca, che fai in cucina?",
+   "rd": "",
+   "ko": "루카, 부엌에서 뭐 해?",
+   "note": "la cucina = 부엌",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Faccio da mangiare. Come la mamma!",
+   "rd": "",
+   "ko": "밥 하는 중. 엄마처럼!",
+   "note": "fare da mangiare = 밥을 하다",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Tu? Ma tu non fai mai niente!",
+   "rd": "",
+   "ko": "너가? 너 맨날 아무것도 안 하잖아!",
+   "note": "non fai mai niente = 아무것도 안 해",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Questa volta mamma mi ha detto tutto.",
+   "rd": "",
+   "ko": "이번엔 엄마가 다 알려 줬어.",
+   "note": "questa volta = 이번엔",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "E cosa ci metti?",
+   "rd": "",
+   "ko": "그래서 뭐 넣어?",
+   "note": "ci metti = 거기에 넣다",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Un po' di tutto. Prova!",
+   "rd": "",
+   "ko": "이것저것 다. 먹어 봐!",
+   "note": "un po' di tutto = 이것저것 조금씩",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Mmm... non è male!",
+   "rd": "",
+   "ko": "음... 나쁘지 않네!",
+   "note": "non è male = 나쁘지 않아",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "\"Non è male\"? È buonissimo!",
+   "rd": "",
+   "ko": "\"나쁘지 않네\"? 완전 맛있거든!",
+   "note": "buonissimo = 아주 맛있다",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Va bene, va bene. Ne prendo ancora.",
+   "rd": "",
+   "ko": "알았어 알았어. 더 먹을게.",
+   "note": "ne prendo ancora = 더 먹을게",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Ecco! Lo sapevo.",
+   "rd": "",
+   "ko": "거봐! 그럴 줄 알았어.",
+   "note": "lo sapevo = 그럴 줄 알았어",
+   "emotion": "cheerful",
+   "lemmas": []
+  }
+ ]
+}

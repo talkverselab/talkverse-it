@@ -1,0 +1,199 @@
+{
+ "id": "l3_p1_03",
+ "level": "L3",
+ "part": 1,
+ "day": 3,
+ "draft": true,
+ "title": "섬으로 가는 배에서",
+ "emoji": "⛴️",
+ "scene": "여름 섬으로 가는 배에서 옆자리 여행자 사라와 이야기를 나눈다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Sara"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Siediti pure.",
+   "def_it": "si dice per invitare qualcuno a sedersi senza problemi",
+   "ko": "편하게 앉아.",
+   "turn": 2
+  },
+  {
+   "it": "Come hai fatto a capirlo?",
+   "def_it": "si chiede quando qualcuno indovina una cosa",
+   "ko": "어떻게 알았어?",
+   "turn": 6
+  },
+  {
+   "it": "Ogni estate ci torno da lei.",
+   "def_it": "tutti gli anni d'estate vado di nuovo in quel posto",
+   "ko": "여름마다 거기 다시 가.",
+   "turn": 8
+  },
+  {
+   "it": "Sembra un sogno.",
+   "def_it": "è così bello che non sembra vero",
+   "ko": "꿈같다.",
+   "turn": 11
+  },
+  {
+   "it": "Se vuoi, ti ci porto.",
+   "def_it": "posso accompagnarti in quel posto",
+   "ko": "원하면 데려가 줄게.",
+   "turn": 12
+  },
+  {
+   "it": "Non se ne perde uno.",
+   "def_it": "non manca mai, va a tutti",
+   "ko": "하나도 안 빼먹어.",
+   "turn": 14
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Scusa, questo posto è libero? La nave è pienissima.",
+   "rd": "",
+   "ko": "저기, 이 자리 비었어? 배가 완전 꽉 찼네.",
+   "note": "libero = 비어 있는",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Sì, siediti pure. Vai anche tu sull'isola?",
+   "rd": "",
+   "ko": "응, 앉아. 너도 섬에 가?",
+   "note": "siediti pure = 편하게 앉아",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Sì, per tre giorni. È la mia prima volta.",
+   "rd": "",
+   "ko": "응, 사흘 동안. 처음 가 보는 거야.",
+   "note": "la prima volta = 처음",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Allora sei fortunato. È il posto più bello del mondo.",
+   "rd": "",
+   "ko": "그럼 운 좋은 거야. 세상에서 제일 예쁜 곳이거든.",
+   "note": "fortunato = 운 좋은",
+   "it_f": "Allora sei fortunata. È il posto più bello del mondo.",
+   "rd_f": "",
+   "ko_f": "그럼 운 좋은 거야. 세상에서 제일 예쁜 곳이거든.",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Lo dici perché ci sei nata?",
+   "rd": "",
+   "ko": "거기서 태어나서 그렇게 말하는 거지?",
+   "note": "ci sei nata = 거기서 태어났다",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Ma come hai fatto a capirlo? Mia nonna abita lì.",
+   "rd": "",
+   "ko": "어떻게 알았어? 우리 할머니가 거기 사셔.",
+   "note": "come hai fatto a = 어떻게 ~했어",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Parli dell'isola come di una persona.",
+   "rd": "",
+   "ko": "섬 얘기를 무슨 사람 얘기하듯 하잖아.",
+   "note": "come di = ~처럼",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Hai ragione. Ogni estate ci torno da lei.",
+   "rd": "",
+   "ko": "맞아. 여름마다 할머니한테 거기 다시 가.",
+   "note": "ci torno = 거기로 돌아가",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Cosa mi consiglieresti di vedere in tre giorni?",
+   "rd": "",
+   "ko": "사흘 동안 뭘 보면 좋을까?",
+   "note": "consiglieresti = 추천해 줄래(조건법)",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "La zona del porto vecchio. E la sera, il teatro sul mare.",
+   "rd": "",
+   "ko": "옛 항구 쪽. 그리고 저녁엔 바다 위 극장.",
+   "note": "zona = 지역, 쪽",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Un teatro sul mare? Sembra un sogno.",
+   "rd": "",
+   "ko": "바다 위 극장? 꿈같다.",
+   "note": "sembra un sogno = 꿈같다",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "C'è uno spettacolo domani. Se vuoi, ti ci porto.",
+   "rd": "",
+   "ko": "내일 공연 있어. 원하면 데려가 줄게.",
+   "note": "ti ci porto = 너를 거기 데려가",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "it": "Con piacere! Ma tua nonna non sarà gelosa?",
+   "rd": "",
+   "ko": "좋지! 근데 너희 할머니가 질투하시진 않을까?",
+   "note": "geloso = 질투하는",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "it": "Gelosa? Verrà con noi, figurati. Non se ne perde uno.",
+   "rd": "",
+   "ko": "질투? 같이 오실걸, 무슨. 공연은 하나도 안 빼먹으셔.",
+   "note": "non se ne perde uno = 하나도 안 놓친다",
+   "emotion": "amused",
+   "lemmas": []
+  }
+ ]
+}

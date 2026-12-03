@@ -1,0 +1,179 @@
+{
+ "id": "l2_p6_02",
+ "level": "L2",
+ "part": 6,
+ "day": 2,
+ "draft": true,
+ "title": "분홍 옷 교환",
+ "emoji": "🎁",
+ "scene": "옷 가게 계산대. 학습자가 선물 받은 옷을 바꾸러 왔다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Commesso"
+ },
+ "register": "formal",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Posso cambiare questo vestito?",
+   "def_it": "chiedi di prendere un altro vestito al posto di questo",
+   "ko": "이 옷 교환할 수 있을까요?",
+   "turn": 1
+  },
+  {
+   "it": "Non l'ho comprato io.",
+   "def_it": "non sono io la persona che l'ha pagato",
+   "ko": "제가 산 게 아니에요.",
+   "turn": 3
+  },
+  {
+   "it": "C'è qualche problema?",
+   "def_it": "chiedi se qualcosa non va",
+   "ko": "무슨 문제 있으세요?",
+   "turn": 4
+  },
+  {
+   "it": "A me non piace per niente.",
+   "def_it": "non mi piace proprio, zero",
+   "ko": "저는 전혀 안 좋아해요.",
+   "turn": 7
+  },
+  {
+   "it": "Ma non lo deve sapere!",
+   "def_it": "è un segreto, quella persona non deve scoprirlo",
+   "ko": "근데 걔가 알면 안 돼요!",
+   "turn": 11
+  },
+  {
+   "it": "Stia tranquillo.",
+   "def_it": "non si preoccupi, va tutto bene",
+   "ko": "안심하세요.",
+   "turn": 12
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Buongiorno. Posso cambiare questo vestito?",
+   "rd": "",
+   "ko": "안녕하세요. 이 옷 교환할 수 있을까요?",
+   "note": "cambiare = 바꾸다",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Certo. Quando l'ha comprato?",
+   "rd": "",
+   "ko": "물론이죠. 언제 사셨어요?",
+   "note": "l'ha comprato = 그걸 샀다",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Non l'ho comprato io. È un regalo.",
+   "rd": "",
+   "ko": "제가 산 게 아니에요. 선물이에요.",
+   "note": "non l'ho comprato io = 내가 산 게 아니다",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Capisco. C'è qualche problema?",
+   "rd": "",
+   "ko": "그렇군요. 무슨 문제 있으세요?",
+   "note": "qualche problema = 무슨 문제",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "È troppo grande. E poi è rosa.",
+   "rd": "",
+   "ko": "너무 커요. 게다가 분홍색이고요.",
+   "note": "e poi = 게다가",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Ma il rosa va tanto quest'anno!",
+   "rd": "",
+   "ko": "분홍이 올해 엄청 유행인데요!",
+   "note": "va tanto = 유행이다",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Lo so, ma a me non piace per niente.",
+   "rd": "",
+   "ko": "알아요, 근데 저는 전혀 안 좋아해요.",
+   "note": "per niente = 전혀",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Va bene. Ce l'abbiamo anche in nero.",
+   "rd": "",
+   "ko": "알겠습니다. 검은색도 있어요.",
+   "note": "ce l'abbiamo = 그거 있어요",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Il nero, per favore. Una taglia più piccola.",
+   "rd": "",
+   "ko": "검은색으로 주세요. 한 치수 작은 걸로요.",
+   "note": "taglia = 옷 치수",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Ecco qua. Era un regalo di sua madre?",
+   "rd": "",
+   "ko": "여기요. 어머님이 주신 선물이었어요?",
+   "note": "sua madre = 당신 어머니",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "No, di un amico. Ma non lo deve sapere, è un segreto!",
+   "rd": "",
+   "ko": "아뇨, 친구가요. 근데 걔가 알면 안 돼요, 비밀이에요!",
+   "note": "non lo deve sapere = 그가 알면 안 된다",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Stia tranquillo. Metà dei clienti fa lo stesso.",
+   "it_f": "Stia tranquilla. Metà dei clienti fa lo stesso.",
+   "rd": "",
+   "rd_f": "",
+   "ko": "안심하세요. 손님들 절반이 다 그러세요.",
+   "ko_f": "안심하세요. 손님들 절반이 다 그러세요.",
+   "note": "stia tranquillo = 안심하세요",
+   "emotion": "amused",
+   "lemmas": []
+  }
+ ]
+}

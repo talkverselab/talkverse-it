@@ -1,0 +1,179 @@
+{
+ "id": "l2_p2_05",
+ "level": "L2",
+ "part": 2,
+ "day": 5,
+ "draft": true,
+ "title": "집 앞에서 기다린 사람",
+ "emoji": "🍰",
+ "scene": "다툰 다음 날 저녁, 줄리아가 집에 돌아오는데 학습자가 디저트 상자를 들고 집 앞에 서 있다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Cosa ci fai qui?",
+   "def_it": "chiedi perché una persona è in quel posto",
+   "ko": "여기서 뭐 해?",
+   "turn": 1
+  },
+  {
+   "it": "Ho sbagliato e mi dispiace davvero.",
+   "def_it": "dici che è colpa tua e chiedi scusa",
+   "ko": "내가 잘못했어, 정말 미안해.",
+   "turn": 4
+  },
+  {
+   "it": "Mi hai fatto piangere, sai?",
+   "def_it": "dici che per colpa sua sei stato male",
+   "ko": "너 때문에 울었어, 알아?",
+   "turn": 5
+  },
+  {
+   "it": "Pensi di risolvere tutto così?",
+   "def_it": "pensi che non basta una cosa piccola",
+   "ko": "이걸로 다 해결될 것 같아?",
+   "turn": 7
+  },
+  {
+   "it": "Stai zitto e vieni qui.",
+   "def_it": "non vuoi più parole, vuoi la persona vicino",
+   "ko": "조용히 하고 이리 와.",
+   "turn": 11
+  },
+  {
+   "it": "Facciamo pace?",
+   "def_it": "chiedi di non essere più arrabbiati",
+   "ko": "화해할까?",
+   "turn": 12
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "{name}? Cosa ci fai qui sotto casa mia?",
+   "rd": "",
+   "ko": "{name}? 우리 집 앞에서 뭐 해?",
+   "note": "sotto casa = 집 앞(아래)",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Ti aspettavo. Volevo parlarti di ieri.",
+   "rd": "",
+   "ko": "너 기다리고 있었어. 어제 일 얘기하고 싶어서.",
+   "note": "aspettavo = 기다리고 있었다(반과거)",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Non c'è niente da dire. Hai detto abbastanza.",
+   "rd": "",
+   "ko": "할 말 없어. 넌 충분히 말했어.",
+   "note": "abbastanza = 충분히",
+   "emotion": "stiff",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Lo so. Ho sbagliato e mi dispiace davvero.",
+   "rd": "",
+   "ko": "알아. 내가 잘못했어, 정말 미안해.",
+   "note": "sbagliare = 잘못하다",
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Mi hai fatto piangere, sai?",
+   "rd": "",
+   "ko": "너 때문에 울었어, 알아?",
+   "note": "far piangere = 울게 하다",
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Per questo ti ho portato questi. I tuoi dolci preferiti.",
+   "rd": "",
+   "ko": "그래서 이거 가져왔어. 네가 제일 좋아하는 디저트.",
+   "note": "preferito = 제일 좋아하는",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Dolci? Pensi di risolvere tutto così?",
+   "rd": "",
+   "ko": "디저트? 이걸로 다 해결될 것 같아?",
+   "note": "risolvere = 해결하다",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "No. Ma almeno ti fanno stare meglio.",
+   "rd": "",
+   "ko": "아니. 그래도 기분은 좀 나아지잖아.",
+   "note": "almeno = 적어도",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Va bene, ne mangio uno. Solo uno.",
+   "rd": "",
+   "ko": "알았어, 하나 먹을게. 딱 하나만.",
+   "note": "ne = 그중에서",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Guarda che quello è già il terzo!",
+   "rd": "",
+   "ko": "저기, 그거 벌써 세 번째거든!",
+   "note": "terzo = 세 번째",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Stai zitto e vieni qui.",
+   "it_f": "Stai zitta e vieni qui.",
+   "rd": "",
+   "rd_f": "",
+   "ko": "조용히 하고 이리 와.",
+   "ko_f": "조용히 하고 이리 와.",
+   "note": "stare zitto = 조용히 하다",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Allora... facciamo pace?",
+   "rd": "",
+   "ko": "그럼… 우리 화해한 거야?",
+   "note": "fare pace = 화해하다",
+   "emotion": "shy",
+   "lemmas": []
+  }
+ ]
+}

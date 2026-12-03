@@ -1,0 +1,179 @@
+{
+ "id": "l2_p3_04",
+ "level": "L2",
+ "part": 3,
+ "day": 4,
+ "draft": true,
+ "title": "라디오 듣는 물고기",
+ "emoji": "🐟",
+ "scene": "일주일 출장을 앞두고, 바에서 키아라에게 집 물고기를 봐 달라고 부탁한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chiara"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Ti posso chiedere un favore?",
+   "def_it": "vuoi chiedere un aiuto a qualcuno",
+   "ko": "부탁 하나 해도 돼?",
+   "turn": 1
+  },
+  {
+   "it": "Chi si occupa del tuo pesce?",
+   "def_it": "chiedi chi lo cura quando non ci sei",
+   "ko": "네 물고기는 누가 돌봐?",
+   "turn": 4
+  },
+  {
+   "it": "Ecco, appunto.",
+   "def_it": "dici che l'altra persona ha capito proprio la cosa giusta",
+   "ko": "바로 그거야.",
+   "turn": 5
+  },
+  {
+   "it": "Cosa gli devo dare da mangiare?",
+   "def_it": "chiedi che cibo dare a un animale",
+   "ko": "뭘 먹여야 돼?",
+   "turn": 6
+  },
+  {
+   "it": "Gli piace la musica.",
+   "def_it": "la musica è una cosa che lui ama",
+   "ko": "걔는 음악을 좋아해.",
+   "turn": 9
+  },
+  {
+   "it": "Mi porti un regalo.",
+   "def_it": "chiedi un regalo all'altra persona",
+   "ko": "나한테 선물 사 와.",
+   "turn": 12
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Chiara, ti posso chiedere un favore?",
+   "rd": "",
+   "ko": "키아라, 부탁 하나 해도 돼?",
+   "note": "chiedere un favore = 부탁하다",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Certo, se non devo portare valigie!",
+   "rd": "",
+   "ko": "그럼, 짐 나르는 거만 아니면!",
+   "note": "valigia = 여행 가방",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "No, tranquilla. Parto una settimana per lavoro.",
+   "rd": "",
+   "ko": "아냐, 걱정 마. 일 때문에 일주일 떠나.",
+   "note": "partire = 떠나다",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Ah. E chi si occupa del tuo pesce?",
+   "rd": "",
+   "ko": "아. 그럼 네 물고기는 누가 돌봐?",
+   "note": "occuparsi di = ~를 돌보다",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Ecco, appunto. Puoi passare ogni due giorni?",
+   "rd": "",
+   "ko": "바로 그거야. 이틀에 한 번 들러 줄 수 있어?",
+   "note": "appunto = 바로 그거",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Va bene. Cosa gli devo dare da mangiare?",
+   "rd": "",
+   "ko": "알았어. 뭘 먹여야 돼?",
+   "note": "gli = 그에게",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Pochissimo. Se mangia troppo, sta male.",
+   "rd": "",
+   "ko": "아주 조금만. 너무 많이 먹으면 탈 나.",
+   "note": "stare male = 아프다",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Mamma mia, è un lavoro serio!",
+   "rd": "",
+   "ko": "어머, 이거 진지한 일이네!",
+   "note": "serio = 진지한",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Ah, e gli piace la musica. Lascia la radio accesa.",
+   "rd": "",
+   "ko": "아, 그리고 걔 음악 좋아해. 라디오 켜 놔.",
+   "note": "gli piace = 그는 ~를 좋아한다",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Un pesce che ascolta la radio? Sei pazzo.",
+   "it_f": "Un pesce che ascolta la radio? Sei pazza.",
+   "rd": "",
+   "rd_f": "",
+   "ko": "라디오 듣는 물고기? 너 미쳤구나.",
+   "ko_f": "라디오 듣는 물고기? 너 미쳤구나.",
+   "note": "pazzo = 미친",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Giuro! Senza musica non mangia niente.",
+   "rd": "",
+   "ko": "진짜야! 음악 없으면 아무것도 안 먹어.",
+   "note": "giurare = 맹세하다",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Va bene. Ma quando torni, mi porti un regalo.",
+   "rd": "",
+   "ko": "알았어. 대신 돌아올 때 나한테 선물 사 와.",
+   "note": "mi porti = 나한테 가져와",
+   "emotion": "teasing",
+   "lemmas": []
+  }
+ ]
+}

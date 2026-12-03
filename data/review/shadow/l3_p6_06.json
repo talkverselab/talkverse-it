@@ -1,0 +1,182 @@
+{
+ "id": "l3_p6_06",
+ "level": "L3",
+ "part": 6,
+ "day": 6,
+ "draft": true,
+ "title": "오늘의 첫 요리",
+ "emoji": "🍷",
+ "scene": "동네 식당에서 혼자 저녁을 먹으며 종업원에게 추천을 받는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Cameriere"
+ },
+ "register": "formal",
+ "flags": [
+  "alcohol"
+ ],
+ "key_expressions": [
+  {
+   "it": "Cosa mi consiglia per primo?",
+   "def_it": "chiedi con il Lei quale primo piatto prendere",
+   "ko": "첫 요리로 뭘 추천하세요?",
+   "turn": 2
+  },
+  {
+   "it": "Ho saltato il pranzo per questo.",
+   "def_it": "vuol dire che non hai mangiato a pranzo per avere fame adesso",
+   "ko": "이것 때문에 점심 걸렀어요.",
+   "turn": 6
+  },
+  {
+   "it": "E da bere?",
+   "def_it": "il cameriere chiede cosa vuoi bere",
+   "ko": "마실 건요?",
+   "turn": 7
+  },
+  {
+   "it": "Potrei avere anche un po' d'acqua?",
+   "def_it": "chiedi con gentilezza dell'acqua",
+   "ko": "물도 좀 주실 수 있어요?",
+   "turn": 10
+  },
+  {
+   "it": "Si vede che ha fame davvero.",
+   "def_it": "vuol dire che è chiaro che l'altro ha molta fame",
+   "ko": "진짜 배고프신가 보네요.",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Buonasera. Ha già deciso, o le serve ancora un attimo?",
+   "rd": "",
+   "ko": "안녕하세요. 정하셨어요, 아니면 좀 더 보실래요?",
+   "note": "un attimo = 잠깐",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Quasi. Cosa mi consiglia per primo?",
+   "rd": "",
+   "ko": "거의요. 첫 요리로 뭘 추천하세요?",
+   "note": "mi consiglia = 추천해 주다",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Quello con la carne. Lo facciamo noi, ogni mattina.",
+   "rd": "",
+   "ko": "고기 들어간 거요. 저희가 매일 아침 만들어요.",
+   "note": "lo facciamo noi = 저희가 직접 만들어요",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Sembra buono. È un piatto molto grande?",
+   "rd": "",
+   "ko": "맛있겠네요. 양이 많아요?",
+   "note": "piatto = 요리, 접시",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Abbastanza. Di solito i clienti ne lasciano metà.",
+   "rd": "",
+   "ko": "꽤요. 보통 손님들이 반은 남기세요.",
+   "note": "ne lasciano metà = 그중 반을 남기다(ne)",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Io no. Ho saltato il pranzo per questo.",
+   "rd": "",
+   "ko": "전 아니에요. 이것 때문에 점심 걸렀거든요.",
+   "note": "ho saltato = 걸렀다",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Allora è nel posto giusto. E da bere?",
+   "rd": "",
+   "ko": "그럼 제대로 오셨네요. 마실 건요?",
+   "note": "da bere = 마실 것",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Un bicchiere di vino rosso. Quale mi consiglia?",
+   "rd": "",
+   "ko": "레드 와인 한 잔요. 어떤 게 좋아요?",
+   "note": "bicchiere = 잔",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Quello della casa. È della zona e costa poco.",
+   "rd": "",
+   "ko": "하우스 와인요. 이 지역 거고 싸요.",
+   "note": "della casa = 가게에서 내는",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Perfetto. E potrei avere anche un po' d'acqua?",
+   "rd": "",
+   "ko": "좋아요. 물도 좀 주실 수 있어요?",
+   "note": "potrei avere = ~ 주실 수 있나요(조건법)",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Naturalmente. Gliela porto bella fresca?",
+   "rd": "",
+   "ko": "물론이죠. 아주 시원하게 갖다 드릴까요?",
+   "note": "gliela porto = 그걸 갖다 드리다",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Sì, grazie. Ah, il primo me lo porta subito?",
+   "rd": "",
+   "ko": "네, 고마워요. 아, 첫 요리는 바로 갖다주실래요?",
+   "note": "me lo porta = 저에게 그걸 가져오다",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Subito. Si vede che ha fame davvero.",
+   "rd": "",
+   "ko": "바로요. 진짜 배고프신가 보네요.",
+   "note": "si vede che = ~인 게 보인다",
+   "emotion": "amused",
+   "lemmas": []
+  }
+ ]
+}

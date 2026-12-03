@@ -1,0 +1,195 @@
+{
+ "id": "l2_p2_02",
+ "level": "L2",
+ "part": 2,
+ "day": 2,
+ "draft": true,
+ "title": "이십 분 늦은 첫 데이트",
+ "emoji": "🌹",
+ "scene": "첫 데이트 날 저녁 광장, 이십 분 늦게 뛰어온 학습자를 줄리아가 기다리고 있다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Sono in ritardo, lo so.",
+   "def_it": "dici che sei arrivato tardi e lo sai",
+   "ko": "늦은 거 알아.",
+   "turn": 1
+  },
+  {
+   "it": "Non ridere!",
+   "def_it": "chiedi all'altra persona di non ridere di te",
+   "ko": "웃지 마!",
+   "turn": 5
+  },
+  {
+   "it": "Dove l'hai preso?",
+   "def_it": "chiedi dove ha trovato una cosa",
+   "ko": "그거 어디서 났어?",
+   "turn": 6
+  },
+  {
+   "it": "L'ho comprato mentre correvo.",
+   "def_it": "hai fatto due cose nello stesso momento",
+   "ko": "뛰어오면서 샀어.",
+   "turn": 7
+  },
+  {
+   "it": "Va bene, ti perdono.",
+   "def_it": "non sei più arrabbiato",
+   "ko": "알았어, 용서해 줄게.",
+   "turn": 10
+  },
+  {
+   "it": "Il tavolo ci aspetta.",
+   "def_it": "c'è un posto pronto per voi al ristorante",
+   "ko": "테이블이 우리를 기다려.",
+   "turn": 11
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Giulia! Scusa, scusa! Sono in ritardo, lo so.",
+   "rd": "",
+   "ko": "줄리아! 미안, 미안! 늦은 거 알아.",
+   "note": "essere in ritardo = 늦다",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Venti minuti, {name}. Ti ho aspettato qui da sola.",
+   "rd": "",
+   "ko": "이십 분이야, {name}. 여기서 혼자 기다렸어.",
+   "note": "da sola = 혼자",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Lo so. Ho perso il treno e poi ho corso.",
+   "rd": "",
+   "ko": "알아. 기차 놓쳐서 뛰어왔어.",
+   "note": "correre = 달리다",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Infatti sei tutto rosso in faccia.",
+   "it_f": "Infatti sei tutta rossa in faccia.",
+   "rd": "",
+   "rd_f": "",
+   "ko": "그러게, 얼굴이 완전 빨개.",
+   "ko_f": "그러게, 얼굴이 완전 빨개.",
+   "note": "rosso in faccia = 얼굴이 빨간",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Non ridere! Guarda, ti ho portato un fiore.",
+   "rd": "",
+   "ko": "웃지 마! 봐, 너 주려고 꽃 가져왔어.",
+   "note": "ti ho portato = 너한테 가져왔어",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Un fiore? E dove l'hai preso?",
+   "rd": "",
+   "ko": "꽃? 그거 어디서 났어?",
+   "note": "l'hai preso = 그걸 구했다",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "L'ho comprato mentre correvo.",
+   "rd": "",
+   "ko": "뛰어오면서 샀어.",
+   "note": "mentre correvo = 뛰는 동안(반과거)",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Correvi e compravi fiori? Sei matto.",
+   "it_f": "Correvi e compravi fiori? Sei matta.",
+   "rd": "",
+   "rd_f": "",
+   "ko": "뛰면서 꽃을 샀다고? 너 미쳤구나.",
+   "ko_f": "뛰면서 꽃을 샀다고? 너 미쳤구나.",
+   "note": "matto = 미친",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Matto per te, forse.",
+   "it_f": "Matta per te, forse.",
+   "rd": "",
+   "rd_f": "",
+   "ko": "너 때문에 미친 거겠지.",
+   "ko_f": "너 때문에 미친 거겠지.",
+   "note": "matto per te = 너한테 푹 빠진",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Mamma mia, che frase! Va bene, ti perdono.",
+   "rd": "",
+   "ko": "어머나, 무슨 멘트야! 알았어, 용서해 줄게.",
+   "note": "perdonare = 용서하다",
+   "emotion": "flustered",
+   "segs": [
+    [
+     "flustered",
+     "Mamma mia, che frase!"
+    ],
+    [
+     "gentle",
+     "Va bene, ti perdono."
+    ]
+   ],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Allora andiamo? Il tavolo ci aspetta.",
+   "rd": "",
+   "ko": "그럼 갈까? 테이블 잡아 놨어.",
+   "note": "ci aspetta = 우리를 기다린다",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Sì, ma stavolta camminiamo piano.",
+   "rd": "",
+   "ko": "응, 근데 이번엔 천천히 걷자.",
+   "note": "piano = 천천히",
+   "emotion": "amused",
+   "lemmas": []
+  }
+ ]
+}

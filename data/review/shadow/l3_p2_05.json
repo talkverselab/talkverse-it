@@ -1,0 +1,212 @@
+{
+ "id": "l3_p2_05",
+ "level": "L3",
+ "part": 2,
+ "day": 5,
+ "draft": true,
+ "title": "강가에서 화해",
+ "emoji": "🌅",
+ "scene": "어제 크게 다툰 뒤, 해 질 녘 강가에서 줄리아를 다시 만난다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Mi dispiace davvero.",
+   "def_it": "chiedo scusa sinceramente",
+   "ko": "정말 미안해.",
+   "turn": 3
+  },
+  {
+   "it": "Non era da me.",
+   "def_it": "non mi comporto mai così, non sono fatta così",
+   "ko": "나답지 않았어.",
+   "turn": 4
+  },
+  {
+   "it": "Allora ricominciamo da capo?",
+   "def_it": "proponi di cominciare di nuovo dall'inizio",
+   "ko": "그럼 처음부터 다시 할까?",
+   "turn": 5
+  },
+  {
+   "it": "Ti ho portato una cosa, per farmi perdonare.",
+   "def_it": "porto un piccolo regalo per chiedere scusa",
+   "ko": "용서받으려고 뭐 좀 가져왔어.",
+   "turn": 7
+  },
+  {
+   "it": "Allora sai come comprarmi.",
+   "def_it": "conosci la cosa che mi fa subito felice",
+   "ko": "나 넘어가는 법을 아는구나.",
+   "turn": 8
+  },
+  {
+   "it": "Sembra un quadro.",
+   "def_it": "è così bello che sembra dipinto",
+   "ko": "그림 같다.",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Ciao. Pensavo che non saresti venuta.",
+   "rd": "",
+   "ko": "안녕. 안 올 줄 알았어.",
+   "note": "saresti venuta = 왔을 거다(조건법 과거)",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "In effetti ci ho pensato tutto il giorno.",
+   "rd": "",
+   "ko": "사실 하루 종일 고민했어.",
+   "note": "in effetti = 사실",
+   "emotion": "stiff",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Ieri ho detto delle cose stupide. Mi dispiace davvero.",
+   "rd": "",
+   "ko": "어제 바보 같은 말 했어. 정말 미안해.",
+   "note": "stupido = 바보 같은",
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Anch'io ho urlato troppo. Non era da me.",
+   "rd": "",
+   "ko": "나도 너무 소리 질렀어. 나답지 않았어.",
+   "note": "non era da me = 나답지 않았다",
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Allora ricominciamo da capo?",
+   "rd": "",
+   "ko": "그럼 처음부터 다시 할까?",
+   "note": "ricominciare da capo = 처음부터 다시 하다",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Da capo no. Da dove eravamo prima di ieri sera.",
+   "rd": "",
+   "ko": "처음부터는 말고. 어젯밤 전으로.",
+   "note": "da dove eravamo = 우리가 있던 데서",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Va bene. Ti ho portato una cosa, per farmi perdonare.",
+   "rd": "",
+   "ko": "좋아. 용서받으려고 뭐 좀 가져왔어.",
+   "note": "farsi perdonare = 용서받다",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Un gelato? E pure doppio? Allora sai come comprarmi.",
+   "rd": "",
+   "ko": "젤라토? 그것도 두 스쿱? 나 넘어가는 법을 아는구나.",
+   "note": "comprare = 매수하다(농담)",
+   "emotion": "surprised",
+   "segs": [
+    [
+     "surprised",
+     "Un gelato? E pure doppio?"
+    ],
+    [
+     "amused",
+     "Allora sai come comprarmi."
+    ]
+   ],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Doppio, sì. Ma fa caldo, quindi sbrigati.",
+   "rd": "",
+   "ko": "두 스쿱. 근데 더우니까 빨리 먹어.",
+   "note": "sbrigati = 서둘러",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Sei proprio un disgraziato, lo sai?",
+   "rd": "",
+   "ko": "너 진짜 못 말린다, 알아?",
+   "note": "disgraziato = 못된 녀석(애정)",
+   "it_f": "Sei proprio una disgraziata, lo sai?",
+   "rd_f": "",
+   "ko_f": "너 진짜 못 말린다, 알아?",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Lo so. Un disgraziato che non sa stare senza di te.",
+   "rd": "",
+   "ko": "알아. 너 없인 못 사는 못된 녀석.",
+   "note": "stare senza = ~없이 지내다",
+   "it_f": "Lo so. Una disgraziata che non sa stare senza di te.",
+   "rd_f": "",
+   "ko_f": "알아. 너 없인 못 사는 못된 녀석.",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Guarda il fiume. Che colori, stasera.",
+   "rd": "",
+   "ko": "강 좀 봐. 오늘 저녁 색 좀 봐.",
+   "note": "fiume = 강",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "it": "Sembra un quadro. Restiamo qui ancora un po'?",
+   "rd": "",
+   "ko": "그림 같다. 여기 좀 더 있을까?",
+   "note": "quadro = 그림",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "it": "Finché non finisce il gelato. Poi vediamo.",
+   "rd": "",
+   "ko": "젤라토 다 먹을 때까지. 그다음은 두고 보자.",
+   "note": "poi vediamo = 그다음은 보자",
+   "emotion": "teasing",
+   "lemmas": []
+  }
+ ]
+}

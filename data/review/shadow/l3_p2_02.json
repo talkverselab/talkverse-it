@@ -1,0 +1,202 @@
+{
+ "id": "l3_p2_02",
+ "level": "L3",
+ "part": 2,
+ "day": 2,
+ "draft": true,
+ "title": "첫 데이트 다음 날 아침 전화",
+ "emoji": "📞",
+ "scene": "첫 데이트 다음 날 아침, 줄리아의 전화에 잠이 깬다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Mi sono appena svegliato.",
+   "def_it": "mi sono alzato dal letto proprio adesso",
+   "ko": "방금 일어났어.",
+   "turn": 2
+  },
+  {
+   "it": "Mi sono divertita un sacco.",
+   "def_it": "sono stata benissimo, è stato molto bello",
+   "ko": "진짜 재밌었어.",
+   "turn": 3
+  },
+  {
+   "it": "Ti andrebbe di rivederci questa settimana?",
+   "def_it": "modo gentile per proporre un altro incontro",
+   "ko": "이번 주에 또 볼래?",
+   "turn": 8
+  },
+  {
+   "it": "Che cosa hai in mente?",
+   "def_it": "si chiede quale idea o piano ha l'altra persona",
+   "ko": "뭐 생각해 둔 거 있어?",
+   "turn": 9
+  },
+  {
+   "it": "Devo fidarmi?",
+   "def_it": "si chiede scherzando se si può credere a qualcuno",
+   "ko": "믿어도 돼?",
+   "turn": 11
+  },
+  {
+   "it": "Ecco, così mi piaci.",
+   "def_it": "si dice quando l'altra persona fa la scelta giusta",
+   "ko": "그래, 그래서 네가 좋아.",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Pronto? Ti ho svegliato? Sono già le dieci, eh.",
+   "rd": "",
+   "ko": "여보세요? 내가 깨웠어? 벌써 열 시거든.",
+   "note": "svegliare = 깨우다",
+   "it_f": "Pronto? Ti ho svegliata? Sono già le dieci, eh.",
+   "rd_f": "",
+   "ko_f": "여보세요? 내가 깨웠어? 벌써 열 시거든.",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "No, no... cioè, sì. Mi sono appena svegliato.",
+   "rd": "",
+   "ko": "아니, 아니... 아니 사실, 응. 방금 일어났어.",
+   "note": "mi sono svegliato = 일어났다(재귀 근과거)",
+   "it_f": "No, no... cioè, sì. Mi sono appena svegliata.",
+   "rd_f": "",
+   "ko_f": "아니, 아니... 아니 사실, 응. 방금 일어났어.",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "È stata una serata bellissima. Mi sono divertita un sacco.",
+   "rd": "",
+   "ko": "어젯밤 너무 좋았어. 진짜 재밌었어.",
+   "note": "divertirsi = 즐겁게 놀다",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Anch'io. Però il ballo in piazza... mi vergogno ancora.",
+   "rd": "",
+   "ko": "나도. 근데 광장에서 춤춘 거... 아직도 창피해.",
+   "note": "ballo = 춤",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Perché? Ballavi benissimo. Più o meno.",
+   "rd": "",
+   "ko": "왜? 엄청 잘 췄는데. 대충은.",
+   "note": "più o meno = 대충",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Ti ho pestato i piedi tre volte.",
+   "rd": "",
+   "ko": "네 발 세 번이나 밟았잖아.",
+   "note": "pestare = 밟다",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Quattro. Ma chi li conta?",
+   "rd": "",
+   "ko": "네 번. 근데 누가 세니?",
+   "note": "contare = 세다",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Senti, ti andrebbe di rivederci questa settimana?",
+   "rd": "",
+   "ko": "있잖아, 이번 주에 또 볼래?",
+   "note": "ti andrebbe di = ~할래?(조건법)",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Dipende. Che cosa hai in mente?",
+   "rd": "",
+   "ko": "글쎄. 뭐 생각해 둔 거 있어?",
+   "note": "dipende = ~에 따라 달라",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Un pomeriggio in campagna. Porto io da mangiare.",
+   "rd": "",
+   "ko": "시골에서 오후 보내기. 먹을 건 내가 가져갈게.",
+   "note": "campagna = 시골",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Porti tu da mangiare? Devo fidarmi?",
+   "rd": "",
+   "ko": "네가 먹을 걸 가져온다고? 믿어도 돼?",
+   "note": "fidarsi = 믿다",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Comprerò tutto al negozio sotto casa. Più sicuro.",
+   "rd": "",
+   "ko": "집 앞 가게에서 다 살 거야. 그게 안전해.",
+   "note": "comprerò = 살 거야(미래)",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Ecco, così mi piaci. Allora ci sentiamo stasera?",
+   "rd": "",
+   "ko": "그래, 그래서 네가 좋아. 그럼 저녁에 통화할까?",
+   "note": "ci sentiamo = 연락하자",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "it": "Va bene. E stavolta niente ballo, promesso.",
+   "rd": "",
+   "ko": "좋아. 그리고 이번엔 춤은 없어, 약속해.",
+   "note": "promesso = 약속해",
+   "emotion": "amused",
+   "lemmas": []
+  }
+ ]
+}

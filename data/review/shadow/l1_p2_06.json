@@ -1,0 +1,156 @@
+{
+ "id": "l1_p2_06",
+ "level": "L1",
+ "part": 2,
+ "day": 6,
+ "draft": true,
+ "title": "화해의 빵",
+ "emoji": "🥐",
+ "scene": "다툰 다음 날 아침, 줄리아 집 앞에 빵 봉지를 들고 서 있다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Posso entrare?",
+   "def_it": "chiedi il permesso di venire dentro",
+   "ko": "들어가도 돼?",
+   "turn": 1
+  },
+  {
+   "it": "Cos'hai in mano?",
+   "def_it": "chiedi che cosa tiene l'altro",
+   "ko": "손에 그거 뭐야?",
+   "turn": 2
+  },
+  {
+   "it": "Lo so che ti piacciono.",
+   "def_it": "dici che conosci i gusti dell'altro",
+   "ko": "너 이거 좋아하는 거 알아.",
+   "turn": 5
+  },
+  {
+   "it": "Così non vale.",
+   "def_it": "dici che il gioco non è giusto",
+   "ko": "이건 반칙이지.",
+   "turn": 6
+  },
+  {
+   "it": "Facciamo pace?",
+   "def_it": "chiedi di finire una lite",
+   "ko": "화해할까?",
+   "turn": 7
+  },
+  {
+   "it": "Meno male!",
+   "def_it": "si dice quando una cosa finisce bene",
+   "ko": "다행이다!",
+   "turn": 9
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Ciao… posso entrare?",
+   "rd": "",
+   "ko": "안녕… 들어가도 돼?",
+   "note": "entrare = 들어가다",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Vediamo. Cos'hai in mano?",
+   "rd": "",
+   "ko": "글쎄. 손에 그거 뭐야?",
+   "note": "in mano = 손에",
+   "emotion": "stiff",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Una cosa per te. Tieni.",
+   "rd": "",
+   "ko": "너 주려고. 자.",
+   "note": "per te = 너를 위해",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Oh… sono di Franco!",
+   "rd": "",
+   "ko": "어머… 프랑코네 빵이잖아!",
+   "note": "di Franco = 프랑코네 것",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Lo so che ti piacciono.",
+   "rd": "",
+   "ko": "너 이거 좋아하는 거 알아.",
+   "note": "piacere = 좋아하다",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Così non vale, però.",
+   "rd": "",
+   "ko": "근데 이건 반칙이지.",
+   "note": "non vale = 반칙이다",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Allora? Facciamo pace?",
+   "rd": "",
+   "ko": "그래서? 화해할까?",
+   "note": "fare pace = 화해하다",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Va bene, va bene. Facciamo pace.",
+   "rd": "",
+   "ko": "알았어, 알았어. 화해하자.",
+   "note": "va bene = 좋아",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Meno male! Ne mangiamo uno insieme?",
+   "rd": "",
+   "ko": "다행이다! 하나 같이 먹을까?",
+   "note": "ne… uno = 그중 하나",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Uno? No, sono tutti miei!",
+   "rd": "",
+   "ko": "하나? 아니, 다 내 거야!",
+   "note": "tutti miei = 다 내 것",
+   "emotion": "teasing",
+   "lemmas": []
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "id": "l3_p4_02",
+ "level": "L3",
+ "part": 4,
+ "day": 2,
+ "draft": true,
+ "title": "반칙이잖아!",
+ "emoji": "⚽",
+ "scene": "거실에서 루카와 함께 텔레비전으로 축구 경기를 본다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Luca"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Era fallo!",
+   "def_it": "si dice quando un giocatore ha commesso un'azione contro le regole",
+   "ko": "반칙이잖아!",
+   "turn": 1
+  },
+  {
+   "it": "È solo il primo tempo.",
+   "def_it": "la partita non è finita, siamo appena a metà",
+   "ko": "아직 전반전이야.",
+   "turn": 4
+  },
+  {
+   "it": "Non ci posso credere.",
+   "def_it": "si dice quando una cosa ti sembra impossibile",
+   "ko": "믿을 수가 없어.",
+   "turn": 9
+  },
+  {
+   "it": "Me lo sentivo.",
+   "def_it": "si dice quando avevi capito prima che una cosa sarebbe successa",
+   "ko": "그럴 줄 알았어.",
+   "turn": 9
+  },
+  {
+   "it": "Scommettiamo?",
+   "def_it": "proponi all'altro di giocare dei soldi o qualcosa su chi ha ragione",
+   "ko": "내기할래?",
+   "turn": 10
+  },
+  {
+   "it": "Da che parte stai?",
+   "def_it": "chiedi a qualcuno per chi tifa o chi difende",
+   "ko": "너 누구 편이야?",
+   "turn": 11
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Ma dai! Era fallo! L'hai visto anche tu, no?",
+   "rd": "",
+   "ko": "아 진짜! 반칙이잖아! 너도 봤지?",
+   "note": "fallo = 반칙",
+   "emotion": "shout",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Ho visto solo te che urlavi alla televisione.",
+   "rd": "",
+   "ko": "난 네가 TV에 대고 소리 지르는 것만 봤어.",
+   "note": "urlavi = 소리 지르고 있었다(반과거)",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Perché l'arbitro non vede niente! È incredibile.",
+   "rd": "",
+   "ko": "심판이 아무것도 못 보니까! 말도 안 돼.",
+   "note": "arbitro = 심판",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Calmati, Luca. È solo il primo tempo.",
+   "rd": "",
+   "ko": "진정해, 루카. 아직 전반전이야.",
+   "note": "calmati = 진정해(재귀 명령)",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Lo so, ma se perdiamo stasera, la squadra è finita.",
+   "rd": "",
+   "ko": "알아, 근데 오늘 지면 우리 팀 끝이야.",
+   "note": "squadra = 팀",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Non esagerare, mancano ancora dieci partite.",
+   "rd": "",
+   "ko": "오버하지 마, 아직 열 경기 남았어.",
+   "note": "mancano = 남아 있다",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Guarda, guarda! Corre da solo verso la porta!",
+   "rd": "",
+   "ko": "봐 봐! 혼자서 골대 쪽으로 달려!",
+   "note": "verso = ~쪽으로",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Vai! Tira! Ma no, l'ha tirata in cielo!",
+   "rd": "",
+   "ko": "가! 차! 아 안 돼, 하늘로 차 버렸어!",
+   "note": "tira = 차, 쏴(tirare)",
+   "emotion": "excited",
+   "lemmas": [],
+   "segs": [
+    [
+     "excited",
+     "Vai! Tira!"
+    ],
+    [
+     "sad",
+     "Ma no, l'ha tirata in cielo!"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Non ci posso credere. Me lo sentivo.",
+   "rd": "",
+   "ko": "믿을 수가 없어. 그럴 줄 알았어.",
+   "note": "me lo sentivo = 그런 예감이 들었다",
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Scommettiamo? Finirà uno a zero per loro.",
+   "rd": "",
+   "ko": "내기할래? 쟤네가 1대0으로 이길걸.",
+   "note": "finirà = 끝날 거다(미래)",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Ma da che parte stai, scusa?",
+   "rd": "",
+   "ko": "근데 너 대체 누구 편이야?",
+   "note": "da che parte stai = 누구 편이야",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Dalla parte della pizza. È arrivata, apro io.",
+   "rd": "",
+   "ko": "피자 편. 피자 왔다, 내가 열게.",
+   "note": "apro io = 내가 열게",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Almeno lei non mi farà soffrire. Prendi due bicchieri.",
+   "rd": "",
+   "ko": "적어도 피자는 날 괴롭히진 않겠지. 잔 두 개 가져와.",
+   "note": "mi farà soffrire = 날 괴롭게 할 거다(미래)",
+   "emotion": "cheerful",
+   "lemmas": []
+  }
+ ]
+}

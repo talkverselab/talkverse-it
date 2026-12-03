@@ -1,0 +1,156 @@
+{
+ "id": "l1_p3_01",
+ "level": "L1",
+ "part": 3,
+ "day": 1,
+ "draft": true,
+ "title": "줄리아의 단짝",
+ "emoji": "🍹",
+ "scene": "아페리티보 자리에서 줄리아의 단짝 키아라를 처음 만난다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chiara"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Tu sei Chiara, giusto?",
+   "def_it": "chiedi se hai capito bene il nome",
+   "ko": "네가 키아라 맞지?",
+   "turn": 2
+  },
+  {
+   "it": "Parla sempre di te.",
+   "def_it": "dici che una persona racconta spesso cose su di te",
+   "ko": "맨날 네 얘기만 해.",
+   "turn": 3
+  },
+  {
+   "it": "Solo cose belle.",
+   "def_it": "dici che si dice solo bene di una persona",
+   "ko": "좋은 얘기만.",
+   "turn": 5
+  },
+  {
+   "it": "Non è vero!",
+   "def_it": "dici che una cosa è falsa",
+   "ko": "그거 아니야!",
+   "turn": 8
+  },
+  {
+   "it": "Andiamo d'accordo.",
+   "def_it": "dici che due persone stanno bene insieme",
+   "ko": "우리 잘 맞겠다.",
+   "turn": 9
+  },
+  {
+   "it": "Cosa beviamo?",
+   "def_it": "chiedi cosa prendere da bere",
+   "ko": "뭐 마실까?",
+   "turn": 10
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Ah, tu sei {name}! Piacere!",
+   "rd": "",
+   "ko": "아, 네가 {name}구나! 반가워!",
+   "note": "piacere = 반가워",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Piacere! E tu sei Chiara, giusto?",
+   "rd": "",
+   "ko": "반가워! 네가 키아라 맞지?",
+   "note": "giusto = 맞지?",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Sì! Giulia parla sempre di te.",
+   "rd": "",
+   "ko": "응! 줄리아가 맨날 네 얘기만 해.",
+   "note": "parlare di = ~에 대해 말하다",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Davvero? E cosa dice?",
+   "rd": "",
+   "ko": "진짜? 뭐라고 하는데?",
+   "note": "cosa dice = 뭐라고 해",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Solo cose belle… quasi.",
+   "rd": "",
+   "ko": "좋은 얘기만… 거의.",
+   "note": "quasi = 거의",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Come «quasi»?",
+   "rd": "",
+   "ko": "「거의」는 또 뭐야?",
+   "note": "come = 뭐라고?",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Dice che arrivi sempre tardi!",
+   "rd": "",
+   "ko": "너 맨날 늦게 온대!",
+   "note": "tardi = 늦게",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Non è vero! Be', a volte.",
+   "rd": "",
+   "ko": "그거 아니야! 음, 가끔은.",
+   "note": "a volte = 가끔",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Anch'io, sai! Andiamo d'accordo.",
+   "rd": "",
+   "ko": "나도 그래! 우리 잘 맞겠다.",
+   "note": "d'accordo = 맞는, 동의하는",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Bene! Allora, cosa beviamo?",
+   "rd": "",
+   "ko": "좋아! 그럼 뭐 마실까?",
+   "note": "bere = 마시다",
+   "emotion": "cheerful",
+   "lemmas": []
+  }
+ ]
+}

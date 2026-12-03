@@ -1,0 +1,196 @@
+{
+ "id": "l3_p1_02",
+ "level": "L3",
+ "part": 1,
+ "day": 2,
+ "draft": true,
+ "title": "기차역에서 다시 만난 줄리아",
+ "emoji": "🚉",
+ "scene": "연착된 기차를 기다리다 산에서 막 돌아온 줄리아와 마주친다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Che ci fai in stazione?",
+   "def_it": "si chiede a chi incontri per caso in un posto",
+   "ko": "역에서 뭐 해?",
+   "turn": 1
+  },
+  {
+   "it": "Si vede che ti sei riposata!",
+   "def_it": "si dice a chi ha una bella faccia dopo le vacanze",
+   "ko": "푹 쉬었나 보다, 얼굴에 다 보여!",
+   "turn": 4
+  },
+  {
+   "it": "Io non ce la farei mai.",
+   "def_it": "per me sarebbe troppo difficile, non ci riuscirei",
+   "ko": "난 절대 못 버틸 거야.",
+   "turn": 6
+  },
+  {
+   "it": "Hai tempo per un caffè?",
+   "def_it": "un invito semplice a stare un po' insieme",
+   "ko": "커피 한잔할 시간 있어?",
+   "turn": 10
+  },
+  {
+   "it": "Offro io, così mi racconti tutto.",
+   "def_it": "pago io e in cambio tu mi dici tutte le novità",
+   "ko": "내가 살게, 대신 다 얘기해 줘.",
+   "turn": 12
+  },
+  {
+   "it": "Affare fatto.",
+   "def_it": "si dice per accettare una proposta",
+   "ko": "콜, 좋아.",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "{name}? Non ci credo! Che ci fai in stazione?",
+   "rd": "",
+   "ko": "{name}? 말도 안 돼! 역에서 뭐 해?",
+   "note": "Che ci fai = 여기서 뭐 해",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Giulia! Aspetto il treno per Firenze, ma è in ritardo.",
+   "rd": "",
+   "ko": "줄리아! 피렌체 가는 기차 기다리는데, 늦어지고 있어.",
+   "note": "in ritardo = 늦은, 지연된",
+   "emotion": "excited",
+   "segs": [
+    [
+     "excited",
+     "Giulia!"
+    ],
+    [
+     "annoyed",
+     "Aspetto il treno per Firenze, ma è in ritardo."
+    ]
+   ],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Quanto ritardo? Io sono appena tornata dalla montagna.",
+   "rd": "",
+   "ko": "얼마나 늦는대? 난 방금 산에서 돌아왔어.",
+   "note": "montagna = 산",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Quaranta minuti, dicono. Si vede che ti sei riposata!",
+   "rd": "",
+   "ko": "40분이래. 너 푹 쉬었나 보다, 얼굴에 다 보여!",
+   "note": "ti sei riposata = 쉬었다(재귀 근과거)",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Una settimana senza telefono. È stata la vacanza perfetta.",
+   "rd": "",
+   "ko": "일주일 동안 휴대폰 없이. 완벽한 휴가였어.",
+   "note": "vacanza = 휴가",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Senza telefono? Io non ce la farei mai.",
+   "rd": "",
+   "ko": "휴대폰 없이? 난 절대 못 버틸 거야.",
+   "note": "non ce la farei = 해낼 수 없을 거다(조건법)",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Lo pensavo anch'io. Il primo giorno l'ho cercato cento volte.",
+   "rd": "",
+   "ko": "나도 그런 줄 알았지. 첫날엔 백 번은 찾았어.",
+   "note": "cento = 백",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "E poi? Dopo ti sei abituata?",
+   "rd": "",
+   "ko": "그래서? 나중엔 익숙해졌어?",
+   "note": "abituarsi = 익숙해지다",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Dopo due giorni, sì. Guardavo gli alberi, respiravo...",
+   "rd": "",
+   "ko": "이틀 지나니까, 응. 나무 보고, 숨 쉬고...",
+   "note": "respirare = 숨 쉬다",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Che bello. Senti, hai tempo per un caffè?",
+   "rd": "",
+   "ko": "좋다. 있잖아, 커피 한잔할 시간 있어?",
+   "note": "hai tempo per = ~할 시간 있어?",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Per te sempre. Tanto il tuo treno non arriva, no?",
+   "rd": "",
+   "ko": "너라면 언제든지. 어차피 네 기차 안 오잖아, 그치?",
+   "note": "tanto = 어차피",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Esatto. Offro io, così mi racconti tutto.",
+   "rd": "",
+   "ko": "맞아. 내가 살게, 대신 다 얘기해 줘.",
+   "note": "offro io = 내가 살게",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Affare fatto. Ma ti avverto: ho trecento foto di alberi.",
+   "rd": "",
+   "ko": "콜. 근데 미리 말해 두는데, 나무 사진만 삼백 장이야.",
+   "note": "ti avverto = 미리 말해 두는데",
+   "emotion": "amused",
+   "lemmas": []
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "id": "l1_p1_03",
+ "level": "L1",
+ "part": 1,
+ "day": 3,
+ "draft": true,
+ "title": "역이 어느 쪽이에요?",
+ "emoji": "🚉",
+ "scene": "기차 시간이 다가오는데 길을 잃어 지나가던 아저씨에게 역을 묻는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Signore"
+ },
+ "register": "formal",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Mi dica.",
+   "def_it": "si dice per invitare una persona a fare la sua domanda",
+   "ko": "네, 말씀하세요.",
+   "turn": 2
+  },
+  {
+   "it": "Da che parte vado?",
+   "def_it": "chiedi la direzione giusta",
+   "ko": "어느 쪽으로 가요?",
+   "turn": 3
+  },
+  {
+   "it": "Vada sempre avanti.",
+   "def_it": "dici di andare dritto senza girare",
+   "ko": "쭉 가세요.",
+   "turn": 4
+  },
+  {
+   "it": "Che ore sono adesso?",
+   "def_it": "chiedi l'ora",
+   "ko": "지금 몇 시예요?",
+   "turn": 6
+  },
+  {
+   "it": "Non c'è tempo.",
+   "def_it": "dici che bisogna fare presto",
+   "ko": "시간 없어요.",
+   "turn": 8
+  },
+  {
+   "it": "Non ce la faccio!",
+   "def_it": "dici che è troppo, che non puoi riuscire",
+   "ko": "못 할 것 같아요!",
+   "turn": 9
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Scusi, posso chiedere una cosa?",
+   "rd": "",
+   "ko": "저기요, 뭐 좀 여쭤봐도 될까요?",
+   "note": "scusi = 실례합니다(Lei)",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Certo, mi dica.",
+   "rd": "",
+   "ko": "그럼요, 말씀하세요.",
+   "note": "mi dica = 말씀하세요",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Per la stazione, da che parte vado?",
+   "rd": "",
+   "ko": "역은 어느 쪽으로 가요?",
+   "note": "stazione = 역",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Vada sempre avanti. Dieci minuti.",
+   "rd": "",
+   "ko": "쭉 가세요. 10분이에요.",
+   "note": "sempre avanti = 계속 앞으로",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Dieci minuti? Ma io parto alle cinque!",
+   "rd": "",
+   "ko": "10분이요? 저 다섯 시에 출발하는데요!",
+   "note": "partire = 출발하다",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "E che ore sono adesso?",
+   "rd": "",
+   "ko": "지금 몇 시죠?",
+   "note": "che ore sono = 몇 시",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Le cinque meno dieci!",
+   "rd": "",
+   "ko": "다섯 시 10분 전이에요!",
+   "note": "meno dieci = 10분 전",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Allora non c'è tempo. Vada, vada!",
+   "rd": "",
+   "ko": "그럼 시간 없어요. 어서 가요!",
+   "note": "vada = 가세요",
+   "emotion": "shout",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Mamma mia, non ce la faccio!",
+   "rd": "",
+   "ko": "세상에, 못 갈 것 같아요!",
+   "note": "farcela = 해내다",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Ce la fa, ce la fa! Avanti!",
+   "rd": "",
+   "ko": "할 수 있어요! 어서요!",
+   "note": "ce la fa = 해낼 거예요",
+   "emotion": "cheerful",
+   "lemmas": []
+  }
+ ]
+}

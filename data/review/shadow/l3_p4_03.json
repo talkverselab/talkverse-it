@@ -1,0 +1,202 @@
+{
+ "id": "l3_p4_03",
+ "level": "L3",
+ "part": 4,
+ "day": 3,
+ "draft": true,
+ "title": "할머니 소스",
+ "emoji": "🍝",
+ "scene": "일요일 오전, 줄리아가 자기 집 부엌에서 할머니의 소스 만드는 법을 가르쳐 준다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Che devo fare per prima cosa?",
+   "def_it": "chiedi da dove cominciare",
+   "ko": "먼저 뭐 하면 돼?",
+   "turn": 2
+  },
+  {
+   "it": "Non vorrei sbagliare proprio il primo giorno.",
+   "def_it": "hai paura di fare un errore subito, all'inizio",
+   "ko": "첫날부터 망치고 싶진 않아.",
+   "turn": 4
+  },
+  {
+   "it": "Grazie per la fiducia!",
+   "def_it": "si dice in modo ironico quando l'altro non crede in te",
+   "ko": "믿어 줘서 참 고맙네!",
+   "turn": 6
+  },
+  {
+   "it": "Ne ho visti almeno dieci.",
+   "def_it": "vuol dire che di quella cosa ne hai visti dieci o di più",
+   "ko": "적어도 열 개는 봤어.",
+   "turn": 8
+  },
+  {
+   "it": "Moriamo di fame?",
+   "def_it": "si dice per scherzo quando si deve aspettare tanto per mangiare",
+   "ko": "굶어 죽으라고?",
+   "turn": 12
+  },
+  {
+   "it": "Fidati.",
+   "def_it": "vuol dire: credi a quello che ti dico",
+   "ko": "믿어 봐.",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Allora, oggi ti insegno il sugo di mia nonna.",
+   "rd": "",
+   "ko": "자, 오늘은 우리 할머니 소스 가르쳐 줄게.",
+   "note": "insegno = 가르치다",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Finalmente! Che devo fare per prima cosa?",
+   "rd": "",
+   "ko": "드디어! 먼저 뭐 하면 돼?",
+   "note": "per prima cosa = 우선, 먼저",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Lavati le mani e taglia la carne. Piccola, eh.",
+   "rd": "",
+   "ko": "손 씻고 고기 썰어. 작게, 알았지.",
+   "note": "lavati = 씻어(재귀 명령)",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Quanto piccola? Non vorrei sbagliare proprio il primo giorno.",
+   "rd": "",
+   "ko": "얼마나 작게? 첫날부터 망치고 싶진 않아.",
+   "note": "non vorrei = ~하고 싶지 않은데(조건법)",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Tranquillo, al massimo ordiniamo qualcosa.",
+   "rd": "",
+   "ko": "걱정 마, 망하면 뭐 시켜 먹으면 돼.",
+   "note": "al massimo = 최악이라도, 기껏해야",
+   "emotion": "teasing",
+   "lemmas": [],
+   "it_f": "Tranquilla, al massimo ordiniamo qualcosa.",
+   "rd_f": "",
+   "ko_f": "걱정 마, 망하면 뭐 시켜 먹으면 돼."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Grazie per la fiducia! Ecco, va bene così?",
+   "rd": "",
+   "ko": "믿어 줘서 참 고맙네! 자, 이 정도면 돼?",
+   "note": "fiducia = 믿음",
+   "emotion": "annoyed",
+   "lemmas": [],
+   "segs": [
+    [
+     "annoyed",
+     "Grazie per la fiducia!"
+    ],
+    [
+     "polite",
+     "Ecco, va bene così?"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Perfetto! Ma chi ti ha insegnato? Sei bravissimo.",
+   "rd": "",
+   "ko": "완벽해! 근데 누가 가르쳐 줬어? 엄청 잘하네.",
+   "note": "bravissimo = 아주 잘하는",
+   "emotion": "surprised",
+   "lemmas": [],
+   "it_f": "Perfetto! Ma chi ti ha insegnato? Sei bravissima.",
+   "rd_f": "",
+   "ko_f": "완벽해! 근데 누가 가르쳐 줬어? 엄청 잘하네."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Ho guardato dei video. Ne ho visti almeno dieci.",
+   "rd": "",
+   "ko": "영상 좀 봤어. 적어도 열 개는 봤어.",
+   "note": "ne ho visti = 그걸 ~개 봤다(ne)",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Si vede. Adesso lo mettiamo sul fuoco per tre ore.",
+   "rd": "",
+   "ko": "티 나네. 이제 불에 올려서 세 시간.",
+   "note": "sul fuoco = 불 위에",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Tre ore? Pensavo di mangiare entro le due!",
+   "rd": "",
+   "ko": "세 시간? 두 시 전엔 먹을 줄 알았는데!",
+   "note": "entro = ~까지, ~안에",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Il sugo vero non ha fretta. Come mia nonna.",
+   "rd": "",
+   "ko": "진짜 소스는 서두르지 않아. 우리 할머니처럼.",
+   "note": "non ha fretta = 서두르지 않는다",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "E noi intanto che facciamo? Moriamo di fame?",
+   "rd": "",
+   "ko": "그럼 우린 그동안 뭐 해? 굶어 죽으라고?",
+   "note": "morire di fame = 배고파 죽다",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Laviamo i piatti e ci riposiamo un po'. Fidati.",
+   "rd": "",
+   "ko": "설거지하고 좀 쉬자. 믿어 봐.",
+   "note": "ci riposiamo = 우리 쉬자(재귀)",
+   "emotion": "cheerful",
+   "lemmas": []
+  }
+ ]
+}

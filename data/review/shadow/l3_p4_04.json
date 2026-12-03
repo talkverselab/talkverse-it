@@ -1,0 +1,186 @@
+{
+ "id": "l3_p4_04",
+ "level": "L3",
+ "part": 4,
+ "day": 4,
+ "draft": true,
+ "title": "말 없는 연극",
+ "emoji": "🎭",
+ "scene": "키아라가 일요일 저녁 공연 표가 두 장 생겼다며 학습자에게 같이 가자고 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chiara"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Che tipo di spettacolo?",
+   "def_it": "chiedi che genere di spettacolo è",
+   "ko": "무슨 공연인데?",
+   "turn": 2
+  },
+  {
+   "it": "Va bene, ci vengo.",
+   "def_it": "accetti un invito e dici che andrai",
+   "ko": "알았어, 갈게.",
+   "turn": 10
+  },
+  {
+   "it": "A che ora comincia?",
+   "def_it": "chiedi l'ora d'inizio",
+   "ko": "몇 시에 시작해?",
+   "turn": 10
+  },
+  {
+   "it": "Questo sì che mi interessa.",
+   "def_it": "vuol dire che questa cosa ti piace davvero, non come quella di prima",
+   "ko": "이건 확실히 관심 있네.",
+   "turn": 12
+  },
+  {
+   "it": "Offro io la cena.",
+   "def_it": "vuol dire che paghi tu la cena per tutti",
+   "ko": "저녁은 내가 살게.",
+   "turn": 12
+  },
+  {
+   "it": "Lo sapevo.",
+   "def_it": "si dice quando una cosa succede come avevi già pensato",
+   "ko": "그럴 줄 알았어.",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Senti, ho due biglietti per uno spettacolo domenica!",
+   "rd": "",
+   "ko": "있잖아, 일요일 공연 표 두 장 있어!",
+   "note": "spettacolo = 공연",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Ma dai! Che tipo di spettacolo? Teatro?",
+   "rd": "",
+   "ko": "진짜? 무슨 공연인데? 연극?",
+   "note": "teatro = 연극, 극장",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Sì, teatro, ma molto particolare. Gli attori non parlano.",
+   "rd": "",
+   "ko": "응, 연극인데 좀 특이해. 배우들이 말을 안 해.",
+   "note": "particolare = 특이한",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Non parlano? E allora cosa fanno per due ore?",
+   "rd": "",
+   "ko": "말을 안 해? 그럼 두 시간 동안 뭐 하는데?",
+   "note": "per due ore = 두 시간 동안",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Ballano, creano immagini col corpo, con i colori. È arte!",
+   "rd": "",
+   "ko": "춤추고, 몸으로, 색으로 그림을 만들어. 예술이라고!",
+   "note": "creano = 만들어 내다",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Mmh. Secondo me mi addormenterò dopo dieci minuti.",
+   "rd": "",
+   "ko": "음. 내 생각엔 십 분 만에 잠들 거야.",
+   "note": "mi addormenterò = 잠들 거다(재귀 미래)",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Impossibile, c'è troppo rumore. Ogni tanto urlano.",
+   "rd": "",
+   "ko": "불가능해, 너무 시끄러워. 가끔 소리를 지르거든.",
+   "note": "ogni tanto = 가끔",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Ah, ottimo. Allora non dormirò di sicuro.",
+   "rd": "",
+   "ko": "아, 좋네. 그럼 확실히 못 자겠다.",
+   "note": "di sicuro = 확실히",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Dai, fidati. Un mio amico artista ne parla benissimo.",
+   "rd": "",
+   "ko": "에이, 믿어 봐. 예술가 친구가 엄청 좋다고 하더라.",
+   "note": "ne parla = 그것에 대해 말하다(ne)",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Va bene, ci vengo. A che ora comincia?",
+   "rd": "",
+   "ko": "알았어, 갈게. 몇 시에 시작해?",
+   "note": "ci vengo = 거기 갈게(ci)",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Alle nove. Prima potremmo mangiare qualcosa qui intorno.",
+   "rd": "",
+   "ko": "아홉 시. 그 전에 이 근처에서 뭐 좀 먹을까.",
+   "note": "qui intorno = 이 근처",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Questo sì che mi interessa. Offro io la cena.",
+   "rd": "",
+   "ko": "이건 확실히 관심 있네. 저녁은 내가 살게.",
+   "note": "offro io = 내가 살게",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Lo sapevo. Per te l'arte vera è la cena!",
+   "rd": "",
+   "ko": "그럴 줄 알았어. 너한텐 저녁밥이 진짜 예술이지!",
+   "note": "l'arte vera = 진짜 예술",
+   "emotion": "amused",
+   "lemmas": []
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "id": "l3_p5_02",
+ "level": "L3",
+ "part": 5,
+ "day": 2,
+ "draft": true,
+ "title": "첫 출근",
+ "emoji": "💼",
+ "scene": "회사 첫날, 같은 팀 동료 파올라가 먼저 말을 건다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Paola"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Ti faccio vedere un po' l'ufficio.",
+   "def_it": "vuol dire che porti l'altro a vedere l'ufficio",
+   "ko": "사무실 좀 구경시켜 줄게.",
+   "turn": 3
+  },
+  {
+   "it": "C'è qualche regola che devo sapere?",
+   "def_it": "chiedi se ci sono cose importanti da rispettare",
+   "ko": "알아야 할 규칙 같은 거 있어?",
+   "turn": 4
+  },
+  {
+   "it": "Fidati di me.",
+   "def_it": "vuol dire: credi a quello che ti dico",
+   "ko": "내 말 믿어.",
+   "turn": 7
+  },
+  {
+   "it": "Nessuno ti mangerà.",
+   "def_it": "vuol dire che non devi avere paura",
+   "ko": "아무도 안 잡아먹어.",
+   "turn": 11
+  },
+  {
+   "it": "Mi organizzo per tempo.",
+   "def_it": "vuol dire che prepari le cose prima, senza fretta",
+   "ko": "미리미리 계획하는 거지.",
+   "turn": 14
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Ciao, tu sei il nuovo del gruppo? Io sono Paola.",
+   "rd": "",
+   "ko": "안녕, 네가 우리 팀 새로 온 사람이야? 난 파올라야.",
+   "note": "gruppo = 그룹, 팀",
+   "emotion": "cheerful",
+   "lemmas": [],
+   "it_f": "Ciao, tu sei la nuova del gruppo? Io sono Paola.",
+   "rd_f": "",
+   "ko_f": "안녕, 네가 우리 팀 새로 온 사람이야? 난 파올라야."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Sì, sono {name}. Oggi è il mio primo giorno.",
+   "rd": "",
+   "ko": "응, 나 {name}. 오늘 첫날이야.",
+   "note": "primo giorno = 첫날",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Benvenuto! Ti faccio vedere un po' l'ufficio.",
+   "rd": "",
+   "ko": "환영해! 사무실 좀 구경시켜 줄게.",
+   "note": "ti faccio vedere = 보여 줄게",
+   "emotion": "gentle",
+   "lemmas": [],
+   "it_f": "Benvenuta! Ti faccio vedere un po' l'ufficio.",
+   "rd_f": "",
+   "ko_f": "환영해! 사무실 좀 구경시켜 줄게."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Grazie. C'è qualche regola che devo sapere subito?",
+   "rd": "",
+   "ko": "고마워. 바로 알아야 할 규칙 같은 거 있어?",
+   "note": "regola = 규칙",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Una sola: non toccare mai la tazza del capo.",
+   "rd": "",
+   "ko": "딱 하나. 팀장님 컵은 절대 건드리지 마.",
+   "note": "non toccare mai = 절대 건드리지 마",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Davvero? È così importante per lui?",
+   "rd": "",
+   "ko": "진짜? 그게 그렇게 중요해?",
+   "note": "così = 그렇게",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Ci tiene più che al progetto. Fidati di me.",
+   "rd": "",
+   "ko": "프로젝트보다 더 아껴. 내 말 믿어.",
+   "note": "ci tiene = 아끼다, 중요하게 여기다",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "A proposito, quando mi spiegheranno il progetto?",
+   "rd": "",
+   "ko": "그러고 보니, 프로젝트 설명은 언제 해 줘?",
+   "note": "a proposito = 그러고 보니",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Domani alle nove c'è una riunione con tutta la squadra.",
+   "rd": "",
+   "ko": "내일 아홉 시에 팀 전체 회의 있어.",
+   "note": "squadra = 팀",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Dovrò presentarmi davanti a tutti? Mamma mia.",
+   "rd": "",
+   "ko": "다들 앞에서 자기소개해야 해? 어떡해.",
+   "note": "dovrò = ~해야 할 거다(미래)",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Due parole e basta. Nessuno ti mangerà.",
+   "rd": "",
+   "ko": "두어 마디면 끝이야. 아무도 안 잡아먹어.",
+   "note": "e basta = 그걸로 끝",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Va bene. E per le vacanze come funziona il sistema?",
+   "rd": "",
+   "ko": "알았어. 그리고 휴가는 어떤 식으로 돼?",
+   "note": "come funziona = 어떻게 돌아가",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Primo giorno e pensi già alle vacanze?",
+   "rd": "",
+   "ko": "첫날부터 벌써 휴가 생각이야?",
+   "note": "pensi già = 벌써 생각해",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "it": "Mi organizzo per tempo. Sono una persona precisa.",
+   "rd": "",
+   "ko": "미리미리 계획하는 거지. 나 꼼꼼한 사람이거든.",
+   "note": "per tempo = 미리",
+   "emotion": "amused",
+   "lemmas": []
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "id": "l1_p4_01",
+ "level": "L1",
+ "part": 4,
+ "day": 1,
+ "draft": true,
+ "title": "오늘 저녁 축구 경기",
+ "emoji": "⚽",
+ "scene": "셰어하우스 거실, 룸메이트 루카가 저녁 경기를 같이 보자고 조른다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Luca"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Ma quante ne guardi?",
+   "def_it": "lo dici a chi fa sempre la stessa cosa, troppe volte",
+   "ko": "대체 몇 개나 보는 거야?",
+   "turn": 2
+  },
+  {
+   "it": "Porto da bere.",
+   "def_it": "vuol dire: porto qualcosa da bere per tutti",
+   "ko": "마실 거 가져올게.",
+   "turn": 5
+  },
+  {
+   "it": "Però io non ci capisco niente.",
+   "def_it": "non so niente di questa cosa, per me è difficile",
+   "ko": "근데 난 하나도 몰라.",
+   "turn": 6
+  },
+  {
+   "it": "Fa niente, ti dico tutto io.",
+   "def_it": "fa niente = non è un problema",
+   "ko": "괜찮아, 내가 다 알려 줄게.",
+   "turn": 7
+  },
+  {
+   "it": "Non dirlo neanche!",
+   "def_it": "lo dici quando l'altro parla di una cosa brutta che non vuoi sentire",
+   "ko": "말도 꺼내지 마!",
+   "turn": 9
+  },
+  {
+   "it": "Sto con voi, allora.",
+   "def_it": "sono dalla vostra parte",
+   "ko": "그럼 너희 편 할게.",
+   "turn": 10
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Ehi, {name}! Questa sera c'è la partita.",
+   "rd": "",
+   "ko": "야, {name}! 오늘 저녁에 경기 있어.",
+   "note": "la partita = 경기",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Ancora? Ma quante ne guardi?",
+   "rd": "",
+   "ko": "또? 대체 몇 개를 보는 거야?",
+   "note": "quante ne guardi = 몇 개나 보는 거야",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Questa non è come le altre!",
+   "rd": "",
+   "ko": "이건 다른 거랑 달라!",
+   "note": "come le altre = 다른 것들처럼",
+   "emotion": "shout",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Va bene, la guardo con te.",
+   "rd": "",
+   "ko": "알았어, 같이 볼게.",
+   "note": "la guardo = 그걸 볼게",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Grande! Allora porto da bere.",
+   "rd": "",
+   "ko": "좋아! 그럼 마실 거 가져올게.",
+   "note": "porto da bere = 마실 거 가져올게",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Però io non ci capisco niente.",
+   "rd": "",
+   "ko": "근데 난 하나도 몰라.",
+   "note": "non ci capisco niente = 하나도 모르겠다",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Fa niente, ti dico tutto io.",
+   "rd": "",
+   "ko": "괜찮아, 내가 다 알려 줄게.",
+   "note": "fa niente = 괜찮아, 상관없어",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "E se perdete?",
+   "rd": "",
+   "ko": "근데 너희가 지면?",
+   "note": "perdete = 너희가 지다(perdere)",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Non dirlo neanche!",
+   "rd": "",
+   "ko": "말도 꺼내지 마!",
+   "note": "non dirlo neanche = 말도 하지 마",
+   "emotion": "shout",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Ok, ok. Sto con voi, allora.",
+   "rd": "",
+   "ko": "알았어 알았어. 그럼 너희 편 할게.",
+   "note": "stare con = ~ 편이다",
+   "emotion": "amused",
+   "lemmas": []
+  }
+ ]
+}

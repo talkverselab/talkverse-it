@@ -1,0 +1,199 @@
+{
+ "id": "l3_p5_05",
+ "level": "L3",
+ "part": 5,
+ "day": 5,
+ "draft": true,
+ "title": "집들이 준비",
+ "emoji": "🏠",
+ "scene": "토요일 집들이를 앞두고 룸메이트 루카가 손님을 너무 많이 불렀다는 걸 알게 된다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Luca"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Quanti ne hai invitati alla festa?",
+   "def_it": "chiedi il numero delle persone invitate",
+   "ko": "파티에 몇 명이나 초대했어?",
+   "turn": 1
+  },
+  {
+   "it": "Metà non verrà.",
+   "def_it": "vuol dire che la metà degli invitati non arriverà",
+   "ko": "반은 안 올 거야.",
+   "turn": 4
+  },
+  {
+   "it": "Ci staranno, vedrai.",
+   "def_it": "vuol dire che lo spazio basterà per tutti",
+   "ko": "다 들어갈 거야, 두고 봐.",
+   "turn": 6
+  },
+  {
+   "it": "Hai pensato a tutto.",
+   "def_it": "vuol dire che hai preparato ogni cosa",
+   "ko": "다 생각해 놨구나.",
+   "turn": 9
+  },
+  {
+   "it": "Ne abbiamo solo dieci.",
+   "def_it": "di quella cosa ce ne sono soltanto dieci",
+   "ko": "열 개밖에 없어.",
+   "turn": 11
+  },
+  {
+   "it": "Non voglio lavare niente dopo.",
+   "def_it": "vuol dire che dopo la festa non vuoi pulire",
+   "ko": "끝나고 아무것도 안 씻을 거야.",
+   "turn": 12
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Luca, quanti ne hai invitati alla festa?",
+   "rd": "",
+   "ko": "루카, 파티에 몇 명이나 초대했어?",
+   "note": "quanti ne = 몇 명이나(ne)",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Ehm, trenta. Forse anche trentacinque.",
+   "rd": "",
+   "ko": "음, 서른 명. 서른다섯일 수도.",
+   "note": "forse = 아마",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Trentacinque? Ma l'appartamento è piccolissimo!",
+   "rd": "",
+   "ko": "서른다섯? 우리 집 엄청 좁잖아!",
+   "note": "piccolissimo = 아주 작은",
+   "emotion": "shout",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Tranquillo, metà non verrà. Sono sempre così.",
+   "rd": "",
+   "ko": "걱정 마, 반은 안 올 거야. 늘 그래.",
+   "note": "metà = 절반",
+   "emotion": "teasing",
+   "lemmas": [],
+   "it_f": "Tranquilla, metà non verrà. Sono sempre così.",
+   "rd_f": "",
+   "ko_f": "걱정 마, 반은 안 올 거야. 늘 그래."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "E se vengono tutti? Dove li mettiamo?",
+   "rd": "",
+   "ko": "다 오면? 어디다 둘 건데?",
+   "note": "li mettiamo = 그들을 두다",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "In cucina, sulle scale. Ci staranno, vedrai.",
+   "rd": "",
+   "ko": "부엌에, 계단에. 다 들어갈 거야, 두고 봐.",
+   "note": "ci staranno = 들어갈 거다(ci+미래)",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "E i vicini? La signora di sotto chiamerà la polizia.",
+   "rd": "",
+   "ko": "이웃은? 아래층 아주머니가 경찰 부를 거야.",
+   "note": "chiamerà = 부를 거다(미래)",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "L'ho già invitata. Porta il suo famoso dolce.",
+   "rd": "",
+   "ko": "벌써 초대했어. 그 유명한 케이크 가져온대.",
+   "note": "l'ho invitata = 그녀를 초대했다",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Sul serio? Allora hai pensato a tutto.",
+   "rd": "",
+   "ko": "진짜? 다 생각해 놨구나.",
+   "note": "sul serio = 진짜로",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Lo so. Tu pensa ai bicchieri e ai piatti.",
+   "rd": "",
+   "ko": "그렇지. 넌 잔이랑 접시나 챙겨.",
+   "note": "pensare a = ~를 챙기다",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Ne abbiamo solo dieci. Li compro domani pomeriggio.",
+   "rd": "",
+   "ko": "열 개밖에 없어. 내일 오후에 살게.",
+   "note": "ne abbiamo = 그걸 ~개 가지고 있다(ne)",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Di carta, eh. Non voglio lavare niente dopo.",
+   "rd": "",
+   "ko": "종이로, 알았지. 끝나고 아무것도 안 씻을 거야.",
+   "note": "lavare = 씻다",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "it": "Certo, perché di solito lavi tutto tu.",
+   "rd": "",
+   "ko": "그래, 평소엔 네가 다 씻으니까.",
+   "note": "di solito = 평소에",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "it": "Appunto. Perciò stavolta non lava nessuno.",
+   "rd": "",
+   "ko": "그러니까. 그래서 이번엔 아무도 안 씻는다고.",
+   "note": "perciò = 그래서",
+   "emotion": "amused",
+   "lemmas": []
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "id": "l2_p2_04",
+ "level": "L2",
+ "part": 2,
+ "day": 4,
+ "draft": true,
+ "title": "축구냐 할머니 저녁이냐",
+ "emoji": "⚽",
+ "scene": "줄리아 할머니 댁 저녁 약속이 있는 날, 학습자가 루카와 축구 경기를 보러 가겠다고 해서 다툰다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "È un'occasione unica.",
+   "def_it": "una cosa che non capita un'altra volta",
+   "ko": "다시 없는 기회야.",
+   "turn": 4
+  },
+  {
+   "it": "Hai ragione.",
+   "def_it": "dici che l'altra persona dice una cosa giusta",
+   "ko": "네 말이 맞아.",
+   "turn": 6
+  },
+  {
+   "it": "Non volevo farti arrabbiare.",
+   "def_it": "non era tua intenzione fare male all'altra persona",
+   "ko": "너 화나게 하려던 건 아니었어.",
+   "turn": 6
+  },
+  {
+   "it": "Sono solo un po' triste.",
+   "def_it": "non sei arrabbiato, ma ti senti male dentro",
+   "ko": "그냥 좀 속상해.",
+   "turn": 7
+  },
+  {
+   "it": "Gli dico di no.",
+   "def_it": "rispondi di no a un uomo",
+   "ko": "그 애한테 안 된다고 할게.",
+   "turn": 8
+  },
+  {
+   "it": "Lasci la partita per me?",
+   "def_it": "chiedi se rinuncia alla partita per te",
+   "ko": "나 때문에 경기 포기해?",
+   "turn": 9
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Quindi stasera non vieni a cena da mia nonna?",
+   "rd": "",
+   "ko": "그러니까 오늘 저녁 우리 할머니 댁에 안 온다고?",
+   "note": "nonna = 할머니",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Scusa, Luca ha due biglietti per la partita.",
+   "rd": "",
+   "ko": "미안, 루카한테 축구 표가 두 장 있어서.",
+   "note": "biglietto = 표",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Una partita? Mia nonna è in cucina da stamattina!",
+   "rd": "",
+   "ko": "축구? 우리 할머니는 아침부터 부엌에 계셔!",
+   "note": "da stamattina = 오늘 아침부터",
+   "emotion": "shout",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Lo so, ma è un'occasione unica.",
+   "rd": "",
+   "ko": "알아, 근데 다시 없는 기회야.",
+   "note": "occasione = 기회",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Anche mia nonna è unica. E ha novant'anni.",
+   "rd": "",
+   "ko": "우리 할머니도 단 한 분이야. 그리고 아흔이셔.",
+   "note": "unico = 하나뿐인",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Hai ragione. Non volevo farti arrabbiare.",
+   "rd": "",
+   "ko": "네 말이 맞아. 너 화나게 하려던 건 아니었어.",
+   "note": "far arrabbiare = 화나게 하다",
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Non sono arrabbiata. Sono solo un po' triste.",
+   "rd": "",
+   "ko": "화난 거 아니야. 그냥 좀 속상해.",
+   "note": "triste = 슬픈, 속상한",
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Senti, chiamo Luca e gli dico di no.",
+   "rd": "",
+   "ko": "있잖아, 루카한테 전화해서 못 간다고 할게.",
+   "note": "gli dico = 그에게 말한다",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Davvero? Lasci la partita per me?",
+   "rd": "",
+   "ko": "정말? 나 때문에 경기 포기해?",
+   "note": "lasciare = 놔두다, 포기하다",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Sì. Però durante la cena controllo il cellulare.",
+   "rd": "",
+   "ko": "응. 대신 저녁 먹는 동안 휴대폰으로 확인할게.",
+   "note": "durante = ~동안",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Tranquillo, il nonno ha la radio in cucina.",
+   "it_f": "Tranquilla, il nonno ha la radio in cucina.",
+   "rd": "",
+   "rd_f": "",
+   "ko": "걱정 마, 할아버지가 부엌에 라디오 갖고 계셔.",
+   "ko_f": "걱정 마, 할아버지가 부엌에 라디오 갖고 계셔.",
+   "note": "radio = 라디오",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Allora la partita la sentiamo con il nonno!",
+   "rd": "",
+   "ko": "그럼 경기는 할아버지랑 같이 듣자!",
+   "note": "la partita la sentiamo = 경기는 같이 듣자(강조)",
+   "emotion": "excited",
+   "lemmas": []
+  }
+ ]
+}

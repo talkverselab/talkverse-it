@@ -1,0 +1,189 @@
+{
+ "id": "l3_p5_01",
+ "level": "L3",
+ "part": 5,
+ "day": 1,
+ "draft": true,
+ "title": "시험 전날",
+ "emoji": "📚",
+ "scene": "시험 전날 저녁, 도서관에서 공부하던 학습자가 키아라와 마주친다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chiara"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Ecco perché hai quella faccia.",
+   "def_it": "capisci il motivo della faccia triste o stanca dell'altro",
+   "ko": "아, 그래서 그런 얼굴이구나.",
+   "turn": 3
+  },
+  {
+   "it": "Il futuro non mi entra in testa.",
+   "def_it": "vuol dire che non riesci a imparare il futuro",
+   "ko": "미래형이 머리에 안 들어와.",
+   "turn": 4
+  },
+  {
+   "it": "Dipende dal professore.",
+   "def_it": "la risposta cambia secondo il professore",
+   "ko": "교수님 나름이지.",
+   "turn": 9
+  },
+  {
+   "it": "Facciamo così.",
+   "def_it": "proponi un piano",
+   "ko": "이렇게 하자.",
+   "turn": 11
+  },
+  {
+   "it": "Affare fatto.",
+   "def_it": "vuol dire che accetti la proposta",
+   "ko": "콜.",
+   "turn": 12
+  },
+  {
+   "it": "Se sbagli un futuro, ne paghi due.",
+   "def_it": "una piccola regola per scherzo: per ogni errore paghi due caffè",
+   "ko": "미래형 하나 틀리면 두 잔 사는 거다.",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "{name}! Che ci fai qui a quest'ora?",
+   "rd": "",
+   "ko": "{name}! 이 시간에 여기서 뭐 해?",
+   "note": "che ci fai = 여기서 뭐 해(ci)",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Domani ho l'esame del corso di italiano.",
+   "rd": "",
+   "ko": "내일 이탈리아어 강좌 시험이 있어.",
+   "note": "corso = 강좌",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Ah, ecco perché hai quella faccia. Sei nervoso?",
+   "rd": "",
+   "ko": "아, 그래서 그런 얼굴이구나. 긴장돼?",
+   "note": "nervoso = 긴장한",
+   "emotion": "gentle",
+   "lemmas": [],
+   "it_f": "Ah, ecco perché hai quella faccia. Sei nervosa?",
+   "rd_f": "",
+   "ko_f": "아, 그래서 그런 얼굴이구나. 긴장돼?"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Un po'. Il futuro non mi entra in testa.",
+   "rd": "",
+   "ko": "좀. 미래형이 머리에 안 들어와.",
+   "note": "non mi entra in testa = 머리에 안 들어온다",
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Facile! Ti faccio una domanda: domani cosa farai?",
+   "rd": "",
+   "ko": "쉬워! 질문 하나 할게. 내일 뭐 할 거야?",
+   "note": "farai = 할 거야(미래)",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Domani studierò tutto il giorno e piangerò.",
+   "rd": "",
+   "ko": "내일은 하루 종일 공부하고 울 거야.",
+   "note": "studierò = 공부할 거다(미래)",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Vedi? Perfetto. Hai usato il futuro due volte!",
+   "rd": "",
+   "ko": "봐! 완벽해. 미래형 두 번이나 썼잖아!",
+   "note": "due volte = 두 번",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Sì, ma all'esame non mi chiederanno della mia vita.",
+   "rd": "",
+   "ko": "응, 근데 시험에선 내 인생은 안 물어보겠지.",
+   "note": "chiederanno = 물어볼 거다(미래)",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Beh, dipende dal professore. Chi avete quest'anno?",
+   "rd": "",
+   "ko": "글쎄, 교수님 나름이지. 올해 누구야?",
+   "note": "dipende da = ~에 달려 있다",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Una dottoressa molto precisa. Conta ogni sbaglio.",
+   "rd": "",
+   "ko": "엄청 꼼꼼한 박사님. 실수 하나하나 다 세.",
+   "note": "sbaglio = 실수",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Allora facciamo così: un'ora di studio, poi un caffè.",
+   "rd": "",
+   "ko": "그럼 이렇게 하자. 한 시간 공부하고 커피 한 잔.",
+   "note": "facciamo così = 이렇게 하자",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Affare fatto. Ma il caffè lo offro io.",
+   "rd": "",
+   "ko": "콜. 근데 커피는 내가 살게.",
+   "note": "affare fatto = 거래 성립, 콜",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Va bene. Se sbagli un futuro, ne paghi due.",
+   "rd": "",
+   "ko": "좋아. 미래형 하나 틀리면 두 잔 사는 거다.",
+   "note": "ne paghi due = 그걸 두 개 사다(ne)",
+   "emotion": "teasing",
+   "lemmas": []
+  }
+ ]
+}

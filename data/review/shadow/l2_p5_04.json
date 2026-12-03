@@ -1,0 +1,179 @@
+{
+ "id": "l2_p5_04",
+ "level": "L2",
+ "part": 5,
+ "day": 4,
+ "draft": true,
+ "title": "바리스타 알바 첫날",
+ "emoji": "☕",
+ "scene": "아침 일곱 시, 마르코의 바. 학습자의 아르바이트 첫날이다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marco"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Sei in ritardo di cinque minuti.",
+   "def_it": "sei arrivato cinque minuti dopo l'ora giusta",
+   "ko": "5분 늦었어.",
+   "turn": 1
+  },
+  {
+   "it": "Ho perso il treno.",
+   "def_it": "il treno è partito prima che arrivassi",
+   "ko": "기차 놓쳤어.",
+   "turn": 2
+  },
+  {
+   "it": "Cosa devo fare prima?",
+   "def_it": "chiedi da dove cominciare il lavoro",
+   "ko": "뭐부터 해야 돼?",
+   "turn": 4
+  },
+  {
+   "it": "Fammi provare!",
+   "def_it": "lasciami fare, voglio tentare anch'io",
+   "ko": "나도 해 볼게!",
+   "turn": 6
+  },
+  {
+   "it": "Non toccare quello, è caldo.",
+   "def_it": "attenzione, quella cosa scotta",
+   "ko": "그거 만지지 마, 뜨거워.",
+   "turn": 7
+  },
+  {
+   "it": "Ecco fatto!",
+   "def_it": "si dice quando hai finito una cosa",
+   "ko": "다 됐다!",
+   "turn": 8
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Eccoti. Sei in ritardo di cinque minuti.",
+   "rd": "",
+   "ko": "왔네. 5분 늦었어.",
+   "note": "in ritardo = 늦은",
+   "emotion": "stiff",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Scusa! Ho perso il treno.",
+   "rd": "",
+   "ko": "미안! 기차 놓쳤어.",
+   "note": "ho perso = 놓쳤다",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Tranquillo. Il primo giorno si perdona.",
+   "it_f": "Tranquilla. Il primo giorno si perdona.",
+   "rd": "",
+   "rd_f": "",
+   "ko": "괜찮아. 첫날이니까 봐준다.",
+   "ko_f": "괜찮아. 첫날이니까 봐준다.",
+   "note": "si perdona = 봐준다",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Allora, cosa devo fare prima?",
+   "rd": "",
+   "ko": "그럼 뭐부터 해야 돼?",
+   "note": "cosa devo fare = 뭘 해야 해",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Il caffè. Guarda bene come lo faccio.",
+   "rd": "",
+   "ko": "커피. 내가 어떻게 하는지 잘 봐.",
+   "note": "come lo faccio = 내가 그걸 어떻게 하는지",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Sembra facile. Fammi provare!",
+   "rd": "",
+   "ko": "쉬워 보이네. 나도 해 볼게!",
+   "note": "fammi provare = 나도 해 보게 해 줘",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Piano, piano. Non toccare quello, è caldo.",
+   "rd": "",
+   "ko": "천천히. 그거 만지지 마, 뜨거워.",
+   "note": "non toccare = 만지지 마",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Ecco fatto! Com'è?",
+   "rd": "",
+   "ko": "다 됐다! 어때?",
+   "note": "ecco fatto = 다 됐다",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Mmm... è acqua nera.",
+   "rd": "",
+   "ko": "음… 이건 검은 물이야.",
+   "note": "acqua nera = 검은 물",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Dai, non è così male!",
+   "rd": "",
+   "ko": "에이, 그렇게 나쁘진 않잖아!",
+   "note": "non è così male = 그렇게 나쁘진 않다",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Per un cliente che non beve caffè, no.",
+   "rd": "",
+   "ko": "커피 안 마시는 손님한텐 그렇겠지.",
+   "note": "cliente = 손님",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Ho capito, ho capito. Lo faccio di nuovo.",
+   "rd": "",
+   "ko": "알았어, 알았다고. 다시 할게.",
+   "note": "di nuovo = 다시",
+   "emotion": "shy",
+   "lemmas": []
+  }
+ ]
+}

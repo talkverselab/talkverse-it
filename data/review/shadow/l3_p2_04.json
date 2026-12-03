@@ -1,0 +1,209 @@
+{
+ "id": "l3_p2_04",
+ "level": "L3",
+ "part": 2,
+ "day": 4,
+ "draft": true,
+ "title": "또 늦었어",
+ "emoji": "⏰",
+ "scene": "레스토랑에서 40분을 기다린 줄리아, 이번 달만 세 번째 지각에 화가 났다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Non è questo il punto.",
+   "def_it": "il problema vero è un altro",
+   "ko": "그게 문제가 아니야.",
+   "turn": 5
+  },
+  {
+   "it": "Non succederà più, te lo giuro.",
+   "def_it": "prometto che non lo farò di nuovo",
+   "ko": "다신 안 그럴게, 맹세해.",
+   "turn": 6
+  },
+  {
+   "it": "L'hai detto anche la volta scorsa.",
+   "def_it": "hai già fatto questa promessa prima",
+   "ko": "지난번에도 그렇게 말했잖아.",
+   "turn": 7
+  },
+  {
+   "it": "Agli ordini.",
+   "def_it": "si dice scherzando per accettare quello che chiede l'altro",
+   "ko": "분부대로.",
+   "turn": 10
+  },
+  {
+   "it": "Ma la cena la paghi tu.",
+   "def_it": "si dice per chiedere all'altro di pagare",
+   "ko": "대신 저녁은 네가 사.",
+   "turn": 11
+  },
+  {
+   "it": "Mi sei mancato.",
+   "def_it": "ho sentito la tua mancanza, volevo vederti",
+   "ko": "보고 싶었어.",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Quaranta minuti, {name}. Il cameriere mi guarda con pietà.",
+   "rd": "",
+   "ko": "40분이야, {name}. 웨이터가 날 불쌍하게 쳐다봐.",
+   "note": "pietà = 동정",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Scusa, scusa! La metro si è fermata per mezz'ora.",
+   "rd": "",
+   "ko": "미안, 미안! 지하철이 30분 동안 멈췄어.",
+   "note": "si è fermata = 멈췄다(재귀 근과거)",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "È la terza volta questo mese. Ogni volta c'è un motivo.",
+   "rd": "",
+   "ko": "이번 달만 세 번째야. 매번 이유가 있지.",
+   "note": "motivo = 이유",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Ma stavolta è vero! Guarda, ti faccio vedere il messaggio.",
+   "rd": "",
+   "ko": "근데 이번엔 진짜야! 봐, 문자 보여 줄게.",
+   "note": "ti faccio vedere = 보여 줄게",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Non è questo il punto. Devi rispettare il mio tempo.",
+   "rd": "",
+   "ko": "그게 문제가 아니야. 내 시간도 존중해 줘야지.",
+   "note": "rispettare = 존중하다",
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Hai ragione. Non succederà più, te lo giuro.",
+   "rd": "",
+   "ko": "네 말이 맞아. 다신 안 그럴게, 맹세해.",
+   "note": "non succederà più = 다시는 없을 거야",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "L'hai detto anche la volta scorsa.",
+   "rd": "",
+   "ko": "지난번에도 그렇게 말했잖아.",
+   "note": "la volta scorsa = 지난번",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Lo so. La prossima volta uscirò di casa mezz'ora prima.",
+   "rd": "",
+   "ko": "알아. 다음엔 30분 일찍 집에서 나올게.",
+   "note": "uscirò = 나갈 거야(미래)",
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Un'ora prima. E mi scriverai quando parti.",
+   "rd": "",
+   "ko": "한 시간 일찍. 그리고 출발할 때 문자해.",
+   "note": "mi scriverai = 나한테 문자해(미래)",
+   "emotion": "stiff",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Agli ordini. Posso almeno sedermi, adesso?",
+   "rd": "",
+   "ko": "분부대로. 이제 앉아도 될까?",
+   "note": "agli ordini = 분부대로",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Siediti. Ma la cena la paghi tu.",
+   "rd": "",
+   "ko": "앉아. 대신 저녁은 네가 사.",
+   "note": "la paghi tu = 네가 내",
+   "emotion": "stiff",
+   "segs": [
+    [
+     "stiff",
+     "Siediti."
+    ],
+    [
+     "teasing",
+     "Ma la cena la paghi tu."
+    ]
+   ],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Naturalmente. Anche il dolce, se vuoi.",
+   "rd": "",
+   "ko": "당연하지. 디저트도, 원하면.",
+   "note": "naturalmente = 당연히",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Due dolci. E comunque... mi sei mancato, scemo.",
+   "rd": "",
+   "ko": "디저트 두 개. 그리고... 보고 싶었어, 바보야.",
+   "note": "mi sei mancato = 보고 싶었어",
+   "it_f": "Due dolci. E comunque... mi sei mancata, scema.",
+   "rd_f": "",
+   "ko_f": "디저트 두 개. 그리고... 보고 싶었어, 바보야.",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "it": "Anche tu. La prossima volta arriverò prima io, vedrai.",
+   "rd": "",
+   "ko": "나도. 다음엔 내가 먼저 와 있을게, 두고 봐.",
+   "note": "arriverò = 도착할 거야(미래)",
+   "emotion": "gentle",
+   "lemmas": []
+  }
+ ]
+}

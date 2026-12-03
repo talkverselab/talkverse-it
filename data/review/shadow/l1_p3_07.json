@@ -1,0 +1,159 @@
+{
+ "id": "l1_p3_07",
+ "level": "L1",
+ "part": 3,
+ "day": 7,
+ "draft": true,
+ "title": "빌린 돈 갚기",
+ "emoji": "💶",
+ "scene": "어젯밤 저녁값을 루카가 냈다. 오늘 집에서 돈을 내민다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Luca"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Ti ricordi?",
+   "def_it": "chiedi se l'altro ha in testa una cosa di prima",
+   "ko": "기억나?",
+   "turn": 3
+  },
+  {
+   "it": "Non ci pensavo più.",
+   "def_it": "dici che avevi dimenticato una cosa",
+   "ko": "완전 잊고 있었네.",
+   "turn": 4
+  },
+  {
+   "it": "Sei proprio bravo.",
+   "def_it": "dici che una persona è molto per bene",
+   "ko": "너 진짜 바르다.",
+   "turn": 6
+  },
+  {
+   "it": "Mia madre mi ha fatto così.",
+   "def_it": "dici, scherzando, che sei così per la tua famiglia",
+   "ko": "엄마가 이렇게 키웠거든.",
+   "turn": 7
+  },
+  {
+   "it": "La prossima volta pago io.",
+   "def_it": "dici che la volta dopo offri tu",
+   "ko": "다음엔 내가 낼게.",
+   "turn": 8
+  },
+  {
+   "it": "Acqua e basta!",
+   "def_it": "dici che c'è solo acqua, niente altro",
+   "ko": "물만 마셔!",
+   "turn": 10
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Luca, tieni. Questi sono tuoi.",
+   "rd": "",
+   "ko": "루카, 자. 이거 네 거야.",
+   "note": "tuoi = 네 것",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Cosa sono? Soldi? Per cosa?",
+   "rd": "",
+   "ko": "뭐야? 돈? 무슨 돈?",
+   "note": "per cosa = 뭐 때문에",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Ti ricordi? Ieri sera hai pagato tu.",
+   "rd": "",
+   "ko": "기억나? 어젯밤에 네가 냈잖아.",
+   "note": "ieri sera = 어젯밤",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Ah, è vero! Non ci pensavo più.",
+   "rd": "",
+   "ko": "아, 맞다! 완전 잊고 있었네.",
+   "note": "pensarci = 그 생각을 하다",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Io invece ci penso sempre.",
+   "rd": "",
+   "ko": "나는 계속 그 생각만 했어.",
+   "note": "invece = 반면",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Sei proprio bravo. Troppo bravo!",
+   "rd": "",
+   "ko": "너 진짜 바르다. 너무 바르다!",
+   "note": "proprio = 정말",
+   "it_f": "Sei proprio brava. Troppo brava!",
+   "rd_f": "",
+   "ko_f": "너 진짜 바르다. 너무 바르다!",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Eh, mia madre mi ha fatto così.",
+   "rd": "",
+   "ko": "뭐, 엄마가 이렇게 키웠거든.",
+   "note": "mi ha fatto così = 날 이렇게 만들었다",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Allora la prossima volta pago io.",
+   "rd": "",
+   "ko": "그럼 다음엔 내가 낼게.",
+   "note": "la prossima volta = 다음번",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Va bene, ma niente cose care, eh!",
+   "rd": "",
+   "ko": "좋아, 근데 비싼 건 안 돼!",
+   "note": "caro = 비싼",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Ah no? Allora acqua e basta!",
+   "rd": "",
+   "ko": "아 그래? 그럼 물만 마셔!",
+   "note": "e basta = ~만",
+   "emotion": "teasing",
+   "lemmas": []
+  }
+ ]
+}

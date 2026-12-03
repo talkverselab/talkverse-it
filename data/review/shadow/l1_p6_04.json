@@ -1,0 +1,156 @@
+{
+ "id": "l1_p6_04",
+ "level": "L1",
+ "part": 6,
+ "day": 4,
+ "draft": true,
+ "title": "엄마 선물 고르기",
+ "emoji": "🎁",
+ "scene": "골목 기념품 가게, 줄리아가 엄마 선물 고르는 것을 도와준다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Giulia, mi aiuti?",
+   "def_it": "chiedi aiuto a un amico",
+   "ko": "줄리아, 도와줄래?",
+   "turn": 1
+  },
+  {
+   "it": "Cerco qualcosa per mia madre.",
+   "def_it": "voglio trovare un regalo per lei",
+   "ko": "엄마 선물 찾고 있어.",
+   "turn": 1
+  },
+  {
+   "it": "Bello, ma è troppo caro.",
+   "def_it": "costa troppo per me",
+   "ko": "예쁜데 너무 비싸.",
+   "turn": 5
+  },
+  {
+   "it": "Allora questo piccolo? Fatto a mano.",
+   "def_it": "fatto a mano = una persona l'ha fatto con le mani",
+   "ko": "그럼 이 작은 거? 손으로 만든 거야.",
+   "turn": 6
+  },
+  {
+   "it": "Oh, questo mi piace proprio.",
+   "def_it": "mi piace davvero tanto",
+   "ko": "오, 이거 진짜 맘에 든다.",
+   "turn": 7
+  },
+  {
+   "it": "Ecco, questa sì che è un'idea!",
+   "def_it": "questa è proprio una buona idea",
+   "ko": "그래, 바로 그게 좋은 생각이지!",
+   "turn": 10
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Giulia, mi aiuti? Cerco qualcosa per mia madre.",
+   "rd": "",
+   "ko": "줄리아, 도와줄래? 엄마 선물 찾고 있어.",
+   "note": "mi aiuti = 도와줄래",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Certo! Cosa le piace?",
+   "rd": "",
+   "ko": "물론! 엄마는 뭐 좋아하셔?",
+   "note": "le piace = 그분이 좋아하다",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Non lo so. Tutto e niente.",
+   "rd": "",
+   "ko": "몰라. 다 좋다가도 다 싫대.",
+   "note": "tutto e niente = 다이면서 아무것도 아닌",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Ah, come la mia! Guarda questo.",
+   "rd": "",
+   "ko": "아, 우리 엄마랑 똑같네! 이거 봐.",
+   "note": "come la mia = 우리 엄마처럼",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Bello, ma è troppo caro.",
+   "rd": "",
+   "ko": "예쁜데 너무 비싸.",
+   "note": "troppo caro = 너무 비싸다",
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Allora questo piccolo? Fatto a mano.",
+   "rd": "",
+   "ko": "그럼 이 작은 거? 손으로 만든 거야.",
+   "note": "fatto a mano = 손으로 만든",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Oh, questo mi piace proprio.",
+   "rd": "",
+   "ko": "오, 이거 진짜 맘에 든다.",
+   "note": "mi piace proprio = 진짜 맘에 든다",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Visto? Sono brava, io.",
+   "rd": "",
+   "ko": "봤지? 나 잘하지.",
+   "note": "sono brava = 나 잘해",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Brava. Allora ne prendo uno anche per te?",
+   "rd": "",
+   "ko": "잘했어. 그럼 네 것도 하나 살까?",
+   "note": "anche per te = 너한테도",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Ecco, questa sì che è un'idea!",
+   "rd": "",
+   "ko": "그래, 바로 그게 좋은 생각이지!",
+   "note": "questa sì che ~ = 이게 바로 ~지",
+   "emotion": "excited",
+   "lemmas": []
+  }
+ ]
+}

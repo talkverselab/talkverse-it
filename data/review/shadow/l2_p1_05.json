@@ -1,0 +1,186 @@
+{
+ "id": "l2_p1_05",
+ "level": "L2",
+ "part": 1,
+ "day": 5,
+ "draft": true,
+ "title": "키아라 생일 파티의 낯선 얼굴",
+ "emoji": "🎉",
+ "scene": "아는 사람이 거의 없는 키아라의 생일 파티, 키아라가 누군가를 소개해 주는데 어딘가 낯익다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chiara",
+  "C": "Marco"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "C'è un sacco di gente.",
+   "def_it": "ci sono molte persone",
+   "ko": "사람 엄청 많아.",
+   "turn": 1
+  },
+  {
+   "it": "Ma dai, non dovevi!",
+   "def_it": "si dice quando ricevi un regalo e sei contento",
+   "ko": "아이, 안 그래도 되는데!",
+   "turn": 3
+  },
+  {
+   "it": "Ti presento qualcuno.",
+   "def_it": "fai conoscere una persona a un'altra",
+   "ko": "누구 소개해 줄게.",
+   "turn": 3
+  },
+  {
+   "it": "Ci siamo già visti, mi sembra.",
+   "def_it": "pensi di conoscere già quella persona",
+   "ko": "우리 본 적 있는 것 같은데.",
+   "turn": 4
+  },
+  {
+   "it": "Non ti riconosco.",
+   "def_it": "non capisci chi è quella persona",
+   "ko": "못 알아보겠어.",
+   "turn": 5
+  },
+  {
+   "it": "Non dirlo a nessuno.",
+   "def_it": "chiedi di tenere un segreto",
+   "ko": "아무한테도 말하지 마.",
+   "turn": 11
+  },
+  {
+   "it": "Troppo tardi!",
+   "def_it": "non c'è più tempo per cambiare le cose",
+   "ko": "이미 늦었어!",
+   "turn": 12
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "{name}! Sei venuto! Entra, c'è un sacco di gente.",
+   "it_f": "{name}! Sei venuta! Entra, c'è un sacco di gente.",
+   "rd": "",
+   "rd_f": "",
+   "ko": "{name}! 왔구나! 들어와, 사람 엄청 많아.",
+   "ko_f": "{name}! 왔구나! 들어와, 사람 엄청 많아.",
+   "note": "un sacco di = 엄청 많은",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Auguri, Chiara! Questo è per te. Un piccolo regalo.",
+   "rd": "",
+   "ko": "생일 축하해, 키아라! 이거 너 주려고. 작은 선물이야.",
+   "note": "Auguri! = 축하해!",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Ma dai, non dovevi! Vieni, ti presento qualcuno.",
+   "rd": "",
+   "ko": "아이, 안 그래도 되는데! 와 봐, 누구 소개해 줄게.",
+   "note": "ti presento = 너한테 소개할게",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "it": "Ciao! Ci siamo già visti, mi sembra.",
+   "rd": "",
+   "ko": "안녕! 우리 본 적 있는 것 같은데.",
+   "note": "ci siamo visti = 우리 만났다",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Davvero? Scusa, non ti riconosco.",
+   "rd": "",
+   "ko": "그래? 미안, 못 알아보겠어.",
+   "note": "riconoscere = 알아보다",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "it": "Ma come? Ogni mattina ti preparo il caffè.",
+   "rd": "",
+   "ko": "어떻게 그래? 매일 아침 내가 커피 만들어 주잖아.",
+   "note": "preparare = 만들다, 준비하다",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Marco?! Senza il bar dietro non sembri tu!",
+   "rd": "",
+   "ko": "마르코?! 바 밖에서 보니까 딴사람 같아!",
+   "note": "sembrare = ~같아 보이다",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "it": "Infatti anche qui tutti mi chiedono un caffè.",
+   "rd": "",
+   "ko": "그러게, 여기서도 다들 나한테 커피 달래.",
+   "note": "infatti = 그러게, 사실",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Marco, stasera sei libero. Niente caffè!",
+   "rd": "",
+   "ko": "마르코, 오늘 밤엔 쉬는 거야. 커피 금지!",
+   "note": "libero = 자유로운, 쉬는",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Allora cosa bevi di solito, quando non lavori?",
+   "rd": "",
+   "ko": "그럼 일 안 할 땐 보통 뭐 마셔?",
+   "note": "di solito = 보통",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "it": "Il tè. Ma non dirlo a nessuno.",
+   "rd": "",
+   "ko": "차. 근데 아무한테도 말하지 마.",
+   "note": "non dirlo = 그거 말하지 마",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Troppo tardi! L'ho sentito. Lo racconto a tutti.",
+   "rd": "",
+   "ko": "이미 늦었어! 다 들었거든. 다들한테 말해야지.",
+   "note": "raccontare = 이야기하다",
+   "emotion": "teasing",
+   "lemmas": []
+  }
+ ]
+}

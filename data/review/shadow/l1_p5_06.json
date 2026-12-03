@@ -1,0 +1,150 @@
+{
+ "id": "l1_p5_06",
+ "level": "L1",
+ "part": 5,
+ "day": 6,
+ "draft": true,
+ "title": "오늘 좀 일찍 가도 될까요",
+ "emoji": "🕔",
+ "scene": "오후 사무실, 학습자가 상사에게 조심스럽게 조퇴를 묻는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dottor Ferri"
+ },
+ "register": "formal",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Dottore, scusi. Ha un momento?",
+   "def_it": "chiedi con gentilezza se può parlare un po'",
+   "ko": "부장님, 죄송한데요. 잠깐 시간 되세요?",
+   "turn": 1
+  },
+  {
+   "it": "Sì, mi dica.",
+   "def_it": "parli pure, la ascolto",
+   "ko": "네, 말씀하세요.",
+   "turn": 2
+  },
+  {
+   "it": "Oggi posso uscire un po' prima?",
+   "def_it": "chiedi di andare via prima dell'ora",
+   "ko": "오늘 좀 일찍 나가도 될까요?",
+   "turn": 3
+  },
+  {
+   "it": "Ho già finito tutto.",
+   "def_it": "il lavoro è tutto fatto",
+   "ko": "벌써 다 끝냈어요.",
+   "turn": 7
+  },
+  {
+   "it": "Allora va bene. Vada pure.",
+   "def_it": "puoi andare, non c'è problema",
+   "ko": "그럼 괜찮아요. 가 보세요.",
+   "turn": 8
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Dottore, scusi. Ha un momento?",
+   "rd": "",
+   "ko": "부장님, 죄송한데요. 잠깐 시간 되세요?",
+   "note": "ha un momento? = 잠깐 시간 되세요?",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Sì, mi dica.",
+   "rd": "",
+   "ko": "네, 말씀하세요.",
+   "note": "mi dica = 말씀하세요",
+   "emotion": "stiff",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Oggi posso uscire un po' prima?",
+   "rd": "",
+   "ko": "오늘 좀 일찍 나가도 될까요?",
+   "note": "uscire prima = 일찍 나가다",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Prima? E perché?",
+   "rd": "",
+   "ko": "일찍요? 왜요?",
+   "note": "perché = 왜",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Mia madre arriva questa sera. In treno.",
+   "rd": "",
+   "ko": "어머니가 오늘 저녁에 오세요. 기차로요.",
+   "note": "il treno = 기차",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Ah, capisco. E il lavoro di oggi?",
+   "rd": "",
+   "ko": "아, 그렇군요. 오늘 일은요?",
+   "note": "capisco = 알겠어요",
+   "emotion": "stiff",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Ho già finito tutto.",
+   "rd": "",
+   "ko": "벌써 다 끝냈어요.",
+   "note": "ho già finito = 벌써 끝냈다",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Davvero? Allora va bene. Vada pure.",
+   "rd": "",
+   "ko": "정말요? 그럼 괜찮아요. 가 보세요.",
+   "note": "vada pure = 가셔도 돼요",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Grazie mille! A domani!",
+   "rd": "",
+   "ko": "정말 감사합니다! 내일 뵙겠습니다!",
+   "note": "a domani = 내일 봬요",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Però domani alle otto, eh!",
+   "rd": "",
+   "ko": "근데 내일은 여덟 시 정각이에요!",
+   "note": "alle otto = 여덟 시에",
+   "emotion": "teasing",
+   "lemmas": []
+  }
+ ]
+}

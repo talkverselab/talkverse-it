@@ -1,0 +1,179 @@
+{
+ "id": "l2_p1_02",
+ "level": "L2",
+ "part": 1,
+ "day": 2,
+ "draft": true,
+ "title": "늦는 기차, 옆자리 할아버지",
+ "emoji": "🚆",
+ "scene": "출발이 늦어지는 기차 안, 옆자리에 앉은 할아버지와 이야기를 나눈다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Signor Bruno"
+ },
+ "register": "polite",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "È libero questo posto?",
+   "def_it": "chiedi se puoi sederti lì",
+   "ko": "이 자리 비었어요?",
+   "turn": 1
+  },
+  {
+   "it": "Si accomodi.",
+   "def_it": "si dice per dire a qualcuno di sedersi, in modo gentile",
+   "ko": "앉으세요.",
+   "turn": 2
+  },
+  {
+   "it": "Il treno è in ritardo di trenta minuti.",
+   "def_it": "il treno arriva mezz'ora dopo l'orario",
+   "ko": "기차가 삼십 분 늦어요.",
+   "turn": 3
+  },
+  {
+   "it": "Ho un appuntamento alle cinque!",
+   "def_it": "devi vedere qualcuno a quell'ora",
+   "ko": "다섯 시에 약속이 있어요!",
+   "turn": 4
+  },
+  {
+   "it": "Ormai è normale.",
+   "def_it": "è una cosa che succede sempre, non è più strana",
+   "ko": "이젠 당연한 일이에요.",
+   "turn": 5
+  },
+  {
+   "it": "Vado a trovare mia nipote.",
+   "def_it": "vai a casa di una persona per vederla",
+   "ko": "손녀 보러 가요.",
+   "turn": 7
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Scusi, è libero questo posto?",
+   "rd": "",
+   "ko": "실례지만, 이 자리 비었어요?",
+   "note": "libero = 비어 있는",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Sì, prego, si accomodi.",
+   "rd": "",
+   "ko": "네, 그럼요, 앉으세요.",
+   "note": "si accomodi = 앉으세요",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Grazie. Ha sentito? Il treno è in ritardo di trenta minuti.",
+   "rd": "",
+   "ko": "고마워요. 들었어요? 기차가 삼십 분 늦는대요.",
+   "note": "in ritardo = 늦은",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Davvero? Mamma mia, ho un appuntamento alle cinque!",
+   "rd": "",
+   "ko": "정말요? 어떡해, 다섯 시에 약속 있는데!",
+   "note": "appuntamento = 약속",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Tranquillo, questo treno arriva sempre tardi. Ormai è normale.",
+   "it_f": "Tranquilla, questo treno arriva sempre tardi. Ormai è normale.",
+   "rd": "",
+   "rd_f": "",
+   "ko": "걱정 마요, 이 기차는 늘 늦어요. 이젠 당연해요.",
+   "ko_f": "걱정 마요, 이 기차는 늘 늦어요. 이젠 당연해요.",
+   "note": "ormai = 이제는",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Ah, quindi Lei lo prende spesso?",
+   "rd": "",
+   "ko": "아, 그럼 자주 타세요?",
+   "note": "lo prende = 그걸 타다",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Ogni domenica, da dieci anni. Vado a trovare mia nipote.",
+   "rd": "",
+   "ko": "일요일마다, 십 년째요. 손녀 보러 가요.",
+   "note": "andare a trovare = 찾아가 보다",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Che bello! Quanti anni ha?",
+   "rd": "",
+   "ko": "좋네요! 몇 살이에요?",
+   "note": "Quanti anni ha? = 몇 살이에요?",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Sette. Mi ha insegnato a usare il cellulare.",
+   "rd": "",
+   "ko": "일곱 살. 나한테 휴대폰 쓰는 법을 가르쳐 줬어요.",
+   "note": "insegnare a ~ = ~하는 법을 가르치다",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "E Lei cosa le ha insegnato?",
+   "rd": "",
+   "ko": "그럼 할아버지는 뭘 가르쳐 주셨어요?",
+   "note": "le = 그 아이에게",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "A perdere il treno con calma.",
+   "rd": "",
+   "ko": "기차를 느긋하게 놓치는 법이요.",
+   "note": "con calma = 느긋하게",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Ottimo consiglio. Oggi lo seguo anch'io.",
+   "rd": "",
+   "ko": "좋은 조언이네요. 오늘은 저도 따를게요.",
+   "note": "seguire = 따르다",
+   "emotion": "amused",
+   "lemmas": []
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "id": "l1_p6_06",
+ "level": "L1",
+ "part": 6,
+ "day": 6,
+ "draft": true,
+ "title": "트라토리아에서 주문하기",
+ "emoji": "🍽️",
+ "scene": "저녁 트라토리아, 혼자 온 학습자에게 웨이터가 다가온다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Cameriere"
+ },
+ "register": "formal",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Buonasera! Cosa le porto?",
+   "def_it": "chiede cosa vuole mangiare o bere",
+   "ko": "안녕하세요! 뭘 갖다 드릴까요?",
+   "turn": 1
+  },
+  {
+   "it": "Non lo so. Cosa mi consiglia?",
+   "def_it": "chiedi che cosa è meglio prendere",
+   "ko": "잘 모르겠어요. 뭐가 좋아요?",
+   "turn": 2
+  },
+  {
+   "it": "Va bene, prendo quella.",
+   "def_it": "scegli quella cosa",
+   "ko": "좋아요, 그걸로 할게요.",
+   "turn": 4
+  },
+  {
+   "it": "E da bere?",
+   "def_it": "chiede cosa vuoi bere",
+   "ko": "마실 건요?",
+   "turn": 5
+  },
+  {
+   "it": "Solo acqua, per favore.",
+   "def_it": "non voglio altro da bere",
+   "ko": "물만 주세요.",
+   "turn": 6
+  },
+  {
+   "it": "Allora arriva subito.",
+   "def_it": "te lo porto tra poco",
+   "ko": "그럼 바로 나와요.",
+   "turn": 9
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Buonasera! Cosa le porto?",
+   "rd": "",
+   "ko": "안녕하세요! 뭘 갖다 드릴까요?",
+   "note": "cosa le porto = 뭘 갖다 드릴까요",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Non lo so. Cosa mi consiglia?",
+   "rd": "",
+   "ko": "잘 모르겠어요. 뭐가 좋아요?",
+   "note": "consigliare = 추천하다",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Oggi la pasta della casa. È buona davvero.",
+   "rd": "",
+   "ko": "오늘은 우리 집 파스타요. 정말 맛있어요.",
+   "note": "della casa = 이 집 특선",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Va bene, prendo quella.",
+   "rd": "",
+   "ko": "좋아요, 그걸로 할게요.",
+   "note": "prendo quella = 그걸로 할게요",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "E da bere?",
+   "rd": "",
+   "ko": "마실 건요?",
+   "note": "da bere = 마실 것",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Solo acqua, per favore.",
+   "rd": "",
+   "ko": "물만 주세요.",
+   "note": "solo acqua = 물만",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Solo acqua? È sicuro?",
+   "rd": "",
+   "ko": "물만요? 정말요?",
+   "note": "è sicuro? = 확실하세요?",
+   "emotion": "surprised",
+   "lemmas": [],
+   "it_f": "Solo acqua? È sicura?",
+   "rd_f": "",
+   "ko_f": "물만요? 정말요?"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Sì, sì. Domani lavoro presto.",
+   "rd": "",
+   "ko": "네, 네. 내일 일찍 일해요.",
+   "note": "lavoro presto = 일찍 일하다",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Come vuole. Allora arriva subito.",
+   "rd": "",
+   "ko": "좋으실 대로요. 그럼 바로 나와요.",
+   "note": "arriva subito = 곧 나와요",
+   "emotion": "teasing",
+   "lemmas": []
+  }
+ ]
+}

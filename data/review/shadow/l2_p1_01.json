@@ -1,0 +1,179 @@
+{
+ "id": "l2_p1_01",
+ "level": "L2",
+ "part": 1,
+ "day": 1,
+ "draft": true,
+ "title": "위층 아주머니와 노래하는 개",
+ "emoji": "🐕",
+ "scene": "이사 온 다음 날 아침, 아파트 계단에서 위층에 사는 아주머니를 처음 만난다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Signora Rita"
+ },
+ "register": "polite",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Ha fatto tanto rumore?",
+   "def_it": "chiedi se qualcuno ha disturbato con i suoni",
+   "ko": "많이 시끄러웠어요?",
+   "turn": 5
+  },
+  {
+   "it": "Io abito proprio sopra di Lei.",
+   "def_it": "dici che la tua casa è al piano di sopra",
+   "ko": "제가 바로 위층에 살아요.",
+   "turn": 3
+  },
+  {
+   "it": "Canta quando gli manco io.",
+   "def_it": "il cane canta perché è triste senza di me",
+   "ko": "내가 없으면 보고 싶어서 노래해요.",
+   "turn": 7
+  },
+  {
+   "it": "Nessun problema.",
+   "def_it": "si dice per dire che va tutto bene",
+   "ko": "괜찮아요.",
+   "turn": 10
+  },
+  {
+   "it": "Lei è troppo gentile!",
+   "def_it": "si dice a chi fa una cosa buona per te",
+   "ko": "너무 친절하시네요!",
+   "turn": 11
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Buongiorno! Lei è il nuovo ragazzo del terzo piano?",
+   "it_f": "Buongiorno! Lei è la nuova ragazza del terzo piano?",
+   "rd": "",
+   "rd_f": "",
+   "ko": "안녕하세요! 3층에 새로 온 청년이죠?",
+   "ko_f": "안녕하세요! 3층에 새로 온 아가씨죠?",
+   "note": "terzo piano = 3층",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Sì, buongiorno! Sono arrivato appena ieri sera.",
+   "it_f": "Sì, buongiorno! Sono arrivata appena ieri sera.",
+   "rd": "",
+   "rd_f": "",
+   "ko": "네, 안녕하세요! 어제 저녁에 막 왔어요.",
+   "ko_f": "네, 안녕하세요! 어제 저녁에 막 왔어요.",
+   "note": "appena = 막",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Benvenuto! Io abito proprio sopra di Lei.",
+   "it_f": "Benvenuta! Io abito proprio sopra di Lei.",
+   "rd": "",
+   "rd_f": "",
+   "ko": "환영해요! 내가 바로 위층에 살아요.",
+   "ko_f": "환영해요! 내가 바로 위층에 살아요.",
+   "note": "abitare = 살다",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Ah, piacere! Allora stanotte ho sentito il Suo cane?",
+   "rd": "",
+   "ko": "아, 반가워요! 그럼 어젯밤 그 소리가 댁의 개였어요?",
+   "note": "stanotte = 간밤에",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Mamma mia, mi dispiace! Ha fatto tanto rumore?",
+   "rd": "",
+   "ko": "어머, 미안해요! 많이 시끄러웠어요?",
+   "note": "fare rumore = 시끄럽게 하다",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Un po'. Ha cantato fino alle tre.",
+   "rd": "",
+   "ko": "좀요. 세 시까지 노래하던데요.",
+   "note": "cantare = 노래하다",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Si chiama Tenore. Canta quando gli manco io.",
+   "rd": "",
+   "ko": "이름이 테노레예요. 내가 없으면 보고 싶어서 노래해요.",
+   "note": "gli manco = 그가 나를 그리워하다",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Ah, ecco. E stasera Lei esce di nuovo?",
+   "rd": "",
+   "ko": "아, 그렇구나. 오늘 저녁에도 나가세요?",
+   "note": "di nuovo = 또",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Purtroppo sì, ho una cena da mia sorella.",
+   "rd": "",
+   "ko": "아쉽게도요, 동생네서 저녁을 먹거든요.",
+   "note": "purtroppo = 아쉽게도",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Nessun problema. Se vuole, posso tenerlo io.",
+   "rd": "",
+   "ko": "괜찮아요. 원하시면 제가 맡아 줄게요.",
+   "note": "tenerlo = 그 애를 맡다",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Davvero? Lei è troppo gentile! Le porto un dolce.",
+   "rd": "",
+   "ko": "정말요? 너무 친절하시네요! 디저트 갖다줄게요.",
+   "note": "Le porto = 당신께 갖다주다",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Perfetto. Così almeno stasera canta con me.",
+   "rd": "",
+   "ko": "좋아요. 그럼 오늘 밤엔 적어도 저랑 같이 노래하겠네요.",
+   "note": "almeno = 적어도",
+   "emotion": "amused",
+   "lemmas": []
+  }
+ ]
+}

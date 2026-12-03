@@ -1,0 +1,162 @@
+{
+ "id": "l1_p2_05",
+ "level": "L1",
+ "part": 2,
+ "day": 5,
+ "draft": true,
+ "title": "어젯밤엔 왜 연락 안 했어?",
+ "emoji": "😤",
+ "scene": "어젯밤 약속을 잊고 잠들어 버렸다. 줄리아가 화가 나 있다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "E non mi scrivi niente?",
+   "def_it": "dici che l'altro non ha mandato messaggi",
+   "ko": "문자 하나도 안 해?",
+   "turn": 3
+  },
+  {
+   "it": "Ero troppo stanco.",
+   "def_it": "dici che non avevi forza",
+   "ko": "너무 피곤했어.",
+   "turn": 4
+  },
+  {
+   "it": "Ti ho aspettato tutta la sera!",
+   "def_it": "dici che hai aspettato per molto tempo",
+   "ko": "저녁 내내 기다렸잖아!",
+   "turn": 5
+  },
+  {
+   "it": "Mi dispiace tanto.",
+   "def_it": "chiedi scusa con tutto il cuore",
+   "ko": "진짜 미안해.",
+   "turn": 6
+  },
+  {
+   "it": "Non è la prima volta.",
+   "def_it": "dici che è già successo prima",
+   "ko": "한두 번도 아니잖아.",
+   "turn": 7
+  },
+  {
+   "it": "Non succede più.",
+   "def_it": "prometti che la cosa non torna",
+   "ko": "다신 안 그럴게.",
+   "turn": 8
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Dove sei stato ieri sera?",
+   "rd": "",
+   "ko": "어젯밤에 어디 있었어?",
+   "note": "ieri sera = 어젯밤",
+   "it_f": "Dove sei stata ieri sera?",
+   "rd_f": "",
+   "ko_f": "어젯밤에 어디 있었어?",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "A casa. Ho dormito presto.",
+   "rd": "",
+   "ko": "집에. 일찍 잠들었어.",
+   "note": "presto = 일찍",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "E non mi scrivi niente?",
+   "rd": "",
+   "ko": "그래서 문자 하나도 안 해?",
+   "note": "scrivere = 문자하다",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Ero troppo stanco, davvero.",
+   "rd": "",
+   "ko": "너무 피곤했어, 진짜로.",
+   "note": "troppo = 너무",
+   "it_f": "Ero troppo stanca, davvero.",
+   "rd_f": "",
+   "ko_f": "너무 피곤했어, 진짜로.",
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Io ti ho aspettato tutta la sera!",
+   "rd": "",
+   "ko": "나 저녁 내내 기다렸잖아!",
+   "note": "tutta la sera = 저녁 내내",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Lo so, mi dispiace tanto.",
+   "rd": "",
+   "ko": "알아, 진짜 미안해.",
+   "note": "mi dispiace = 미안해",
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Non è la prima volta, eh.",
+   "rd": "",
+   "ko": "한두 번도 아니잖아.",
+   "note": "la prima volta = 처음",
+   "emotion": "stiff",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Hai ragione. Non succede più.",
+   "rd": "",
+   "ko": "네 말이 맞아. 다신 안 그럴게.",
+   "note": "succedere = 일어나다",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Va be'. Vediamo.",
+   "rd": "",
+   "ko": "뭐. 두고 보자.",
+   "note": "vediamo = 두고 보자",
+   "emotion": "stiff",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Domani ti porto a mangiare fuori?",
+   "rd": "",
+   "ko": "내일 맛있는 거 먹으러 갈래?",
+   "note": "mangiare fuori = 외식하다",
+   "emotion": "shy",
+   "lemmas": []
+  }
+ ]
+}

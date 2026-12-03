@@ -1,0 +1,189 @@
+{
+ "id": "l2_p1_03",
+ "level": "L2",
+ "part": 1,
+ "day": 3,
+ "draft": true,
+ "title": "바닷가에서 사진 한 장",
+ "emoji": "📸",
+ "scene": "여행 둘째 날 아침 바닷가, 지나가던 또래(키아라)에게 사진을 부탁한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chiara"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Mi fai una foto?",
+   "def_it": "chiedi a qualcuno di fotografarti",
+   "ko": "사진 한 장 찍어 줄래?",
+   "turn": 1
+  },
+  {
+   "it": "Così va bene?",
+   "def_it": "chiedi se la tua posizione è giusta",
+   "ko": "이렇게 하면 돼?",
+   "turn": 3
+  },
+  {
+   "it": "Fammi vedere.",
+   "def_it": "chiedi di guardare una cosa",
+   "ko": "보여 줘.",
+   "turn": 5
+  },
+  {
+   "it": "Sei qui in viaggio anche tu?",
+   "def_it": "chiedi se anche l'altra persona è turista",
+   "ko": "너도 여행 왔어?",
+   "turn": 7
+  },
+  {
+   "it": "Che fortuna!",
+   "def_it": "si dice quando a qualcuno capita una cosa bella",
+   "ko": "좋겠다!",
+   "turn": 9
+  },
+  {
+   "it": "Ti accompagno io.",
+   "def_it": "dici che vai insieme all'altra persona",
+   "ko": "내가 데려다줄게.",
+   "turn": 12
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Scusa, mi fai una foto? Col mare dietro.",
+   "rd": "",
+   "ko": "저기, 사진 한 장 찍어 줄래? 바다 나오게.",
+   "note": "fare una foto = 사진 찍다",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Certo! Il sole è troppo forte. Vai un po' a sinistra.",
+   "rd": "",
+   "ko": "그럼! 해가 너무 세다. 왼쪽으로 조금 가 봐.",
+   "note": "a sinistra = 왼쪽으로",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Così va bene?",
+   "rd": "",
+   "ko": "이렇게 하면 돼?",
+   "note": "va bene = 괜찮다",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Perfetto. Uno, due, tre... Ah no, è passato un cane!",
+   "rd": "",
+   "ko": "완벽해. 하나, 둘, 셋… 아 안 돼, 개가 지나갔어!",
+   "note": "passare = 지나가다",
+   "emotion": "surprised",
+   "segs": [
+    [
+     "cheerful",
+     "Perfetto. Uno, due, tre..."
+    ],
+    [
+     "surprised",
+     "Ah no, è passato un cane!"
+    ]
+   ],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Fammi vedere. Ma guarda, il cane sembra felice!",
+   "rd": "",
+   "ko": "보여 줘. 어머, 개가 행복해 보여!",
+   "note": "Fammi vedere = 보여 줘",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Infatti è venuto meglio di te. Scherzo!",
+   "rd": "",
+   "ko": "그러게, 너보다 잘 나왔네. 농담이야!",
+   "note": "Scherzo! = 농담이야!",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Grazie, sei gentile. Sei qui in viaggio anche tu?",
+   "rd": "",
+   "ko": "고마워, 친절하다. 너도 여행 왔어?",
+   "note": "in viaggio = 여행 중",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "No, io abito qui vicino. Vengo al mare ogni mattina.",
+   "rd": "",
+   "ko": "아니, 난 이 근처 살아. 아침마다 바다에 와.",
+   "note": "qui vicino = 이 근처",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Che fortuna! Io sono arrivato solo ieri.",
+   "it_f": "Che fortuna! Io sono arrivata solo ieri.",
+   "rd": "",
+   "rd_f": "",
+   "ko": "좋겠다! 나는 어제 막 왔어.",
+   "ko_f": "좋겠다! 나는 어제 막 왔어.",
+   "note": "Che fortuna! = 좋겠다!",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Allora non conosci niente qui. Io sono Chiara!",
+   "rd": "",
+   "ko": "그럼 여기 아무것도 모르겠네. 난 키아라야!",
+   "note": "conoscere = (장소를) 알다",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Piacere, {name}. Mi consigli un bar per stasera?",
+   "rd": "",
+   "ko": "반가워, 난 {name}. 오늘 저녁에 갈 바 하나 추천해 줄래?",
+   "note": "consigliare = 추천하다",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Ti accompagno io. Però il primo caffè lo offri tu!",
+   "rd": "",
+   "ko": "내가 데려가 줄게. 대신 첫 커피는 네가 사!",
+   "note": "offrire = 한턱내다",
+   "emotion": "teasing",
+   "lemmas": []
+  }
+ ]
+}

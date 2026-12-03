@@ -1,0 +1,186 @@
+{
+ "id": "l2_p2_01",
+ "level": "L2",
+ "part": 2,
+ "day": 1,
+ "draft": true,
+ "title": "오늘 저녁 시간 있어?",
+ "emoji": "🎬",
+ "scene": "바에서 줄리아를 만난 김에, 광장 영화관에서 하는 영화를 같이 보자고 말을 꺼낸다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Sei libera stasera?",
+   "def_it": "chiedi se una ragazza ha tempo questa sera",
+   "ko": "오늘 저녁에 시간 있어?",
+   "turn": 1
+  },
+  {
+   "it": "Cosa hai in mente?",
+   "def_it": "chiedi qual è l'idea o il piano",
+   "ko": "무슨 생각 있어?",
+   "turn": 2
+  },
+  {
+   "it": "Fa ridere.",
+   "def_it": "una cosa è comica, ti fa ridere",
+   "ko": "웃겨.",
+   "turn": 5
+  },
+  {
+   "it": "Ho già fame.",
+   "def_it": "vuoi mangiare già adesso",
+   "ko": "벌써 배고파.",
+   "turn": 6
+  },
+  {
+   "it": "Ci vediamo alle sette davanti al cinema.",
+   "def_it": "decidi ora e posto per incontrarvi",
+   "ko": "일곱 시에 영화관 앞에서 보자.",
+   "turn": 10
+  },
+  {
+   "it": "Non vedo l'ora.",
+   "def_it": "aspetti una cosa con tanta voglia",
+   "ko": "너무 기다려진다.",
+   "turn": 11
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Giulia, senti... sei libera stasera?",
+   "rd": "",
+   "ko": "줄리아, 있잖아… 오늘 저녁에 시간 있어?",
+   "note": "libero = 시간이 비는",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Forse. Perché, cosa hai in mente?",
+   "rd": "",
+   "ko": "글쎄. 왜, 무슨 생각 있어?",
+   "note": "avere in mente = 생각해 두다",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "C'è un film nuovo al cinema in piazza.",
+   "rd": "",
+   "ko": "광장 영화관에서 새 영화 하거든.",
+   "note": "cinema = 영화관",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Che genere di film? Se è triste, non vengo.",
+   "rd": "",
+   "ko": "어떤 영화? 슬픈 거면 안 가.",
+   "note": "genere = 종류, 장르",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "No, fa ridere. Almeno, così dicono.",
+   "rd": "",
+   "ko": "아니, 웃긴 거야. 적어도 다들 그렇대.",
+   "note": "fare ridere = 웃기다",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "E dopo il film? Io ho già fame.",
+   "rd": "",
+   "ko": "영화 끝나고는? 난 벌써 배고픈데.",
+   "note": "avere fame = 배고프다",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Dopo ti porto a mangiare la pizza. Promesso.",
+   "rd": "",
+   "ko": "끝나고 피자 먹으러 데려갈게. 약속해.",
+   "note": "Promesso = 약속해",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Allora pizza prima e film dopo?",
+   "rd": "",
+   "ko": "그럼 피자 먼저, 영화는 나중에?",
+   "note": "prima ... dopo = 먼저… 나중에",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Ma il film comincia alle otto!",
+   "rd": "",
+   "ko": "근데 영화가 여덟 시에 시작해!",
+   "note": "cominciare = 시작하다",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Allora ci vediamo alle sette davanti al cinema.",
+   "rd": "",
+   "ko": "그럼 일곱 시에 영화관 앞에서 보자.",
+   "note": "ci vediamo = 만나자",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Perfetto! Non vedo l'ora.",
+   "rd": "",
+   "ko": "좋아! 너무 기다려진다.",
+   "note": "Non vedo l'ora = 너무 기다려져",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Anch'io. E stavolta non arrivare in ritardo, eh.",
+   "rd": "",
+   "ko": "나도. 그리고 이번엔 늦지 마, 알았지?",
+   "note": "stavolta = 이번엔",
+   "emotion": "shy",
+   "segs": [
+    [
+     "shy",
+     "Anch'io."
+    ],
+    [
+     "teasing",
+     "E stavolta non arrivare in ritardo, eh."
+    ]
+   ],
+   "lemmas": []
+  }
+ ]
+}

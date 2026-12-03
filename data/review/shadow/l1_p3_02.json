@@ -1,0 +1,156 @@
+{
+ "id": "l1_p3_02",
+ "level": "L1",
+ "part": 3,
+ "day": 2,
+ "draft": true,
+ "title": "어디야?",
+ "emoji": "📞",
+ "scene": "축구 보러 오기로 한 시간, 룸메이트 루카에게서 전화가 온다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Luca"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Ma dove sei?",
+   "def_it": "chiedi dove si trova una persona",
+   "ko": "대체 어디야?",
+   "turn": 1
+  },
+  {
+   "it": "Sto arrivando!",
+   "def_it": "dici che sei per strada, quasi lì",
+   "ko": "가고 있어!",
+   "turn": 2
+  },
+  {
+   "it": "Lo sapevo!",
+   "def_it": "dici che avevi già capito",
+   "ko": "그럴 줄 알았어!",
+   "turn": 5
+  },
+  {
+   "it": "Lo dici sempre!",
+   "def_it": "dici che l'altro ripete sempre la stessa cosa",
+   "ko": "맨날 그 소리지!",
+   "turn": 5
+  },
+  {
+   "it": "Fai presto!",
+   "def_it": "chiedi di fare veloce",
+   "ko": "빨리 와!",
+   "turn": 9
+  },
+  {
+   "it": "Arrivo, arrivo!",
+   "def_it": "dici che stai per arrivare subito",
+   "ko": "간다, 간다고!",
+   "turn": 10
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Pronto? Ma dove sei?",
+   "rd": "",
+   "ko": "여보세요? 대체 어디야?",
+   "note": "pronto = 여보세요",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Sto arrivando! Sono già sotto casa.",
+   "rd": "",
+   "ko": "가고 있어! 벌써 집 앞이야.",
+   "note": "sotto casa = 집 앞",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Sotto casa? Io sono alla porta. Non ti vedo.",
+   "rd": "",
+   "ko": "집 앞? 나 문 앞인데. 안 보이는데.",
+   "note": "porta = 문",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Ehm… sono quasi sotto casa.",
+   "rd": "",
+   "ko": "어… 거의 집 앞이야.",
+   "note": "quasi = 거의",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Lo sapevo! Lo dici sempre!",
+   "rd": "",
+   "ko": "그럴 줄 알았어! 맨날 그 소리지!",
+   "note": "lo sapevo = 그럴 줄 알았어",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Dai, dieci minuti e arrivo.",
+   "rd": "",
+   "ko": "에이, 10분이면 도착해.",
+   "note": "arrivo = 도착해",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Va bene. Ma da bere lo porti tu.",
+   "rd": "",
+   "ko": "알았어. 대신 마실 건 네가 가져와.",
+   "note": "portare = 가져오다",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Ok, ok. Cosa prendo?",
+   "rd": "",
+   "ko": "알았어, 알았어. 뭐 사 갈까?",
+   "note": "prendere = 사다, 집다",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Quello che vuoi. Ma fai presto!",
+   "rd": "",
+   "ko": "아무거나. 근데 빨리 와!",
+   "note": "fare presto = 서두르다",
+   "emotion": "shout",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Arrivo, arrivo!",
+   "rd": "",
+   "ko": "간다, 간다고!",
+   "note": "arrivare = 도착하다",
+   "emotion": "flustered",
+   "lemmas": []
+  }
+ ]
+}

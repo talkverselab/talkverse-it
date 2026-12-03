@@ -1,0 +1,179 @@
+{
+ "id": "l2_p4_03",
+ "level": "L2",
+ "part": 4,
+ "day": 3,
+ "draft": true,
+ "title": "나 빼고 본 영화",
+ "emoji": "🎬",
+ "scene": "아침 바. 학습자가 어젯밤 혼자 영화관에 간 걸 줄리아가 알아챘다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "E tu come lo sai?",
+   "def_it": "chiedi come una persona ha saputo una cosa",
+   "ko": "그걸 네가 어떻게 알아?",
+   "turn": 3
+  },
+  {
+   "it": "Hai fatto bene.",
+   "def_it": "hai fatto la cosa giusta",
+   "ko": "잘했네.",
+   "turn": 5
+  },
+  {
+   "it": "Non ho capito la fine.",
+   "def_it": "la fine della storia non era chiara per me",
+   "ko": "결말을 이해 못 했어.",
+   "turn": 6
+  },
+  {
+   "it": "Raccontami tutto!",
+   "def_it": "voglio sapere tutta la storia",
+   "ko": "다 얘기해 봐!",
+   "turn": 7
+  },
+  {
+   "it": "È sempre la stessa storia!",
+   "def_it": "succede sempre la stessa cosa, niente di nuovo",
+   "ko": "맨날 똑같은 얘기잖아!",
+   "turn": 9
+  },
+  {
+   "it": "Però mi è piaciuto.",
+   "def_it": "anche se non era perfetto, era bello per me",
+   "ko": "그래도 재밌었어.",
+   "turn": 10
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Ieri sei andato al cinema senza di me?",
+   "it_f": "Ieri sei andata al cinema senza di me?",
+   "rd": "",
+   "rd_f": "",
+   "ko": "어제 나 빼고 영화관 갔어?",
+   "ko_f": "어제 나 빼고 영화관 갔어?",
+   "note": "senza di me = 나 없이",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Sì, ma era un film che non ti piace.",
+   "rd": "",
+   "ko": "응, 근데 네가 안 좋아하는 영화였어.",
+   "note": "era = ~였다(반과거)",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "E tu come lo sai?",
+   "rd": "",
+   "ko": "그걸 네가 어떻게 알아?",
+   "note": "come lo sai = 어떻게 알아",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Era pieno di sangue e di morti.",
+   "rd": "",
+   "ko": "피랑 시체 천지였거든.",
+   "note": "pieno di = ~투성이",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Ah, allora hai fatto bene. Com'era?",
+   "rd": "",
+   "ko": "아, 그럼 잘했네. 어땠어?",
+   "note": "hai fatto bene = 잘했어",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Boh. Non ho capito la fine.",
+   "rd": "",
+   "ko": "글쎄. 결말을 이해 못 했어.",
+   "note": "Boh = 글쎄, 몰라",
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Come no? Raccontami tutto!",
+   "rd": "",
+   "ko": "왜 몰라? 다 얘기해 봐!",
+   "note": "raccontami = 나한테 얘기해",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Il cattivo era morto, poi è tornato.",
+   "rd": "",
+   "ko": "악당이 죽었는데, 다시 돌아왔어.",
+   "note": "è tornato = 돌아왔다",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Ma dai, è sempre la stessa storia!",
+   "rd": "",
+   "ko": "에이, 맨날 똑같은 얘기잖아!",
+   "note": "la stessa storia = 똑같은 이야기",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Però mi è piaciuto. Ho gridato due volte.",
+   "rd": "",
+   "ko": "그래도 재밌었어. 두 번이나 소리 질렀어.",
+   "note": "mi è piaciuto = 마음에 들었다",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Tu hai gridato al cinema? Fantastico!",
+   "rd": "",
+   "ko": "네가 영화관에서 소리를 질렀다고? 대박!",
+   "note": "Fantastico = 대박",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "La prossima volta vieni tu. Gridiamo insieme.",
+   "rd": "",
+   "ko": "다음엔 너도 와. 같이 소리 지르자.",
+   "note": "vieni tu = 너도 와",
+   "emotion": "cheerful",
+   "lemmas": []
+  }
+ ]
+}

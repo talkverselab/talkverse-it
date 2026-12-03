@@ -1,0 +1,146 @@
+{
+ "id": "l1_p1_02",
+ "level": "L1",
+ "part": 1,
+ "day": 2,
+ "draft": true,
+ "title": "쉬는 날의 마르코",
+ "emoji": "😮",
+ "scene": "일요일 오전 거리에서 단골 바의 바리스타 마르코와 딱 마주친다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marco"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Che ci fai qui?",
+   "def_it": "chiedi a una persona perché è in quel posto",
+   "ko": "여기서 뭐 해?",
+   "turn": 1
+  },
+  {
+   "it": "Non ti ho riconosciuto!",
+   "def_it": "dici che non hai capito subito chi era",
+   "ko": "못 알아봤어!",
+   "turn": 2
+  },
+  {
+   "it": "Oggi non faccio niente.",
+   "def_it": "dici che hai un giorno senza lavoro",
+   "ko": "오늘은 아무것도 안 해.",
+   "turn": 5
+  },
+  {
+   "it": "Prendiamo qualcosa insieme?",
+   "def_it": "inviti una persona a bere qualcosa con te",
+   "ko": "뭐 좀 같이 마실까?",
+   "turn": 7
+  },
+  {
+   "it": "Neanche morto!",
+   "def_it": "dici di no in modo molto forte, scherzando",
+   "ko": "죽어도 안 해!",
+   "turn": 9
+  },
+  {
+   "it": "Oggi paghi tu.",
+   "def_it": "dici che questa volta l'altro offre",
+   "ko": "오늘은 네가 사.",
+   "turn": 9
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Ehi, {name}! Che ci fai qui?",
+   "rd": "",
+   "ko": "어, {name}! 여기서 뭐 해?",
+   "note": "che ci fai = 뭐 하고 있어",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Marco! Non ti ho riconosciuto!",
+   "rd": "",
+   "ko": "마르코! 못 알아봤어!",
+   "note": "riconoscere = 알아보다",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Eh, senza lavoro sono un altro uomo.",
+   "rd": "",
+   "ko": "하하, 일 안 하면 딴사람이지.",
+   "note": "un altro uomo = 딴사람",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "È vero! E oggi non lavori?",
+   "rd": "",
+   "ko": "진짜 그러네! 오늘은 일 안 해?",
+   "note": "è vero = 맞아",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "No, oggi non faccio niente.",
+   "rd": "",
+   "ko": "응, 오늘은 아무것도 안 해.",
+   "note": "non… niente = 아무것도 안",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Che bello! Io invece devo lavorare.",
+   "rd": "",
+   "ko": "좋겠다! 나는 일해야 되는데.",
+   "note": "invece = 반대로, 나는",
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Dai, prendiamo qualcosa insieme?",
+   "rd": "",
+   "ko": "에이, 뭐 좀 같이 마실까?",
+   "note": "prendere qualcosa = 뭐 마시다",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Ok, ma oggi mi servi tu?",
+   "rd": "",
+   "ko": "좋아. 근데 오늘도 네가 서빙해 주는 거야?",
+   "note": "servire = 서빙하다",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Neanche morto! Oggi paghi tu.",
+   "rd": "",
+   "ko": "죽어도 안 해! 오늘은 네가 사.",
+   "note": "neanche morto = 죽어도 안 해",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  }
+ ]
+}

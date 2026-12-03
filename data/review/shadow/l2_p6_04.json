@@ -1,0 +1,176 @@
+{
+ "id": "l2_p6_04",
+ "level": "L2",
+ "part": 6,
+ "day": 4,
+ "draft": true,
+ "title": "삼촌 선물 고르기",
+ "emoji": "🧲",
+ "scene": "광장 옆 기념품 가게. 학습자가 키아라와 가족에게 줄 선물을 고른다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chiara"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Devo comprare regali per tutti.",
+   "def_it": "devo prendere un regalo per ogni persona",
+   "ko": "다들 줄 선물을 사야 돼.",
+   "turn": 1
+  },
+  {
+   "it": "A tua madre piace il caffè?",
+   "def_it": "chiedi se a tua madre il caffè è gradito",
+   "ko": "너희 어머니 커피 좋아하셔?",
+   "turn": 4
+  },
+  {
+   "it": "Lo beve tutto il giorno.",
+   "def_it": "dalla mattina alla sera",
+   "ko": "하루 종일 드셔.",
+   "turn": 5
+  },
+  {
+   "it": "Che cosa gli piace?",
+   "def_it": "chiedi le cose che lui ama",
+   "ko": "삼촌은 뭘 좋아하셔?",
+   "turn": 8
+  },
+  {
+   "it": "È proprio lui!",
+   "def_it": "questa cosa è perfetta per quella persona",
+   "ko": "딱 삼촌이야!",
+   "turn": 11
+  },
+  {
+   "it": "L'hai dimenticata di nuovo!",
+   "def_it": "un'altra volta non hai pensato a lei",
+   "ko": "또 까먹었네!",
+   "turn": 12
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Chiara, aiutami. Devo comprare regali per tutti.",
+   "rd": "",
+   "ko": "키아라, 도와줘. 다들 줄 선물을 사야 돼.",
+   "note": "aiutami = 도와줘",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Per tutti? Quante persone?",
+   "rd": "",
+   "ko": "다들? 몇 명인데?",
+   "note": "quante persone = 몇 명",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Mia madre, mio padre, mia sorella... e mio zio.",
+   "rd": "",
+   "ko": "엄마, 아빠, 여동생… 그리고 삼촌.",
+   "note": "zio = 삼촌",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Facile. A tua madre piace il caffè?",
+   "rd": "",
+   "ko": "쉽지. 너희 어머니 커피 좋아하셔?",
+   "note": "a tua madre piace = 너희 엄마가 좋아하다",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Sì, tantissimo. Lo beve tutto il giorno.",
+   "rd": "",
+   "ko": "응, 엄청. 하루 종일 드셔.",
+   "note": "lo beve = 그걸 마셔",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Allora prendi questa caffettiera. È perfetta!",
+   "rd": "",
+   "ko": "그럼 이 모카포트 사. 딱이야!",
+   "note": "caffettiera = 모카포트",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Va bene. E per mio zio? È difficile.",
+   "rd": "",
+   "ko": "좋아. 삼촌은? 어려운데.",
+   "note": "è difficile = 어렵다",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Che cosa gli piace?",
+   "rd": "",
+   "ko": "삼촌은 뭘 좋아하셔?",
+   "note": "gli piace = 그가 좋아하다",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Mangiare, dormire e guardare le partite.",
+   "rd": "",
+   "ko": "먹고, 자고, 경기 보는 거.",
+   "note": "partita = 경기",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Allora questa maglietta: \"Non svegliatemi!\"",
+   "rd": "",
+   "ko": "그럼 이 티셔츠. '깨우지 마시오!'",
+   "note": "maglietta = 티셔츠",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Ah ah! È proprio lui! La prendo.",
+   "rd": "",
+   "ko": "하하! 딱 삼촌이야! 이거 살게.",
+   "note": "la prendo = 그거 살게",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "E tua sorella? L'hai dimenticata di nuovo!",
+   "rd": "",
+   "ko": "여동생은? 또 까먹었네!",
+   "note": "l'hai dimenticata = 그녀를 잊었다",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  }
+ ]
+}

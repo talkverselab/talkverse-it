@@ -1,0 +1,176 @@
+{
+ "id": "l2_p4_01",
+ "level": "L2",
+ "part": 4,
+ "day": 1,
+ "draft": true,
+ "title": "경기를 놓친 루카",
+ "emoji": "⚽",
+ "scene": "셰어하우스 거실, 아침. 루카가 어젯밤 축구 경기를 보다 잠들어 결과를 모른다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Luca"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Non ci credo!",
+   "def_it": "si dice quando una cosa sembra impossibile",
+   "ko": "말도 안 돼!",
+   "turn": 1
+  },
+  {
+   "it": "Ero stanco morto dopo il lavoro.",
+   "def_it": "ero stanchissimo, non avevo più forza",
+   "ko": "일 끝나고 완전 녹초였어.",
+   "turn": 3
+  },
+  {
+   "it": "Non dirmi niente!",
+   "def_it": "non voglio sapere nulla, non parlare",
+   "ko": "아무 말도 하지 마!",
+   "turn": 5
+  },
+  {
+   "it": "Dimmi tutto.",
+   "def_it": "raccontami ogni cosa, voglio sapere",
+   "ko": "다 말해 봐.",
+   "turn": 7
+  },
+  {
+   "it": "Tre a due, all'ultimo minuto!",
+   "def_it": "il risultato è arrivato proprio alla fine",
+   "ko": "3대 2, 막판에!",
+   "turn": 8
+  },
+  {
+   "it": "La prossima volta mi svegli, ok?",
+   "def_it": "chiedi a qualcuno di non lasciarti dormire",
+   "ko": "다음엔 나 깨워 줘, 알았지?",
+   "turn": 11
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Non ci credo! Ho dormito tutta la partita.",
+   "rd": "",
+   "ko": "말도 안 돼! 경기 내내 잤어.",
+   "note": "Non ci credo = 말도 안 돼",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Davvero? Ma eri tu che volevi vederla!",
+   "rd": "",
+   "ko": "진짜? 보자고 한 건 너였잖아!",
+   "note": "eri tu che = ~한 건 너였다",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Lo so. Ero stanco morto dopo il lavoro.",
+   "rd": "",
+   "ko": "알아. 일 끝나고 완전 녹초였어.",
+   "note": "stanco morto = 녹초가 된",
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Ti ho chiamato due volte, sai?",
+   "rd": "",
+   "ko": "내가 두 번이나 불렀거든?",
+   "note": "ti ho chiamato = 너를 불렀다",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Aspetta, non dirmi niente! La guardo dopo.",
+   "rd": "",
+   "ko": "잠깐, 아무 말도 하지 마! 나중에 볼 거야.",
+   "note": "non dirmi niente = 아무 말도 하지 마",
+   "emotion": "shout",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Va bene. Non dico una parola.",
+   "rd": "",
+   "ko": "알았어. 한마디도 안 할게.",
+   "note": "una parola = 한마디",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Ok, no, dimmi tutto. Abbiamo vinto?",
+   "rd": "",
+   "ko": "아니, 그냥 다 말해. 우리 이겼어?",
+   "note": "dimmi tutto = 다 말해 봐",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Tre a due, all'ultimo minuto!",
+   "rd": "",
+   "ko": "3대 2, 막판에!",
+   "note": "all'ultimo minuto = 막판에",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Mamma mia! E io dormivo come un bambino!",
+   "rd": "",
+   "ko": "세상에! 그때 난 애기처럼 자고 있었다니!",
+   "note": "dormivo = 자고 있었다(반과거)",
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Infatti. Ti ho sentito anche dalla mia camera.",
+   "rd": "",
+   "ko": "그러게. 내 방에서도 네 코 고는 소리 들리더라.",
+   "note": "ti ho sentito = 네 소리를 들었다",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Dai! La prossima volta mi svegli, ok?",
+   "rd": "",
+   "ko": "아 진짜! 다음엔 나 깨워 줘, 알았지?",
+   "note": "mi svegli = 나를 깨워",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Promesso. Con l'acqua fredda.",
+   "rd": "",
+   "ko": "약속. 찬물로.",
+   "note": "promesso = 약속해",
+   "emotion": "amused",
+   "lemmas": []
+  }
+ ]
+}

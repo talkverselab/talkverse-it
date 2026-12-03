@@ -1,0 +1,196 @@
+{
+ "id": "l3_p6_04",
+ "level": "L3",
+ "part": 6,
+ "day": 4,
+ "draft": true,
+ "title": "친척들 선물",
+ "emoji": "🎁",
+ "scene": "로마를 떠나기 전, 키아라와 기념품 가게를 돈다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chiara"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Ci vorrà tutto il pomeriggio.",
+   "def_it": "vuol dire che servirà un pomeriggio intero",
+   "ko": "오후 내내 걸리겠다.",
+   "turn": 3
+  },
+  {
+   "it": "Ma non troppo caro.",
+   "def_it": "chiedi una cosa che non costi molto",
+   "ko": "근데 너무 비싸지 않게.",
+   "turn": 4
+  },
+  {
+   "it": "Si romperanno.",
+   "def_it": "vuol dire che quelle cose diventeranno pezzi",
+   "ko": "깨질 거야.",
+   "turn": 6
+  },
+  {
+   "it": "Non se lo metterà mai.",
+   "def_it": "vuol dire che quella persona non lo porterà mai addosso",
+   "ko": "절대 안 쓸 거야.",
+   "turn": 8
+  },
+  {
+   "it": "Va bene, lo prendo.",
+   "def_it": "decidi di comprarlo",
+   "ko": "알았어, 살게.",
+   "turn": 10
+  },
+  {
+   "it": "Ottima idea!",
+   "def_it": "si dice quando una proposta ti piace molto",
+   "ko": "좋은 생각이다!",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Allora, per chi devi comprare i regali?",
+   "rd": "",
+   "ko": "자, 누구 선물 사야 돼?",
+   "note": "regali = 선물",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Per tutti i parenti. Sono almeno quindici.",
+   "rd": "",
+   "ko": "친척 전부. 적어도 열다섯 명이야.",
+   "note": "parenti = 친척",
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Quindici? Allora ci vorrà tutto il pomeriggio.",
+   "rd": "",
+   "ko": "열다섯? 그럼 오후 내내 걸리겠다.",
+   "note": "ci vorrà = 걸릴 거다(volerci 미래)",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Per mia zia, qualcosa di romano. Ma non troppo caro.",
+   "rd": "",
+   "ko": "이모한테는 로마다운 거. 근데 너무 비싸지 않게.",
+   "note": "romano = 로마의",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Guarda questi piatti fatti a mano! Che colori!",
+   "rd": "",
+   "ko": "이 수제 접시들 봐! 색 좀 봐!",
+   "note": "fatti a mano = 손으로 만든",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Belli, ma come li porto in aereo? Si romperanno.",
+   "rd": "",
+   "ko": "예쁘다, 근데 비행기에 어떻게 들고 가? 깨질 거야.",
+   "note": "si romperanno = 깨질 거다(재귀 미래)",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Hai ragione. Allora per tuo cugino questo cappello?",
+   "rd": "",
+   "ko": "그러네. 그럼 사촌한테는 이 모자?",
+   "note": "cugino = 사촌",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Con «Roma» scritto davanti? Non se lo metterà mai.",
+   "rd": "",
+   "ko": "앞에 «로마»라고 쓰인 거? 절대 안 쓸 거야.",
+   "note": "non se lo metterà = 안 쓸 거다(재귀 미래)",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Eh, ma è un regalo. Deve fare un po' schifo.",
+   "rd": "",
+   "ko": "에이, 선물이잖아. 좀 구려야 제맛이지.",
+   "note": "fare schifo = 별로다, 구리다",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Ma che dici! Va bene, lo prendo. Quanto costa?",
+   "rd": "",
+   "ko": "무슨 소리야! 알았어, 살게. 얼마야?",
+   "note": "quanto costa = 얼마야",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Nove euro. E a tua madre cosa regali?",
+   "rd": "",
+   "ko": "9유로. 엄마한테는 뭐 선물해?",
+   "note": "regali = 선물하다",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Lei adora il caffè. Le porterò un caffè romano.",
+   "rd": "",
+   "ko": "엄마는 커피를 엄청 좋아해. 로마 커피 사 갈 거야.",
+   "note": "le porterò = 그녀에게 가져갈 거다(미래)",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Ottima idea! Lo compriamo da Marco, è più buono.",
+   "rd": "",
+   "ko": "좋은 생각이다! 마르코네서 사자, 거기가 더 맛있어.",
+   "note": "da Marco = 마르코네 가게에서",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "it": "E magari lui ti offre anche un gelato, vero?",
+   "rd": "",
+   "ko": "그리고 혹시 너한테 젤라토도 사 주겠지, 그치?",
+   "note": "magari = 혹시, 어쩌면",
+   "emotion": "teasing",
+   "lemmas": []
+  }
+ ]
+}

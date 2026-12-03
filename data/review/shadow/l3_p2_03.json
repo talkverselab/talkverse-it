@@ -1,0 +1,211 @@
+{
+ "id": "l3_p2_03",
+ "level": "L3",
+ "part": 2,
+ "day": 3,
+ "draft": true,
+ "title": "그 여자 누구야?",
+ "emoji": "😤",
+ "scene": "시내에서 다른 여자와 있는 걸 본 줄리아가 시치미를 떼며 묻는다 — 알고 보니 사촌",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [
+  "jealousy"
+ ],
+ "key_expressions": [
+  {
+   "it": "Eri in buona compagnia.",
+   "def_it": "eri con qualcuno (detto spesso con un po' di ironia)",
+   "ko": "좋은 사람이랑 있더라.",
+   "turn": 1
+  },
+  {
+   "it": "Ma sei gelosa?",
+   "def_it": "si chiede se l'altra persona prova gelosia",
+   "ko": "너 질투해?",
+   "turn": 4
+  },
+  {
+   "it": "Perché non me l'hai detto?",
+   "def_it": "si chiede perché qualcuno non ci ha informato",
+   "ko": "왜 나한테 말 안 했어?",
+   "turn": 7
+  },
+  {
+   "it": "Te l'avrei detto stasera.",
+   "def_it": "avevo intenzione di dirtelo più tardi",
+   "ko": "오늘 저녁에 말하려고 했지.",
+   "turn": 8
+  },
+  {
+   "it": "Ti dirò di più.",
+   "def_it": "si dice prima di aggiungere un'informazione importante",
+   "ko": "더 말해 줄까?",
+   "turn": 10
+  },
+  {
+   "it": "Che figura!",
+   "def_it": "si dice quando si fa una brutta impressione e ci si vergogna",
+   "ko": "창피해라!",
+   "turn": 11
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Ieri ti ho visto in centro. Eri in buona compagnia.",
+   "rd": "",
+   "ko": "어제 시내에서 너 봤어. 좋은 사람이랑 있더라.",
+   "note": "in buona compagnia = 좋은 사람과 함께",
+   "it_f": "Ieri ti ho vista in centro. Eri in buona compagnia.",
+   "rd_f": "",
+   "ko_f": "어제 시내에서 너 봤어. 좋은 사람이랑 있더라.",
+   "emotion": "stiff",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "In centro? Ah, sì! Ero con mia cugina.",
+   "rd": "",
+   "ko": "시내? 아, 맞다! 사촌이랑 있었어.",
+   "note": "cugina = 사촌(여)",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Tua cugina. Certamente. E ti tiene sempre per mano?",
+   "rd": "",
+   "ko": "네 사촌. 그렇겠지. 사촌이랑 늘 손 잡고 다녀?",
+   "note": "certamente = 물론이지(비꼼)",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Aspetta... Giulia, ma sei gelosa?",
+   "rd": "",
+   "ko": "잠깐... 줄리아, 너 질투해?",
+   "note": "geloso = 질투하는",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Io? Per niente. Ho piena fiducia in te.",
+   "rd": "",
+   "ko": "내가? 전혀. 난 너 완전 믿거든.",
+   "note": "fiducia = 믿음",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Si chiama Sofia, è venuta da Milano per due giorni.",
+   "rd": "",
+   "ko": "이름은 소피아고, 밀라노에서 이틀 놀러 왔어.",
+   "note": "è venuta = 왔다",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "E perché non me l'hai detto?",
+   "rd": "",
+   "ko": "근데 왜 나한테 말 안 했어?",
+   "note": "me l'hai detto = 나한테 말했다",
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Te l'avrei detto stasera. Volevo fartela conoscere.",
+   "rd": "",
+   "ko": "오늘 저녁에 말하려고 했지. 너한테 소개해 주고 싶었어.",
+   "note": "te l'avrei detto = 말했을 거야(조건법 과거)",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Ah. Quindi non mentivi. Era davvero tua cugina.",
+   "rd": "",
+   "ko": "아. 그러니까 거짓말 아니었구나. 진짜 사촌이었네.",
+   "note": "mentire = 거짓말하다",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Sì. E ti dirò di più: ha due figli e un marito.",
+   "rd": "",
+   "ko": "응. 그리고 더 말해 줄까? 애가 둘에 남편도 있어.",
+   "note": "ti dirò di più = 더 말해 줄게",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Va bene, ho esagerato. Scusa, che figura.",
+   "rd": "",
+   "ko": "알았어, 내가 오버했어. 미안, 창피해라.",
+   "note": "che figura = 창피해라",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Però mi piace quando sei gelosa. Sei carina.",
+   "rd": "",
+   "ko": "근데 너 질투하는 거 좋다. 귀여워.",
+   "note": "carino = 귀여운",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Smettila. E comunque stasera la conosco, tua cugina.",
+   "rd": "",
+   "ko": "그만해. 어쨌든 오늘 저녁에 네 사촌 만날 거야.",
+   "note": "smettila = 그만해",
+   "emotion": "shy",
+   "segs": [
+    [
+     "shy",
+     "Smettila."
+    ],
+    [
+     "cheerful",
+     "E comunque stasera la conosco, tua cugina."
+    ]
+   ],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "it": "Ti piacerà. È simpatica, ma non quanto te.",
+   "rd": "",
+   "ko": "마음에 들 거야. 착한데, 너만큼은 아니야.",
+   "note": "ti piacerà = 마음에 들 거야(미래)",
+   "emotion": "gentle",
+   "lemmas": []
+  }
+ ]
+}

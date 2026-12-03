@@ -1,0 +1,156 @@
+{
+ "id": "l1_p4_06",
+ "level": "L1",
+ "part": 4,
+ "day": 6,
+ "draft": true,
+ "title": "사진 먼저!",
+ "emoji": "📸",
+ "scene": "광장 벤치, 젤라토를 먹으려는 순간 키아라가 휴대폰을 든다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chiara"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Aspetta! Prima la foto!",
+   "def_it": "non mangiare ancora, devo fare la foto",
+   "ko": "잠깐! 사진 먼저!",
+   "turn": 1
+  },
+  {
+   "it": "Un momento.",
+   "def_it": "aspetta un po'",
+   "ko": "잠깐만.",
+   "turn": 3
+  },
+  {
+   "it": "Così va bene?",
+   "def_it": "chiedi se la posizione è giusta",
+   "ko": "이러면 돼?",
+   "turn": 4
+  },
+  {
+   "it": "Chiara, ma quante ne fai?",
+   "def_it": "lo dici quando l'altro fa troppe foto",
+   "ko": "대체 몇 장 찍는 거야?",
+   "turn": 6
+  },
+  {
+   "it": "Ah, scusa... già fatto!",
+   "def_it": "l'ho già fatto, è troppo tardi",
+   "ko": "아, 미안... 벌써 했어!",
+   "turn": 9
+  },
+  {
+   "it": "Chiara! Ma dai!",
+   "def_it": "ma dai = non ci credo, non si fa",
+   "ko": "아 진짜!",
+   "turn": 10
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Aspetta! Prima la foto!",
+   "rd": "",
+   "ko": "잠깐! 사진 먼저!",
+   "note": "la foto = 사진",
+   "emotion": "shout",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Ancora? Ma io voglio mangiare!",
+   "rd": "",
+   "ko": "또? 나 먹고 싶단 말이야!",
+   "note": "ancora = 또",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Un momento. Mettiti un po' più qua.",
+   "rd": "",
+   "ko": "잠깐만. 조금 더 이쪽으로 와 봐.",
+   "note": "mettiti qua = 이쪽에 서",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Così va bene?",
+   "rd": "",
+   "ko": "이러면 돼?",
+   "note": "così = 이렇게",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Sì! No, aspetta, un'altra.",
+   "rd": "",
+   "ko": "좋아! 아, 잠깐, 한 장 더.",
+   "note": "un'altra = 하나 더",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Chiara, ma quante ne fai?",
+   "rd": "",
+   "ko": "키아라, 대체 몇 장 찍는 거야?",
+   "note": "quante ne fai = 몇 개나 하는 거야",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Le mando a tutti i miei amici!",
+   "rd": "",
+   "ko": "내 친구들한테 다 보낼 거야!",
+   "note": "mandare = 보내다",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Va bene, ma la seconda no!",
+   "rd": "",
+   "ko": "알았어, 근데 두 번째 건 안 돼!",
+   "note": "la seconda = 두 번째 것",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Ah, scusa... già fatto!",
+   "rd": "",
+   "ko": "아, 미안... 벌써 보냈어!",
+   "note": "già fatto = 벌써 했어",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Chiara! Ma dai!",
+   "rd": "",
+   "ko": "키아라! 아 진짜!",
+   "note": "ma dai = 아 진짜, 말도 안 돼",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  }
+ ]
+}

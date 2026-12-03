@@ -1,0 +1,176 @@
+{
+ "id": "l2_p5_02",
+ "level": "L2",
+ "part": 5,
+ "day": 2,
+ "draft": true,
+ "title": "돈 먹는 커피 머신",
+ "emoji": "🏢",
+ "scene": "사무실 복도 커피 자판기 앞. 동료 사라가 또 동전을 잃었다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Sara"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Non funziona di nuovo!",
+   "def_it": "la macchina non va, un'altra volta",
+   "ko": "또 안 돼!",
+   "turn": 1
+  },
+  {
+   "it": "È arrivato il capo proprio in quel momento.",
+   "def_it": "il capo è venuto nel momento sbagliato",
+   "ko": "딱 그때 팀장님이 왔어.",
+   "turn": 5
+  },
+  {
+   "it": "Mi ha guardato e se n'è andato.",
+   "def_it": "ha visto e poi è andato via senza parlare",
+   "ko": "날 보더니 그냥 가셨어.",
+   "turn": 7
+  },
+  {
+   "it": "Meglio così.",
+   "def_it": "è una cosa buona, va bene così",
+   "ko": "차라리 잘됐네.",
+   "turn": 8
+  },
+  {
+   "it": "Sei un angelo!",
+   "def_it": "si dice a una persona molto gentile",
+   "ko": "너 천사다!",
+   "turn": 11
+  },
+  {
+   "it": "Lungo, mi raccomando.",
+   "def_it": "ti chiedo con forza di non dimenticare",
+   "ko": "연하게, 꼭이야.",
+   "turn": 11
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Non funziona di nuovo! Ho messo un euro!",
+   "rd": "",
+   "ko": "또 안 돼! 1유로 넣었는데!",
+   "note": "non funziona = 작동 안 해",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Di nuovo? Ieri mi ha mangiato due euro.",
+   "rd": "",
+   "ko": "또? 어제 나한테서도 2유로 먹었어.",
+   "note": "mi ha mangiato = 내 걸 먹었다",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Questa macchina ci odia.",
+   "rd": "",
+   "ko": "이 기계 우리 싫어해.",
+   "note": "ci odia = 우리를 미워해",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Hai provato a darle un colpo?",
+   "rd": "",
+   "ko": "한 대 쳐 봤어?",
+   "note": "darle un colpo = 그걸 한 대 치다",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Sì, ma è arrivato il capo proprio in quel momento.",
+   "rd": "",
+   "ko": "응, 근데 딱 그때 팀장님이 왔어.",
+   "note": "proprio in quel momento = 바로 그때",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "No! E cosa ha detto?",
+   "rd": "",
+   "ko": "안 돼! 그래서 뭐라셨어?",
+   "note": "cosa ha detto = 뭐라고 했어",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Niente. Mi ha guardato e se n'è andato.",
+   "rd": "",
+   "ko": "아무 말도. 날 보더니 그냥 가셨어.",
+   "note": "se n'è andato = 가 버렸다",
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Meglio così. Dai, scendiamo al bar.",
+   "rd": "",
+   "ko": "차라리 잘됐네. 자, 아래 바로 내려가자.",
+   "note": "meglio così = 차라리 잘됐다",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Non posso. Alle dieci ho un appuntamento col capo.",
+   "rd": "",
+   "ko": "못 가. 10시에 팀장님이랑 약속 있어.",
+   "note": "alle dieci = 10시에",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Allora ti porto io un caffè.",
+   "rd": "",
+   "ko": "그럼 내가 커피 갖다줄게.",
+   "note": "ti porto = 너한테 갖다줄게",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Sei un angelo! Lungo, mi raccomando.",
+   "rd": "",
+   "ko": "너 천사다! 연하게, 꼭이야.",
+   "note": "mi raccomando = 꼭 부탁해",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Va bene. Ma lo paghi tu, eh.",
+   "rd": "",
+   "ko": "알았어. 근데 돈은 네가 내.",
+   "note": "lo paghi tu = 그건 네가 내",
+   "emotion": "amused",
+   "lemmas": []
+  }
+ ]
+}

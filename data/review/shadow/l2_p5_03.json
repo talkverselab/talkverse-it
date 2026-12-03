@@ -1,0 +1,182 @@
+{
+ "id": "l2_p5_03",
+ "level": "L2",
+ "part": 5,
+ "day": 3,
+ "draft": true,
+ "title": "퇴근 뒤 한잔",
+ "emoji": "🍹",
+ "scene": "퇴근 뒤 광장의 바. 줄리아와 학습자가 힘든 하루를 털어놓는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Che giornata!",
+   "def_it": "si dice dopo un giorno lungo e difficile",
+   "ko": "무슨 하루가 이래!",
+   "turn": 1
+  },
+  {
+   "it": "Non ne posso più.",
+   "def_it": "sono troppo stanco, non ce la faccio",
+   "ko": "더는 못 버티겠어.",
+   "turn": 2
+  },
+  {
+   "it": "Cos'è successo?",
+   "def_it": "chiedi che cosa è capitato",
+   "ko": "무슨 일 있었어?",
+   "turn": 3
+  },
+  {
+   "it": "E tu cosa gli hai detto?",
+   "def_it": "chiedi la risposta che hai dato a lui",
+   "ko": "그래서 넌 뭐라고 했어?",
+   "turn": 5
+  },
+  {
+   "it": "Dai, non prendermi in giro.",
+   "def_it": "non ridere di me, non scherzare su di me",
+   "ko": "아, 놀리지 마.",
+   "turn": 8
+  },
+  {
+   "it": "Questo giro lo pago io.",
+   "def_it": "questa volta pago io da bere per tutti",
+   "ko": "이번 건 내가 낼게.",
+   "turn": 9
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Finalmente! Che giornata! Sei stanco?",
+   "it_f": "Finalmente! Che giornata! Sei stanca?",
+   "rd": "",
+   "rd_f": "",
+   "ko": "드디어! 무슨 하루가 이래! 피곤해?",
+   "ko_f": "드디어! 무슨 하루가 이래! 피곤해?",
+   "note": "che giornata = 정말 힘든 하루",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Tantissimo. Non ne posso più.",
+   "rd": "",
+   "ko": "엄청. 더는 못 버티겠어.",
+   "note": "non ne posso più = 더는 못 참아",
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Cos'è successo? Il solito capo?",
+   "rd": "",
+   "ko": "무슨 일 있었어? 또 그 팀장?",
+   "note": "il solito = 늘 그",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Sì. Mi ha dato tre lavori in un'ora.",
+   "rd": "",
+   "ko": "응. 한 시간에 일을 세 개나 줬어.",
+   "note": "mi ha dato = 나한테 줬다",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Mamma mia. E tu cosa gli hai detto?",
+   "rd": "",
+   "ko": "세상에. 그래서 넌 뭐라고 했어?",
+   "note": "gli hai detto = 그에게 말했다",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Niente. Ho detto: \"Certo, capo!\"",
+   "rd": "",
+   "ko": "아무 말도. '물론이죠, 팀장님!' 했지.",
+   "note": "Certo = 물론이죠",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Bravo! Il re del coraggio!",
+   "it_f": "Brava! La regina del coraggio!",
+   "rd": "",
+   "rd_f": "",
+   "ko": "잘했다! 용기의 왕이네!",
+   "ko_f": "잘했다! 용기의 여왕이네!",
+   "note": "il re = 왕",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Dai, non prendermi in giro.",
+   "rd": "",
+   "ko": "아, 놀리지 마.",
+   "note": "prendere in giro = 놀리다",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Scherzo. Questo giro lo pago io.",
+   "rd": "",
+   "ko": "농담이야. 이번 건 내가 낼게.",
+   "note": "questo giro = 이번 차례",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Davvero? Allora prendo la cosa più cara.",
+   "rd": "",
+   "ko": "진짜? 그럼 제일 비싼 거 시킨다.",
+   "note": "la cosa più cara = 제일 비싼 것",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Ehi! Ho detto un giro, non una cena!",
+   "rd": "",
+   "ko": "야! 한 잔이랬지, 저녁 산다곤 안 했어!",
+   "note": "un giro = 한 차례",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Va bene, va bene. Un'acqua e basta.",
+   "rd": "",
+   "ko": "알았어, 알았어. 물 한 잔이면 돼.",
+   "note": "e basta = 그거면 돼",
+   "emotion": "cheerful",
+   "lemmas": []
+  }
+ ]
+}

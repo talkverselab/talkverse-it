@@ -1,0 +1,186 @@
+{
+ "id": "l3_p5_04",
+ "level": "L3",
+ "part": 5,
+ "day": 4,
+ "draft": true,
+ "title": "오후 아르바이트 면접",
+ "emoji": "🍦",
+ "scene": "젤라토 가게 문에 붙은 구인 안내를 보고 들어가 주인과 이야기한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Signora Bruna"
+ },
+ "register": "formal",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Ha già lavorato in un negozio?",
+   "def_it": "chiedi con il Lei se l'altro ha esperienza in un negozio",
+   "ko": "가게에서 일해 보셨어요?",
+   "turn": 3
+  },
+  {
+   "it": "Forse anche troppo, a dire la verità.",
+   "def_it": "vuol dire: se devo essere sincero, forse esagero",
+   "ko": "솔직히 너무 좋아할지도요.",
+   "turn": 6
+  },
+  {
+   "it": "Le condizioni sono queste.",
+   "def_it": "presenti le regole del lavoro",
+   "ko": "조건은 이래요.",
+   "turn": 9
+  },
+  {
+   "it": "Ci sarà tanta gente?",
+   "def_it": "chiedi se arriveranno molte persone",
+   "ko": "사람 많겠죠?",
+   "turn": 10
+  },
+  {
+   "it": "Non si preoccupi.",
+   "def_it": "con il Lei: non avere paura, va tutto bene",
+   "ko": "걱정 마세요.",
+   "turn": 11
+  },
+  {
+   "it": "Vediamo come va.",
+   "def_it": "proponi di provare e poi decidere",
+   "ko": "어떤지 한번 봅시다.",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Salve. Lei è qui per il lavoro di pomeriggio?",
+   "rd": "",
+   "ko": "안녕하세요. 오후 일 때문에 오셨죠?",
+   "note": "di pomeriggio = 오후의",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Sì, esatto. Ho visto il cartello sulla porta.",
+   "rd": "",
+   "ko": "네, 안녕하세요. 문에 붙은 안내문 봤어요.",
+   "note": "cartello = 안내문, 표지",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Bene. Ha già lavorato in un negozio?",
+   "rd": "",
+   "ko": "좋아요. 가게에서 일해 보셨어요?",
+   "note": "ha lavorato = 일해 봤다(근과거)",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "In un bar, l'estate scorsa. Per tre mesi.",
+   "rd": "",
+   "ko": "카페에서요, 작년 여름에. 석 달 동안요.",
+   "note": "l'estate scorsa = 작년 여름",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Qui è simile, ma con il gelato. Le piace?",
+   "rd": "",
+   "ko": "여기도 비슷한데 젤라토예요. 좋아하세요?",
+   "note": "simile = 비슷한",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Moltissimo. Forse anche troppo, a dire la verità.",
+   "rd": "",
+   "ko": "엄청요. 솔직히 너무 좋아할지도요.",
+   "note": "a dire la verità = 솔직히 말하면",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Allora attenzione: se ne mangia uno, lo paga.",
+   "rd": "",
+   "ko": "그럼 조심하세요. 하나 드시면 계산하셔야 해요.",
+   "note": "se ne mangia uno = 그걸 하나 먹으면(ne)",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Ah, allora a fine estate le dovrò dei soldi io.",
+   "rd": "",
+   "ko": "아, 그럼 여름 끝나면 제가 돈을 드려야겠네요.",
+   "note": "le dovrò = 당신께 빚질 거다(미래)",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Le condizioni sono queste: quattro ore, cinque giorni su sette.",
+   "rd": "",
+   "ko": "조건은 이래요. 하루 네 시간, 일주일에 닷새.",
+   "note": "condizioni = 조건",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Va benissimo. La sera ci sarà tanta gente?",
+   "rd": "",
+   "ko": "아주 좋아요. 저녁엔 사람 많겠죠?",
+   "note": "ci sarà = 있을 거다(ci+미래)",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Tantissima. Ma si abituerà presto, non si preoccupi.",
+   "rd": "",
+   "ko": "엄청요. 그래도 금방 익숙해지실 거예요, 걱정 마세요.",
+   "note": "si abituerà = 익숙해질 거다(Lei)",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Quindi avrei la possibilità di provare?",
+   "rd": "",
+   "ko": "그럼 제가 한번 해 볼 수 있을까요?",
+   "note": "avrei = 가질 수 있을까(조건법)",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Venga domani alle tre. Vediamo come va.",
+   "rd": "",
+   "ko": "내일 세 시에 오세요. 어떤지 한번 봅시다.",
+   "note": "venga = 오세요(Lei 명령)",
+   "emotion": "cheerful",
+   "lemmas": []
+  }
+ ]
+}

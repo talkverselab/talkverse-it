@@ -1,0 +1,167 @@
+{
+ "id": "l1_p5_03",
+ "level": "L1",
+ "part": 5,
+ "day": 3,
+ "draft": true,
+ "title": "퇴근 후 한잔",
+ "emoji": "🍷",
+ "scene": "저녁 일곱 시 사무실, 동료 다비데가 가방을 메며 묻는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Davide"
+ },
+ "register": "casual",
+ "flags": [
+  "alcohol"
+ ],
+ "key_expressions": [
+  {
+   "it": "Andiamo a bere qualcosa?",
+   "def_it": "invito per un bicchiere dopo il lavoro",
+   "ko": "한잔하러 갈래?",
+   "turn": 1
+  },
+  {
+   "it": "Sì, ti prego. Sono morto.",
+   "def_it": "sono stanchissimo",
+   "ko": "응, 제발. 나 죽겠어.",
+   "turn": 2
+  },
+  {
+   "it": "Pure io. Che giorno, oggi!",
+   "def_it": "anche per me oggi è stato pesante",
+   "ko": "나도. 오늘 진짜 무슨 날이냐!",
+   "turn": 3
+  },
+  {
+   "it": "Meno male, non ho mangiato niente.",
+   "def_it": "meno male = per fortuna",
+   "ko": "다행이다, 아무것도 안 먹었거든.",
+   "turn": 6
+  },
+  {
+   "it": "Domani si lavora.",
+   "def_it": "domani dobbiamo lavorare, quindi poco",
+   "ko": "내일 일해야 돼.",
+   "turn": 7
+  },
+  {
+   "it": "Come l'ultima volta?",
+   "def_it": "come quella volta prima di questa",
+   "ko": "지난번처럼?",
+   "turn": 9
+  },
+  {
+   "it": "Lascia stare quella sera!",
+   "def_it": "non parlare di quella sera",
+   "ko": "그날 저녁 얘기는 하지 마!",
+   "turn": 10
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Finito per oggi? Andiamo a bere qualcosa?",
+   "rd": "",
+   "ko": "오늘 끝났어? 한잔하러 갈래?",
+   "note": "bere qualcosa = 한잔하다",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Sì, ti prego. Sono morto.",
+   "rd": "",
+   "ko": "응, 제발. 나 죽겠어.",
+   "note": "sono morto = 죽겠다(너무 피곤)",
+   "emotion": "sad",
+   "lemmas": [],
+   "it_f": "Sì, ti prego. Sono morta.",
+   "rd_f": "",
+   "ko_f": "응, 제발. 나 죽겠어."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Pure io. Che giorno, oggi!",
+   "rd": "",
+   "ko": "나도. 오늘 진짜 무슨 날이냐!",
+   "note": "che giorno = 무슨 날이야",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Dove andiamo? Quel posto qui sotto?",
+   "rd": "",
+   "ko": "어디 가? 여기 밑에 거기?",
+   "note": "qui sotto = 여기 아래",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Sì, quello piccolo. Si mangia anche bene.",
+   "rd": "",
+   "ko": "응, 그 작은 데. 먹을 것도 괜찮아.",
+   "note": "si mangia bene = 음식이 괜찮다",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Meno male, non ho mangiato niente.",
+   "rd": "",
+   "ko": "다행이다, 아무것도 안 먹었거든.",
+   "note": "meno male = 다행이다",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Ma solo uno, eh. Domani si lavora.",
+   "rd": "",
+   "ko": "근데 딱 한 잔이야. 내일 일해야 돼.",
+   "note": "domani si lavora = 내일 일한다",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Sì, sì. Uno solo.",
+   "rd": "",
+   "ko": "응응. 딱 한 잔.",
+   "note": "uno solo = 딱 하나",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Come l'ultima volta?",
+   "rd": "",
+   "ko": "지난번처럼?",
+   "note": "l'ultima volta = 지난번",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Lascia stare quella sera!",
+   "rd": "",
+   "ko": "그날 저녁 얘기는 하지 마!",
+   "note": "lascia stare = 그만둬, 꺼내지 마",
+   "emotion": "flustered",
+   "lemmas": []
+  }
+ ]
+}

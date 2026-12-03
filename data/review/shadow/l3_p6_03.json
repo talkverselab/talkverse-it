@@ -1,0 +1,196 @@
+{
+ "id": "l3_p6_03",
+ "level": "L3",
+ "part": 6,
+ "day": 3,
+ "draft": true,
+ "title": "벼룩시장 흥정",
+ "emoji": "🖼️",
+ "scene": "일요일 아침 벼룩시장, 오래된 작은 그림 하나가 눈에 들어온다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Venditore"
+ },
+ "register": "formal",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "L'arte non si compra a metri.",
+   "def_it": "vuol dire che un'opera non vale per la sua grandezza",
+   "ko": "예술은 크기로 사는 게 아니에요.",
+   "turn": 4
+  },
+  {
+   "it": "Di più non posso.",
+   "def_it": "vuol dire che quella è la tua cifra massima",
+   "ko": "더는 안 돼요.",
+   "turn": 7
+  },
+  {
+   "it": "Settanta, ultimo prezzo.",
+   "def_it": "il venditore dice che non scenderà più",
+   "ko": "70, 마지막 가격이에요.",
+   "turn": 8
+  },
+  {
+   "it": "Mi vuole rovinare?",
+   "def_it": "si dice per scherzo quando l'offerta è troppo bassa",
+   "ko": "저 망하게 하시려고요?",
+   "turn": 8
+  },
+  {
+   "it": "Se è un ricordo di famiglia, non lo prendo.",
+   "def_it": "non vuoi portare via una cosa importante per la sua famiglia",
+   "ko": "가족 추억이 담긴 거면 안 살게요.",
+   "turn": 11
+  },
+  {
+   "it": "Allora siamo d'accordo.",
+   "def_it": "vuol dire che avete trovato un accordo",
+   "ko": "그럼 합의 본 거죠.",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Scusi, quanto costa quel quadro piccolo in basso?",
+   "rd": "",
+   "ko": "저기요, 저 밑에 있는 작은 그림 얼마예요?",
+   "note": "in basso = 아래쪽에",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Quello? È antico, sa. Cento euro.",
+   "rd": "",
+   "ko": "저거요? 오래된 거예요. 100유로요.",
+   "note": "antico = 오래된, 옛날의",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Cento? Ma è grande come un libro!",
+   "rd": "",
+   "ko": "100유로요? 책만 한데요!",
+   "note": "grande come = ~만 한",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "L'arte non si compra a metri, sa.",
+   "rd": "",
+   "ko": "예술은 크기로 사는 게 아니에요.",
+   "note": "a metri = 미터 단위로",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Giusto. Ma il mio portafoglio sì.",
+   "rd": "",
+   "ko": "맞아요. 근데 제 지갑은 크기로 사거든요.",
+   "note": "portafoglio = 지갑",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Ah, questa è buona! Va bene, per Lei ottanta.",
+   "rd": "",
+   "ko": "하, 그거 좋네요! 좋아요, 손님께는 80.",
+   "note": "per Lei = 손님에게는",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Ne avrei cinquanta. Di più non posso.",
+   "rd": "",
+   "ko": "50유로 정도 있는데요. 더는 안 돼요.",
+   "note": "ne avrei = 그만큼 있을 텐데(ne+조건법)",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Cinquanta? Mi vuole rovinare? Settanta, ultimo prezzo.",
+   "rd": "",
+   "ko": "50? 저 망하게 하시려고요? 70, 마지막 가격이에요.",
+   "note": "ultimo prezzo = 마지막 가격",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Sessanta, e prendo anche quel cappello vecchio.",
+   "rd": "",
+   "ko": "60, 그럼 저 낡은 모자도 살게요.",
+   "note": "cappello = 모자",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Il cappello? Era di mio nonno, eppure va bene.",
+   "rd": "",
+   "ko": "모자요? 할아버지 거였는데, 그래도 좋아요.",
+   "note": "eppure = 그래도, 그런데도",
+   "emotion": "surprised",
+   "lemmas": [],
+   "segs": [
+    [
+     "surprised",
+     "Il cappello? Era di mio nonno,"
+    ],
+    [
+     "sad",
+     "eppure va bene."
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Se è un ricordo di famiglia, non lo prendo.",
+   "rd": "",
+   "ko": "가족 추억이 담긴 거면 안 살게요.",
+   "note": "ricordo = 추억, 기억",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Non si preoccupi, mio nonno ne aveva trenta.",
+   "rd": "",
+   "ko": "걱정 마세요, 우리 할아버지는 서른 개나 있었어요.",
+   "note": "ne aveva trenta = 그걸 서른 개 갖고 있었다(ne)",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "it": "Allora siamo d'accordo. Sessanta per tutti e due.",
+   "rd": "",
+   "ko": "그럼 합의 본 거죠. 둘 다 해서 60.",
+   "note": "tutti e due = 둘 다",
+   "emotion": "cheerful",
+   "lemmas": []
+  }
+ ]
+}

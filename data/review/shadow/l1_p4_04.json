@@ -1,0 +1,140 @@
+{
+ "id": "l1_p4_04",
+ "level": "L1",
+ "part": 4,
+ "day": 4,
+ "draft": true,
+ "title": "바에서 책 읽기",
+ "emoji": "📖",
+ "scene": "단골 바, 학습자가 책을 펴 놓자 바리스타 마르코가 말을 건다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marco"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Sempre con un libro, tu.",
+   "def_it": "lo dici a chi ha un libro in mano ogni volta",
+   "ko": "넌 맨날 책 들고 있네.",
+   "turn": 1
+  },
+  {
+   "it": "Non riesco a lasciarlo.",
+   "def_it": "mi piace troppo, non posso smettere",
+   "ko": "손에서 못 놓겠어.",
+   "turn": 2
+  },
+  {
+   "it": "Che storia è?",
+   "def_it": "chiedi di cosa parla",
+   "ko": "무슨 이야기야?",
+   "turn": 3
+  },
+  {
+   "it": "Non l'ho ancora finito.",
+   "def_it": "devo ancora arrivare alla fine",
+   "ko": "아직 다 못 읽었어.",
+   "turn": 6
+  },
+  {
+   "it": "Allora quando lo finisci, me lo dai?",
+   "def_it": "chiedi di avere la cosa dopo l'altro",
+   "ko": "그럼 다 읽으면 나 줄래?",
+   "turn": 7
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Sempre con un libro, tu.",
+   "rd": "",
+   "ko": "넌 맨날 책 들고 있네.",
+   "note": "il libro = 책",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Eh sì. Non riesco a lasciarlo.",
+   "rd": "",
+   "ko": "응. 손에서 못 놓겠어.",
+   "note": "non riesco a ~ = ~ 못 하겠어",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Ah sì? Che storia è?",
+   "rd": "",
+   "ko": "그래? 무슨 이야기야?",
+   "note": "che storia = 무슨 이야기",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Un uomo cerca suo padre.",
+   "rd": "",
+   "ko": "한 남자가 아버지를 찾아.",
+   "note": "cercare = 찾다",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "E lo trova?",
+   "rd": "",
+   "ko": "그래서 찾아?",
+   "note": "lo trova = 그를 찾아내다",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Non lo so! Non l'ho ancora finito.",
+   "rd": "",
+   "ko": "몰라! 아직 다 못 읽었어.",
+   "note": "non l'ho ancora finito = 아직 다 못 끝냈어",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Allora quando lo finisci, me lo dai?",
+   "rd": "",
+   "ko": "그럼 다 읽으면 나 줄래?",
+   "note": "me lo dai = 그거 나 줄래",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Certo. Ma tu non leggi mai!",
+   "rd": "",
+   "ko": "물론. 근데 넌 책 안 읽잖아!",
+   "note": "leggere = 읽다",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Vero. Però le storie mi piacciono.",
+   "rd": "",
+   "ko": "맞아. 근데 이야기는 좋아해.",
+   "note": "mi piacciono = 좋아해(여럿)",
+   "emotion": "amused",
+   "lemmas": []
+  }
+ ]
+}
