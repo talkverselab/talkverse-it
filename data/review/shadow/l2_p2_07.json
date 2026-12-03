@@ -1,0 +1,185 @@
+{
+ "id": "l2_p2_07",
+ "level": "L2",
+ "part": 2,
+ "day": 7,
+ "draft": true,
+ "title": "달밤의 보트",
+ "emoji": "🌙",
+ "scene": "여름밤, 줄리아와 호수에서 작은 보트를 빌려 탔다. 달이 유난히 밝다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Guarda che luna stasera!",
+   "def_it": "inviti qualcuno a guardare il cielo perché è molto bello",
+   "ko": "오늘 달 좀 봐!",
+   "turn": 1
+  },
+  {
+   "it": "Non ti alzare, ti prego!",
+   "def_it": "chiedi a qualcuno di restare seduto",
+   "ko": "제발 일어나지 마!",
+   "turn": 6
+  },
+  {
+   "it": "Non voglio rischiare.",
+   "def_it": "dici che preferisci non fare una cosa che può finire male",
+   "ko": "위험한 짓은 안 할게.",
+   "turn": 7
+  },
+  {
+   "it": "Con te non ho paura.",
+   "def_it": "dici che vicino a questa persona ti senti sicuro",
+   "ko": "너랑 있으면 안 무서워.",
+   "turn": 8
+  },
+  {
+   "it": "Hai qualcosa nei capelli.",
+   "def_it": "dici che c'è una piccola cosa sulla testa dell'altro",
+   "ko": "머리에 뭐 묻었어.",
+   "turn": 9
+  },
+  {
+   "it": "Torniamo indietro?",
+   "def_it": "proponi di tornare al punto da dove siete partiti",
+   "ko": "이제 돌아갈까?",
+   "turn": 11
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Guarda che luna stasera! Sembra vicina.",
+   "rd": "",
+   "ko": "오늘 달 좀 봐! 엄청 가까워 보여.",
+   "note": "luna = 달",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Bellissima. E in barca siamo soli… che silenzio!",
+   "rd": "",
+   "ko": "진짜 예쁘다. 배에는 우리 둘뿐이고… 정말 조용하네!",
+   "note": "barca = 배, 보트",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Sei comodo? Hai una faccia strana.",
+   "it_f": "Sei comoda? Hai una faccia strana.",
+   "rd": "",
+   "rd_f": "",
+   "ko": "자리 편해? 표정이 이상한데.",
+   "ko_f": "자리 편해? 표정이 이상한데.",
+   "note": "comodo = 편안한",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Insomma. Io non so nuotare, te l'ho detto?",
+   "rd": "",
+   "ko": "글쎄. 나 수영 못 해, 내가 말했던가?",
+   "note": "nuotare = 수영하다",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Davvero? Tranquillo, qui si tocca il fondo.",
+   "it_f": "Davvero? Tranquilla, qui si tocca il fondo.",
+   "rd": "",
+   "rd_f": "",
+   "ko": "진짜? 걱정 마, 여긴 발이 바닥에 닿아.",
+   "ko_f": "진짜? 걱정 마, 여긴 발이 바닥에 닿아.",
+   "note": "fondo = 바닥",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Allora non ti alzare, ti prego!",
+   "rd": "",
+   "ko": "그럼 제발 일어나지 마!",
+   "note": "alzarsi = 일어나다",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Va bene, non voglio rischiare. Resto qui vicino a te.",
+   "rd": "",
+   "ko": "알았어, 위험한 짓은 안 할게. 네 옆에 가만히 있을게.",
+   "note": "rischiare = 위험을 무릅쓰다",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Meglio. Con te non ho paura di nulla.",
+   "rd": "",
+   "ko": "그게 낫지. 너랑 있으면 아무것도 안 무서워.",
+   "note": "avere paura = 무서워하다",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Che dolce. Aspetta, hai qualcosa nei capelli.",
+   "rd": "",
+   "ko": "다정하기는. 잠깐, 머리에 뭐 묻었어.",
+   "note": "capelli = 머리카락",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Dove? Non spingere, la barca si muove!",
+   "rd": "",
+   "ko": "어디? 밀지 마, 배 흔들려!",
+   "note": "spingere = 밀다",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Fermo! Ecco fatto. Torniamo indietro?",
+   "it_f": "Ferma! Ecco fatto. Torniamo indietro?",
+   "rd": "",
+   "rd_f": "",
+   "ko": "가만있어! 됐다. 이제 돌아갈까?",
+   "ko_f": "가만있어! 됐다. 이제 돌아갈까?",
+   "note": "indietro = 뒤로, 되돌아",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Ancora cinque minuti. Chissà quando torna una luna così.",
+   "rd": "",
+   "ko": "오 분만 더. 이런 달이 또 언제 뜰지 모르잖아.",
+   "note": "chissà = 누가 알겠어",
+   "emotion": "shy",
+   "lemmas": []
+  }
+ ]
+}

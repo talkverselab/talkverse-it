@@ -29,7 +29,7 @@ def ask(ep):
 
 def todo():
     # 쓰는 중인 편은 건너뛴다: 마지막 수정 뒤 15분이 지난 편만(검사·고치기가 끝난 편)
-    return [f for f in sorted(glob.glob(f'{D}/*.json')) if not os.path.exists(f'{P}/{os.path.basename(f)}') and time.time() - os.path.getmtime(f) > 900]
+    return [f for f in sorted(glob.glob(f'{D}/*.json')) if not os.path.exists(f'{P}/{os.path.basename(f)}') and (os.path.exists(f'{D}/.done') or time.time() - os.path.getmtime(f) > 900)]
 
 
 while True:

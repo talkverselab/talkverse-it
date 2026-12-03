@@ -1,0 +1,176 @@
+{
+ "id": "l2_p1_09",
+ "level": "L2",
+ "part": 1,
+ "day": 9,
+ "draft": true,
+ "title": "혼자 춤추는 집주인",
+ "emoji": "🕺",
+ "scene": "키아라가 데려간 토요일 홈파티. 아는 사람이 하나도 없다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chiara"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Chi è il padrone di casa?",
+   "def_it": "chiedi chi abita lì e ha invitato tutti",
+   "ko": "집주인이 누구야?",
+   "turn": 2
+  },
+  {
+   "it": "Vai a salutare, dai!",
+   "def_it": "dici a un amico di andare a dire ciao a qualcuno",
+   "ko": "가서 인사해, 얼른!",
+   "turn": 5
+  },
+  {
+   "it": "Ti capita spesso una festa così?",
+   "def_it": "chiedi se una cosa succede molte volte",
+   "ko": "이런 파티 자주 있어?",
+   "turn": 8
+  },
+  {
+   "it": "Non ho voglia di ballare.",
+   "def_it": "non mi va di ballare adesso",
+   "ko": "춤출 기분 아니야.",
+   "turn": 10
+  },
+  {
+   "it": "Mica devi ballare bene!",
+   "def_it": "non è necessario essere bravi a ballare",
+   "ko": "누가 잘 추래!",
+   "turn": 11
+  },
+  {
+   "it": "Ti faccio incontrare un po' di gente.",
+   "def_it": "ti presento alcune persone",
+   "ko": "사람들 좀 소개해 줄게.",
+   "turn": 1
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "{name}, vieni! Ti faccio incontrare un po' di gente.",
+   "rd": "",
+   "ko": "{name}, 이리 와! 사람들 좀 소개해 줄게.",
+   "note": "incontrare = 만나다",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Aspetta. Chi è il padrone di casa?",
+   "rd": "",
+   "ko": "잠깐만. 집주인이 누구야?",
+   "note": "padrone di casa = 집주인",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Quello che balla da solo in sala.",
+   "rd": "",
+   "ko": "거실에서 혼자 춤추는 저 사람.",
+   "note": "sala = 거실, 홀",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Balla male, ma con tanto cuore.",
+   "rd": "",
+   "ko": "못 추는데, 마음만은 가득하네.",
+   "note": "con cuore = 진심을 담아",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "È un mio collega. Vai a salutare, dai!",
+   "rd": "",
+   "ko": "내 동료야. 가서 인사해, 얼른!",
+   "note": "salutare = 인사하다",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "E quei due ospiti che parlano inglese?",
+   "rd": "",
+   "ko": "영어로 얘기하는 저 손님 둘은?",
+   "note": "ospite = 손님",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Lei è francese, lui americano. Simpatici!",
+   "rd": "",
+   "ko": "여자는 프랑스 사람, 남자는 미국 사람. 재밌는 사람들이야!",
+   "note": "francese = 프랑스 사람",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Ti capita spesso una festa così?",
+   "rd": "",
+   "ko": "이런 파티 자주 있어?",
+   "note": "capitare = (일이) 생기다",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Ogni sabato, ma sempre in un luogo diverso.",
+   "rd": "",
+   "ko": "토요일마다, 근데 매번 다른 곳에서.",
+   "note": "luogo diverso = 다른 장소",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Bello. Però io non ho voglia di ballare.",
+   "rd": "",
+   "ko": "좋네. 근데 난 춤출 기분 아니야.",
+   "note": "aver voglia di = ~하고 싶다",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Mica devi ballare bene! Guarda lui.",
+   "rd": "",
+   "ko": "누가 잘 추래! 저 사람 봐.",
+   "note": "mica = (부정 강조) 전혀",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Va bene. Ma domani non voglio rivedere il video.",
+   "rd": "",
+   "ko": "알았어. 근데 내일 영상 다시 보긴 싫어.",
+   "note": "rivedere = 다시 보다",
+   "emotion": "amused",
+   "lemmas": []
+  }
+ ]
+}

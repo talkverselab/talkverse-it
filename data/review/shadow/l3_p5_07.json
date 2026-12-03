@@ -1,0 +1,199 @@
+{
+ "id": "l3_p5_07",
+ "level": "L3",
+ "part": 5,
+ "day": 7,
+ "draft": true,
+ "title": "방과 후 교실 첫날",
+ "emoji": "🧒",
+ "scene": "방과 후 교실 아르바이트 첫날, 동료 파올라가 아이들을 소개한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Paola"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Come si comportano di solito?",
+   "def_it": "domanda per sapere se di solito sono buoni o no",
+   "ko": "평소엔 애들이 어때?",
+   "turn": 4
+  },
+  {
+   "it": "Oggi chissà.",
+   "def_it": "nessuno sa come andrà oggi",
+   "ko": "오늘은 모르지.",
+   "turn": 5
+  },
+  {
+   "it": "Lo possiamo considerare un buon segno.",
+   "def_it": "secondo noi questo vuol dire che le cose vanno bene",
+   "ko": "좋은 신호라고 봐도 되겠네.",
+   "turn": 10
+  },
+  {
+   "it": "Ti devo informare: alle quattro arrivano i genitori.",
+   "def_it": "devo dirti una cosa che è importante sapere",
+   "ko": "알려 줄게, 네 시에 부모님들이 오셔.",
+   "turn": 11
+  },
+  {
+   "it": "Per quanto riguarda i compiti, che faccio?",
+   "def_it": "parlando dei compiti, che cosa devo fare?",
+   "ko": "숙제는 내가 어떻게 하면 돼?",
+   "turn": 12
+  },
+  {
+   "it": "Ognuno deve fare da solo.",
+   "def_it": "ogni persona deve lavorare senza aiuto",
+   "ko": "각자 혼자 해야 돼.",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Benvenuto! Questa è la tua classe: dodici bambini.",
+   "rd": "",
+   "ko": "어서 와! 여기가 네 반이야, 아이들 열두 명.",
+   "note": "classe = 반",
+   "it_f": "Benvenuta! Questa è la tua classe: dodici bambini.",
+   "rd_f": "",
+   "ko_f": "어서 와! 여기가 네 반이야, 아이들 열두 명.",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Dodici! Quanti maschi e quante femmine?",
+   "rd": "",
+   "ko": "열두 명! 남자애 몇에 여자애 몇이야?",
+   "note": "maschio = 남자아이, femmina = 여자아이",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Sette maschi e cinque femmine. Non si fermano mai!",
+   "rd": "",
+   "ko": "남자애 일곱, 여자애 다섯. 잠시도 가만히 안 있어!",
+   "note": "non si fermano mai = 잠시도 안 멈춘다",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Immagino. E come si comportano di solito?",
+   "rd": "",
+   "ko": "그렇겠지. 평소엔 애들이 어때?",
+   "note": "comportarsi = 행동하다",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Ieri si sono comportati benissimo. Oggi chissà.",
+   "rd": "",
+   "ko": "어제는 아주 얌전했어. 오늘은 모르지.",
+   "note": "si sono comportati = 행동했다(재귀 근과거)",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "C'è qualcosa che devo sapere su qualcuno?",
+   "rd": "",
+   "ko": "누구에 대해 미리 알아 둘 게 있어?",
+   "note": "sapere su = ~에 대해 알다",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Sì, Tommaso. È intelligente, ma disturba gli altri.",
+   "rd": "",
+   "ko": "응, 톰마소. 똑똑한데 다른 애들을 방해해.",
+   "note": "intelligente = 똑똑한",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Capito. Gli darò subito qualcosa da costruire.",
+   "rd": "",
+   "ko": "알겠어. 바로 뭔가 만들 거리를 줄게.",
+   "note": "costruire = 짓다, 만들다",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Poi c'è Anna: ha interesse per tutto e pone mille domande.",
+   "rd": "",
+   "ko": "그리고 안나가 있어. 뭐든 관심이 많고 질문을 천 개씩 해.",
+   "note": "porre una domanda = 질문을 하다",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Meglio così! Lo possiamo considerare un buon segno.",
+   "rd": "",
+   "ko": "그게 낫지! 좋은 신호라고 봐도 되겠네.",
+   "note": "considerare = ~라고 여기다",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Vero. Ah, ti devo informare: alle quattro arrivano i genitori.",
+   "rd": "",
+   "ko": "맞아. 아, 알려 줄게, 네 시에 부모님들이 오셔.",
+   "note": "informare = 알리다",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "E per quanto riguarda i compiti, che faccio?",
+   "rd": "",
+   "ko": "그럼 숙제는 내가 어떻게 하면 돼?",
+   "note": "per quanto riguarda = ~에 관해서는",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Aiutali, ma ognuno deve fare da solo.",
+   "rd": "",
+   "ko": "도와주되, 각자 혼자 해야 돼.",
+   "note": "ognuno = 각자",
+   "emotion": "stiff",
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "it": "Va bene. Vedremo se ne sono in grado!",
+   "rd": "",
+   "ko": "알았어. 내가 할 수 있을지 두고 보자!",
+   "note": "essere in grado = ~할 능력이 있다",
+   "emotion": "flustered",
+   "lemmas": []
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "id": "l2_p4_09",
+ "level": "L2",
+ "part": 4,
+ "day": 9,
+ "draft": true,
+ "title": "미술관보다 커피",
+ "emoji": "🖼️",
+ "scene": "미술관 전시실. 미대생 키아라가 그림 앞에서 열변을 토한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chiara"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Per me è un miracolo.",
+   "def_it": "per me è una cosa bellissima, quasi impossibile",
+   "ko": "나한텐 기적 같아.",
+   "turn": 1
+  },
+  {
+   "it": "Di che cosa tratta?",
+   "def_it": "chiedi qual è la storia o il tema",
+   "ko": "무슨 내용이야?",
+   "turn": 4
+  },
+  {
+   "it": "Mi posso avvicinare?",
+   "def_it": "chiedi se puoi andare più vicino",
+   "ko": "가까이 가도 돼?",
+   "turn": 6
+  },
+  {
+   "it": "Per esempio, guarda le mani.",
+   "def_it": "mostri una cosa per spiegare meglio",
+   "ko": "예를 들면 손을 봐.",
+   "turn": 7
+  },
+  {
+   "it": "Piuttosto, dov'è il bar?",
+   "def_it": "cambi discorso per chiedere una cosa più importante per te",
+   "ko": "그건 그렇고, 카페는 어디야?",
+   "turn": 8
+  },
+  {
+   "it": "Ti offro io.",
+   "def_it": "pago io per te",
+   "ko": "내가 살게.",
+   "turn": 11
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Guarda quest'opera! Per me è un miracolo.",
+   "rd": "",
+   "ko": "이 작품 좀 봐! 나한텐 기적 같아.",
+   "note": "opera = 작품",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Bella. Ma perché sono tutti nudi?",
+   "rd": "",
+   "ko": "예쁘네. 근데 왜 다 벗고 있어?",
+   "note": "nudo = 벗은",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "È arte! Il corpo mostra l'anima.",
+   "rd": "",
+   "ko": "예술이니까! 몸이 영혼을 보여 주는 거야.",
+   "note": "mostrare = 보여 주다",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Ah, ecco. E di che cosa tratta?",
+   "rd": "",
+   "ko": "아, 그렇구나. 무슨 내용이야?",
+   "note": "trattare di = ~을 다루다",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Di un uomo povero che sale in cielo.",
+   "rd": "",
+   "ko": "가난한 남자가 하늘로 올라가는 얘기야.",
+   "note": "salire = 올라가다",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Mi posso avvicinare? Voglio vedere meglio.",
+   "rd": "",
+   "ko": "가까이 가도 돼? 더 잘 보고 싶어.",
+   "note": "avvicinarsi = 다가가다",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Sì, ma piano. Per esempio, guarda le mani.",
+   "rd": "",
+   "ko": "응, 근데 살살. 예를 들면 손을 봐.",
+   "note": "per esempio = 예를 들면",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Sembrano vere. Piuttosto, dov'è il bar?",
+   "rd": "",
+   "ko": "진짜 같다. 그건 그렇고, 카페는 어디야?",
+   "note": "piuttosto = 그보다는",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "{name}! Siamo qui da dieci minuti!",
+   "rd": "",
+   "ko": "{name}! 우리 온 지 십 분밖에 안 됐어!",
+   "note": "da dieci minuti = 십 분째",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Dunque niente caffè fino alla fine?",
+   "rd": "",
+   "ko": "그러니까 끝날 때까지 커피 금지?",
+   "note": "dunque = 그러니까",
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Esatto. Ancora tre sale, poi ti offro io.",
+   "rd": "",
+   "ko": "정답. 전시실 세 개만 더, 그다음엔 내가 살게.",
+   "note": "sala = 전시실",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Tre sale... Va bene, allora corriamo!",
+   "rd": "",
+   "ko": "세 개… 좋아, 그럼 뛰자!",
+   "note": "correre = 뛰다",
+   "emotion": "excited",
+   "lemmas": []
+  }
+ ]
+}

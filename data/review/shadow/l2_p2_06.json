@@ -1,0 +1,179 @@
+{
+ "id": "l2_p2_06",
+ "level": "L2",
+ "part": 2,
+ "day": 6,
+ "draft": true,
+ "title": "전 남자친구의 편지",
+ "emoji": "💌",
+ "scene": "카페에서 만난 줄리아의 표정이 어둡다. 가방에서 편지 한 통을 꺼낸다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Ho ricevuto una lettera dal mio ex fidanzato.",
+   "def_it": "dici che il ragazzo di prima ti ha scritto",
+   "ko": "전 남자친구한테서 편지를 받았어.",
+   "turn": 2
+  },
+  {
+   "it": "Che senso ha?",
+   "def_it": "chiedi perché si fa una cosa che ti sembra strana",
+   "ko": "그게 무슨 의미가 있어?",
+   "turn": 3
+  },
+  {
+   "it": "Tu meriti di meglio.",
+   "def_it": "dici a una persona che deve avere qualcuno o qualcosa di più bello",
+   "ko": "넌 더 좋은 사람 만나야 해.",
+   "turn": 7
+  },
+  {
+   "it": "Non vale la pena rispondere.",
+   "def_it": "dici che è inutile scrivere una risposta",
+   "ko": "답장할 가치도 없어.",
+   "turn": 8
+  },
+  {
+   "it": "Con te mi calmo subito.",
+   "def_it": "dici che vicino a questa persona stai tranquillo",
+   "ko": "너랑 있으면 금방 마음이 가라앉아.",
+   "turn": 10
+  },
+  {
+   "it": "Non scherzare, divento rosso.",
+   "def_it": "dici che le parole dell'altro ti fanno diventare timido",
+   "ko": "놀리지 마, 얼굴 빨개져.",
+   "turn": 11
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Giulia, perché quella faccia? Che è successo?",
+   "rd": "",
+   "ko": "줄리아, 표정이 왜 그래? 무슨 일 있어?",
+   "note": "faccia = 얼굴, 표정",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Ho ricevuto una lettera dal mio ex fidanzato.",
+   "rd": "",
+   "ko": "전 남자친구한테서 편지를 받았어.",
+   "note": "ricevere = 받다",
+   "emotion": "stiff",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Una lettera di carta? Oggi? Che senso ha?",
+   "rd": "",
+   "ko": "종이 편지? 요즘 세상에? 그게 무슨 의미가 있어?",
+   "note": "lettera = 편지",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Boh. Dice che vuole tornare con me.",
+   "rd": "",
+   "ko": "몰라. 나랑 다시 만나고 싶대.",
+   "note": "tornare con = ~와 다시 사귀다",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Ah. E tu… hai già una risposta?",
+   "rd": "",
+   "ko": "아. 그래서 너는… 답은 정했어?",
+   "note": "risposta = 대답",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Certo: no! Mi ha tradita con una mia amica.",
+   "rd": "",
+   "ko": "당연하지, 싫어! 걔 내 친구랑 바람났었어.",
+   "note": "tradire = 배신하다, 바람피우다",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Che cretino! Tu meriti di meglio.",
+   "rd": "",
+   "ko": "진짜 멍청한 놈이네! 넌 더 좋은 사람 만나야 해.",
+   "note": "meritare = ~받을 자격이 있다",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Lo so. Infatti non vale la pena rispondere.",
+   "rd": "",
+   "ko": "알아. 그러니까 답장할 가치도 없어.",
+   "note": "valere la pena = ~할 가치가 있다",
+   "emotion": "stiff",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Brava. Non merita neanche un pensiero.",
+   "rd": "",
+   "ko": "잘했어. 생각해 줄 가치도 없는 애야.",
+   "note": "pensiero = 생각",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Sai una cosa? Con te mi calmo subito.",
+   "rd": "",
+   "ko": "그거 알아? 너랑 있으면 금방 마음이 가라앉아.",
+   "note": "calmarsi = 진정하다",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Davvero? Non scherzare, divento rosso.",
+   "it_f": "Davvero? Non scherzare, divento rossa.",
+   "rd": "",
+   "rd_f": "",
+   "ko": "진짜? 놀리지 마, 얼굴 빨개져.",
+   "ko_f": "진짜? 놀리지 마, 얼굴 빨개져.",
+   "note": "diventare rosso = 얼굴이 빨개지다",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Non scherzo. Dai, diciamo addio a questa lettera!",
+   "rd": "",
+   "ko": "농담 아니야. 자, 이 편지랑은 이제 안녕 하자!",
+   "note": "dire addio = 작별하다",
+   "emotion": "cheerful",
+   "lemmas": []
+  }
+ ]
+}

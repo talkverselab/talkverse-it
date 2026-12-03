@@ -1,0 +1,202 @@
+{
+ "id": "l3_p6_08",
+ "level": "L3",
+ "part": 6,
+ "day": 8,
+ "draft": true,
+ "title": "가죽 재킷을 세탁소에",
+ "emoji": "🧥",
+ "scene": "파티에서 와인을 쏟은 가죽 재킷을 세탁소에 맡긴다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Signora della lavanderia"
+ },
+ "register": "formal",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Si può pulire questa giacca di pelle?",
+   "def_it": "domanda per sapere se è possibile lavare una giacca",
+   "ko": "이 가죽 재킷 세탁되나요?",
+   "turn": 1
+  },
+  {
+   "it": "Ci tengo molto.",
+   "def_it": "è una cosa molto importante per me",
+   "ko": "저한테 아주 소중한 거예요.",
+   "turn": 9
+  },
+  {
+   "it": "Stia tranquillo.",
+   "def_it": "non si preoccupi (con Lei)",
+   "ko": "걱정 마세요.",
+   "turn": 10
+  },
+  {
+   "it": "Tornerà come nuova, vedrà.",
+   "def_it": "dopo il lavoro sembrerà appena comprata",
+   "ko": "새것처럼 돌아올 거예요, 두고 보세요.",
+   "turn": 10
+  },
+  {
+   "it": "Se è presto, facciamo prima.",
+   "def_it": "se la data è vicina, finiamo il lavoro in meno tempo",
+   "ko": "날짜가 가까우면 더 빨리 해 드릴게요.",
+   "turn": 12
+  },
+  {
+   "it": "Lo ammetto, ho aspettato troppo!",
+   "def_it": "dico che è vero: dovevo venire prima",
+   "ko": "인정해요, 너무 미뤘어요!",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Buongiorno. Si può pulire questa giacca di pelle?",
+   "rd": "",
+   "ko": "안녕하세요. 이 가죽 재킷 세탁되나요?",
+   "note": "giacca di pelle = 가죽 재킷",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Vediamo. Qui è molto sporca. Che cos'è, vino?",
+   "rd": "",
+   "ko": "어디 봐요. 여기가 많이 더럽네요. 뭐예요, 와인?",
+   "note": "sporco = 더러운",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Vino rosso. Mi è caduto un bicchiere a una festa.",
+   "rd": "",
+   "ko": "레드 와인이에요. 파티에서 잔을 떨어뜨렸어요.",
+   "note": "mi è caduto = 내가 떨어뜨렸다",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Mi spiace, ma con questa specie di pelle c'è un rischio.",
+   "rd": "",
+   "ko": "죄송하지만, 이런 종류 가죽은 위험이 좀 있어요.",
+   "note": "specie = 종류",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Che rischio? Può perdere il colore?",
+   "rd": "",
+   "ko": "무슨 위험이요? 색이 빠질 수 있나요?",
+   "note": "perdere il colore = 색이 빠지다",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Il colore no. Ma può cambiare un po' forma.",
+   "rd": "",
+   "ko": "색은 아니에요. 근데 모양이 조금 변할 수 있어요.",
+   "note": "forma = 모양",
+   "emotion": "stiff",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Capisco. E quanto durerà il lavoro?",
+   "rd": "",
+   "ko": "그렇군요. 작업은 얼마나 걸릴까요?",
+   "note": "durare = 걸리다, 지속되다",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Una settimana. La puliamo a mano, piano piano.",
+   "rd": "",
+   "ko": "일주일이요. 손으로 천천히 닦거든요.",
+   "note": "a mano = 손으로",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Va bene, tentiamo. Ci tengo molto, è un regalo.",
+   "rd": "",
+   "ko": "좋아요, 해 보죠. 저한테 아주 소중한 거예요, 선물이라서요.",
+   "note": "tenerci = 소중히 여기다",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Stia tranquillo. Tornerà come nuova, vedrà.",
+   "rd": "",
+   "ko": "걱정 마세요. 새것처럼 돌아올 거예요, 두고 보세요.",
+   "note": "tornerà = 돌아올 것이다(미래)",
+   "it_f": "Stia tranquilla. Tornerà come nuova, vedrà.",
+   "rd_f": "",
+   "ko_f": "걱정 마세요. 새것처럼 돌아올 거예요, 두고 보세요.",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Speriamo! La vorrei rimettere per una cena importante.",
+   "rd": "",
+   "ko": "그러면 좋겠네요! 중요한 저녁 자리에 다시 입고 싶어서요.",
+   "note": "rimettere = 다시 입다",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Quando è la cena? Se è presto, facciamo prima.",
+   "rd": "",
+   "ko": "저녁 자리가 언제예요? 날짜가 가까우면 더 빨리 해 드릴게요.",
+   "note": "fare prima = 더 빨리 하다",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "it": "Domenica prossima. Lo ammetto, ho aspettato troppo!",
+   "rd": "",
+   "ko": "다음 주 일요일이요. 인정해요, 너무 미뤘어요!",
+   "note": "ammettere = 인정하다",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "it": "Al contrario, è venuto in tempo. A venerdì!",
+   "rd": "",
+   "ko": "아니에요, 딱 맞춰 오셨어요. 금요일에 봬요!",
+   "note": "in tempo = 제때",
+   "it_f": "Al contrario, è venuta in tempo. A venerdì!",
+   "rd_f": "",
+   "ko_f": "아니에요, 딱 맞춰 오셨어요. 금요일에 봬요!",
+   "emotion": "cheerful",
+   "lemmas": []
+  }
+ ]
+}

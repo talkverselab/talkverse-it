@@ -1,0 +1,179 @@
+{
+ "id": "l2_p2_08",
+ "level": "L2",
+ "part": 2,
+ "day": 8,
+ "draft": true,
+ "title": "꿈에서만 한 키스",
+ "emoji": "💭",
+ "scene": "젤라토 가게 앞 벤치. 키아라가 학습자의 표정이 이상하다는 걸 알아챈다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chiara"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Hai una faccia strana.",
+   "def_it": "si vede dal viso che ti succede qualcosa",
+   "ko": "너 표정이 이상해.",
+   "turn": 1
+  },
+  {
+   "it": "Ho mille dubbi.",
+   "def_it": "non sono sicuro di niente",
+   "ko": "모르겠는 게 한두 개가 아니야.",
+   "turn": 6
+  },
+  {
+   "it": "Come fai a dirlo?",
+   "def_it": "chiedi perché una persona è così sicura",
+   "ko": "네가 그걸 어떻게 알아?",
+   "turn": 8
+  },
+  {
+   "it": "Chi litiga così si vuole bene.",
+   "def_it": "due persone che discutono tanto si amano",
+   "ko": "그렇게 싸우는 건 좋아한다는 거야.",
+   "turn": 9
+  },
+  {
+   "it": "La scelta è tua.",
+   "def_it": "devi decidere tu",
+   "ko": "선택은 네 몫이야.",
+   "turn": 11
+  },
+  {
+   "it": "Stasera le dico tutto.",
+   "def_it": "oggi finalmente parlo con lei",
+   "ko": "오늘 저녁에 다 말할 거야.",
+   "turn": 12
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "{name}, hai una faccia strana. Che succede?",
+   "rd": "",
+   "ko": "{name}, 너 표정이 이상해. 무슨 일이야?",
+   "note": "faccia strana = 이상한 표정",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Credo di essermi innamorato di Giulia.",
+   "it_f": "Credo di essermi innamorata di Giulia.",
+   "rd": "",
+   "rd_f": "",
+   "ko": "나 줄리아한테 반한 것 같아.",
+   "ko_f": "나 줄리아한테 반한 것 같아.",
+   "note": "innamorarsi di = ~에게 반하다",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Non ci credo! E lei lo sa?",
+   "rd": "",
+   "ko": "말도 안 돼! 걔도 알아?",
+   "note": "non ci credo = 못 믿겠다",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "No. Stanotte ho sognato un bacio.",
+   "rd": "",
+   "ko": "아니. 간밤에 키스하는 꿈을 꿨어.",
+   "note": "sognare = 꿈꾸다",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Solo sognato? La devi baciare davvero, tesoro!",
+   "rd": "",
+   "ko": "꿈만 꿨어? 진짜로 해야지, 얘!",
+   "note": "tesoro = 자기야, 얘 (애칭)",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Ho mille dubbi. E se rovino il nostro rapporto?",
+   "rd": "",
+   "ko": "모르겠는 게 한두 개가 아니야. 우리 사이 망치면 어떡해?",
+   "note": "rapporto = 관계",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Ma dai, è la tua anima gemella!",
+   "rd": "",
+   "ko": "에이, 걔가 네 운명의 짝이야!",
+   "note": "anima gemella = 영혼의 단짝",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Come fai a dirlo? Litighiamo sempre!",
+   "rd": "",
+   "ko": "네가 그걸 어떻게 알아? 우리 맨날 싸우는데!",
+   "note": "litigare = 다투다",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Appunto! Chi litiga così si vuole bene.",
+   "rd": "",
+   "ko": "그러니까! 그렇게 싸우는 건 좋아한다는 거야.",
+   "note": "volersi bene = 서로 아끼다",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Così non mi puoi convincere, sai.",
+   "rd": "",
+   "ko": "그걸로는 날 못 넘겨, 알지.",
+   "note": "convincere = 설득하다",
+   "emotion": "stiff",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "La scelta è tua. Vuoi continuare a sognare?",
+   "rd": "",
+   "ko": "선택은 네 몫이야. 계속 꿈만 꿀래?",
+   "note": "continuare a = 계속 ~하다",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "No. Stasera le dico tutto. Che paura!",
+   "rd": "",
+   "ko": "아니. 오늘 저녁에 다 말할 거야. 아, 떨려!",
+   "note": "le dico = 그녀에게 말하다",
+   "emotion": "excited",
+   "lemmas": []
+  }
+ ]
+}

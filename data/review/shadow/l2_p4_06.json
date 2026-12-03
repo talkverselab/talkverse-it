@@ -1,0 +1,176 @@
+{
+ "id": "l2_p4_06",
+ "level": "L2",
+ "part": 4,
+ "day": 6,
+ "draft": true,
+ "title": "또 전쟁 영화야?",
+ "emoji": "🎬",
+ "scene": "셰어하우스 거실, 루카가 팝콘을 들고 소파에 앉아 텔레비전을 가리킨다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Luca"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Accendi la tv, comincia il film!",
+   "def_it": "chiedi a qualcuno di far partire la televisione",
+   "ko": "텔레비전 켜, 영화 시작해!",
+   "turn": 1
+  },
+  {
+   "it": "Ancora un film di guerra?",
+   "def_it": "chiedi, un po' stanco, se è di nuovo lo stesso tipo di film",
+   "ko": "또 전쟁 영화야?",
+   "turn": 2
+  },
+  {
+   "it": "Lui vuole solo proteggere il suo paese.",
+   "def_it": "spieghi perché il personaggio combatte",
+   "ko": "걔는 그냥 자기 나라를 지키고 싶은 거야.",
+   "turn": 5
+  },
+  {
+   "it": "Adesso arriva la scena più terribile.",
+   "def_it": "dici che sta per cominciare la parte più dura del film",
+   "ko": "이제 제일 끔찍한 장면이 나와.",
+   "turn": 7
+  },
+  {
+   "it": "In guerra paga sempre il popolo.",
+   "def_it": "dici che i problemi della guerra cadono sulla gente semplice",
+   "ko": "전쟁에서 당하는 건 늘 백성이지.",
+   "turn": 9
+  },
+  {
+   "it": "Domani scelgo io.",
+   "def_it": "dici che la prossima volta decidi tu",
+   "ko": "내일은 내가 고를게.",
+   "turn": 12
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Accendi la tv, comincia il film!",
+   "rd": "",
+   "ko": "텔레비전 켜, 영화 시작해!",
+   "note": "accendere = 켜다",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Ancora un film di guerra? Luca, basta!",
+   "rd": "",
+   "ko": "또 전쟁 영화야? 루카, 그만 좀 해!",
+   "note": "guerra = 전쟁",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Questo è bello! Parla di un giovane soldato russo.",
+   "rd": "",
+   "ko": "이건 재밌어! 젊은 러시아 군인 이야기야.",
+   "note": "soldato = 군인",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "E contro chi combatte? Contro i tedeschi?",
+   "rd": "",
+   "ko": "누구랑 싸우는데? 독일군이랑?",
+   "note": "combattere contro = ~에 맞서 싸우다",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Esatto. Lui vuole solo proteggere il suo paese.",
+   "rd": "",
+   "ko": "맞아. 걔는 그냥 자기 나라를 지키고 싶은 거야.",
+   "note": "proteggere = 지키다",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Mamma mia, quel colonnello grida sempre!",
+   "rd": "",
+   "ko": "세상에, 저 대령은 맨날 소리만 질러!",
+   "note": "colonnello = 대령",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Aspetta. Adesso arriva la scena più terribile.",
+   "rd": "",
+   "ko": "기다려 봐. 이제 제일 끔찍한 장면이 나와.",
+   "note": "scena = 장면",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Oddio, sparano! Hanno distrutto tutta la città!",
+   "rd": "",
+   "ko": "헉, 총 쏜다! 도시를 다 부숴 버렸어!",
+   "note": "sparare = 쏘다",
+   "emotion": "shout",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Eh sì. In guerra paga sempre il popolo.",
+   "rd": "",
+   "ko": "그러게. 전쟁에서 당하는 건 늘 백성이지.",
+   "note": "popolo = 백성, 국민",
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "E lui? Non abbandona i compagni al fronte, vero?",
+   "rd": "",
+   "ko": "그럼 걔는? 전선에서 동료들을 버리진 않지?",
+   "note": "fronte = 전선",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Mai! Ma non ti dico come finisce.",
+   "rd": "",
+   "ko": "절대 아니지! 근데 결말은 안 알려 줘.",
+   "note": "finire = 끝나다",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Va bene. Ma domani scelgo io: un film da ridere!",
+   "rd": "",
+   "ko": "알았어. 대신 내일은 내가 고를게, 웃긴 영화로!",
+   "note": "da ridere = 웃긴",
+   "emotion": "amused",
+   "lemmas": []
+  }
+ ]
+}

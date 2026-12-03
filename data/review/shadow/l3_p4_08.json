@@ -1,0 +1,195 @@
+{
+ "id": "l3_p4_08",
+ "level": "L3",
+ "part": 4,
+ "day": 8,
+ "draft": true,
+ "title": "루카의 새 게임",
+ "emoji": "🎮",
+ "scene": "루카가 새로 산 판타지 게임을 보여 주고, 한 판 해 보라고 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Luca"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "È una bomba.",
+   "def_it": "è una cosa bellissima, che piace tantissimo",
+   "ko": "완전 대박이야.",
+   "turn": 1
+  },
+  {
+   "it": "Di che parla?",
+   "def_it": "domanda per sapere la storia di un gioco, un film o un libro",
+   "ko": "무슨 내용이야?",
+   "turn": 2
+  },
+  {
+   "it": "Ah, però!",
+   "def_it": "si dice quando una cosa è meglio di come pensavi",
+   "ko": "오, 제법인데!",
+   "turn": 6
+  },
+  {
+   "it": "Fammi provare.",
+   "def_it": "lascia che lo faccio io una volta",
+   "ko": "나도 해 볼래.",
+   "turn": 8
+  },
+  {
+   "it": "Come si fa a correre?",
+   "def_it": "domanda per sapere il modo di fare una cosa",
+   "ko": "뛰는 건 어떻게 해?",
+   "turn": 8
+  },
+  {
+   "it": "Sarà lunga.",
+   "def_it": "ci vorrà molto tempo",
+   "ko": "오래 걸리겠네.",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Vieni a vedere! Ho comprato un gioco nuovo. È una bomba.",
+   "rd": "",
+   "ko": "와서 봐! 새 게임 샀어. 완전 대박이야.",
+   "note": "bomba = 폭탄, 대박인 것",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Di che parla? Sembra una specie di storia antica.",
+   "rd": "",
+   "ko": "무슨 내용이야? 옛날이야기 같은 건가 보네.",
+   "note": "una specie di = 일종의",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Sei un cavaliere e devi salvare la principessa.",
+   "rd": "",
+   "ko": "네가 기사고, 공주를 구해야 돼.",
+   "note": "cavaliere = 기사, principessa = 공주",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Che idea nuova! E chi l'ha presa, un mostro?",
+   "rd": "",
+   "ko": "참 새롭다! 누가 잡아갔는데, 괴물?",
+   "note": "mostro = 괴물",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Sì, un mostro che vola e cambia forma al buio.",
+   "rd": "",
+   "ko": "응, 날아다니고 어둠 속에서 모습을 바꾸는 괴물.",
+   "note": "volare = 날다, buio = 어둠",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Ah, però! E il cavaliere è da solo?",
+   "rd": "",
+   "ko": "오, 제법인데! 그럼 기사는 혼자야?",
+   "note": "da solo = 혼자서",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Magari! C'è un esercito intero che gli dà la caccia.",
+   "rd": "",
+   "ko": "그랬으면 좋게! 군대 하나가 통째로 쫓아와.",
+   "note": "dare la caccia = 뒤쫓다",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Fammi provare. Come si fa a correre?",
+   "rd": "",
+   "ko": "나도 해 볼래. 뛰는 건 어떻게 해?",
+   "note": "come si fa a = 어떻게 ~해",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Con questo. Attento, ti hanno legato le mani!",
+   "rd": "",
+   "ko": "이걸로. 조심해, 네 손을 묶어 놨어!",
+   "note": "legare = 묶다",
+   "it_f": "Con questo. Attenta, ti hanno legato le mani!",
+   "rd_f": "",
+   "ko_f": "이걸로. 조심해, 네 손을 묶어 놨어!",
+   "emotion": "shout",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Ma no! Sono morto dopo dieci secondi!",
+   "rd": "",
+   "ko": "아 뭐야! 십 초 만에 죽었어!",
+   "note": "sono morto = 죽었다",
+   "it_f": "Ma no! Sono morta dopo dieci secondi!",
+   "rd_f": "",
+   "ko_f": "아 뭐야! 십 초 만에 죽었어!",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Tranquillo, ci sono caduti tutti la prima volta.",
+   "rd": "",
+   "ko": "괜찮아, 처음엔 다들 거기서 당해.",
+   "note": "ci sono caduti = 거기에 걸려들었다",
+   "it_f": "Tranquilla, ci sono caduti tutti la prima volta.",
+   "rd_f": "",
+   "ko_f": "괜찮아, 처음엔 다들 거기서 당해.",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Voglio tentare ancora. Questa principessa la salverò io!",
+   "rd": "",
+   "ko": "다시 해 볼게. 이 공주는 내가 구한다!",
+   "note": "tentare = 시도하다, salverò = 구할 것이다(미래)",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Sì, certo. Io intanto preparo la cena. Sarà lunga.",
+   "rd": "",
+   "ko": "그래, 그러시겠지. 난 그동안 저녁 준비할게. 오래 걸리겠네.",
+   "note": "intanto = 그동안",
+   "emotion": "teasing",
+   "lemmas": []
+  }
+ ]
+}

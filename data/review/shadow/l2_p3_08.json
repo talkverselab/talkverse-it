@@ -1,0 +1,176 @@
+{
+ "id": "l2_p3_08",
+ "level": "L2",
+ "part": 3,
+ "day": 8,
+ "draft": true,
+ "title": "사흘 동안 연락 두절",
+ "emoji": "📵",
+ "scene": "셰어하우스 부엌. 사흘 만에 나타난 루카를 학습자가 붙잡는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Luca"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Perché non rispondi mai?",
+   "def_it": "chiedi a qualcuno perché non scrive e non parla al telefono",
+   "ko": "왜 답을 통 안 해?",
+   "turn": 1
+  },
+  {
+   "it": "Mi potevi avvertire!",
+   "def_it": "dovevi dirmelo prima",
+   "ko": "미리 말해 줄 수 있었잖아!",
+   "turn": 3
+  },
+  {
+   "it": "Aspetta, ti spiego.",
+   "def_it": "dammi un momento, ti dico come sono andate le cose",
+   "ko": "잠깐, 설명할게.",
+   "turn": 4
+  },
+  {
+   "it": "Non ho mantenuto la parola.",
+   "def_it": "non ho fatto quello che avevo detto",
+   "ko": "내가 약속을 못 지켰어.",
+   "turn": 6
+  },
+  {
+   "it": "Ti chiedo scusa davvero.",
+   "def_it": "mi dispiace molto per quello che ho fatto",
+   "ko": "진짜 미안해.",
+   "turn": 8
+  },
+  {
+   "it": "Allora me lo devi dimostrare.",
+   "def_it": "devi farmi vedere con i fatti che è vero",
+   "ko": "그럼 행동으로 보여 줘.",
+   "turn": 9
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Luca, finalmente! Perché non rispondi mai?",
+   "rd": "",
+   "ko": "루카, 드디어! 왜 답을 통 안 해?",
+   "note": "rispondere = 대답하다",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Scusa, avevo perso il telefono in treno.",
+   "rd": "",
+   "ko": "미안, 기차에서 폰을 잃어버렸었어.",
+   "note": "avevo perso = 잃어버렸었다",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Per tre giorni? Mi potevi avvertire!",
+   "rd": "",
+   "ko": "사흘씩이나? 미리 말해 줄 수 있었잖아!",
+   "note": "avvertire = 알리다",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Aspetta, ti spiego. L'ho ritrovato solo stamattina.",
+   "rd": "",
+   "ko": "잠깐, 설명할게. 오늘 아침에야 찾았어.",
+   "note": "ritrovare = 되찾다",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "E la cena di ieri? Ti ho aspettato un'ora!",
+   "rd": "",
+   "ko": "어제 저녁 약속은? 한 시간이나 기다렸어!",
+   "note": "aspettare = 기다리다",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Lo so. Non ho mantenuto la parola.",
+   "rd": "",
+   "ko": "알아. 내가 약속을 못 지켰어.",
+   "note": "mantenere la parola = 약속을 지키다",
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Sai cosa significa per me un amico?",
+   "rd": "",
+   "ko": "나한테 친구가 뭔지 알아?",
+   "note": "significare = 뜻하다",
+   "emotion": "stiff",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Rispetto, lo so. Ti chiedo scusa davvero.",
+   "rd": "",
+   "ko": "존중이지, 알아. 진짜 미안해.",
+   "note": "rispetto = 존중",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Allora me lo devi dimostrare. Sai fare da mangiare?",
+   "rd": "",
+   "ko": "그럼 행동으로 보여 줘. 밥은 할 줄 알아?",
+   "note": "dimostrare = 증명하다, 보여 주다",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Sono capace! Stasera penso io a sistemare la cucina.",
+   "rd": "",
+   "ko": "할 줄 알지! 오늘 저녁엔 부엌 정리도 내가 할게.",
+   "note": "sistemare = 정리하다",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Tutto questo a causa di un telefono!",
+   "rd": "",
+   "ko": "폰 하나 때문에 이게 다 뭐야!",
+   "note": "a causa di = ~ 때문에",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Oltre alla cena, pago anche il vino.",
+   "rd": "",
+   "ko": "저녁 말고 와인도 내가 살게.",
+   "note": "oltre a = ~ 말고도",
+   "emotion": "cheerful",
+   "lemmas": []
+  }
+ ]
+}

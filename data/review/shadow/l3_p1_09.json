@@ -1,0 +1,189 @@
+{
+ "id": "l3_p1_09",
+ "level": "L3",
+ "part": 1,
+ "day": 9,
+ "draft": true,
+ "title": "성당 앞 장터의 어르신",
+ "emoji": "⛪",
+ "scene": "작은 마을 성당 앞 자선 장터에서 마을 토박이 어르신을 만난다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Signor Aldo"
+ },
+ "register": "formal",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Lei è di qui?",
+   "def_it": "domanda per sapere se una persona è nata o vive in quel posto",
+   "ko": "여기 분이세요?",
+   "turn": 2
+  },
+  {
+   "it": "È solo uno scherzo.",
+   "def_it": "non è una cosa seria, si dice per ridere",
+   "ko": "그냥 장난이에요.",
+   "turn": 7
+  },
+  {
+   "it": "Che memoria!",
+   "def_it": "si dice a chi ricorda tutto molto bene",
+   "ko": "기억력 대단하시네요!",
+   "turn": 8
+  },
+  {
+   "it": "Ci vuole fede, e un buon caffè.",
+   "def_it": "servono fiducia e pazienza (e un caffè) per andare avanti",
+   "ko": "믿음이 있어야죠, 맛있는 커피도요.",
+   "turn": 9
+  },
+  {
+   "it": "Ne prendo due.",
+   "def_it": "compro due di queste cose",
+   "ko": "두 개 살게요.",
+   "turn": 10
+  },
+  {
+   "it": "Ci conto!",
+   "def_it": "sono sicuro che lo farai, ti aspetto",
+   "ko": "꼭이에요, 기다릴게요!",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Venga, figliolo! È il mercato di carità della chiesa.",
+   "rd": "",
+   "ko": "이리 와요, 젊은이! 성당 자선 장터예요.",
+   "note": "figliolo = 얘야, 젊은이(어른이 다정하게)",
+   "it_f": "Venga, figliola! È il mercato di carità della chiesa.",
+   "rd_f": "",
+   "ko_f": "이리 와요, 아가씨! 성당 자선 장터예요.",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Buongiorno! Che bella piazza. Lei è di qui?",
+   "rd": "",
+   "ko": "안녕하세요! 광장이 참 예쁘네요. 여기 분이세요?",
+   "note": "essere di qui = 이곳 사람이다",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Da sempre. Il mio babbo ha costruito mezza piazza.",
+   "rd": "",
+   "ko": "평생 여기죠. 우리 아버지가 이 광장 절반을 지었어요.",
+   "note": "babbo = 아빠(토스카나 말)",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Davvero? Allora la Sua è una famiglia nobile!",
+   "rd": "",
+   "ko": "정말요? 그럼 귀족 집안이시네요!",
+   "note": "nobile = 귀족의",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Nobile? Ma no! Da bambini vivevamo in miseria.",
+   "rd": "",
+   "ko": "귀족? 아이고, 아니에요! 어릴 땐 찢어지게 가난했어요.",
+   "note": "miseria = 가난, 비참함",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Però qui tutti La chiamano \"commendatore\"!",
+   "rd": "",
+   "ko": "그런데 여기선 다들 '코멘다토레'라고 부르시던데요!",
+   "note": "commendatore = 훈장 받은 사람을 부르는 높임말",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "È solo uno scherzo. Facevo il maestro: avevo in classe tutto il paese.",
+   "rd": "",
+   "ko": "그냥 장난이에요. 선생이었거든요, 온 마을이 내 반 학생이었죠.",
+   "note": "classe = 반, 교실",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "E si ricorda ancora di tutti? Che memoria!",
+   "rd": "",
+   "ko": "아직도 다 기억하세요? 기억력 대단하시네요!",
+   "note": "memoria = 기억력",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Per grazia di Dio, sì. Ci vuole fede, e un buon caffè.",
+   "rd": "",
+   "ko": "하느님 은혜로, 그렇죠. 믿음이 있어야죠, 맛있는 커피도요.",
+   "note": "per grazia di Dio = 하느님 은혜로",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Questi dolci li vende Lei? Ne prendo due.",
+   "rd": "",
+   "ko": "이 과자 직접 파시는 거예요? 두 개 살게요.",
+   "note": "ne = 그것 중에서",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Grazie! I soldi vanno sia alla chiesa sia al comune.",
+   "rd": "",
+   "ko": "고마워요! 돈은 성당에도 가고 시청에도 가요.",
+   "note": "sia... sia... = ~도 ~도",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Allora ne prendo quattro. Tornerò anche l'anno prossimo!",
+   "rd": "",
+   "ko": "그럼 네 개 살게요. 내년에도 또 올게요!",
+   "note": "tornerò = 돌아올 것이다(미래)",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Ci conto! Chi viene qui una volta, torna: è destino.",
+   "rd": "",
+   "ko": "꼭이에요! 여기 한 번 온 사람은 다시 와요, 운명이죠.",
+   "note": "destino = 운명",
+   "emotion": "teasing",
+   "lemmas": []
+  }
+ ]
+}

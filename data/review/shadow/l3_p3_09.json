@@ -1,0 +1,186 @@
+{
+ "id": "l3_p3_09",
+ "level": "L3",
+ "part": 3,
+ "day": 9,
+ "draft": true,
+ "title": "지는 사람이 쏘기",
+ "emoji": "⚽",
+ "scene": "마르코의 바에서 축구 중계를 보며 내기를 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marco"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Chi perde paga da bere a tutti.",
+   "def_it": "la persona che non vince offre da bere agli altri",
+   "ko": "지는 사람이 다 쏘는 거야.",
+   "turn": 2
+  },
+  {
+   "it": "Mi sa che è ferito.",
+   "def_it": "penso che si è fatto male",
+   "ko": "다친 것 같은데.",
+   "turn": 6
+  },
+  {
+   "it": "Te l'avevo detto!",
+   "def_it": "si dice quando succede quello che avevi previsto",
+   "ko": "내가 뭐랬어!",
+   "turn": 9
+  },
+  {
+   "it": "Non ci credo.",
+   "def_it": "sono così sorpreso che mi sembra impossibile",
+   "ko": "말도 안 돼.",
+   "turn": 10
+  },
+  {
+   "it": "Ognuno ha il suo destino.",
+   "def_it": "ogni persona ha la sua strada già scritta",
+   "ko": "사람마다 팔자가 있는 거지.",
+   "turn": 11
+  },
+  {
+   "it": "Neanche per sogno.",
+   "def_it": "assolutamente no",
+   "ko": "꿈도 꾸지 마.",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Allora, {name}, vuoi scommettere? Stasera vinciamo noi.",
+   "rd": "",
+   "ko": "자, {name}, 내기할까? 오늘은 우리가 이겨.",
+   "note": "scommettere = 내기하다",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Ci sto. Chi perde paga da bere a tutti.",
+   "rd": "",
+   "ko": "콜. 지는 사람이 다 쏘는 거야.",
+   "note": "ci sto = 콜, 좋아",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Guarda il nostro numero dieci: gioca come un leone!",
+   "rd": "",
+   "ko": "우리 십 번 봐, 사자처럼 뛰잖아!",
+   "note": "leone = 사자",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Sì, ma l'altro è una bestia. Guarda che corsa!",
+   "rd": "",
+   "ko": "응, 근데 저쪽은 괴물이야. 저 달리기 좀 봐!",
+   "note": "bestia = 짐승, 괴물 같은 사람",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "No! Fallo sporco! Quell'arbitro è un idiota!",
+   "rd": "",
+   "ko": "아니! 더러운 반칙이잖아! 저 심판 바보 아냐!",
+   "note": "fallo sporco = 더러운 반칙",
+   "emotion": "shout",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Calma! Mi sa che è ferito, il vostro dieci.",
+   "rd": "",
+   "ko": "진정해! 너희 십 번, 다친 것 같은데.",
+   "note": "mi sa che = ~인 것 같다",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Maledetto fallo! Senza di lui sarà un inferno.",
+   "rd": "",
+   "ko": "망할 반칙! 걔 없으면 지옥이겠네.",
+   "note": "maledetto = 망할, 저주받은",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Al contrario: adesso tenteranno il tutto per tutto.",
+   "rd": "",
+   "ko": "오히려 반대지. 이제 죽기 살기로 덤빌걸.",
+   "note": "tentare il tutto per tutto = 모든 걸 걸다",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Dici? Aspetta... Gol! Te l'avevo detto!",
+   "rd": "",
+   "ko": "그래? 잠깐... 골! 내가 뭐랬어!",
+   "note": "Te l'avevo detto = 내가 말했잖아",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Non ci credo. Avete ottenuto la vittoria all'ultimo minuto.",
+   "rd": "",
+   "ko": "말도 안 돼. 마지막 순간에 승리를 따내다니.",
+   "note": "ottenere la vittoria = 승리를 얻다",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Ognuno ha il suo destino. Il tuo è pagare.",
+   "rd": "",
+   "ko": "사람마다 팔자가 있는 거지. 네 팔자는 계산이야.",
+   "note": "ognuno = 각자",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Va bene, va bene. Ma il conto lo dividiamo?",
+   "rd": "",
+   "ko": "알았어, 알았어. 근데 계산은 나눠서 하는 거지?",
+   "note": "dividere il conto = 나눠서 내다",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Neanche per sogno. Hai perso, paghi tu.",
+   "rd": "",
+   "ko": "꿈도 꾸지 마. 네가 졌으니 네가 내.",
+   "note": "neanche per sogno = 꿈도 꾸지 마",
+   "emotion": "amused",
+   "lemmas": []
+  }
+ ]
+}

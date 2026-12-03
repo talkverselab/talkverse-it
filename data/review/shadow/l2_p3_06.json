@@ -1,0 +1,176 @@
+{
+ "id": "l2_p3_06",
+ "level": "L2",
+ "part": 3,
+ "day": 6,
+ "draft": true,
+ "title": "루카의 대형 사고",
+ "emoji": "🚓",
+ "scene": "저녁 무렵, 루카가 다급한 목소리로 전화를 걸어 온다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Luca"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Sono nei guai.",
+   "def_it": "dici che hai un problema serio",
+   "ko": "나 큰일 났어.",
+   "turn": 1
+  },
+  {
+   "it": "Che hai combinato questa volta?",
+   "def_it": "chiedi a un amico che errore ha fatto di nuovo",
+   "ko": "이번엔 또 무슨 짓을 했어?",
+   "turn": 2
+  },
+  {
+   "it": "Non ti arrestano mica per questo.",
+   "def_it": "dici che la cosa non è così seria per la polizia",
+   "ko": "그런 걸로 잡아가진 않아.",
+   "turn": 6
+  },
+  {
+   "it": "La situazione è grave.",
+   "def_it": "dici che il problema è serio",
+   "ko": "상황이 심각해.",
+   "turn": 7
+  },
+  {
+   "it": "Sbagliare è umano, ma tu sei un cretino!",
+   "def_it": "dici a un amico, quasi ridendo, che il suo errore è troppo stupido",
+   "ko": "실수는 누구나 하지만 넌 그냥 바보야!",
+   "turn": 10
+  },
+  {
+   "it": "Per caso hai duecento euro?",
+   "def_it": "chiedi dei soldi senza sembrare troppo diretto",
+   "ko": "혹시 이백 유로 있어?",
+   "turn": 11
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "{name}, sono nei guai. Guai seri.",
+   "rd": "",
+   "ko": "{name}, 나 큰일 났어. 진짜 큰일.",
+   "note": "guaio = 곤란한 일",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Oddio, Luca. Che hai combinato questa volta?",
+   "rd": "",
+   "ko": "아이고, 루카. 이번엔 또 무슨 짓을 했어?",
+   "note": "combinare = (일을) 저지르다",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Ho preso l'auto di mio padre senza chiedere.",
+   "rd": "",
+   "ko": "아빠 차를 말도 없이 끌고 나왔어.",
+   "note": "auto = 자동차",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "E allora? Dov'è il problema?",
+   "rd": "",
+   "ko": "그래서? 뭐가 문제인데?",
+   "note": "e allora? = 그래서?",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Mi ha fermato un poliziotto. Non avevo i documenti!",
+   "rd": "",
+   "ko": "경찰이 날 세웠어. 서류가 하나도 없었어!",
+   "note": "documenti = 신분증, 서류",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Calmati. Non ti arrestano mica per questo.",
+   "rd": "",
+   "ko": "진정해. 그런 걸로 잡아가진 않아.",
+   "note": "mica = (부정 강조) 설마",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "No, ma la situazione è grave. Devo pagare duecento euro!",
+   "rd": "",
+   "ko": "그건 아닌데 상황이 심각해. 이백 유로 내야 돼!",
+   "note": "grave = 심각한",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Duecento euro? E tuo padre lo sa?",
+   "rd": "",
+   "ko": "이백 유로? 아버지는 아셔?",
+   "note": "lo sa = 그걸 안다",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Ancora no. Bisogna riportare l'auto prima di cena.",
+   "rd": "",
+   "ko": "아직 몰라. 저녁 먹기 전에 차를 갖다 놔야 해.",
+   "note": "bisogna = ~해야 한다",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Sbagliare è umano, ma tu sei un cretino!",
+   "rd": "",
+   "ko": "실수는 누구나 하지만 넌 그냥 바보야!",
+   "note": "umano = 인간적인, 사람다운",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Lo so. Senti… per caso hai duecento euro?",
+   "rd": "",
+   "ko": "알아. 저기… 혹시 이백 유로 있어?",
+   "note": "per caso = 혹시",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Lo sapevo! Va bene, ma li voglio indietro presto.",
+   "rd": "",
+   "ko": "그럴 줄 알았어! 알았어, 대신 빨리 갚아.",
+   "note": "indietro = 돌려받는",
+   "emotion": "annoyed",
+   "lemmas": []
+  }
+ ]
+}

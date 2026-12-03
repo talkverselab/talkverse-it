@@ -1,0 +1,185 @@
+{
+ "id": "l2_p5_07",
+ "level": "L2",
+ "part": 5,
+ "day": 7,
+ "draft": true,
+ "title": "출석과 올라가다",
+ "emoji": "📚",
+ "scene": "이탈리아어 수업 시간. 학습자가 막 들어오자마자 선생님이 출석을 부른다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Professoressa Conti"
+ },
+ "register": "formal",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Presente!",
+   "def_it": "si risponde così in classe quando dicono il tuo nome",
+   "ko": "네, 왔어요!",
+   "turn": 2
+  },
+  {
+   "it": "Ho ancora un dubbio.",
+   "def_it": "c'è una cosa che non ho capito bene",
+   "ko": "아직 헷갈리는 게 하나 있어요.",
+   "turn": 4
+  },
+  {
+   "it": "Dica pure.",
+   "def_it": "parli, La ascolto",
+   "ko": "말씀하세요.",
+   "turn": 5
+  },
+  {
+   "it": "Mi fa un esempio?",
+   "def_it": "chiedi una frase per capire meglio",
+   "ko": "예를 하나 들어 볼래요?",
+   "turn": 7
+  },
+  {
+   "it": "Vede che è capace?",
+   "def_it": "Le dico che sa farlo bene",
+   "ko": "거봐요, 할 줄 알잖아요.",
+   "turn": 9
+  },
+  {
+   "it": "Continui così, senza paura.",
+   "def_it": "vada avanti nello stesso modo",
+   "ko": "겁내지 말고 계속 그렇게 하세요.",
+   "turn": 11
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Buongiorno a tutti. {name}? È presente?",
+   "rd": "",
+   "ko": "여러분 안녕하세요. {name}? 왔어요?",
+   "note": "presente = 출석한",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Presente! Scusi, sono arrivato adesso.",
+   "it_f": "Presente! Scusi, sono arrivata adesso.",
+   "rd": "",
+   "rd_f": "",
+   "ko": "네, 왔어요! 죄송해요, 방금 도착했어요.",
+   "ko_f": "네, 왔어요! 죄송해요, 방금 도착했어요.",
+   "note": "Presente! = (출석) 네!",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Si sieda. Oggi dobbiamo ripetere il passato.",
+   "rd": "",
+   "ko": "앉으세요. 오늘은 과거형을 복습해야 해요.",
+   "note": "ripetere = 복습하다, 되풀이하다",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Scusi, su questo ho ancora un dubbio.",
+   "rd": "",
+   "ko": "저기요, 이거 아직 헷갈리는 게 하나 있어요.",
+   "note": "dubbio = 의문",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Dica pure. La maggior parte sbaglia qui.",
+   "rd": "",
+   "ko": "말씀하세요. 대부분 여기서 틀려요.",
+   "note": "la maggior parte = 대부분",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Si dice «ho salito» o «sono salito»?",
+   "rd": "",
+   "ko": "「ho salito」예요, 「sono salito」예요?",
+   "note": "salire = 올라가다",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Tutti e due. Mi fa un esempio?",
+   "rd": "",
+   "ko": "둘 다 돼요. 예를 하나 들어 볼래요?",
+   "note": "tutti e due = 둘 다",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "«Ieri sono salito al terzo piano.»",
+   "it_f": "«Ieri sono salita al terzo piano.»",
+   "rd": "",
+   "rd_f": "",
+   "ko": "「어제 3층에 올라갔어요.」",
+   "ko_f": "「어제 3층에 올라갔어요.」",
+   "note": "terzo piano = 3층",
+   "emotion": "stiff",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Giusto! Vede che è capace?",
+   "rd": "",
+   "ko": "맞아요! 거봐요, 할 줄 알잖아요.",
+   "note": "capace = 할 줄 아는",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Un miracolo. Di solito faccio solo errori.",
+   "rd": "",
+   "ko": "기적이네요. 보통은 틀리기만 하거든요.",
+   "note": "errore = 실수",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Gli errori servono. Continui così, senza paura.",
+   "rd": "",
+   "ko": "틀려야 늘어요. 겁내지 말고 계속 그렇게 하세요.",
+   "note": "servire = 쓸모 있다",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Grazie. Domani però arrivo per primo!",
+   "it_f": "Grazie. Domani però arrivo per prima!",
+   "rd": "",
+   "rd_f": "",
+   "ko": "감사합니다. 근데 내일은 제가 일등으로 올게요!",
+   "ko_f": "감사합니다. 근데 내일은 제가 일등으로 올게요!",
+   "note": "per primo = 맨 먼저",
+   "emotion": "cheerful",
+   "lemmas": []
+  }
+ ]
+}

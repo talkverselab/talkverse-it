@@ -1,0 +1,176 @@
+{
+ "id": "l2_p3_07",
+ "level": "L2",
+ "part": 3,
+ "day": 7,
+ "draft": true,
+ "title": "키아라의 부자 되기 계획",
+ "emoji": "💰",
+ "scene": "젤라토 가게 앞, 키아라가 스케치북을 들고 눈을 반짝이며 달려온다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chiara"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Ho deciso: divento ricca!",
+   "def_it": "dici con forza che vuoi avere tanti soldi",
+   "ko": "나 결심했어, 부자 될 거야!",
+   "turn": 1
+  },
+  {
+   "it": "Che intendi, scusa?",
+   "def_it": "chiedi a qualcuno di spiegare meglio la sua idea",
+   "ko": "그게 무슨 말이야?",
+   "turn": 2
+  },
+  {
+   "it": "Così posso guadagnare di più.",
+   "def_it": "spieghi che in questo modo ricevi più soldi",
+   "ko": "그래야 더 많이 벌지.",
+   "turn": 5
+  },
+  {
+   "it": "Ti manca solo il principe!",
+   "def_it": "dici ridendo che l'altro sogna come in una storia per bambini",
+   "ko": "이제 왕자님만 있으면 되겠네!",
+   "turn": 8
+  },
+  {
+   "it": "In realtà quanti ne hai venduti?",
+   "def_it": "chiedi come stanno davvero le cose",
+   "ko": "실제로는 몇 장 팔았는데?",
+   "turn": 10
+  },
+  {
+   "it": "Mi piace il tuo spirito.",
+   "def_it": "dici che ti piace il modo allegro in cui l'altro vede le cose",
+   "ko": "네 그 긍정적인 태도는 마음에 든다.",
+   "turn": 12
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "{name}, ho deciso: divento ricca!",
+   "rd": "",
+   "ko": "{name}, 나 결심했어, 부자 될 거야!",
+   "note": "ricco = 부유한",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Ah sì? Che intendi, scusa?",
+   "rd": "",
+   "ko": "아 그래? 그게 무슨 말이야?",
+   "note": "intendere = 뜻하다",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Vendo i miei disegni. Un milione l'uno!",
+   "rd": "",
+   "ko": "내 그림을 파는 거야. 한 장에 백만!",
+   "note": "vendere = 팔다",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Un milione? Di euro oppure di dollari?",
+   "rd": "",
+   "ko": "백만? 유로로 아니면 달러로?",
+   "note": "oppure = 아니면",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Di dollari! Così posso guadagnare di più. Credo.",
+   "rd": "",
+   "ko": "달러로! 그래야 더 많이 벌지. 아마도.",
+   "note": "guadagnare = 벌다",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "E poi? Metti tutto in banca?",
+   "rd": "",
+   "ko": "그다음엔? 전부 은행에 넣어?",
+   "note": "banca = 은행",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "No! Compro una villa e un cavallo bianco.",
+   "rd": "",
+   "ko": "아니! 저택 한 채랑 백마를 살 거야.",
+   "note": "cavallo = 말",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Un cavallo bianco? Ti manca solo il principe!",
+   "rd": "",
+   "ko": "백마? 이제 왕자님만 있으면 되겠네!",
+   "note": "principe = 왕자",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Giusto! Oppure un conte, va bene lo stesso.",
+   "rd": "",
+   "ko": "맞아! 아니면 백작도 괜찮아.",
+   "note": "lo stesso = 마찬가지로",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "In realtà quanti ne hai venduti?",
+   "rd": "",
+   "ko": "실제로는 몇 장 팔았는데?",
+   "note": "in realtà = 실제로는",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Uno. A mia nonna. Per dieci euro.",
+   "rd": "",
+   "ko": "한 장. 우리 할머니한테. 십 유로에.",
+   "note": "nonna = 할머니",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Però mi piace il tuo spirito. Offri tu il gelato!",
+   "rd": "",
+   "ko": "그래도 네 그 긍정적인 태도는 마음에 든다. 젤라토는 네가 사!",
+   "note": "offrire = 한턱내다",
+   "emotion": "amused",
+   "lemmas": []
+  }
+ ]
+}

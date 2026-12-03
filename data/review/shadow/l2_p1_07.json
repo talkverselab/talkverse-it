@@ -1,0 +1,182 @@
+{
+ "id": "l2_p1_07",
+ "level": "L2",
+ "part": 1,
+ "day": 7,
+ "draft": true,
+ "title": "결혼식에서 생긴 말실수",
+ "emoji": "💒",
+ "scene": "옛 저택에서 열린 동료의 결혼식 피로연, 처음 보는 하객 엘레나가 말을 건다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Elena"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Questa villa è meravigliosa, vero?",
+   "def_it": "dici che il posto è bellissimo e chiedi se l'altro è d'accordo",
+   "ko": "이 저택 정말 멋지죠?",
+   "turn": 4
+  },
+  {
+   "it": "Mi sono annoiato a morte!",
+   "def_it": "dici che una cosa è stata lunghissima e per niente divertente",
+   "ko": "지루해 죽는 줄 알았어!",
+   "turn": 6
+  },
+  {
+   "it": "Sottovoce, ti prego!",
+   "def_it": "chiedi a qualcuno di parlare piano",
+   "ko": "제발 작게 말해!",
+   "turn": 7
+  },
+  {
+   "it": "Che brutta figura!",
+   "def_it": "si dice quando fai o dici una cosa sbagliata davanti agli altri",
+   "ko": "완전 망신이다!",
+   "turn": 8
+  },
+  {
+   "it": "Mi hai fatto paura.",
+   "def_it": "dici che per un momento ti sei preoccupato",
+   "ko": "깜짝 놀랐잖아.",
+   "turn": 10
+  },
+  {
+   "it": "Dai, raggiungiamo gli altri.",
+   "def_it": "proponi di andare dove sono gli amici",
+   "ko": "자, 다른 사람들한테 가자.",
+   "turn": 11
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Ciao! Sei un amico dello sposo?",
+   "it_f": "Ciao! Sei un'amica dello sposo?",
+   "rd": "",
+   "rd_f": "",
+   "ko": "안녕! 신랑 친구야?",
+   "ko_f": "안녕! 신랑 친구야?",
+   "note": "sposo = 신랑",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Sì, lavoriamo insieme. E tu?",
+   "rd": "",
+   "ko": "응, 같이 일해. 너는?",
+   "note": "insieme = 같이",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Io sono la sorella della sposa. Piacere, Elena!",
+   "rd": "",
+   "ko": "난 신부 동생이야. 반가워, 엘레나야!",
+   "note": "sposa = 신부",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Piacere! Questa villa è meravigliosa, vero?",
+   "rd": "",
+   "ko": "반가워! 이 저택 정말 멋지지?",
+   "note": "villa = 저택",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Sì! Una volta era di un conte, pensa.",
+   "rd": "",
+   "ko": "응! 옛날엔 어느 백작 집이었대, 글쎄.",
+   "note": "conte = 백작",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Ma quel prete parla troppo. Mi sono annoiato a morte!",
+   "it_f": "Ma quel prete parla troppo. Mi sono annoiata a morte!",
+   "rd": "",
+   "rd_f": "",
+   "ko": "근데 그 신부님 말씀이 너무 길어. 지루해 죽는 줄 알았어!",
+   "ko_f": "근데 그 신부님 말씀이 너무 길어. 지루해 죽는 줄 알았어!",
+   "note": "a morte = 죽도록",
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Sottovoce, ti prego! Quel prete è mio zio.",
+   "rd": "",
+   "ko": "제발 작게 말해! 그 신부님 우리 삼촌이야.",
+   "note": "sottovoce = 작은 소리로",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Oddio, scusa! Che brutta figura!",
+   "rd": "",
+   "ko": "헉, 미안! 완전 망신이다!",
+   "note": "brutta figura = 망신",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Scherzo! Non lo conosco nemmeno.",
+   "rd": "",
+   "ko": "농담이야! 나도 모르는 분이야.",
+   "note": "scherzare = 농담하다",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Meno male! Mi hai fatto paura.",
+   "rd": "",
+   "ko": "다행이다! 깜짝 놀랐잖아.",
+   "note": "meno male = 다행이다",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Guarda gli sposi, che gioia! Dai, raggiungiamo gli altri.",
+   "rd": "",
+   "ko": "신랑 신부 좀 봐, 진짜 행복해 보인다! 자, 다른 사람들한테 가자.",
+   "note": "raggiungere = (사람에게) 가서 합류하다",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Andiamo! Però con il prete non parlo più.",
+   "rd": "",
+   "ko": "가자! 근데 신부님이랑은 이제 말 안 할래.",
+   "note": "non… più = 더는 ~않다",
+   "emotion": "amused",
+   "lemmas": []
+  }
+ ]
+}

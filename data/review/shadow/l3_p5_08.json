@@ -1,0 +1,186 @@
+{
+ "id": "l3_p5_08",
+ "level": "L3",
+ "part": 5,
+ "day": 8,
+ "draft": true,
+ "title": "지역 신문사 인턴 첫날",
+ "emoji": "📰",
+ "scene": "지역 신문사 인턴 첫날, 선배 기자와 시장 기자회견에 갈 준비를 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dottoressa Ferri"
+ },
+ "register": "formal",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "È il mio primo giorno.",
+   "def_it": "ho cominciato proprio oggi",
+   "ko": "오늘이 첫날이에요.",
+   "turn": 2
+  },
+  {
+   "it": "Di che cosa parlerà?",
+   "def_it": "domanda per sapere l'argomento di un discorso futuro",
+   "ko": "무슨 이야기를 할까요?",
+   "turn": 4
+  },
+  {
+   "it": "E qual è la posizione ufficiale?",
+   "def_it": "domanda per sapere che cosa dice pubblicamente un gruppo",
+   "ko": "공식 입장은 뭔가요?",
+   "turn": 6
+  },
+  {
+   "it": "Posso fare una domanda anch'io?",
+   "def_it": "modo gentile per chiedere il permesso di parlare",
+   "ko": "저도 질문 하나 해도 될까요?",
+   "turn": 8
+  },
+  {
+   "it": "E breve, mi raccomando.",
+   "def_it": "ti prego di non dimenticarlo: deve essere corta",
+   "ko": "짧게요, 꼭이요.",
+   "turn": 9
+  },
+  {
+   "it": "Ottima domanda.",
+   "def_it": "si dice quando qualcuno chiede una cosa intelligente",
+   "ko": "아주 좋은 질문이에요.",
+   "turn": 11
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "{name}, ha già lavorato con un giornalista vero?",
+   "rd": "",
+   "ko": "{name}, 진짜 기자랑 일해 본 적 있어요?",
+   "note": "giornalista = 기자",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "No, mai. È il mio primo giorno in un giornale.",
+   "rd": "",
+   "ko": "아니요, 한 번도요. 신문사는 오늘이 첫날이에요.",
+   "note": "giornale = 신문(사)",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Bene. Alle undici il sindaco parla in comune.",
+   "rd": "",
+   "ko": "좋아요. 열한 시에 시장이 시청에서 발표해요.",
+   "note": "sindaco = 시장, comune = 시청",
+   "emotion": "stiff",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Di che cosa parlerà? Della nuova scuola?",
+   "rd": "",
+   "ko": "무슨 이야기를 할까요? 새 학교 얘기요?",
+   "note": "parlerà = 말할 것이다(미래)",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Sì, ma è un problema politico. Il suo partito è diviso.",
+   "rd": "",
+   "ko": "네, 그런데 정치 문제예요. 시장네 당이 갈라졌거든요.",
+   "note": "partito = 정당",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Capisco. E qual è la posizione ufficiale?",
+   "rd": "",
+   "ko": "그렇군요. 공식 입장은 뭔가요?",
+   "note": "posizione ufficiale = 공식 입장",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Non c'è ancora. Aspettano una telefonata del ministro.",
+   "rd": "",
+   "ko": "아직 없어요. 장관 전화를 기다리고 있대요.",
+   "note": "ministro = 장관",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Davvero? Posso fare una domanda anch'io?",
+   "rd": "",
+   "ko": "정말요? 저도 질문 하나 해도 될까요?",
+   "note": "fare una domanda = 질문하다",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Certo, ma una sola. E breve, mi raccomando.",
+   "rd": "",
+   "ko": "그럼요, 근데 딱 하나만. 짧게요, 꼭이요.",
+   "note": "mi raccomando = 꼭 부탁해요",
+   "emotion": "stiff",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Chiederei quale società costruirà la scuola.",
+   "rd": "",
+   "ko": "어느 회사가 학교를 짓는지 물어보고 싶어요.",
+   "note": "società = 회사",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Ottima domanda. Vede? Ha già la testa giusta.",
+   "rd": "",
+   "ko": "아주 좋은 질문이에요. 봐요, 벌써 감이 있네요.",
+   "note": "avere la testa giusta = 감이 있다",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Grazie! Allora prendo il telefono e ci andiamo?",
+   "rd": "",
+   "ko": "감사합니다! 그럼 전화기 챙기고 갈까요?",
+   "note": "ci andiamo = 거기에 가다",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Andiamo. Al ritorno scriveremo il pezzo insieme.",
+   "rd": "",
+   "ko": "갑시다. 돌아와서 기사는 같이 써요.",
+   "note": "pezzo = (신문) 기사",
+   "emotion": "gentle",
+   "lemmas": []
+  }
+ ]
+}

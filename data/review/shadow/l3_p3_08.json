@@ -1,0 +1,202 @@
+{
+ "id": "l3_p3_08",
+ "level": "L3",
+ "part": 3,
+ "day": 8,
+ "draft": true,
+ "title": "아픈 루카의 방",
+ "emoji": "🤒",
+ "scene": "감기로 누워 있는 룸메이트 루카에게 따뜻한 마실 것을 들고 간다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Luca"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Ti disturbo?",
+   "def_it": "domanda gentile prima di entrare o di parlare con qualcuno",
+   "ko": "방해되는 거 아냐?",
+   "turn": 1
+  },
+  {
+   "it": "Entra pure.",
+   "def_it": "puoi entrare, non c'è problema",
+   "ko": "들어와, 괜찮아.",
+   "turn": 2
+  },
+  {
+   "it": "Si vede!",
+   "def_it": "è chiaro, basta guardarti",
+   "ko": "딱 보이네!",
+   "turn": 3
+  },
+  {
+   "it": "Meno male.",
+   "def_it": "per fortuna, sono contento che è così",
+   "ko": "다행이다.",
+   "turn": 7
+  },
+  {
+   "it": "Che settimana, eh?",
+   "def_it": "si dice dopo giorni pieni di problemi",
+   "ko": "무슨 이런 한 주가 다 있냐?",
+   "turn": 8
+  },
+  {
+   "it": "Adesso non ne ho nemmeno voglia.",
+   "def_it": "in questo momento non lo desidero per niente",
+   "ko": "지금은 생각도 없어.",
+   "turn": 10
+  },
+  {
+   "it": "Vedrai che ti rimetterai presto.",
+   "def_it": "sono sicuro che starai bene fra poco",
+   "ko": "금방 나을 거야, 두고 봐.",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Luca, ti disturbo? Ti ho portato qualcosa di caldo.",
+   "rd": "",
+   "ko": "루카, 방해되는 거 아냐? 따뜻한 것 좀 가져왔어.",
+   "note": "disturbare = 방해하다",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Entra pure. Sono malato, non mi alzo da ieri.",
+   "rd": "",
+   "ko": "들어와. 나 아파, 어제부터 못 일어났어.",
+   "note": "malato = 아픈",
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Si vede! Hai il naso rosso e la pelle bianca.",
+   "rd": "",
+   "ko": "딱 보이네! 코는 빨갛고 얼굴은 하얗다.",
+   "note": "naso = 코, pelle = 피부",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Ho trentotto gradi di febbre. E una sete terribile.",
+   "rd": "",
+   "ko": "열이 삼십팔 도야. 목도 엄청 말라.",
+   "note": "febbre = 열, sete = 목마름",
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Bevi, allora. Hai chiamato il dottore?",
+   "rd": "",
+   "ko": "그럼 마셔. 의사한테는 전화했어?",
+   "note": "dottore = 의사",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Sì. Dice che non è una malattia grave.",
+   "rd": "",
+   "ko": "응. 심각한 병은 아니래.",
+   "note": "malattia = 병",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Meno male. E quel dente che ti faceva male?",
+   "rd": "",
+   "ko": "다행이다. 그 아프다던 이는?",
+   "note": "dente = 이, 치아",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Me lo sono tolto tre giorni fa. Che settimana, eh?",
+   "rd": "",
+   "ko": "사흘 전에 뽑았어. 무슨 이런 한 주가 다 있냐?",
+   "note": "me lo sono tolto = 뽑았다(재귀 근과거)",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Povero te! Almeno adesso smetterai di fumare.",
+   "rd": "",
+   "ko": "불쌍해라! 그래도 이제 담배는 끊겠네.",
+   "note": "smettere di fumare = 담배를 끊다",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Adesso non ne ho nemmeno voglia. Giuro.",
+   "rd": "",
+   "ko": "지금은 생각도 없어. 진짜야.",
+   "note": "non ne ho voglia = 그럴 마음이 없다",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Bravo. Senti, apro la finestra e pulisco un po'.",
+   "rd": "",
+   "ko": "잘했어. 있잖아, 창문 열고 청소 좀 할게.",
+   "note": "pulire = 청소하다",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "No, stai lontano! C'è il rischio di prenderla.",
+   "rd": "",
+   "ko": "아냐, 멀리 있어! 옮을 위험이 있어.",
+   "note": "rischio = 위험",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "it": "Non importa. Vedrai che ti rimetterai presto.",
+   "rd": "",
+   "ko": "상관없어. 금방 나을 거야, 두고 봐.",
+   "note": "rimettersi = 회복하다",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "it": "Domenica sarò in forma: la pizza la offro io.",
+   "rd": "",
+   "ko": "일요일엔 멀쩡해질 거야. 피자는 내가 쏜다.",
+   "note": "essere in forma = 컨디션이 좋다",
+   "emotion": "cheerful",
+   "lemmas": []
+  }
+ ]
+}

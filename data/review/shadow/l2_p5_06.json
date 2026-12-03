@@ -1,0 +1,182 @@
+{
+ "id": "l2_p5_06",
+ "level": "L2",
+ "part": 5,
+ "day": 6,
+ "draft": true,
+ "title": "하루 쉬어도 될까요",
+ "emoji": "🗂️",
+ "scene": "사무실, 어깨 검진 때문에 휴가를 내려고 소장님 방 문을 두드린다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Direttore Bassi"
+ },
+ "register": "formal",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "È una questione personale.",
+   "def_it": "dici che il problema riguarda la tua vita privata, non il lavoro",
+   "ko": "개인적인 일이에요.",
+   "turn": 3
+  },
+  {
+   "it": "È accaduto qualcosa di grave?",
+   "def_it": "chiedi se c'è un problema serio",
+   "ko": "무슨 큰일이라도 생겼어요?",
+   "turn": 4
+  },
+  {
+   "it": "No, nulla di grave.",
+   "def_it": "dici che il problema non è serio",
+   "ko": "아니요, 별일 아니에요.",
+   "turn": 5
+  },
+  {
+   "it": "Basta firmare qui.",
+   "def_it": "dici che serve solo scrivere il nome su questo foglio",
+   "ko": "여기 서명만 하면 돼요.",
+   "turn": 8
+  },
+  {
+   "it": "La ringrazio.",
+   "def_it": "dici grazie in modo gentile a una persona a cui dai del Lei",
+   "ko": "감사합니다.",
+   "turn": 9
+  },
+  {
+   "it": "Non importa.",
+   "def_it": "dici che una cosa non è un problema",
+   "ko": "괜찮아요.",
+   "turn": 10
+  },
+  {
+   "it": "Mi raccomando!",
+   "def_it": "si dice per chiedere a qualcuno di fare attenzione",
+   "ko": "꼭이에요!",
+   "turn": 12
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Permesso? Direttore, ha un minuto per me?",
+   "rd": "",
+   "ko": "들어가도 될까요? 소장님, 잠깐 시간 되세요?",
+   "note": "direttore = 소장, 책임자",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Certo, entri pure. Di che cosa si tratta?",
+   "rd": "",
+   "ko": "그럼요, 들어와요. 무슨 일이죠?",
+   "note": "si tratta di = ~에 관한 일이다",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "È una questione personale. Mi serve un giorno libero.",
+   "rd": "",
+   "ko": "개인적인 일이에요. 하루 쉬어야 해서요.",
+   "note": "questione = 문제, 일",
+   "emotion": "stiff",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Capisco. È accaduto qualcosa di grave?",
+   "rd": "",
+   "ko": "그렇군요. 무슨 큰일이라도 생겼어요?",
+   "note": "accadere = 일어나다",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "No, nulla di grave. Ho una visita per la spalla.",
+   "rd": "",
+   "ko": "아니요, 별일 아니에요. 어깨 검진이 있어서요.",
+   "note": "visita = 진료, 검진",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Ah, bene. In generale la salute viene prima. Quando?",
+   "rd": "",
+   "ko": "아, 다행이네요. 뭐든 건강이 먼저죠. 언제예요?",
+   "note": "in generale = 대체로",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Venerdì mattina. È necessario un documento?",
+   "rd": "",
+   "ko": "금요일 오전이요. 서류가 필요한가요?",
+   "note": "necessario = 필요한",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Basta firmare qui. È un Suo diritto.",
+   "rd": "",
+   "ko": "여기 서명만 하면 돼요. 당연한 권리니까요.",
+   "note": "diritto = 권리",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "La ringrazio. Mi dispiace per l'incontro di venerdì.",
+   "rd": "",
+   "ko": "감사합니다. 금요일 미팅은 죄송해요.",
+   "note": "incontro = 만남, 미팅",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Non importa. Si prenda cura della spalla!",
+   "rd": "",
+   "ko": "괜찮아요. 어깨 잘 돌봐요!",
+   "note": "prendersi cura di = ~을 돌보다",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Certo. In ogni caso lunedì posso riprendere il lavoro.",
+   "rd": "",
+   "ko": "그럼요. 어쨌든 월요일엔 다시 출근할게요.",
+   "note": "riprendere = 다시 시작하다",
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Bene. E mi raccomando: venerdì niente lavoro da casa!",
+   "rd": "",
+   "ko": "좋아요. 그리고 꼭이에요, 금요일엔 집에서도 일하지 말아요!",
+   "note": "mi raccomando = 꼭 부탁해요",
+   "emotion": "amused",
+   "lemmas": []
+  }
+ ]
+}

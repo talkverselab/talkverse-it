@@ -1,0 +1,179 @@
+{
+ "id": "l2_p4_08",
+ "level": "L2",
+ "part": 4,
+ "day": 8,
+ "draft": true,
+ "title": "범인은 말하지 마",
+ "emoji": "🕵️",
+ "scene": "마르코의 바. 학습자가 아직 다 못 본 수사 드라마 얘기를 마르코가 꺼낸다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marco"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "Non ancora!",
+   "def_it": "fino ad adesso no",
+   "ko": "아직 안 봤어!",
+   "turn": 2
+  },
+  {
+   "it": "Ho ragione?",
+   "def_it": "chiedi se quello che pensi è giusto",
+   "ko": "내 말이 맞지?",
+   "turn": 4
+  },
+  {
+   "it": "Ma che diavolo dici?",
+   "def_it": "si dice quando una frase ti sembra assurda",
+   "ko": "대체 무슨 소리야?",
+   "turn": 6
+  },
+  {
+   "it": "Allora finisce in galera?",
+   "def_it": "chiedi se alla fine va in prigione",
+   "ko": "그럼 감옥 가?",
+   "turn": 8
+  },
+  {
+   "it": "Non te lo dico.",
+   "def_it": "questa cosa resta un segreto",
+   "ko": "안 알려 줘.",
+   "turn": 11
+  },
+  {
+   "it": "Sei un pericolo pubblico!",
+   "def_it": "si dice per gioco a chi fa danni a tutti",
+   "ko": "넌 걸어 다니는 민폐야!",
+   "turn": 12
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Hai visto la fine della serie ieri?",
+   "rd": "",
+   "ko": "어제 그 드라마 결말 봤어?",
+   "note": "serie = 드라마 시리즈",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Non ancora! Sono fermo al commissario con la pistola.",
+   "it_f": "Non ancora! Sono ferma al commissario con la pistola.",
+   "rd": "",
+   "rd_f": "",
+   "ko": "아직 안 봤어! 서장이 권총 든 데서 멈췄어.",
+   "ko_f": "아직 안 봤어! 서장이 권총 든 데서 멈췄어.",
+   "note": "essere fermo a = ~에서 멈춰 있다",
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Ah. Quindi non sai chi ha ammazzato il giudice?",
+   "rd": "",
+   "ko": "아. 그럼 누가 판사를 죽였는지 모르겠네?",
+   "note": "ammazzare = 죽이다",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Per me l'avvocato, per denaro. Ho ragione?",
+   "rd": "",
+   "ko": "난 변호사 같아, 돈 때문에. 내 말이 맞지?",
+   "note": "denaro = 돈",
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Boh. Io guardo meglio il maresciallo.",
+   "rd": "",
+   "ko": "글쎄. 나라면 헌병 상사를 잘 보겠어.",
+   "note": "maresciallo = (헌병) 상사",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Ma che diavolo dici? Lui è buono!",
+   "rd": "",
+   "ko": "대체 무슨 소리야? 그 사람은 착하잖아!",
+   "note": "che diavolo = 대체 무슨",
+   "emotion": "tsukkomi",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Un agente buono con un'arma in casa?",
+   "rd": "",
+   "ko": "집에 무기를 둔 착한 경찰?",
+   "note": "arma = 무기",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "No! Allora finisce in galera?",
+   "rd": "",
+   "ko": "안 돼! 그럼 감옥 가?",
+   "note": "galera = 감옥",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Lo costringono a parlare davanti al presidente.",
+   "rd": "",
+   "ko": "대통령 앞에서 억지로 입을 열게 해.",
+   "note": "costringere a = 억지로 ~하게 하다",
+   "emotion": "stiff",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "E poi? Torna in libertà?",
+   "rd": "",
+   "ko": "그다음은? 풀려나?",
+   "note": "libertà = 자유",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Il presidente lo caccia. Poi... non te lo dico.",
+   "rd": "",
+   "ko": "대통령이 쫓아내. 그다음은… 안 알려 줘.",
+   "note": "cacciare = 쫓아내다",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Marco, sei un pericolo pubblico!",
+   "rd": "",
+   "ko": "마르코, 넌 걸어 다니는 민폐야!",
+   "note": "pericolo pubblico = 공공의 적",
+   "emotion": "shout",
+   "lemmas": []
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "id": "l2_p5_08",
+ "level": "L2",
+ "part": 5,
+ "day": 8,
+ "draft": true,
+ "title": "호텔 알바 첫날",
+ "emoji": "🛎️",
+ "scene": "작은 호텔 복도. 아르바이트 첫날, 선배 다비데가 일을 가르쳐 준다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Davide"
+ },
+ "register": "casual",
+ "flags": [],
+ "key_expressions": [
+  {
+   "it": "È il mio primo giorno.",
+   "def_it": "ho cominciato a lavorare qui oggi",
+   "ko": "오늘이 첫날이야.",
+   "turn": 2
+  },
+  {
+   "it": "Cosa devo fare, di preciso?",
+   "def_it": "chiedi di spiegare bene il tuo lavoro",
+   "ko": "정확히 뭘 하면 돼?",
+   "turn": 4
+  },
+  {
+   "it": "Il capo com'è?",
+   "def_it": "chiedi che tipo di persona è il capo",
+   "ko": "사장님은 어때?",
+   "turn": 8
+  },
+  {
+   "it": "Tratta tutti con rispetto.",
+   "def_it": "è gentile e giusto con ogni persona",
+   "ko": "누구한테나 예의 있게 대해.",
+   "turn": 9
+  },
+  {
+   "it": "Il lunedì che succede?",
+   "def_it": "chiedi cosa c'è di diverso quel giorno",
+   "ko": "월요일엔 무슨 일인데?",
+   "turn": 10
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Ciao, sei tu il nuovo collega? Sono Davide.",
+   "it_f": "Ciao, sei tu la nuova collega? Sono Davide.",
+   "rd": "",
+   "rd_f": "",
+   "ko": "안녕, 네가 새로 온 동료야? 난 다비데.",
+   "ko_f": "안녕, 네가 새로 온 동료야? 난 다비데.",
+   "note": "collega = 동료",
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Sì, piacere! È il mio primo giorno.",
+   "rd": "",
+   "ko": "응, 반가워! 오늘이 첫날이야.",
+   "note": "primo giorno = 첫날",
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Tranquillo. Cominciamo dalla stanza dodici.",
+   "it_f": "Tranquilla. Cominciamo dalla stanza dodici.",
+   "rd": "",
+   "rd_f": "",
+   "ko": "걱정 마. 12호실부터 시작하자.",
+   "ko_f": "걱정 마. 12호실부터 시작하자.",
+   "note": "stanza = 방",
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Cosa devo fare, di preciso?",
+   "rd": "",
+   "ko": "정확히 뭘 하면 돼?",
+   "note": "di preciso = 정확히",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Devi levare tutto dal letto e sistemare la stanza.",
+   "rd": "",
+   "ko": "침대에서 다 걷어 내고 방을 정리해야 해.",
+   "note": "levare = 걷어 내다, 치우다",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "E se l'ospite è ancora dentro?",
+   "rd": "",
+   "ko": "손님이 아직 안에 있으면?",
+   "note": "ospite = 손님",
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Dici forte «Servizio!» e aspetti un attimo.",
+   "rd": "",
+   "ko": "크게 「청소입니다!」 하고 잠깐 기다려.",
+   "note": "servizio = 서비스",
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Capito. E il capo com'è? Duro?",
+   "rd": "",
+   "ko": "알았어. 사장님은 어때? 무서워?",
+   "note": "duro = 엄한",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "No, tratta tutti con rispetto. Salvo il lunedì.",
+   "rd": "",
+   "ko": "아니, 누구한테나 예의 있게 대해. 월요일만 빼고.",
+   "note": "salvo = ~만 빼고",
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Perché? Il lunedì che succede?",
+   "rd": "",
+   "ko": "왜? 월요일엔 무슨 일인데?",
+   "note": "succedere = 일어나다",
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Arriva suo fratello maggiore, il vero padrone.",
+   "rd": "",
+   "ko": "사장님 형이 오거든, 진짜 주인.",
+   "note": "fratello maggiore = 형",
+   "emotion": "stiff",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Perfetto. Il lunedì mi chiudo in una stanza.",
+   "rd": "",
+   "ko": "완벽해. 월요일엔 방 하나에 숨어 있을게.",
+   "note": "chiudersi = 틀어박히다",
+   "emotion": "amused",
+   "lemmas": []
+  }
+ ]
+}
