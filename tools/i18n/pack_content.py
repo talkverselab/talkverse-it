@@ -18,6 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 HAN = re.compile('[가-힣ㄱ-ㅎㅏ-ㅣ]')
 PH = re.compile(r'\{[^{}|]*\}')
+MARK = re.compile(r'\{[^{}|]+\|(\d+)\}')   # 문법 자리 표시 — 숫자가 그대로 남아야 색이 맞는다
 
 
 def main():
@@ -31,7 +32,7 @@ def main():
             for k, v in json.loads(Path(p).read_text(encoding='utf-8')).items():
                 if k not in src or not v:
                     continue
-                if HAN.search(v) or sorted(PH.findall(k)) != sorted(PH.findall(v)):
+                if HAN.search(v) or sorted(PH.findall(k)) != sorted(PH.findall(v)) or sorted(MARK.findall(k)) != sorted(MARK.findall(v)):
                     bad += 1
                     continue
                 out[k] = v
