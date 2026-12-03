@@ -70,6 +70,11 @@ def parse(text):
         line = line.strip()
         if not line or line.startswith('==='):
             continue
+        if re.match(r'^K\s*\|', line):  # 핵심 표현(섀도잉 편, 12-03): K | 표현 | 이탈리아어 풀이 | 한국어 뜻
+            c = [x.strip() for x in re.split(r'(?<=\s)\|(?=\s)', line)]
+            if len(c) >= 4:
+                head.setdefault('_keys', []).append({'it': c[1], 'def_it': c[2], 'ko': c[3]})
+            continue
         if re.match(r'^[A-D]\s*\|', line):
             c = [x.strip() for x in re.split(r'(?<=\s)\|(?=\s)', line)]  # {o|a} 의 | 는 공백이 없어 칸 구분이 아님
             if len(c) < 5:
@@ -113,6 +118,12 @@ def apply(ep, head, turns):
     for k in ('title', 'scene', 'emoji'):
         if head.get(k):
             ep[k] = head[k]
+    if head.get('_keys'):
+        norm = lambda x: re.sub(r'[^\w]+', ' ', x.lower()).strip()
+        for k in head['_keys']:
+            hit = [i + 1 for i, t in enumerate(turns) if norm(pick(k['it'], 0)) in norm(pick(t['tl'], 0))]
+            k['turn'] = hit[0] if hit else None
+        ep['key_expressions'] = head['_keys']
     for o, t in zip(old, turns):
         emos = [e.strip() for e in t['emo'].split('+') if e.strip()]
         if not emos or any(e not in EMO for e in emos):
