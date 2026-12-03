@@ -218,7 +218,7 @@ class HomeScreen extends StatelessWidget {
                   builder: (context, _) {
                     final items = [
                       if (ContentReady.cliffWords.value)
-                        _MenuItem(label: tr('절벽 단어'), sub: 'L0A~L3', badge: 'F', color: AppColors.italia,
+                        _MenuItem(label: tr('절벽 단어'), sub: 'L0~L3', badge: 'F', color: AppColors.italia,
                             builder: (_) => const WordFreqScreen()),
                       if (ContentReady.topicWords.value)
                         _MenuItem(label: tr('단어'), sub: 'Vocabolario', badge: 'W', color: AppColors.oliva,
@@ -633,7 +633,7 @@ class ExploreTab extends StatelessWidget {
                       badge: 'F',
                       color: AppColors.italia,
                       title: tr('절벽 단어'),
-                      subtitle: 'L0A~L3',
+                      subtitle: 'L0~L3',
                       onTap: () => openPane(context, (_) => const WordFreqScreen()),
                     ),
                   if (ContentReady.topicWords.value)

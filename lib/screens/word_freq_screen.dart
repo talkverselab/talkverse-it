@@ -49,8 +49,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
     const c = kWordCliffs;
     return {
       'ALL': _Region(tr('전체'), AppColors.sumi),
-      'R1': _Region('${cliffLabel('R1')} · 1-${c[0]}', AppColors.beni),
-      'R2': _Region('${cliffLabel('R2')} · ${c[0] + 1}-${c[1]}', AppColors.kinDeep),
+      'R2': _Region('${cliffLabel('R2')} · 1-${c[1]}', AppColors.beni),
       'R3': _Region('${cliffLabel('R3')} · ${c[1] + 1}-${c[2]}', AppColors.italia),
       'R4': _Region('${cliffLabel('R4')} · ${c[2] + 1}-${c[3]}', AppColors.matcha),
       'R5': _Region('${cliffLabel('R5')} · ${c[3] + 1}-$kWordCap', AppColors.muted),
@@ -110,7 +109,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
   @override
   Widget build(BuildContext context) {
     final pool = _withConv ? [..._words, ..._conv] : _words;
-    final filtered = _filter == 'ALL' ? pool : pool.where((w) => w.region == _filter).toList();
+    final filtered = _filter == 'ALL' ? pool : pool.where((w) => cliffGroup(w.region) == _filter).toList();
     final units = <List<_Word>>[];
     for (var i = 0; i < filtered.length; i += kWordUnit) {
       units.add(filtered.sublist(i, (i + kWordUnit).clamp(0, filtered.length)));
@@ -244,7 +243,7 @@ class _UnitBlock extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final first = words.first;
-    final region = regions[first.region];
+    final region = regions[cliffGroup(first.region)];
     final conv = first.region == 'C';
     final range = conv ? trf('회화 {0}-{1}', [first.rank, words.last.rank]) : '#${first.rank}-${words.last.rank}';
     return Padding(

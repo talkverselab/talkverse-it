@@ -9,8 +9,11 @@ const double kWordCapPct = 86.9;
 /// 한 단원 = 20어.
 const int kWordUnit = 20;
 
-/// 화면 이름: 구간 R1~R5 → L0A·L0B·L1·L2·L3(사용자 2026-12-01). 내부 키는 R1~R5 그대로.
-const List<String> kCliffNames = ['L0A', 'L0B', 'L1', 'L2', 'L3'];
+/// 화면 이름: 구간 R1~R5 → L0·L0·L1·L2·L3 — 옛 L0A·L0B 는 L0 하나로 합쳤다(사용자 2026-12-03). 내부 키는 R1~R5 그대로.
+const List<String> kCliffNames = ['L0', 'L0', 'L1', 'L2', 'L3'];
+
+/// 화면에서 한 구간으로 묶는 키 — R1 은 R2 와 같은 L0.
+String cliffGroup(String region) => region == 'R1' ? 'R2' : region;
 String cliffLabel(String region) => region.startsWith('R') ? kCliffNames[int.parse(region.substring(1)) - 1] : region;
 
 /// 순위 → 구간 내부 키(R1~R5). 2,000위 밖이면 null.

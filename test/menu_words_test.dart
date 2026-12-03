@@ -10,8 +10,8 @@ import 'package:shared_preferences/shared_preferences.dart';
 DialogueTurn _turn(List<Lemma> lemmas) => DialogueTurn(num: 1, speaker: 'A', tl: 'Vorrei un caffè, grazie.', gloss: '', rd: '', ko: '', note: '', tags: const [], lemmas: lemmas);
 
 void main() {
-  test('구간 화면 이름은 L0A·L0B·L1·L2·L3(내부 키 R1~R5)', () {
-    expect([for (var i = 1; i <= 5; i++) cliffLabel('R$i')], ['L0A', 'L0B', 'L1', 'L2', 'L3']);
+  test('구간 화면 이름은 L0·L1·L2·L3 — 옛 L0A·L0B 는 L0 하나(내부 키 R1~R5)', () {
+    expect([for (var i = 1; i <= 5; i++) cliffLabel('R$i')], ['L0', 'L0', 'L1', 'L2', 'L3']);
   });
 
   test('구간 경계는 절벽값과 2,000위 끊기를 따른다', () {
