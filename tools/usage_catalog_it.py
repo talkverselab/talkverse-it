@@ -13,8 +13,8 @@ for f in sorted(glob.glob(f'{R}/assets/data/dialogues/R*/*/*.json')):
 for i, lv in enumerate(l for l in J(f'{R}/assets/data/grammar/sense_course.json')['levels'] if l.get('lessons')):
     for ls in lv['lessons']:
         add(f"sense/{ls['id']}", i < cur['freeSenseLevels'], f"S{lv['id'][1:]} {ls.get('title', '')}".strip())
-for d in J(f'{R}/assets/data/sentences/l0_sentences_it.json')['days']:
-    add(f"l0/day{d['day']}", True, f"자주 쓰는 문장 {d['day']}일차")
+for i, d in enumerate(J(f'{R}/assets/data/sentences/l0_situations.json')['sets'], 1):   # 2026-12-03 상황 묶음(ID 는 l0/day<묶음 번호> 그대로)
+    add(f"l0/day{i}", True, f"자주 쓰는 문장 {i}묶음 · {d['title']}")
 for f in sorted(glob.glob(f'{R}/assets/data/grammar/lesson*.json')):
     d = J(f); add(f"grammar/lesson{d['lesson']}", d['lesson'] <= cur['freeSteps'], d['title'])
 ok = re.compile(r'^[\w./:#-]{1,120}$', re.A)

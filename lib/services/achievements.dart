@@ -113,7 +113,7 @@ class Achieve {
 
     // L0 — 마친 날, 아는 문장
     final l0 = await _safe(() => L0Course.load(), const <List<L0Item>>[]);
-    final l0Days = l0.isEmpty ? 10 : l0.length;
+    final l0Days = l0.isEmpty ? 16 : l0.length;
     final l0Done = (await L0Course.doneDays()).where((d) => d <= l0Days).length;
     final l0Known = (await L0Course.known()).length;
 
@@ -144,7 +144,7 @@ class Achieve {
     final areas = [
       AchArea('alpha', '🔤', tr('알파벳과 발음'), alphaSeen.length, alphaAll.length, tr('소리')),
       AchArea('sense', '🧠', tr('언어감각 익히기'), senseDone, senseIds.length, tr('회')),
-      AchArea('l0', '🗣️', tr('L0 자주 쓰는 문장'), l0Done, l0Days, tr('일')),
+      AchArea('l0', '🗣️', tr('L0 자주 쓰는 문장'), l0Done, l0Days, tr('묶음')),
       for (final lv in DialogueService.levels)
         if (tt(lv) > 0) AchArea('dlg_$lv', '💬', trf('회화 {0}', [(DialogueService.levelKo[lv] ?? lv).split(' · ').first]), dn(lv), tt(lv), tr('편')),
       if (speakAll > 0) AchArea('speak', '🎤', tr('문장 말하기'), spoken.clamp(0, speakAll).toInt(), speakAll, tr('문장')),

@@ -185,7 +185,7 @@ class HomeScreen extends StatelessWidget {
                 _MenuGrid(items: [
                   _MenuItem(label: tr('토크버스 커리큘럼'), sub: '1~5', badge: 'TV', color: AppColors.ai,
                       builder: (_) => const CurriculumScreen()),
-                  _MenuItem(label: tr('L0 자주 쓰는 문장'), sub: tr('200문장 · 하루 20'), badge: 'L0', color: AppColors.beni,
+                  _MenuItem(label: tr('L0 자주 쓰는 문장'), sub: tr('200문장 · 상황 묶음'), badge: 'L0', color: AppColors.beni,
                       builder: (_) => const L0CourseScreen()),
                   _MenuItem(label: tr('언어감각 익히기'), sub: 'S1~S10', badge: 'S', color: AppColors.ai,
                       builder: (_) => const SenseCourseScreen()),
@@ -678,7 +678,7 @@ class ExploreTab extends StatelessWidget {
               badge: 'L0',
               color: AppColors.beni,
               title: tr('L0 자주 쓰는 문장'),
-              subtitle: tr('200문장 · 하루 20문장 · 2일차부터 누적 복습'),
+              subtitle: tr('200문장 · 상황 묶음 · 새 단어 → 문법 → 문장 → 카드 → 말하기'),
               onTap: () => openPane(context, (_) => const L0CourseScreen()),
             ),
             _NavRow(

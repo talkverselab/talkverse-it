@@ -428,52 +428,82 @@
   {
    "page": "l0/day1",
    "tier": "free",
-   "title": "자주 쓰는 문장 1일차"
+   "title": "자주 쓰는 문장 1묶음 · 안부 묻기"
   },
   {
    "page": "l0/day2",
    "tier": "free",
-   "title": "자주 쓰는 문장 2일차"
+   "title": "자주 쓰는 문장 2묶음 · 알아 · 몰라"
   },
   {
    "page": "l0/day3",
    "tier": "free",
-   "title": "자주 쓰는 문장 3일차"
+   "title": "자주 쓰는 문장 3묶음 · 가자 · 이리 와"
   },
   {
    "page": "l0/day4",
    "tier": "free",
-   "title": "자주 쓰는 문장 4일차"
+   "title": "자주 쓰는 문장 4묶음 · 뭐 해? 뭐야?"
   },
   {
    "page": "l0/day5",
    "tier": "free",
-   "title": "자주 쓰는 문장 5일차"
+   "title": "자주 쓰는 문장 5묶음 · 누구야? 누구 거야?"
   },
   {
    "page": "l0/day6",
    "tier": "free",
-   "title": "자주 쓰는 문장 6일차"
+   "title": "자주 쓰는 문장 6묶음 · 할 수 있어 · 없어"
   },
   {
    "page": "l0/day7",
    "tier": "free",
-   "title": "자주 쓰는 문장 7일차"
+   "title": "자주 쓰는 문장 7묶음 · 해야 해 · 내가 할게"
   },
   {
    "page": "l0/day8",
    "tier": "free",
-   "title": "자주 쓰는 문장 8일차"
+   "title": "자주 쓰는 문장 8묶음 · 말해 봐"
   },
   {
    "page": "l0/day9",
    "tier": "free",
-   "title": "자주 쓰는 문장 9일차"
+   "title": "자주 쓰는 문장 9묶음 · 왜? 맞아 · 아니야"
   },
   {
    "page": "l0/day10",
    "tier": "free",
-   "title": "자주 쓰는 문장 10일차"
+   "title": "자주 쓰는 문장 10묶음 · 나도 · 너는?"
+  },
+  {
+   "page": "l0/day11",
+   "tier": "free",
+   "title": "자주 쓰는 문장 11묶음 · 하고 싶어 · 좋아해"
+  },
+  {
+   "page": "l0/day12",
+   "tier": "free",
+   "title": "자주 쓰는 문장 12묶음 · 봐 · 보여 줘"
+  },
+  {
+   "page": "l0/day13",
+   "tier": "free",
+   "title": "자주 쓰는 문장 13묶음 · 여기 · 집 · 고향"
+  },
+  {
+   "page": "l0/day14",
+   "tier": "free",
+   "title": "자주 쓰는 문장 14묶음 · 너를 위해 · 너랑"
+  },
+  {
+   "page": "l0/day15",
+   "tier": "free",
+   "title": "자주 쓰는 문장 15묶음 · 있어 · 없어 · 정중하게"
+  },
+  {
+   "page": "l0/day16",
+   "tier": "free",
+   "title": "자주 쓰는 문장 16묶음 · 만약 · 그리고"
   },
   {
    "page": "grammar/lesson1",

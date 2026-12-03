@@ -797,5 +797,181 @@
 {
 "ko": "저 사람은 누구야?",
 "it": "E quello chi è?"
+},
+{
+"ko": "L0 문장을 상황 묶음으로 나눈 표(사용자 2026-12-03 — 12문장 묶음 → 새 단어 → 문법 한 장 → 문장 → 플래시카드 → 말하기). 묶음 차례 = 배우는 차례. 문장 id 는 l0_sentences_it.json 것."
+},
+{
+"ko": "안부 묻기"
+},
+{
+"ko": "광장"
+},
+{
+"ko": "어떻게",
+"it": "come"
+},
+{
+"ko": "지내다 · 있다",
+"it": "stare"
+},
+{
+"ko": "잘",
+"it": "bene"
+},
+{
+"ko": "모두 · 전부",
+"it": "tutto"
+},
+{
+"ko": "가다 (va = 되어 가다)",
+"it": "andare"
+},
+{
+"ko": "보다",
+"it": "vedere"
+},
+{
+"ko": "나중에",
+"it": "dopo"
+},
+{
+"ko": "어머니",
+"it": "madre"
+},
+{
+"ko": "안부는 stare 로 묻는다"
+},
+{
+"ko": "Come stai? = 어떻게 지내? (너) · Come sta? = 어떻게 지내세요? (Lei, 정중)"
+},
+{
+"ko": "대답은 Sto bene. — 「나는」(io)은 보통 말하지 않는다. 동사 끝이 누구인지 알려 준다."
+},
+{
+"ko": "Come va? · Tutto bene? 는 주어 없이 통째로 쓰는 인사."
+},
+{
+"ko": "Ci vediamo = 「우리 서로 보자」 → 또 봐."
+},
+{
+"ko": "알아 · 몰라"
+},
+{
+"ko": "바"
+},
+{
+"ko": "알다 (so · sai · sa)",
+"it": "sapere"
+},
+{
+"ko": "그것을",
+"it": "lo"
+},
+{
+"ko": "~ 않다",
+"it": "non"
+},
+{
+"ko": "아직",
+"it": "ancora"
+},
+{
+"ko": "왜 · 왜냐하면",
+"it": "perché"
+},
+{
+"ko": "결코 · 한 번도",
+"it": "mai"
+},
+{
+"ko": "아버지",
+"it": "padre"
+},
+{
+"ko": "옳음 (avere ragione = 옳다)",
+"it": "ragione"
+},
+{
+"ko": "non 은 동사 앞, lo 도 동사 앞"
+},
+{
+"ko": "Lo so. = 그거 알아. → 부정은 Non lo so. (non + lo + 동사)"
+},
+{
+"ko": "so(나) · sai(너) · sa(그 · 그녀 · Lei) — sapere 는 모양이 불규칙하니 통째로 외운다."
+},
+{
+"ko": "Mi sa che… / Mi sa di no. = 「내 느낌엔 ~ 같아 / 아닌 것 같아」. 아는 것이 아니라 짐작."
+},
+{
+"ko": "Non si sa mai. = 누가 알겠어(만일을 몰라)."
+},
+{
+"ko": "가자 · 이리 와"
+},
+{
+"ko": "길"
+},
+{
+"ko": "오다 (vengo · vieni · viene)",
+"it": "venire"
+},
+{
+"ko": "가다 (vado · vai · va)",
+"it": "andare"
+},
+{
+"ko": "여기",
+"it": "qui"
+},
+{
+"ko": "어디",
+"it": "dove"
+},
+{
+"ko": "집",
+"it": "casa"
+},
+{
+"ko": "~와 함께",
+"it": "con"
+},
+{
+"ko": "~해야 하다 (devo)",
+"it": "dovere"
+},
+{
+"ko": "~에게 · ~에서",
+"it": "da"
+},
+{
+"ko": "가다 andare · 오다 venire"
+},
+{
+"ko": "vado · vai · va · andiamo — Andiamo! 는 「가자!」"
+},
+{
+"ko": "vengo · vieni · viene — Vieni qui. 는 「이리 와」(명령도 같은 꼴)."
+},
+{
+"ko": "상대 쪽으로 갈 때도 venire 를 쓴다: Vengo da te. = 너한테 갈게."
+},
+{
+"ko": "andare/venire + a + 동사 원형 = ~하러 가다/오다: Vado a vedere."
+},
+{
+"ko": "뭐 해? 뭐야?"
+},
+{
+"ko": "시장"
+},
+{
+"ko": "무엇",
+"it": "che cosa"
+},
+{
+"ko": "하다 (faccio · fai · fa)",
+"it": "fare"
 }
 ]
