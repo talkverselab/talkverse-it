@@ -1,0 +1,494 @@
+{
+ "id": "l2_p3_04",
+ "region": "R2",
+ "island": "friends",
+ "kind": "shadow",
+ "level": "L2",
+ "part": 3,
+ "title": "라디오 듣는 물고기",
+ "emoji": "🐟",
+ "scene": "일주일 출장을 앞두고, 바에서 키아라에게 집 물고기를 봐 달라고 부탁한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chiara"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Ti posso chiedere un favore?",
+  "Chi si occupa del tuo pesce?",
+  "Ecco, appunto.",
+  "Cosa gli devo dare da mangiare?",
+  "Gli piace la musica.",
+  "Mi porti un regalo."
+ ],
+ "key_expressions": [
+  {
+   "it": "Ti posso chiedere un favore?",
+   "def_it": "vuoi chiedere un aiuto a qualcuno",
+   "ko": "부탁 하나 해도 돼?",
+   "turn": 1
+  },
+  {
+   "it": "Chi si occupa del tuo pesce?",
+   "def_it": "chiedi chi lo cura quando non ci sei",
+   "ko": "네 물고기는 누가 돌봐?",
+   "turn": 4
+  },
+  {
+   "it": "Ecco, appunto.",
+   "def_it": "dici che l'altra persona ha capito proprio la cosa giusta",
+   "ko": "바로 그거야.",
+   "turn": 5
+  },
+  {
+   "it": "Cosa gli devo dare da mangiare?",
+   "def_it": "chiedi che cibo dare a un animale",
+   "ko": "뭘 먹여야 돼?",
+   "turn": 6
+  },
+  {
+   "it": "Gli piace la musica.",
+   "def_it": "la musica è una cosa che lui ama",
+   "ko": "걔는 음악을 좋아해.",
+   "turn": 9
+  },
+  {
+   "it": "Mi porti un regalo.",
+   "def_it": "chiedi un regalo all'altra persona",
+   "ko": "나한테 선물 사 와.",
+   "turn": 12
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Chiara, ti posso chiedere un favore?",
+   "rd": "끼아라, 띠 뽀쏘 끼에데레 운 파보레?",
+   "ko": "키아라, 부탁 하나 해도 돼?",
+   "note": "chiedere un favore = 부탁하다",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "posso",
+     "potere",
+     ""
+    ],
+    [
+     "chiedere",
+     "chiedere",
+     ""
+    ],
+    [
+     "favore",
+     "favore",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Certo, se non devo portare valigie!",
+   "rd": "체르또, 쎄 논 데보 뽀르따레 발리지에!",
+   "ko": "그럼, 짐 나르는 거만 아니면!",
+   "note": "valigia = 여행 가방",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "certo",
+     "certo",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "devo",
+     "dovere",
+     ""
+    ],
+    [
+     "portare",
+     "portare",
+     ""
+    ],
+    [
+     "valigie",
+     "valigia",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "No, tranquilla. Parto una settimana per lavoro.",
+   "rd": "노, 트란뀔라. 빠르또 우나 쎄띠마나 뻬르 라보로.",
+   "ko": "아냐, 걱정 마. 일 때문에 일주일 떠나.",
+   "note": "partire = 떠나다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "tranquilla",
+     "tranquillo",
+     ""
+    ],
+    [
+     "parto",
+     "parto",
+     ""
+    ],
+    [
+     "settimana",
+     "settimana",
+     ""
+    ],
+    [
+     "lavoro",
+     "lavoro",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Ah. E chi si occupa del tuo pesce?",
+   "rd": "아. 에 끼 씨 오꾸빠 델 뚜오 뻬셰?",
+   "ko": "아. 그럼 네 물고기는 누가 돌봐?",
+   "note": "occuparsi di = ~를 돌보다",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "occupa",
+     "occupare",
+     ""
+    ],
+    [
+     "pesce",
+     "pesce",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Ecco, appunto. Puoi passare ogni due giorni?",
+   "rd": "에꼬, 아뿐또. 뿌오이 빠싸레 오니 두에 조르니?",
+   "ko": "바로 그거야. 이틀에 한 번 들러 줄 수 있어?",
+   "note": "appunto = 바로 그거",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "ecco",
+     "ecco",
+     ""
+    ],
+    [
+     "appunto",
+     "appunto",
+     ""
+    ],
+    [
+     "puoi",
+     "potere",
+     ""
+    ],
+    [
+     "passare",
+     "passare",
+     ""
+    ],
+    [
+     "giorni",
+     "giorno",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Va bene. Cosa gli devo dare da mangiare?",
+   "rd": "바 베네. 꼬자 리 데보 다레 다 만쟈레?",
+   "ko": "알았어. 뭘 먹여야 돼?",
+   "note": "gli = 그에게",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "devo",
+     "dovere",
+     ""
+    ],
+    [
+     "dare",
+     "dare",
+     ""
+    ],
+    [
+     "mangiare",
+     "mangiare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Pochissimo. Se mangia troppo, sta male.",
+   "rd": "뽀끼씨모. 쎄 만쟈 트로뽀, 스따 말레.",
+   "ko": "아주 조금만. 너무 많이 먹으면 탈 나.",
+   "note": "stare male = 아프다",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "pochissimo",
+     "poco",
+     ""
+    ],
+    [
+     "mangia",
+     "mangiare",
+     ""
+    ],
+    [
+     "troppo",
+     "troppo",
+     ""
+    ],
+    [
+     "sta",
+     "stare",
+     ""
+    ],
+    [
+     "male",
+     "male",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Mamma mia, è un lavoro serio!",
+   "rd": "맘마 미아, 에 운 라보로 쎄리오!",
+   "ko": "어머, 이거 보통 일이 아니네!",
+   "note": "serio = 진지한",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "mamma",
+     "mamma",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "lavoro",
+     "lavoro",
+     ""
+    ],
+    [
+     "serio",
+     "serio",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Ah, e gli piace la musica. Lascia la radio accesa.",
+   "rd": "아, 에 리 삐아체 라 무지까. 라샤 라 라디오 아체자.",
+   "ko": "아, 그리고 걔 음악 좋아해. 라디오 켜 놔.",
+   "note": "gli piace = 그는 ~를 좋아한다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "piace",
+     "piacere",
+     ""
+    ],
+    [
+     "musica",
+     "musica",
+     ""
+    ],
+    [
+     "lascia",
+     "lasciare",
+     ""
+    ],
+    [
+     "radio",
+     "radio",
+     ""
+    ],
+    [
+     "accesa",
+     "acceso",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Un pesce che ascolta la radio? Sei pazzo.",
+   "it_f": "Un pesce che ascolta la radio? Sei pazza.",
+   "rd": "운 뻬셰 께 아스꼴따 라 라디오? 쎄이 빠쪼.",
+   "rd_f": "운 뻬셰 께 아스꼴따 라 라디오? 쎄이 빠짜.",
+   "ko": "라디오 듣는 물고기? 너 미쳤구나.",
+   "ko_f": "라디오 듣는 물고기? 너 미쳤구나.",
+   "note": "pazzo = 미친",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "pesce",
+     "pesce",
+     ""
+    ],
+    [
+     "ascolta",
+     "ascoltare",
+     ""
+    ],
+    [
+     "radio",
+     "radio",
+     ""
+    ],
+    [
+     "sei",
+     "sei",
+     ""
+    ],
+    [
+     "pazzo",
+     "pazzo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Giuro! Senza musica non mangia niente.",
+   "rd": "주로! 쎈짜 무지까 논 만쟈 니엔떼.",
+   "ko": "진짜야! 음악 없으면 아무것도 안 먹어.",
+   "note": "giurare = 맹세하다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "giuro",
+     "giurare",
+     ""
+    ],
+    [
+     "musica",
+     "musica",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "mangia",
+     "mangiare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Va bene. Ma quando torni, mi porti un regalo.",
+   "rd": "바 베네. 마 꽌도 또르니, 미 뽀르띠 운 레갈로.",
+   "ko": "알았어. 대신 돌아올 때 나한테 선물 사 와.",
+   "note": "mi porti = 나한테 가져와",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "torni",
+     "tornare",
+     ""
+    ],
+    [
+     "porti",
+     "portare",
+     ""
+    ],
+    [
+     "regalo",
+     "regalo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

@@ -1,0 +1,554 @@
+{
+ "id": "l3_p4_04",
+ "region": "R3",
+ "island": "culture",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 4,
+ "title": "말 없는 연극",
+ "emoji": "🎭",
+ "scene": "키아라가 일요일 저녁 공연 표가 두 장 생겼다며 학습자에게 같이 가자고 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chiara"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Che tipo di spettacolo?",
+  "Va bene, ci vengo.",
+  "A che ora comincia?",
+  "Questo sì che mi interessa.",
+  "Offro io la cena.",
+  "Lo sapevo."
+ ],
+ "key_expressions": [
+  {
+   "it": "Che tipo di spettacolo?",
+   "def_it": "chiedi che genere di spettacolo è",
+   "ko": "무슨 공연인데?",
+   "turn": 2
+  },
+  {
+   "it": "Va bene, ci vengo.",
+   "def_it": "accetti un invito e dici che andrai",
+   "ko": "알았어, 갈게.",
+   "turn": 10
+  },
+  {
+   "it": "A che ora comincia?",
+   "def_it": "chiedi l'ora d'inizio",
+   "ko": "몇 시에 시작해?",
+   "turn": 10
+  },
+  {
+   "it": "Questo sì che mi interessa.",
+   "def_it": "vuol dire che questa cosa ti piace davvero, non come quella di prima",
+   "ko": "이건 확실히 관심 있네.",
+   "turn": 12
+  },
+  {
+   "it": "Offro io la cena.",
+   "def_it": "vuol dire che paghi tu la cena per tutti",
+   "ko": "저녁은 내가 살게.",
+   "turn": 12
+  },
+  {
+   "it": "Lo sapevo.",
+   "def_it": "si dice quando una cosa succede come avevi già pensato",
+   "ko": "그럴 줄 알았어.",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Senti, ho due biglietti per uno spettacolo domenica!",
+   "rd": "쎈띠, 오 두에 빌리에띠 뻬르 우노 스뻬따꼴로 도메니까!",
+   "ko": "있잖아, 일요일 공연 표 두 장 있어!",
+   "note": "spettacolo = 공연",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "senti",
+     "sentire",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "biglietti",
+     "biglietto",
+     ""
+    ],
+    [
+     "spettacolo",
+     "spettacolo",
+     ""
+    ],
+    [
+     "domenica",
+     "domenica",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Ma dai! Che tipo di spettacolo? Teatro?",
+   "rd": "마 다이! 께 띠뽀 디 스뻬따꼴로? 떼아트로?",
+   "ko": "진짜? 무슨 공연인데? 연극?",
+   "note": "teatro = 연극, 극장",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "tipo",
+     "tipo",
+     ""
+    ],
+    [
+     "spettacolo",
+     "spettacolo",
+     ""
+    ],
+    [
+     "teatro",
+     "teatro",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Sì, teatro, ma molto particolare. Gli attori non parlano.",
+   "rd": "씨, 떼아트로, 마 몰또 빠르띠꼴라레. 리 아또리 논 빠를라노.",
+   "ko": "응, 연극인데 좀 특이해. 배우들이 말을 안 해.",
+   "note": "particolare = 특이한",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "teatro",
+     "teatro",
+     ""
+    ],
+    [
+     "molto",
+     "molto",
+     ""
+    ],
+    [
+     "particolare",
+     "particolare",
+     ""
+    ],
+    [
+     "attori",
+     "attore",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "parlano",
+     "parlare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Non parlano? E allora cosa fanno per due ore?",
+   "rd": "논 빠를라노? 에 알로라 꼬자 판노 뻬르 두에 오레?",
+   "ko": "말을 안 해? 그럼 두 시간 동안 뭐 하는데?",
+   "note": "per due ore = 두 시간 동안",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "parlano",
+     "parlare",
+     ""
+    ],
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "fanno",
+     "fare",
+     ""
+    ],
+    [
+     "ore",
+     "ora",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Ballano, creano immagini col corpo, con i colori. È arte!",
+   "rd": "발라노, 크레아노 임마지니 꼴 꼬르뽀, 꼰 이 꼴로리. 에 아르떼!",
+   "ko": "춤추고, 몸으로, 색으로 그림을 만들어. 예술이라고!",
+   "note": "creano = 만들어 내다",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "ballano",
+     "ballare",
+     ""
+    ],
+    [
+     "creano",
+     "creare",
+     ""
+    ],
+    [
+     "immagini",
+     "immagine",
+     ""
+    ],
+    [
+     "corpo",
+     "corpo",
+     ""
+    ],
+    [
+     "colori",
+     "colore",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "arte",
+     "arte",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Mmh. Secondo me mi addormenterò dopo dieci minuti.",
+   "rd": "므. 쎄꼰도 메 미 아도르멘떼로 도뽀 디에치 미누띠.",
+   "ko": "음. 내 생각엔 십 분 만에 잠들 거야.",
+   "note": "mi addormenterò = 잠들 거다(재귀 미래)",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "mmh",
+     "mmh",
+     ""
+    ],
+    [
+     "addormenterò",
+     "addormenterare",
+     ""
+    ],
+    [
+     "minuti",
+     "minuto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Impossibile, c'è troppo rumore. Ogni tanto urlano.",
+   "rd": "임뽀씨빌레, 체 트로뽀 루모레. 오니 딴또 우를라노.",
+   "ko": "불가능해, 너무 시끄러워. 가끔 소리를 지르거든.",
+   "note": "ogni tanto = 가끔",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "impossibile",
+     "impossibile",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "troppo",
+     "troppo",
+     ""
+    ],
+    [
+     "rumore",
+     "rumore",
+     ""
+    ],
+    [
+     "tanto",
+     "tanto",
+     ""
+    ],
+    [
+     "urlano",
+     "urlano",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Ah, ottimo. Allora non dormirò di sicuro.",
+   "rd": "아, 오띠모. 알로라 논 도르미로 디 씨꾸로.",
+   "ko": "아, 좋네. 그럼 확실히 못 자겠다.",
+   "note": "di sicuro = 확실히",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "ottimo",
+     "ottimo",
+     ""
+    ],
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "dormirò",
+     "dormirò",
+     ""
+    ],
+    [
+     "sicuro",
+     "sicuro",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Dai, fidati. Un mio amico artista ne parla benissimo.",
+   "rd": "다이, 피다띠. 운 미오 아미꼬 아르띠스따 네 빠를라 베니씨모.",
+   "ko": "에이, 믿어 봐. 예술가 친구가 엄청 좋다고 하더라.",
+   "note": "ne parla = 그것에 대해 말하다(ne)",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "fidati",
+     "fidare",
+     ""
+    ],
+    [
+     "amico",
+     "amico",
+     ""
+    ],
+    [
+     "artista",
+     "artista",
+     ""
+    ],
+    [
+     "parla",
+     "parlare",
+     ""
+    ],
+    [
+     "benissimo",
+     "bene",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Va bene, ci vengo. A che ora comincia?",
+   "rd": "바 베네, 치 벵고. 아 께 오라 꼬민챠?",
+   "ko": "알았어, 갈게. 몇 시에 시작해?",
+   "note": "ci vengo = 거기 갈게(ci)",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "vengo",
+     "vengare",
+     ""
+    ],
+    [
+     "ora",
+     "ora",
+     ""
+    ],
+    [
+     "comincia",
+     "cominciare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Alle nove. Prima potremmo mangiare qualcosa qui intorno.",
+   "rd": "알레 노베. 프리마 뽀트렘모 만쟈레 꽐꼬자 뀌 인또르노.",
+   "ko": "아홉 시. 그 전에 이 근처에서 뭐 좀 먹을까.",
+   "note": "qui intorno = 이 근처",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "prima",
+     "prima",
+     ""
+    ],
+    [
+     "potremmo",
+     "potere",
+     ""
+    ],
+    [
+     "mangiare",
+     "mangiare",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "intorno",
+     "intorno",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Questo sì che mi interessa. Offro io la cena.",
+   "rd": "꿰스또 씨 께 미 인떼레싸. 오프로 이오 라 체나.",
+   "ko": "이건 확실히 관심 있네. 저녁은 내가 살게.",
+   "note": "offro io = 내가 살게",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "interessa",
+     "interessare",
+     ""
+    ],
+    [
+     "offro",
+     "offrire",
+     ""
+    ],
+    [
+     "cena",
+     "cena",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Lo sapevo. Per te l'arte vera è la cena!",
+   "rd": "로 싸뻬보. 뻬르 떼 라르떼 베라 에 라 체나!",
+   "ko": "그럴 줄 알았어. 너한텐 저녁밥이 진짜 예술이지!",
+   "note": "l'arte vera = 진짜 예술",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "sapevo",
+     "sapere",
+     ""
+    ],
+    [
+     "arte",
+     "arte",
+     ""
+    ],
+    [
+     "vera",
+     "vero",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "cena",
+     "cena",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

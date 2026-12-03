@@ -1,0 +1,512 @@
+{
+ "id": "l2_p3_03",
+ "region": "R2",
+ "island": "friends",
+ "kind": "shadow",
+ "level": "L2",
+ "part": 3,
+ "title": "시장에서 다시 만난 어학원 친구",
+ "emoji": "🍅",
+ "scene": "토요일 아침 시장에서, 일 년 넘게 연락이 끊겼던 어학원 친구 사라와 마주친다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Sara"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Non ci credo!",
+  "Quanto tempo!",
+  "Dove sei sparito?",
+  "Ho perso il tuo numero.",
+  "Dammi il tuo numero.",
+  "Ci prendiamo un caffè?"
+ ],
+ "key_expressions": [
+  {
+   "it": "Non ci credo!",
+   "def_it": "una cosa ti sorprende tantissimo",
+   "ko": "말도 안 돼!",
+   "turn": 1
+  },
+  {
+   "it": "Quanto tempo!",
+   "def_it": "non vedi una persona da molto",
+   "ko": "오랜만이다!",
+   "turn": 2
+  },
+  {
+   "it": "Dove sei sparito?",
+   "def_it": "chiedi perché una persona non si fa più vedere",
+   "ko": "어디 사라졌던 거야?",
+   "turn": 3
+  },
+  {
+   "it": "Ho perso il tuo numero.",
+   "def_it": "non hai più il numero di telefono di qualcuno",
+   "ko": "네 번호 잃어버렸어.",
+   "turn": 4
+  },
+  {
+   "it": "Dammi il tuo numero.",
+   "def_it": "chiedi il numero di telefono",
+   "ko": "번호 줘.",
+   "turn": 11
+  },
+  {
+   "it": "Ci prendiamo un caffè?",
+   "def_it": "inviti qualcuno a bere un caffè insieme",
+   "ko": "커피 한잔할까?",
+   "turn": 12
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "{name}?! Non ci credo! Sei proprio tu?",
+   "rd": "{name}?! 논 치 크레도! 쎄이 프로프리오 뚜?",
+   "ko": "{name}?! 말도 안 돼! 진짜 너야?",
+   "note": "Non ci credo! = 믿을 수가 없어!",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "credo",
+     "credere",
+     ""
+    ],
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "proprio",
+     "proprio",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Sara! Quanto tempo! Dalla scuola di lingue!",
+   "rd": "싸라! 꽌또 뗌뽀! 달라 스꾸올라 디 링구에!",
+   "ko": "사라! 오랜만이다! 어학원 이후 처음이지!",
+   "note": "Quanto tempo! = 오랜만이야!",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "tempo",
+     "tempo",
+     ""
+    ],
+    [
+     "scuola",
+     "scuola",
+     ""
+    ],
+    [
+     "lingue",
+     "lingua",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Esatto! Più di un anno. Dove sei sparito?",
+   "it_f": "Esatto! Più di un anno. Dove sei sparita?",
+   "rd": "에자또! 삐우 디 운 안노. 도베 쎄이 스빠리또?",
+   "rd_f": "에자또! 삐우 디 운 안노. 도베 쎄이 스빠리따?",
+   "ko": "맞아! 일 년도 넘었어. 어디 사라졌던 거야?",
+   "ko_f": "맞아! 일 년도 넘었어. 어디 사라졌던 거야?",
+   "note": "sparire = 사라지다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "esatto",
+     "esatto",
+     ""
+    ],
+    [
+     "anno",
+     "anno",
+     ""
+    ],
+    [
+     "dove",
+     "dove",
+     ""
+    ],
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "sparito",
+     "sparire",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Ho cambiato città e telefono. Ho perso il tuo numero.",
+   "rd": "오 깜비아또 치따 에 뗄레포노. 오 뻬르쏘 일 뚜오 누메로.",
+   "ko": "도시도 휴대폰도 바꿨어. 네 번호를 잃어버렸어.",
+   "note": "numero = 번호",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "cambiato",
+     "cambiare",
+     ""
+    ],
+    [
+     "città",
+     "città",
+     ""
+    ],
+    [
+     "telefono",
+     "telefono",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "perso",
+     "perdere",
+     ""
+    ],
+    [
+     "numero",
+     "numero",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Ah, ecco. E io pensavo che eri arrabbiato con me.",
+   "it_f": "Ah, ecco. E io pensavo che eri arrabbiata con me.",
+   "rd": "아, 에꼬. 에 이오 뻰싸보 께 에리 아라비아또 꼰 메.",
+   "rd_f": "아, 에꼬. 에 이오 뻰싸보 께 에리 아라비아따 꼰 메.",
+   "ko": "아, 그랬구나. 난 네가 나한테 화난 줄 알았지.",
+   "ko_f": "아, 그랬구나. 난 네가 나한테 화난 줄 알았지.",
+   "note": "pensavo che = ~인 줄 알았다",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "ecco",
+     "ecco",
+     ""
+    ],
+    [
+     "pensavo",
+     "pensare",
+     ""
+    ],
+    [
+     "eri",
+     "erre",
+     ""
+    ],
+    [
+     "arrabbiato",
+     "arrabbiato",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Ma no! E tu cosa fai adesso? Studi ancora?",
+   "rd": "마 노! 에 뚜 꼬자 파이 아데쏘? 스뚜디 안꼬라?",
+   "ko": "아니야! 너는 요즘 뭐 해? 아직 공부해?",
+   "note": "studiare = 공부하다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "cosa",
+     "cosa",
+     ""
+    ],
+    [
+     "fai",
+     "fare",
+     ""
+    ],
+    [
+     "adesso",
+     "adesso",
+     ""
+    ],
+    [
+     "studi",
+     "studio",
+     ""
+    ],
+    [
+     "ancora",
+     "ancora",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "No, lavoro in un albergo vicino al porto.",
+   "rd": "노, 라보로 인 운 알베르고 비치노 알 뽀르또.",
+   "ko": "아니, 항구 근처 호텔에서 일해.",
+   "note": "porto = 항구",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "lavoro",
+     "lavoro",
+     ""
+    ],
+    [
+     "albergo",
+     "albergo",
+     ""
+    ],
+    [
+     "vicino",
+     "vicino",
+     ""
+    ],
+    [
+     "porto",
+     "porto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Che bello! E il tuo cane? Quello che mangiava le scarpe?",
+   "rd": "께 벨로! 에 일 뚜오 까네? 꿸로 께 만쟈바 레 스까르뻬?",
+   "ko": "좋다! 그리고 너네 개는? 신발 먹던 걔?",
+   "note": "mangiava = 먹곤 했다(반과거)",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "bello",
+     "bello",
+     ""
+    ],
+    [
+     "cane",
+     "cane",
+     ""
+    ],
+    [
+     "mangiava",
+     "mangiare",
+     ""
+    ],
+    [
+     "scarpe",
+     "scarpa",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Sì, Pippo! Adesso è cresciuto. Mangia i libri.",
+   "rd": "씨, 삐뽀! 아데쏘 에 크레슈또. 만쟈 이 리브리.",
+   "ko": "응, 피포! 이제 다 컸어. 책을 먹어.",
+   "note": "crescere = 자라다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "pippo",
+     "pippo",
+     ""
+    ],
+    [
+     "adesso",
+     "adesso",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "cresciuto",
+     "crescere",
+     ""
+    ],
+    [
+     "mangia",
+     "mangiare",
+     ""
+    ],
+    [
+     "libri",
+     "libro",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Bene, almeno adesso legge qualcosa!",
+   "rd": "베네, 알메노 아데쏘 레쩨 꽐꼬자!",
+   "ko": "잘됐네, 적어도 이제 뭘 읽긴 하네!",
+   "note": "leggere = 읽다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "almeno",
+     "almeno",
+     ""
+    ],
+    [
+     "adesso",
+     "adesso",
+     ""
+    ],
+    [
+     "legge",
+     "leggere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Senti, dammi il tuo numero. Stavolta non scappi.",
+   "rd": "쎈띠, 담미 일 뚜오 누메로. 스따볼따 논 스까삐.",
+   "ko": "있잖아, 번호 줘. 이번엔 못 도망가.",
+   "note": "scappare = 도망가다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "senti",
+     "sentire",
+     ""
+    ],
+    [
+     "dammi",
+     "dammi",
+     ""
+    ],
+    [
+     "numero",
+     "numero",
+     ""
+    ],
+    [
+     "stavolta",
+     "stavolta",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "scappi",
+     "scappo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Promesso. E domenica ci prendiamo un caffè?",
+   "rd": "프로메쏘. 에 도메니까 치 프렌디아모 운 까페?",
+   "ko": "약속. 그리고 일요일에 커피 한잔할까?",
+   "note": "prendere un caffè = 커피 한잔하다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "promesso",
+     "promettere",
+     ""
+    ],
+    [
+     "domenica",
+     "domenica",
+     ""
+    ],
+    [
+     "prendiamo",
+     "prendere",
+     ""
+    ],
+    [
+     "caffè",
+     "caffè",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

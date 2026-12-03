@@ -1,0 +1,571 @@
+{
+ "id": "l3_p2_01",
+ "region": "R3",
+ "island": "love",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 2,
+ "title": "광장 공연에 같이 갈래?",
+ "emoji": "💌",
+ "scene": "광장 분수 앞에서, 일요일 저녁 공연에 줄리아를 처음으로 데이트 신청한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Ci verresti con me?",
+  "Mi stai chiedendo di uscire?",
+  "Se dici di no, faccio finta di niente.",
+  "Anzi, ci speravo da un po'.",
+  "Allora passo a prenderti alle otto?",
+  "Mi faccio sempre aspettare."
+ ],
+ "key_expressions": [
+  {
+   "it": "Ci verresti con me?",
+   "def_it": "chiedi a qualcuno se vuole venire in un posto insieme a te",
+   "ko": "나랑 같이 갈래?",
+   "turn": 5
+  },
+  {
+   "it": "Mi stai chiedendo di uscire?",
+   "def_it": "chiedi se l'altra persona ti sta invitando a un appuntamento",
+   "ko": "지금 데이트 신청하는 거야?",
+   "turn": 6
+  },
+  {
+   "it": "Se dici di no, faccio finta di niente.",
+   "def_it": "se rifiuti, mi comporto come se non avessi chiesto",
+   "ko": "싫다고 하면 아무 일 없던 걸로 할게.",
+   "turn": 7
+  },
+  {
+   "it": "Anzi, ci speravo da un po'.",
+   "def_it": "lo desideravo già da tempo",
+   "ko": "사실 전부터 바라고 있었어.",
+   "turn": 12
+  },
+  {
+   "it": "Allora passo a prenderti alle otto?",
+   "def_it": "proponi di andare a prendere qualcuno a casa a un'ora",
+   "ko": "그럼 여덟 시에 데리러 갈까?",
+   "turn": 13
+  },
+  {
+   "it": "Mi faccio sempre aspettare.",
+   "def_it": "arrivo sempre un po' in ritardo, di proposito",
+   "ko": "나 원래 좀 기다리게 해.",
+   "turn": 14
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Giulia, posso chiederti una cosa? Ma non ridere.",
+   "rd": "줄리아, 뽀쏘 끼에데르띠 우나 꼬자? 마 논 리데레.",
+   "ko": "줄리아, 뭐 하나 물어봐도 돼? 근데 웃지 마.",
+   "note": "non ridere = 웃지 마",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "posso",
+     "potere",
+     ""
+    ],
+    [
+     "chiederti",
+     "chiederti",
+     ""
+    ],
+    [
+     "cosa",
+     "cosa",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "ridere",
+     "ridere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Così mi fai paura. Sei nervoso?",
+   "rd": "꼬지 미 파이 빠우라. 쎄이 네르보조?",
+   "ko": "그렇게 말하니까 무섭다. 너 긴장했어?",
+   "note": "nervoso = 긴장한",
+   "it_f": "Così mi fai paura. Sei nervosa?",
+   "rd_f": "꼬지 미 파이 빠우라. 쎄이 네르보자?",
+   "ko_f": "그렇게 말하니까 무섭다. 너 긴장했어?",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "così",
+     "così",
+     ""
+    ],
+    [
+     "fai",
+     "fare",
+     ""
+    ],
+    [
+     "paura",
+     "paura",
+     ""
+    ],
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "nervoso",
+     "nervoso",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Domenica sera c'è uno spettacolo in piazza. Musica e teatro.",
+   "rd": "도메니까 쎄라 체 우노 스뻬따꼴로 인 삐아짜. 무지까 에 떼아트로.",
+   "ko": "일요일 저녁에 광장에서 공연이 있어. 음악이랑 연극.",
+   "note": "spettacolo = 공연",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "domenica",
+     "domenica",
+     ""
+    ],
+    [
+     "sera",
+     "sera",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "spettacolo",
+     "spettacolo",
+     ""
+    ],
+    [
+     "piazza",
+     "piazza",
+     ""
+    ],
+    [
+     "musica",
+     "musica",
+     ""
+    ],
+    [
+     "teatro",
+     "teatro",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Lo so, ne parlano tutti. Sarà una bella serata.",
+   "rd": "로 쏘, 네 빠를라노 뚜띠. 싸라 우나 벨라 쎄라따.",
+   "ko": "알아, 다들 그 얘기야. 좋은 밤이 될 거야.",
+   "note": "ne parlano = 그 얘기를 한다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "so",
+     "sapere",
+     ""
+    ],
+    [
+     "parlano",
+     "parlare",
+     ""
+    ],
+    [
+     "sarà",
+     "sarà",
+     ""
+    ],
+    [
+     "bella",
+     "bello",
+     ""
+    ],
+    [
+     "serata",
+     "serata",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "E allora... ci verresti con me?",
+   "rd": "에 알로라... 치 베레스띠 꼰 메?",
+   "ko": "그래서... 나랑 같이 갈래?",
+   "note": "ci verresti = 거기 올래(조건법)",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "verresti",
+     "verresti",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Aspetta. Mi stai chiedendo di uscire?",
+   "rd": "아스뻬따. 미 스따이 끼에덴도 디 우시레?",
+   "ko": "잠깐. 지금 나한테 데이트 신청하는 거야?",
+   "note": "chiedere di uscire = 데이트 신청하다",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "aspetta",
+     "aspettare",
+     ""
+    ],
+    [
+     "stai",
+     "stai",
+     ""
+    ],
+    [
+     "chiedendo",
+     "chiedere",
+     ""
+    ],
+    [
+     "uscire",
+     "uscire",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Diciamo di sì. Se dici di no, faccio finta di niente.",
+   "rd": "디챠모 디 씨. 쎄 디치 디 노, 파쵸 핀따 디 니엔떼.",
+   "ko": "그렇다고 치자. 싫다고 하면 아무 일 없던 걸로 할게.",
+   "note": "fare finta di niente = 모른 척하다",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "diciamo",
+     "dicare",
+     ""
+    ],
+    [
+     "dici",
+     "dici",
+     ""
+    ],
+    [
+     "faccio",
+     "fare",
+     ""
+    ],
+    [
+     "finta",
+     "finta",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "E se invece dico di sì?",
+   "rd": "에 쎄 인베체 디꼬 디 씨?",
+   "ko": "그럼 좋다고 하면?",
+   "note": "invece = 반대로",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "invece",
+     "invece",
+     ""
+    ],
+    [
+     "dico",
+     "dire",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Allora sarò l'uomo più felice della piazza.",
+   "rd": "알로라 싸로 루오모 삐우 펠리체 델라 삐아짜.",
+   "ko": "그럼 이 광장에서 제일 행복한 남자가 되겠지.",
+   "note": "sarò = ~가 될 거야(미래)",
+   "it_f": "Allora sarò la donna più felice della piazza.",
+   "rd_f": "알로라 싸로 라 돈나 삐우 펠리체 델라 삐아짜.",
+   "ko_f": "그럼 이 광장에서 제일 행복한 여자가 되겠지.",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "sarò",
+     "essere",
+     ""
+    ],
+    [
+     "uomo",
+     "uomo",
+     ""
+    ],
+    [
+     "più",
+     "più",
+     ""
+    ],
+    [
+     "felice",
+     "felice",
+     ""
+    ],
+    [
+     "piazza",
+     "piazza",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Solo della piazza? Esagerato, ma poco.",
+   "rd": "쏠로 델라 삐아짜? 에자제라또, 마 뽀꼬.",
+   "ko": "광장에서만? 과장인데, 좀 약하다.",
+   "note": "esagerato = 오버하는",
+   "it_f": "Solo della piazza? Esagerata, ma poco.",
+   "rd_f": "쏠로 델라 삐아짜? 에자제라따, 마 뽀꼬.",
+   "ko_f": "광장에서만? 과장인데, 좀 약하다.",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "solo",
+     "solo",
+     ""
+    ],
+    [
+     "piazza",
+     "piazza",
+     ""
+    ],
+    [
+     "esagerato",
+     "esagerato",
+     ""
+    ],
+    [
+     "poco",
+     "poco",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Della città intera, va bene? Allora?",
+   "rd": "델라 치따 인떼라, 바 베네? 알로라?",
+   "ko": "도시 전체에서, 됐지? 그래서?",
+   "note": "intero = 전체의",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "città",
+     "città",
+     ""
+    ],
+    [
+     "intera",
+     "intero",
+     ""
+    ],
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "allora",
+     "allora",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Va bene, ci sto. Anzi, ci speravo da un po'.",
+   "rd": "바 베네, 치 스또. 안찌, 치 스뻬라보 다 운 뽀.",
+   "ko": "좋아, 갈게. 사실 전부터 바라고 있었어.",
+   "note": "ci speravo = 그걸 바랐다",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "sto",
+     "stare",
+     ""
+    ],
+    [
+     "anzi",
+     "anzi",
+     ""
+    ],
+    [
+     "speravo",
+     "sperare",
+     ""
+    ],
+    [
+     "po",
+     "poco",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "it": "Davvero? Allora passo a prenderti alle otto?",
+   "rd": "다베로? 알로라 빠쏘 아 프렌데르띠 알레 오또?",
+   "ko": "진짜? 그럼 여덟 시에 데리러 갈까?",
+   "note": "passare a prendere = 데리러 가다",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "davvero",
+     "davvero",
+     ""
+    ],
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "passo",
+     "passo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "it": "Alle otto e mezza. Mi faccio sempre aspettare, lo sai.",
+   "rd": "알레 오또 에 메짜. 미 파쵸 쎔프레 아스뻬따레, 로 싸이.",
+   "ko": "여덟 시 반. 나 원래 좀 기다리게 하잖아.",
+   "note": "farsi aspettare = 기다리게 하다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "mezza",
+     "mezzo",
+     ""
+    ],
+    [
+     "faccio",
+     "fare",
+     ""
+    ],
+    [
+     "sempre",
+     "sempre",
+     ""
+    ],
+    [
+     "aspettare",
+     "aspettare",
+     ""
+    ],
+    [
+     "sai",
+     "sai",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

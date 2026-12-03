@@ -1,0 +1,555 @@
+{
+ "id": "l3_p5_05",
+ "region": "R3",
+ "island": "work",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 5,
+ "title": "집들이 준비",
+ "emoji": "🏠",
+ "scene": "토요일 집들이를 앞두고 룸메이트 루카가 손님을 너무 많이 불렀다는 걸 알게 된다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Luca"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Quanti ne hai invitati alla festa?",
+  "Metà non verrà.",
+  "Ci staranno, vedrai.",
+  "Hai pensato a tutto.",
+  "Ne abbiamo solo dieci.",
+  "Non voglio lavare niente dopo."
+ ],
+ "key_expressions": [
+  {
+   "it": "Quanti ne hai invitati alla festa?",
+   "def_it": "chiedi il numero delle persone invitate",
+   "ko": "파티에 몇 명이나 초대했어?",
+   "turn": 1
+  },
+  {
+   "it": "Metà non verrà.",
+   "def_it": "vuol dire che la metà degli invitati non arriverà",
+   "ko": "반은 안 올 거야.",
+   "turn": 4
+  },
+  {
+   "it": "Ci staranno, vedrai.",
+   "def_it": "vuol dire che lo spazio basterà per tutti",
+   "ko": "다 들어갈 거야, 두고 봐.",
+   "turn": 6
+  },
+  {
+   "it": "Hai pensato a tutto.",
+   "def_it": "vuol dire che hai preparato ogni cosa",
+   "ko": "다 생각해 놨구나.",
+   "turn": 9
+  },
+  {
+   "it": "Ne abbiamo solo dieci.",
+   "def_it": "di quella cosa ce ne sono soltanto dieci",
+   "ko": "열 개밖에 없어.",
+   "turn": 11
+  },
+  {
+   "it": "Non voglio lavare niente dopo.",
+   "def_it": "vuol dire che dopo la festa non vuoi pulire",
+   "ko": "끝나고 설거지 안 할 거야.",
+   "turn": 12
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Luca, quanti ne hai invitati alla festa?",
+   "rd": "루까, 꽌띠 네 아이 인비따띠 알라 페스따?",
+   "ko": "루카, 파티에 몇 명이나 초대했어?",
+   "note": "quanti ne = 몇 명이나(ne)",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "invitati",
+     "invitare",
+     ""
+    ],
+    [
+     "festa",
+     "festa",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Ehm, trenta. Forse anche trentacinque.",
+   "rd": "엠, 트렌따. 포르쎄 안께 트렌따친꿰.",
+   "ko": "음, 서른 명. 서른다섯일 수도.",
+   "note": "forse = 아마",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "ehm",
+     "ehm",
+     ""
+    ],
+    [
+     "forse",
+     "forse",
+     ""
+    ],
+    [
+     "anche",
+     "anche",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Trentacinque? Ma l'appartamento è piccolissimo!",
+   "rd": "트렌따친꿰? 마 라빠르따멘또 에 삐꼴리씨모!",
+   "ko": "서른다섯? 우리 집 엄청 좁잖아!",
+   "note": "piccolissimo = 아주 작은",
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "appartamento",
+     "appartamento",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "piccolissimo",
+     "piccolo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Tranquillo, metà non verrà. Sono sempre così.",
+   "rd": "트란뀔로, 메따 논 베라. 쏘노 쎔프레 꼬지.",
+   "ko": "걱정 마, 반은 안 올 거야. 늘 그래.",
+   "note": "metà = 절반",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "tranquillo",
+     "tranquillo",
+     ""
+    ],
+    [
+     "metà",
+     "metà",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "verrà",
+     "venire",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "sempre",
+     "sempre",
+     ""
+    ],
+    [
+     "così",
+     "così",
+     ""
+    ]
+   ],
+   "it_f": "Tranquilla, metà non verrà. Sono sempre così.",
+   "rd_f": "트란뀔라, 메따 논 베라. 쏘노 쎔프레 꼬지.",
+   "ko_f": "걱정 마, 반은 안 올 거야. 늘 그래.",
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "E se vengono tutti? Dove li mettiamo?",
+   "rd": "에 쎄 벵고노 뚜띠? 도베 리 메띠아모?",
+   "ko": "다 오면? 어디다 둘 건데?",
+   "note": "li mettiamo = 그들을 두다",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "vengono",
+     "venire",
+     ""
+    ],
+    [
+     "dove",
+     "dove",
+     ""
+    ],
+    [
+     "mettiamo",
+     "mettire",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "In cucina, sulle scale. Ci staranno, vedrai.",
+   "rd": "인 꾸치나, 쑬레 스깔레. 치 스따란노, 베드라이.",
+   "ko": "부엌에, 계단에. 다 들어갈 거야, 두고 봐.",
+   "note": "ci staranno = 들어갈 거다(ci+미래)",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "cucina",
+     "cucina",
+     ""
+    ],
+    [
+     "scale",
+     "scala",
+     ""
+    ],
+    [
+     "staranno",
+     "stara",
+     ""
+    ],
+    [
+     "vedrai",
+     "vedere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "E i vicini? La signora di sotto chiamerà la polizia.",
+   "rd": "에 이 비치니? 라 씨뇨라 디 쏘또 끼아메라 라 뽈리찌아.",
+   "ko": "이웃은? 아래층 아주머니가 경찰 부를 거야.",
+   "note": "chiamerà = 부를 거다(미래)",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "vicini",
+     "vicino",
+     ""
+    ],
+    [
+     "signora",
+     "signore",
+     ""
+    ],
+    [
+     "sotto",
+     "sotto",
+     ""
+    ],
+    [
+     "chiamerà",
+     "chiamare",
+     ""
+    ],
+    [
+     "polizia",
+     "polizia",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "L'ho già invitata. Porta il suo famoso dolce.",
+   "rd": "로 쟈 인비따따. 뽀르따 일 쑤오 파모조 돌체.",
+   "ko": "벌써 초대했어. 그 유명한 케이크 가져온대.",
+   "note": "l'ho invitata = 그녀를 초대했다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "già",
+     "già",
+     ""
+    ],
+    [
+     "invitata",
+     "invitare",
+     ""
+    ],
+    [
+     "porta",
+     "portare",
+     ""
+    ],
+    [
+     "famoso",
+     "famoso",
+     ""
+    ],
+    [
+     "dolce",
+     "dolce",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Sul serio? Allora hai pensato a tutto.",
+   "rd": "쑬 쎄리오? 알로라 아이 뻰싸또 아 뚜또.",
+   "ko": "진짜? 다 생각해 놨구나.",
+   "note": "sul serio = 진짜로",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "serio",
+     "serio",
+     ""
+    ],
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "pensato",
+     "pensare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Lo so. Tu pensa ai bicchieri e ai piatti.",
+   "rd": "로 쏘. 뚜 뻰싸 아이 비끼에리 에 아이 삐아띠.",
+   "ko": "그렇지. 넌 잔이랑 접시나 챙겨.",
+   "note": "pensare a = ~를 챙기다",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "so",
+     "sapere",
+     ""
+    ],
+    [
+     "pensa",
+     "pensare",
+     ""
+    ],
+    [
+     "bicchieri",
+     "bicchiere",
+     ""
+    ],
+    [
+     "piatti",
+     "piatto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Ne abbiamo solo dieci. Li compro domani pomeriggio.",
+   "rd": "네 아비아모 쏠로 디에치. 리 꼼프로 도마니 뽀메리조.",
+   "ko": "열 개밖에 없어. 내일 오후에 살게.",
+   "note": "ne abbiamo = 그걸 ~개 가지고 있다(ne)",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "abbiamo",
+     "avere",
+     ""
+    ],
+    [
+     "solo",
+     "solo",
+     ""
+    ],
+    [
+     "compro",
+     "compro",
+     ""
+    ],
+    [
+     "domani",
+     "domani",
+     ""
+    ],
+    [
+     "pomeriggio",
+     "pomeriggio",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Di carta, eh. Non voglio lavare niente dopo.",
+   "rd": "디 까르따, 에. 논 볼리오 라바레 니엔떼 도뽀.",
+   "ko": "종이로, 알았지. 끝나고 설거지 안 할 거야.",
+   "note": "lavare = 씻다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "carta",
+     "carta",
+     ""
+    ],
+    [
+     "eh",
+     "eh",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "voglio",
+     "volere",
+     ""
+    ],
+    [
+     "lavare",
+     "lavare",
+     ""
+    ],
+    [
+     "dopo",
+     "dopo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "it": "Certo, perché di solito lavi tutto tu.",
+   "rd": "체르또, 뻬르께 디 쏠리또 라비 뚜또 뚜.",
+   "ko": "그래, 평소엔 네가 설거지 다 하니까.",
+   "note": "di solito = 평소에",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "certo",
+     "certo",
+     ""
+    ],
+    [
+     "solito",
+     "solito",
+     ""
+    ],
+    [
+     "lavi",
+     "lavi",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "it": "Appunto. Perciò stavolta non lava nessuno.",
+   "rd": "아뿐또. 뻬르쵸 스따볼따 논 라바 네쑤노.",
+   "ko": "그러니까. 그래서 이번엔 아무도 설거지 안 한다고.",
+   "note": "perciò = 그래서",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "appunto",
+     "appunto",
+     ""
+    ],
+    [
+     "perciò",
+     "perciò",
+     ""
+    ],
+    [
+     "stavolta",
+     "stavolta",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "lava",
+     "lare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

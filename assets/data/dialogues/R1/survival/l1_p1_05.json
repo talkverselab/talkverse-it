@@ -1,0 +1,343 @@
+{
+ "id": "l1_p1_05",
+ "region": "R1",
+ "island": "survival",
+ "kind": "shadow",
+ "level": "L1",
+ "part": 1,
+ "title": "생일 파티 문 앞에서",
+ "emoji": "🎉",
+ "scene": "줄리아를 따라 키아라의 집 파티에 왔는데, 문을 연 건 처음 보는 키아라다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chiara"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Entra, entra!",
+  "Ho portato qualcosa da bere.",
+  "Non dovevi!",
+  "Conosci già qualcuno?",
+  "Era qui un momento fa!",
+  "Come sempre!"
+ ],
+ "key_expressions": [
+  {
+   "it": "Entra, entra!",
+   "def_it": "inviti una persona a venire dentro",
+   "ko": "들어와, 들어와!",
+   "turn": 3
+  },
+  {
+   "it": "Ho portato qualcosa da bere.",
+   "def_it": "dici che hai una bottiglia per la festa",
+   "ko": "마실 거 좀 가져왔어.",
+   "turn": 4
+  },
+  {
+   "it": "Non dovevi!",
+   "def_it": "si dice quando ricevi un regalo",
+   "ko": "뭘 이런 걸 다!",
+   "turn": 5
+  },
+  {
+   "it": "Conosci già qualcuno?",
+   "def_it": "chiedi se una persona ha già amici in un posto",
+   "ko": "아는 사람 있어?",
+   "turn": 7
+  },
+  {
+   "it": "Era qui un momento fa!",
+   "def_it": "dici che una persona c'era poco tempo prima",
+   "ko": "방금까지 여기 있었는데!",
+   "turn": 9
+  },
+  {
+   "it": "Come sempre!",
+   "def_it": "dici che succede sempre la stessa cosa",
+   "ko": "역시나!",
+   "turn": 10
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Ciao! Tu sei l'amico di Giulia?",
+   "rd": "챠오! 뚜 쎄이 라미꼬 디 줄리아?",
+   "ko": "안녕! 네가 줄리아 친구야?",
+   "note": "amico = 친구",
+   "it_f": "Ciao! Tu sei l'amica di Giulia?",
+   "rd_f": "챠오! 뚜 쎄이 라미까 디 줄리아?",
+   "ko_f": "안녕! 네가 줄리아 친구야?",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "ciao",
+     "ciao",
+     ""
+    ],
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "amico",
+     "amico",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Sì! Ciao, io sono {name}.",
+   "rd": "씨! 챠오, 이오 쏘노 {name}.",
+   "ko": "응! 안녕, 나 {name}야.",
+   "note": "io sono = 나는 ~야",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "ciao",
+     "ciao",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Io sono Chiara. Entra, entra!",
+   "rd": "이오 쏘노 끼아라. 엔트라, 엔트라!",
+   "ko": "나 키아라야. 들어와, 들어와!",
+   "note": "entra = 들어와",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "entra",
+     "entrare",
+     ""
+    ],
+    [
+     "entra",
+     "entrare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Ho portato qualcosa da bere.",
+   "rd": "오 뽀르따또 꽐꼬자 다 베레.",
+   "ko": "마실 거 좀 가져왔어.",
+   "note": "qualcosa da bere = 마실 것",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "portato",
+     "portare",
+     ""
+    ],
+    [
+     "bere",
+     "bere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Ma dai, non dovevi!",
+   "rd": "마 다이, 논 도베비!",
+   "ko": "에이, 뭘 이런 걸 다!",
+   "note": "non dovevi = 안 그래도 됐는데",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "dovevi",
+     "dovevi",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Ma no, è una cosa piccola.",
+   "rd": "마 노, 에 우나 꼬자 삐꼴라.",
+   "ko": "아냐, 별거 아니야.",
+   "note": "piccolo = 작은",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "cosa",
+     "cosa",
+     ""
+    ],
+    [
+     "piccola",
+     "piccolo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Allora, conosci già qualcuno?",
+   "rd": "알로라, 꼬노시 쟈 꽐꾸노?",
+   "ko": "그래서, 아는 사람 있어?",
+   "note": "conoscere = 알다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "conosci",
+     "conoscere",
+     ""
+    ],
+    [
+     "già",
+     "già",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Solo Giulia. Ma dov'è?",
+   "rd": "쏠로 줄리아. 마 도베?",
+   "ko": "줄리아만. 근데 걔 어디 갔어?",
+   "note": "dov'è = 어디 있어",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "solo",
+     "solo",
+     ""
+    ],
+    [
+     "dov",
+     "dove",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Era qui un momento fa!",
+   "rd": "에라 뀌 운 모멘또 파!",
+   "ko": "방금까지 여기 있었는데!",
+   "note": "un momento fa = 방금",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "era",
+     "essere",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "momento",
+     "momento",
+     ""
+    ],
+    [
+     "fa",
+     "fa",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Come sempre! Allora sto con te.",
+   "rd": "꼬메 쎔프레! 알로라 스또 꼰 떼.",
+   "ko": "역시나! 그럼 너랑 있을래.",
+   "note": "stare con = ~랑 같이 있다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "sempre",
+     "sempre",
+     ""
+    ],
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "sto",
+     "stare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

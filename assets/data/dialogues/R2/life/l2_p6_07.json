@@ -1,0 +1,516 @@
+{
+ "id": "l2_p6_07",
+ "region": "R2",
+ "island": "life",
+ "kind": "shadow",
+ "level": "L2",
+ "part": 6,
+ "title": "말고기는 좀…",
+ "emoji": "🍝",
+ "scene": "시골 마을의 작은 식당, 저녁에 혼자 들어가 마당 자리를 부탁한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "La cameriera"
+ },
+ "register": "formal",
+ "flags": [],
+ "expressions": [
+  "Dentro oppure all'aperto?",
+  "Posso sedermi lì in fondo?",
+  "Mi dispiace, qui non è permesso.",
+  "Meglio così, voglio smettere!",
+  "Né carne né pesce, stasera.",
+  "Soltanto una pasta."
+ ],
+ "key_expressions": [
+  {
+   "it": "Dentro oppure all'aperto?",
+   "def_it": "chiedi al cliente se vuole un tavolo in sala o fuori",
+   "ko": "안쪽이요, 아니면 바깥 자리요?",
+   "turn": 1
+  },
+  {
+   "it": "Posso sedermi lì in fondo?",
+   "def_it": "chiedi se puoi prendere il tavolo più lontano",
+   "ko": "저기 끝자리에 앉아도 돼요?",
+   "turn": 2
+  },
+  {
+   "it": "Mi dispiace, qui non è permesso.",
+   "def_it": "dici con gentilezza che una cosa non si può fare in questo posto",
+   "ko": "죄송하지만 여기선 안 돼요.",
+   "turn": 5
+  },
+  {
+   "it": "Meglio così, voglio smettere!",
+   "def_it": "dici che va bene perché non vuoi più fumare",
+   "ko": "잘됐네요, 어차피 끊으려고요!",
+   "turn": 6
+  },
+  {
+   "it": "Né carne né pesce, stasera.",
+   "def_it": "dici che non vuoi nessuna delle due cose",
+   "ko": "오늘은 고기도 생선도 말고요.",
+   "turn": 10
+  },
+  {
+   "it": "Soltanto una pasta.",
+   "def_it": "dici che vuoi solo un piatto semplice",
+   "ko": "파스타 하나만요.",
+   "turn": 10
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Buonasera! Dentro oppure all'aperto?",
+   "rd": "부오나제라! 덴트로 오뿌레 알라뻬르또?",
+   "ko": "어서 오세요! 안쪽이요, 아니면 바깥 자리요?",
+   "note": "all'aperto = 야외에서",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "buonasera",
+     "buonasera",
+     ""
+    ],
+    [
+     "dentro",
+     "dentro",
+     ""
+    ],
+    [
+     "aperto",
+     "aperto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "All'aperto, grazie. Posso sedermi lì in fondo?",
+   "rd": "알라뻬르또, 그라찌에. 뽀쏘 쎄데르미 리 인 폰도?",
+   "ko": "바깥이요, 감사합니다. 저기 끝자리에 앉아도 돼요?",
+   "note": "in fondo = 맨 끝에",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "aperto",
+     "aperto",
+     ""
+    ],
+    [
+     "grazie",
+     "grazie",
+     ""
+    ],
+    [
+     "posso",
+     "potere",
+     ""
+    ],
+    [
+     "lì",
+     "lì",
+     ""
+    ],
+    [
+     "fondo",
+     "fondo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Prego! Può sedere lì, si sta più comodi.",
+   "rd": "프레고! 뿌오 쎄데레 리, 씨 스따 삐우 꼬모디.",
+   "ko": "그럼요! 저기 앉으세요, 거기가 더 편해요.",
+   "note": "comodo = 편안한",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "prego",
+     "pregare",
+     ""
+    ],
+    [
+     "può",
+     "potere",
+     ""
+    ],
+    [
+     "sedere",
+     "sedere",
+     ""
+    ],
+    [
+     "lì",
+     "lì",
+     ""
+    ],
+    [
+     "sta",
+     "stare",
+     ""
+    ],
+    [
+     "più",
+     "più",
+     ""
+    ],
+    [
+     "comodi",
+     "comodo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Grazie. Scusi, qui posso accendere una sigaretta?",
+   "rd": "그라찌에. 스꾸지, 뀌 뽀쏘 아첸데레 우나 씨가레따?",
+   "ko": "감사합니다. 저, 여기서 담배 피워도 되나요?",
+   "note": "sigaretta = 담배",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "grazie",
+     "grazie",
+     ""
+    ],
+    [
+     "scusi",
+     "scusare",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "posso",
+     "potere",
+     ""
+    ],
+    [
+     "accendere",
+     "accendere",
+     ""
+    ],
+    [
+     "sigaretta",
+     "sigaretta",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Mi dispiace, qui non è permesso.",
+   "rd": "미 디스삐아체, 뀌 논 에 뻬르메쏘.",
+   "ko": "죄송하지만 여기선 안 돼요.",
+   "note": "non è permesso = 허용되지 않다",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "dispiace",
+     "dispiacere",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "permesso",
+     "permettere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Meglio così, voglio smettere! Cosa mi può raccomandare?",
+   "rd": "멜리오 꼬지, 볼리오 스메떼레! 꼬자 미 뿌오 라꼬만다레?",
+   "ko": "잘됐네요, 어차피 끊으려고요! 뭘 추천해 주시겠어요?",
+   "note": "smettere = 그만두다, 끊다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "meglio",
+     "meglio",
+     ""
+    ],
+    [
+     "così",
+     "così",
+     ""
+    ],
+    [
+     "voglio",
+     "volere",
+     ""
+    ],
+    [
+     "smettere",
+     "smettere",
+     ""
+    ],
+    [
+     "può",
+     "potere",
+     ""
+    ],
+    [
+     "raccomandare",
+     "raccomandare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Tutto della nostra terra. Stasera c'è la carne di cavallo.",
+   "rd": "뚜또 델라 노스트라 떼라. 스따제라 체 라 까르네 디 까발로.",
+   "ko": "전부 이 고장 거예요. 오늘 저녁엔 말고기가 있어요.",
+   "note": "terra = 땅, 고장",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "terra",
+     "terra",
+     ""
+    ],
+    [
+     "stasera",
+     "stasera",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "carne",
+     "carne",
+     ""
+    ],
+    [
+     "cavallo",
+     "cavallo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Cavallo?! No, grazie… povero animale!",
+   "rd": "까발로?! 노, 그라찌에… 뽀베로 아니말레!",
+   "ko": "말고기요?! 아뇨, 괜찮아요… 불쌍한 동물!",
+   "note": "animale = 동물",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "cavallo",
+     "cavallo",
+     ""
+    ],
+    [
+     "grazie",
+     "grazie",
+     ""
+    ],
+    [
+     "povero",
+     "povero",
+     ""
+    ],
+    [
+     "animale",
+     "animale",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Capisco. Allora desidera il pesce?",
+   "rd": "까삐스꼬. 알로라 데지데라 일 뻬셰?",
+   "ko": "그러시군요. 그럼 생선으로 하시겠어요?",
+   "note": "desiderare = 원하다",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "capisco",
+     "capisco",
+     ""
+    ],
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "desidera",
+     "desiderare",
+     ""
+    ],
+    [
+     "pesce",
+     "pesce",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Né carne né pesce, stasera. Soltanto una pasta.",
+   "rd": "네 까르네 네 뻬셰, 스따제라. 쏠딴또 우나 빠스따.",
+   "ko": "오늘은 고기도 생선도 말고요. 파스타 하나만요.",
+   "note": "né… né… = ~도 ~도 아니다",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "carne",
+     "carne",
+     ""
+    ],
+    [
+     "pesce",
+     "pesce",
+     ""
+    ],
+    [
+     "stasera",
+     "stasera",
+     ""
+    ],
+    [
+     "soltanto",
+     "soltanto",
+     ""
+    ],
+    [
+     "pasta",
+     "pasta",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Benissimo. Una pasta semplice, senza alcun animale!",
+   "rd": "베니씨모. 우나 빠스따 쎔플리체, 쎈짜 알꾼 아니말레!",
+   "ko": "알겠습니다. 동물은 하나도 안 들어간 담백한 파스타로요!",
+   "note": "senza alcun = ~ 하나도 없이",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "benissimo",
+     "bene",
+     ""
+    ],
+    [
+     "pasta",
+     "pasta",
+     ""
+    ],
+    [
+     "semplice",
+     "semplice",
+     ""
+    ],
+    [
+     "animale",
+     "animale",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Perfetto. E al cavallo dica buonanotte da parte mia!",
+   "rd": "뻬르페또. 에 알 까발로 디까 부오나노떼 다 빠르떼 미아!",
+   "ko": "좋아요. 그리고 그 말한테 저 대신 잘 자라고 전해 주세요!",
+   "note": "da parte mia = 나 대신",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "perfetto",
+     "perfetto",
+     ""
+    ],
+    [
+     "cavallo",
+     "cavallo",
+     ""
+    ],
+    [
+     "dica",
+     "dicare",
+     ""
+    ],
+    [
+     "buonanotte",
+     "buonanotte",
+     ""
+    ],
+    [
+     "parte",
+     "parte",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

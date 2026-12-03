@@ -1,0 +1,330 @@
+{
+ "id": "l1_p3_04",
+ "region": "R1",
+ "island": "friends",
+ "kind": "shadow",
+ "level": "L1",
+ "part": 3,
+ "title": "테이블 좀 같이 들어 줘",
+ "emoji": "🪑",
+ "scene": "중고로 산 큰 테이블이 건물 1층에 와 있다. 룸메이트 루카에게 도움을 청한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Luca"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Hai un momento?",
+  "Per te, sempre.",
+  "Che c'è?",
+  "Quanto è grande?",
+  "Mi devi un favore.",
+  "Forza, andiamo!"
+ ],
+ "key_expressions": [
+  {
+   "it": "Hai un momento?",
+   "def_it": "chiedi se una persona ha un po' di tempo per te",
+   "ko": "잠깐 시간 돼?",
+   "turn": 1
+  },
+  {
+   "it": "Per te, sempre.",
+   "def_it": "dici a un amico che per lui sei sempre libero",
+   "ko": "너라면 언제든지.",
+   "turn": 2
+  },
+  {
+   "it": "Che c'è?",
+   "def_it": "chiedi qual è il problema",
+   "ko": "무슨 일인데?",
+   "turn": 2
+  },
+  {
+   "it": "Quanto è grande?",
+   "def_it": "chiedi la misura di una cosa",
+   "ko": "얼마나 커?",
+   "turn": 4
+  },
+  {
+   "it": "Mi devi un favore.",
+   "def_it": "dici che l'altro ora deve fare una cosa per te",
+   "ko": "너 나한테 하나 빚진 거다.",
+   "turn": 8
+  },
+  {
+   "it": "Forza, andiamo!",
+   "def_it": "si dice per cominciare una cosa insieme",
+   "ko": "자, 가자!",
+   "turn": 10
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Luca, hai un momento?",
+   "rd": "루까, 아이 운 모멘또?",
+   "ko": "루카, 잠깐 시간 돼?",
+   "note": "un momento = 잠깐",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "momento",
+     "momento",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Per te, sempre. Che c'è?",
+   "rd": "뻬르 떼, 쎔프레. 께 체?",
+   "ko": "너라면 언제든지. 무슨 일인데?",
+   "note": "che c'è = 무슨 일",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "sempre",
+     "sempre",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Mi aiuti a portare su un tavolo?",
+   "rd": "미 아이우띠 아 뽀르따레 쑤 운 따볼로?",
+   "ko": "테이블 하나 위로 같이 옮겨 줄래?",
+   "note": "portare su = 위로 나르다",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "aiuti",
+     "aiutare",
+     ""
+    ],
+    [
+     "portare",
+     "portare",
+     ""
+    ],
+    [
+     "tavolo",
+     "tavolo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Un tavolo? Quanto è grande?",
+   "rd": "운 따볼로? 꽌또 에 그란데?",
+   "ko": "테이블? 얼마나 큰데?",
+   "note": "grande = 큰",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "tavolo",
+     "tavolo",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "grande",
+     "grande",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Grande. Molto grande.",
+   "rd": "그란데. 몰또 그란데.",
+   "ko": "커. 아주 커.",
+   "note": "molto = 아주",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "grande",
+     "grande",
+     ""
+    ],
+    [
+     "molto",
+     "molto",
+     ""
+    ],
+    [
+     "grande",
+     "grande",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Ma noi stiamo all'ultimo piano!",
+   "rd": "마 노이 스띠아모 알룰띠모 삐아노!",
+   "ko": "우리 꼭대기 층 살잖아!",
+   "note": "ultimo piano = 꼭대기 층",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "stiamo",
+     "stare",
+     ""
+    ],
+    [
+     "ultimo",
+     "ultimo",
+     ""
+    ],
+    [
+     "piano",
+     "piano",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Lo so. Per questo te lo chiedo.",
+   "rd": "로 쏘. 뻬르 꿰스또 떼 로 끼에도.",
+   "ko": "알아. 그러니까 부탁하는 거지.",
+   "note": "per questo = 그래서",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "so",
+     "sapere",
+     ""
+    ],
+    [
+     "chiedo",
+     "chiedere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Va bene. Ma poi mi devi un favore.",
+   "rd": "바 베네. 마 뽀이 미 데비 운 파보레.",
+   "ko": "알았어. 대신 너 나한테 하나 빚진 거다.",
+   "note": "favore = 부탁, 신세",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "poi",
+     "poi",
+     ""
+    ],
+    [
+     "devi",
+     "devi",
+     ""
+    ],
+    [
+     "favore",
+     "favore",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Affare fatto!",
+   "rd": "아파레 파또!",
+   "ko": "거래 성립!",
+   "note": "affare fatto = 그렇게 하자",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "affare",
+     "affare",
+     ""
+    ],
+    [
+     "fatto",
+     "fatto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Forza, andiamo! Uno, due… tre!",
+   "rd": "포르짜, 안디아모! 우노, 두에… 트레!",
+   "ko": "자, 가자! 하나, 둘… 셋!",
+   "note": "forza = 힘내, 자",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "forza",
+     "forza",
+     ""
+    ],
+    [
+     "andiamo",
+     "andare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

@@ -1,0 +1,580 @@
+{
+ "id": "l3_p1_01",
+ "region": "R3",
+ "island": "survival",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 1,
+ "title": "계단에서 만난 새 이웃",
+ "emoji": "🐈",
+ "scene": "이사 다음 날, 계단으로 달아난 고양이를 아래층 할머니가 붙잡아 준다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Signora Rita"
+ },
+ "register": "formal",
+ "flags": [],
+ "expressions": [
+  "Non si preoccupi, lo prendo io.",
+  "Benvenuto nel palazzo.",
+  "Ci vorrà un po' per abituarmi.",
+  "Ci si abitua, glielo giuro.",
+  "Mi scusi ancora per il disturbo.",
+  "Si figuri."
+ ],
+ "key_expressions": [
+  {
+   "it": "Non si preoccupi, lo prendo io.",
+   "def_it": "si dice per tranquillizzare una persona e offrire aiuto",
+   "ko": "걱정 마세요, 제가 잡을게요.",
+   "turn": 3
+  },
+  {
+   "it": "Benvenuto nel palazzo.",
+   "def_it": "si dice a chi è appena venuto ad abitare nello stesso edificio",
+   "ko": "우리 건물에 온 걸 환영해요.",
+   "turn": 5
+  },
+  {
+   "it": "Ci vorrà un po' per abituarmi.",
+   "def_it": "mi serve tempo per sentirmi a mio agio in un posto nuovo",
+   "ko": "적응하려면 시간 좀 걸리겠어요.",
+   "turn": 6
+  },
+  {
+   "it": "Ci si abitua, glielo giuro.",
+   "def_it": "dopo un po' di tempo una cosa strana diventa normale",
+   "ko": "익숙해져요, 정말이에요.",
+   "turn": 11
+  },
+  {
+   "it": "Mi scusi ancora per il disturbo.",
+   "def_it": "si dice per chiedere scusa a chi ci ha aiutato",
+   "ko": "다시 한번 번거롭게 해서 죄송해요.",
+   "turn": 12
+  },
+  {
+   "it": "Si figuri.",
+   "def_it": "risposta gentile per dire che non c'è nessun problema (con Lei)",
+   "ko": "별말씀을요.",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Scusi, quel gatto è suo? Sta salendo da me!",
+   "rd": "스꾸지, 꿸 가또 에 쑤오? 스따 쌀렌도 다 메!",
+   "ko": "저기요, 그 고양이 그쪽 거예요? 우리 집으로 올라가네요!",
+   "note": "gatto = 고양이",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "scusi",
+     "scusare",
+     ""
+    ],
+    [
+     "gatto",
+     "gatto",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "sta",
+     "stare",
+     ""
+    ],
+    [
+     "salendo",
+     "salere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Mi scusi! Si è spaventato ed è scappato dalla porta.",
+   "rd": "미 스꾸지! 씨 에 스빠벤따또 에드 에 스까빠또 달라 뽀르따.",
+   "ko": "죄송해요! 놀라서 문으로 도망쳤어요.",
+   "note": "si è spaventato = 놀랐다(재귀 근과거)",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "scusi",
+     "scusare",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "spaventato",
+     "spaventare",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "scappato",
+     "scappare",
+     ""
+    ],
+    [
+     "porta",
+     "porta",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Non si preoccupi, lo prendo io. Ecco qua, bello!",
+   "rd": "논 씨 프레오꾸삐, 로 프렌도 이오. 에꼬 꽈, 벨로!",
+   "ko": "걱정 마세요, 내가 잡을게요. 자, 이리 와, 예쁜아!",
+   "note": "Non si preoccupi = 걱정 마세요",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "preoccupi",
+     "preoccupire",
+     ""
+    ],
+    [
+     "prendo",
+     "prendere",
+     ""
+    ],
+    [
+     "ecco",
+     "ecco",
+     ""
+    ],
+    [
+     "qua",
+     "qua",
+     ""
+    ],
+    [
+     "bello",
+     "bello",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Grazie mille. Sono arrivato ieri, abito al terzo piano.",
+   "rd": "그라찌에 밀레. 쏘노 아리바또 이에리, 아비또 알 떼르쪼 삐아노.",
+   "ko": "정말 감사합니다. 어제 이사 왔어요, 4층에 살아요.",
+   "note": "terzo piano = 이탈리아식 3층(한국식 4층)",
+   "it_f": "Grazie mille. Sono arrivata ieri, abito al terzo piano.",
+   "rd_f": "그라찌에 밀레. 쏘노 아리바따 이에리, 아비또 알 떼르쪼 삐아노.",
+   "ko_f": "정말 감사합니다. 어제 이사 왔어요, 4층에 살아요.",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "grazie",
+     "grazie",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "arrivato",
+     "arrivare",
+     ""
+    ],
+    [
+     "ieri",
+     "ieri",
+     ""
+    ],
+    [
+     "abito",
+     "abito",
+     ""
+    ],
+    [
+     "terzo",
+     "terzo",
+     ""
+    ],
+    [
+     "piano",
+     "piano",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Ah, è lei il nuovo vicino! Benvenuto nel palazzo.",
+   "rd": "아, 에 레이 일 누오보 비치노! 벤베누또 넬 빨라쪼.",
+   "ko": "아, 새로 온 이웃이 그쪽이구나! 우리 건물에 온 걸 환영해요.",
+   "note": "benvenuto = 환영해요",
+   "it_f": "Ah, è lei la nuova vicina! Benvenuta nel palazzo.",
+   "rd_f": "아, 에 레이 라 누오바 비치나! 벤베누따 넬 빨라쪼.",
+   "ko_f": "아, 새로 온 이웃이 그쪽이구나! 우리 건물에 온 걸 환영해요.",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "nuovo",
+     "nuovo",
+     ""
+    ],
+    [
+     "vicino",
+     "vicino",
+     ""
+    ],
+    [
+     "benvenuto",
+     "benvenuto",
+     ""
+    ],
+    [
+     "palazzo",
+     "palazzo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Grazie! Ci vorrà un po' per abituarmi.",
+   "rd": "그라찌에! 치 보라 운 뽀 뻬르 아비뚜아르미.",
+   "ko": "고마워요! 적응하려면 시간 좀 걸리겠어요.",
+   "note": "ci vorrà = 걸릴 것이다(ci volere 미래)",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "grazie",
+     "grazie",
+     ""
+    ],
+    [
+     "vorrà",
+     "vorre",
+     ""
+    ],
+    [
+     "po",
+     "poco",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Vedrà, qui siamo tutti tranquilli. A parte il signore del quarto.",
+   "rd": "베드라, 뀌 씨아모 뚜띠 트란뀔리. 아 빠르떼 일 씨뇨레 델 꽈르또.",
+   "ko": "두고 봐요, 여기 다들 조용해요. 5층 아저씨만 빼고요.",
+   "note": "a parte = ~만 빼고",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "vedrà",
+     "vedere",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "siamo",
+     "essere",
+     ""
+    ],
+    [
+     "tranquilli",
+     "tranquillo",
+     ""
+    ],
+    [
+     "parte",
+     "parte",
+     ""
+    ],
+    [
+     "signore",
+     "signore",
+     ""
+    ],
+    [
+     "quarto",
+     "quarto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Perché? Che cosa fa il signore del quarto?",
+   "rd": "뻬르께? 께 꼬자 파 일 씨뇨레 델 꽈르또?",
+   "ko": "왜요? 5층 아저씨가 뭘 하시는데요?",
+   "note": "quarto = 넷째(층)",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "perché",
+     "perché",
+     ""
+    ],
+    [
+     "fa",
+     "fare",
+     ""
+    ],
+    [
+     "signore",
+     "signore",
+     ""
+    ],
+    [
+     "quarto",
+     "quarto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Suona la tromba ogni domenica mattina. Alle sette.",
+   "rd": "쑤오나 라 트롬바 오니 도메니까 마띠나. 알레 쎄떼.",
+   "ko": "일요일 아침마다 트럼펫을 불어요. 일곱 시에.",
+   "note": "tromba = 트럼펫",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "suona",
+     "suonare",
+     ""
+    ],
+    [
+     "tromba",
+     "tromba",
+     ""
+    ],
+    [
+     "domenica",
+     "domenica",
+     ""
+    ],
+    [
+     "mattina",
+     "mattina",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Ma dai! Allora la domenica dormirò poco.",
+   "rd": "마 다이! 알로라 라 도메니까 도르미로 뽀꼬.",
+   "ko": "말도 안 돼! 그럼 일요일엔 잠은 다 잤네요.",
+   "note": "dormirò = 잘 것이다(미래)",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "domenica",
+     "domenica",
+     ""
+    ],
+    [
+     "dormirò",
+     "dormirò",
+     ""
+    ],
+    [
+     "poco",
+     "poco",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Ci si abitua, glielo giuro. Ormai quasi mi piace.",
+   "rd": "치 씨 아비뚜아, 리엘로 주로. 오르마이 꽈지 미 삐아체.",
+   "ko": "익숙해져요, 정말이에요. 이젠 거의 좋아요.",
+   "note": "ci si abitua = 익숙해진다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "abitua",
+     "abituare",
+     ""
+    ],
+    [
+     "giuro",
+     "giurare",
+     ""
+    ],
+    [
+     "ormai",
+     "ormai",
+     ""
+    ],
+    [
+     "quasi",
+     "quasi",
+     ""
+    ],
+    [
+     "piace",
+     "piacere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Mi scusi ancora per il disturbo. Sono qui sopra.",
+   "rd": "미 스꾸지 안꼬라 뻬르 일 디스뚜르보. 쏘노 뀌 쏘프라.",
+   "ko": "다시 한번 번거롭게 해서 죄송해요. 바로 위층에 있어요.",
+   "note": "disturbo = 폐, 번거로움",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "scusi",
+     "scusare",
+     ""
+    ],
+    [
+     "ancora",
+     "ancora",
+     ""
+    ],
+    [
+     "disturbo",
+     "disturbo",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "sopra",
+     "sopra",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Si figuri. E tenga chiusa quella porta, eh!",
+   "rd": "씨 피구리. 에 뗑가 끼우자 꿸라 뽀르따, 에!",
+   "ko": "별말을요. 그리고 그 문 좀 꼭 닫아 둬요, 네!",
+   "note": "Si figuri = 별말씀을요(Lei)",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "figuri",
+     "figurare",
+     ""
+    ],
+    [
+     "tenga",
+     "tenere",
+     ""
+    ],
+    [
+     "chiusa",
+     "chiudere",
+     ""
+    ],
+    [
+     "porta",
+     "porta",
+     ""
+    ],
+    [
+     "eh",
+     "eh",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

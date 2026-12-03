@@ -1,0 +1,479 @@
+{
+ "id": "l2_p1_02",
+ "region": "R2",
+ "island": "survival",
+ "kind": "shadow",
+ "level": "L2",
+ "part": 1,
+ "title": "늦는 기차, 옆자리 할아버지",
+ "emoji": "🚆",
+ "scene": "출발이 늦어지는 기차 안, 옆자리에 앉은 할아버지와 이야기를 나눈다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Signor Bruno"
+ },
+ "register": "formal",
+ "flags": [],
+ "expressions": [
+  "È libero questo posto?",
+  "Si accomodi.",
+  "Il treno è in ritardo di trenta minuti.",
+  "Ho un appuntamento alle cinque!",
+  "Ormai è normale.",
+  "Vado a trovare mia nipote."
+ ],
+ "key_expressions": [
+  {
+   "it": "È libero questo posto?",
+   "def_it": "chiedi se puoi sederti lì",
+   "ko": "이 자리 비었어요?",
+   "turn": 1
+  },
+  {
+   "it": "Si accomodi.",
+   "def_it": "si dice per dire a qualcuno di sedersi, in modo gentile",
+   "ko": "앉으세요.",
+   "turn": 2
+  },
+  {
+   "it": "Il treno è in ritardo di trenta minuti.",
+   "def_it": "il treno arriva mezz'ora dopo l'orario",
+   "ko": "기차가 삼십 분 늦어요.",
+   "turn": 3
+  },
+  {
+   "it": "Ho un appuntamento alle cinque!",
+   "def_it": "devi vedere qualcuno a quell'ora",
+   "ko": "다섯 시에 약속이 있어요!",
+   "turn": 4
+  },
+  {
+   "it": "Ormai è normale.",
+   "def_it": "è una cosa che succede sempre, non è più strana",
+   "ko": "이젠 당연한 일이에요.",
+   "turn": 5
+  },
+  {
+   "it": "Vado a trovare mia nipote.",
+   "def_it": "vai a casa di una persona per vederla",
+   "ko": "손녀 보러 가요.",
+   "turn": 7
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Scusi, è libero questo posto?",
+   "rd": "스꾸지, 에 리베로 꿰스또 뽀스또?",
+   "ko": "실례지만, 이 자리 비었어요?",
+   "note": "libero = 비어 있는",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "scusi",
+     "scusare",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "libero",
+     "libero",
+     ""
+    ],
+    [
+     "posto",
+     "posto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Sì, prego, si accomodi.",
+   "rd": "씨, 프레고, 씨 아꼬모디.",
+   "ko": "네, 그럼요, 앉으세요.",
+   "note": "si accomodi = 앉으세요",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "prego",
+     "pregare",
+     ""
+    ],
+    [
+     "accomodi",
+     "accomodare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Grazie. Ha sentito? Il treno è in ritardo di trenta minuti.",
+   "rd": "그라찌에. 아 쎈띠또? 일 트레노 에 인 리따르도 디 트렌따 미누띠.",
+   "ko": "고마워요. 들었어요? 기차가 삼십 분 늦는대요.",
+   "note": "in ritardo = 늦은",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "grazie",
+     "grazie",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "sentito",
+     "sentire",
+     ""
+    ],
+    [
+     "treno",
+     "treno",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "ritardo",
+     "ritardo",
+     ""
+    ],
+    [
+     "minuti",
+     "minuto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Davvero? Mamma mia, ho un appuntamento alle cinque!",
+   "rd": "다베로? 맘마 미아, 오 운 아뿐따멘또 알레 친꿰!",
+   "ko": "정말요? 어떡해, 다섯 시에 약속 있는데!",
+   "note": "appuntamento = 약속",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "davvero",
+     "davvero",
+     ""
+    ],
+    [
+     "mamma",
+     "mamma",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "appuntamento",
+     "appuntamento",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Tranquillo, questo treno arriva sempre tardi. Ormai è normale.",
+   "it_f": "Tranquilla, questo treno arriva sempre tardi. Ormai è normale.",
+   "rd": "트란뀔로, 꿰스또 트레노 아리바 쎔프레 따르디. 오르마이 에 노르말레.",
+   "rd_f": "트란뀔라, 꿰스또 트레노 아리바 쎔프레 따르디. 오르마이 에 노르말레.",
+   "ko": "걱정 마요, 이 기차는 늘 늦어요. 이젠 당연해요.",
+   "ko_f": "걱정 마요, 이 기차는 늘 늦어요. 이젠 당연해요.",
+   "note": "ormai = 이제는",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "tranquillo",
+     "tranquillo",
+     ""
+    ],
+    [
+     "treno",
+     "treno",
+     ""
+    ],
+    [
+     "arriva",
+     "arrivare",
+     ""
+    ],
+    [
+     "sempre",
+     "sempre",
+     ""
+    ],
+    [
+     "tardi",
+     "tardi",
+     ""
+    ],
+    [
+     "ormai",
+     "ormai",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "normale",
+     "normale",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Ah, quindi Lei lo prende spesso?",
+   "rd": "아, 뀐디 레이 로 프렌데 스뻬쏘?",
+   "ko": "아, 그럼 자주 타세요?",
+   "note": "lo prende = 그걸 타다",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "quindi",
+     "quindi",
+     ""
+    ],
+    [
+     "prende",
+     "prendere",
+     ""
+    ],
+    [
+     "spesso",
+     "spesso",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Ogni domenica, da dieci anni. Vado a trovare mia nipote.",
+   "rd": "오니 도메니까, 다 디에치 안니. 바도 아 트로바레 미아 니뽀떼.",
+   "ko": "일요일마다, 십 년째요. 손녀 보러 가요.",
+   "note": "andare a trovare = 찾아가 보다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "domenica",
+     "domenica",
+     ""
+    ],
+    [
+     "anni",
+     "anno",
+     ""
+    ],
+    [
+     "vado",
+     "vado",
+     ""
+    ],
+    [
+     "trovare",
+     "trovare",
+     ""
+    ],
+    [
+     "nipote",
+     "nipote",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Che bello! Quanti anni ha?",
+   "rd": "께 벨로! 꽌띠 안니 아?",
+   "ko": "좋네요! 몇 살이에요?",
+   "note": "Quanti anni ha? = 몇 살이에요?",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "bello",
+     "bello",
+     ""
+    ],
+    [
+     "anni",
+     "anno",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Sette. Mi ha insegnato a usare il cellulare.",
+   "rd": "쎄떼. 미 아 인쎄냐또 아 우자레 일 첼룰라레.",
+   "ko": "일곱 살이요. 나한테 휴대폰 쓰는 법을 가르쳐 줬어요.",
+   "note": "insegnare a ~ = ~하는 법을 가르치다",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "insegnato",
+     "insegnare",
+     ""
+    ],
+    [
+     "usare",
+     "usare",
+     ""
+    ],
+    [
+     "cellulare",
+     "cellulare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "E Lei cosa le ha insegnato?",
+   "rd": "에 레이 꼬자 레 아 인쎄냐또?",
+   "ko": "그럼 할아버지는 뭘 가르쳐 주셨어요?",
+   "note": "le = 그 아이에게",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "insegnato",
+     "insegnare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "A perdere il treno con calma.",
+   "rd": "아 뻬르데레 일 트레노 꼰 깔마.",
+   "ko": "기차를 느긋하게 놓치는 법이요.",
+   "note": "con calma = 느긋하게",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "perdere",
+     "perdere",
+     ""
+    ],
+    [
+     "treno",
+     "treno",
+     ""
+    ],
+    [
+     "calma",
+     "calma",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Ottimo consiglio. Oggi lo seguo anch'io.",
+   "rd": "오띠모 꼰씰리오. 오찌 로 쎄구오 안끼오.",
+   "ko": "좋은 조언이네요. 오늘은 저도 따를게요.",
+   "note": "seguire = 따르다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "ottimo",
+     "ottimo",
+     ""
+    ],
+    [
+     "consiglio",
+     "consiglio",
+     ""
+    ],
+    [
+     "oggi",
+     "oggi",
+     ""
+    ],
+    [
+     "seguo",
+     "seguare",
+     ""
+    ],
+    [
+     "anch",
+     "anche",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

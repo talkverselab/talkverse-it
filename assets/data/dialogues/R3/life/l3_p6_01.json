@@ -1,0 +1,495 @@
+{
+ "id": "l3_p6_01",
+ "region": "R3",
+ "island": "life",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 6,
+ "title": "시장 과일 가게",
+ "emoji": "🍑",
+ "scene": "아침 시장, 저녁거리를 사러 과일 가게 앞에 선다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Sandro"
+ },
+ "register": "formal",
+ "flags": [],
+ "expressions": [
+  "Faccio la spesa per una cena stasera.",
+  "Siamo in due.",
+  "Non riusciremo a mangiarle tutte.",
+  "Quanto le devo?",
+  "Lei sa proprio fare il suo mestiere."
+ ],
+ "key_expressions": [
+  {
+   "it": "Faccio la spesa per una cena stasera.",
+   "def_it": "vuol dire che compri le cose per la cena di stasera",
+   "ko": "오늘 저녁거리 장 보는 중이에요.",
+   "turn": 2
+  },
+  {
+   "it": "Siamo in due.",
+   "def_it": "vuol dire che le persone sono due",
+   "ko": "두 명이에요.",
+   "turn": 4
+  },
+  {
+   "it": "Non riusciremo a mangiarle tutte.",
+   "def_it": "vuol dire che sono troppe per voi",
+   "ko": "다 못 먹을 거예요.",
+   "turn": 6
+  },
+  {
+   "it": "Quanto le devo?",
+   "def_it": "chiedi con il Lei quanto devi pagare",
+   "ko": "얼마 드리면 돼요?",
+   "turn": 8
+  },
+  {
+   "it": "Lei sa proprio fare il suo mestiere.",
+   "def_it": "vuol dire che l'altro è molto bravo nel suo lavoro",
+   "ko": "장사 정말 잘하시네요.",
+   "turn": 12
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Buongiorno! Oggi è tutto fresco, guardi che colori!",
+   "rd": "부온조르노! 오찌 에 뚜또 프레스꼬, 구아르디 께 꼴로리!",
+   "ko": "안녕하세요! 오늘 다 싱싱해요, 이 색 좀 보세요!",
+   "note": "fresco = 신선한",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "buongiorno",
+     "buongiorno",
+     ""
+    ],
+    [
+     "oggi",
+     "oggi",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "tutto",
+     "tutto",
+     ""
+    ],
+    [
+     "fresco",
+     "fresco",
+     ""
+    ],
+    [
+     "guardi",
+     "guardare",
+     ""
+    ],
+    [
+     "colori",
+     "colore",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Buongiorno. Faccio la spesa per una cena stasera.",
+   "rd": "부온조르노. 파쵸 라 스뻬자 뻬르 우나 체나 스따제라.",
+   "ko": "안녕하세요. 오늘 저녁거리 장 보는 중이에요.",
+   "note": "fare la spesa = 장을 보다",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "buongiorno",
+     "buongiornare",
+     ""
+    ],
+    [
+     "faccio",
+     "fare",
+     ""
+    ],
+    [
+     "spesa",
+     "spesa",
+     ""
+    ],
+    [
+     "cena",
+     "cena",
+     ""
+    ],
+    [
+     "stasera",
+     "stasera",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Queste sono arrivate stamattina dalla campagna. Ne vuole?",
+   "rd": "꿰스떼 쏘노 아리바떼 스따마띠나 달라 깜빠냐. 네 부올레?",
+   "ko": "이건 오늘 아침 시골에서 왔어요. 좀 드릴까요?",
+   "note": "ne vuole = 좀 원하세요(ne)",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "arrivate",
+     "arrivare",
+     ""
+    ],
+    [
+     "stamattina",
+     "stamattina",
+     ""
+    ],
+    [
+     "campagna",
+     "campagna",
+     ""
+    ],
+    [
+     "vuole",
+     "volere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Sì, ma solo mezzo chilo. Siamo in due.",
+   "rd": "씨, 마 쏠로 메쪼 낄로. 씨아모 인 두에.",
+   "ko": "네, 근데 반 킬로만요. 두 명이라서요.",
+   "note": "siamo in due = 두 명이다",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "solo",
+     "solo",
+     ""
+    ],
+    [
+     "mezzo",
+     "mezzo",
+     ""
+    ],
+    [
+     "chilo",
+     "chilo",
+     ""
+    ],
+    [
+     "siamo",
+     "essere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "In due? Allora gliene metto qualcuna in più.",
+   "rd": "인 두에? 알로라 리에네 메또 꽐꾸나 인 삐우.",
+   "ko": "둘이요? 그럼 몇 개 더 넣어 드릴게요.",
+   "note": "in più = 더, 추가로",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "metto",
+     "mettere",
+     ""
+    ],
+    [
+     "più",
+     "più",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "No, no, grazie! Non riusciremo a mangiarle tutte.",
+   "rd": "노, 노, 그라찌에! 논 리우시레모 아 만쟈를레 뚜떼.",
+   "ko": "아니에요, 괜찮아요! 다 못 먹을 거예요.",
+   "note": "non riusciremo = 못 할 거다(미래)",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "grazie",
+     "grazie",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "riusciremo",
+     "riuscire",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Le mangerete, le mangerete. Sono dolcissime, vedrà.",
+   "rd": "레 만제레떼, 레 만제레떼. 쏘노 돌치씨메, 베드라.",
+   "ko": "다 드실 거예요, 드실 거예요. 엄청 달아요, 두고 보세요.",
+   "note": "vedrà = 보실 거예요(Lei 미래)",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "mangerete",
+     "mangerere",
+     ""
+    ],
+    [
+     "mangerete",
+     "mangerere",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "dolcissime",
+     "dolce",
+     ""
+    ],
+    [
+     "vedrà",
+     "vedere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Va bene, mi ha convinto. Quanto le devo?",
+   "rd": "바 베네, 미 아 꼰빈또. 꽌또 레 데보?",
+   "ko": "알았어요, 넘어갔네요. 얼마 드리면 돼요?",
+   "note": "quanto le devo = 얼마 드리면 돼요",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "convinto",
+     "convinto",
+     ""
+    ],
+    [
+     "devo",
+     "dovere",
+     ""
+    ]
+   ],
+   "it_f": "Va bene, mi ha convinta. Quanto le devo?",
+   "rd_f": "바 베네, 미 아 꼰빈따. 꽌또 레 데보?",
+   "ko_f": "알았어요, 넘어갔네요. 얼마 드리면 돼요?",
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Tre euro. Ma per Lei, due e cinquanta.",
+   "rd": "트레 에우로. 마 뻬르 레이, 두에 에 친꽌따.",
+   "ko": "3유로요. 근데 손님한텐 2유로 50.",
+   "note": "per Lei = 손님에게는",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "euro",
+     "euro",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Davvero? E perché proprio per me?",
+   "rd": "다베로? 에 뻬르께 프로프리오 뻬르 메?",
+   "ko": "정말요? 근데 왜 저한테만요?",
+   "note": "proprio = 바로, 하필",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "davvero",
+     "davvero",
+     ""
+    ],
+    [
+     "proprio",
+     "proprio",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Perché domani ritorna e ne compra di più.",
+   "rd": "뻬르께 도마니 리또르나 에 네 꼼프라 디 삐우.",
+   "ko": "내일 또 오셔서 더 사 가실 거니까요.",
+   "note": "ritorna = 돌아오다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "domani",
+     "domani",
+     ""
+    ],
+    [
+     "ritorna",
+     "ritornare",
+     ""
+    ],
+    [
+     "compra",
+     "comprare",
+     ""
+    ],
+    [
+     "più",
+     "più",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Lei sa proprio fare il suo mestiere.",
+   "rd": "레이 싸 프로프리오 파레 일 쑤오 메스띠에레.",
+   "ko": "장사 정말 잘하시네요.",
+   "note": "mestiere = 직업, 일",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "sa",
+     "sapere",
+     ""
+    ],
+    [
+     "proprio",
+     "proprio",
+     ""
+    ],
+    [
+     "fare",
+     "fare",
+     ""
+    ],
+    [
+     "mestiere",
+     "mestiere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Sono quarant'anni che sto qui, sa?",
+   "rd": "쏘노 꽈란딴니 께 스또 뀌, 싸?",
+   "ko": "제가 여기서 사십 년째거든요?",
+   "note": "sono quarant'anni che = ~한 지 40년이다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "anni",
+     "anno",
+     ""
+    ],
+    [
+     "sto",
+     "stare",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "sa",
+     "sapere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

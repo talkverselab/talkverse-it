@@ -1,0 +1,360 @@
+{
+ "id": "l1_p3_05",
+ "region": "R1",
+ "island": "friends",
+ "kind": "shadow",
+ "level": "L1",
+ "part": 3,
+ "title": "지갑을 두고 왔어",
+ "emoji": "👛",
+ "scene": "바에서 계산하려는데 지갑이 없다. 옆에 있던 키아라가 웃는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chiara"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Non trovo il portafoglio!",
+  "L'hai perso?",
+  "Ci penso io.",
+  "Domani ti do i soldi.",
+  "Ci tengo.",
+  "Come vuoi."
+ ],
+ "key_expressions": [
+  {
+   "it": "Non trovo il portafoglio!",
+   "def_it": "dici che non sai dov'è il tuo portafoglio",
+   "ko": "지갑이 없어!",
+   "turn": 1
+  },
+  {
+   "it": "L'hai perso?",
+   "def_it": "chiedi se l'altro non ha più una cosa",
+   "ko": "잃어버렸어?",
+   "turn": 2
+  },
+  {
+   "it": "Ci penso io.",
+   "def_it": "dici che fai tu, l'altro non deve preoccuparsi",
+   "ko": "내가 알아서 할게.",
+   "turn": 4
+  },
+  {
+   "it": "Domani ti do i soldi.",
+   "def_it": "prometti di restituire i soldi domani",
+   "ko": "내일 돈 줄게.",
+   "turn": 5
+  },
+  {
+   "it": "Ci tengo.",
+   "def_it": "dici che per te una cosa è importante",
+   "ko": "나한텐 중요해.",
+   "turn": 7
+  },
+  {
+   "it": "Come vuoi.",
+   "def_it": "dici che va bene come dice l'altro",
+   "ko": "마음대로 해.",
+   "turn": 8
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Oh no… non trovo il portafoglio!",
+   "rd": "오 노… 논 트로보 일 뽀르따폴리오!",
+   "ko": "아 안 돼… 지갑이 없어!",
+   "note": "portafoglio = 지갑",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "oh",
+     "oh",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "trovo",
+     "trovare",
+     ""
+    ],
+    [
+     "portafoglio",
+     "portafoglio",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Ma dai! L'hai perso?",
+   "rd": "마 다이! 라이 뻬르쏘?",
+   "ko": "말도 안 돼! 잃어버렸어?",
+   "note": "perdere = 잃어버리다",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "perso",
+     "perdere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "No, l'ho lasciato a casa, credo.",
+   "rd": "노, 로 라샤또 아 까자, 크레도.",
+   "ko": "아니, 집에 두고 온 것 같아.",
+   "note": "lasciare = 두고 오다",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "lasciato",
+     "lasciare",
+     ""
+    ],
+    [
+     "casa",
+     "casa",
+     ""
+    ],
+    [
+     "credo",
+     "credere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Va bene, ci penso io.",
+   "rd": "바 베네, 치 뻰쏘 이오.",
+   "ko": "괜찮아, 내가 낼게.",
+   "note": "ci penso io = 내가 알아서 할게",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "penso",
+     "pensare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Sei sicura? Domani ti do i soldi.",
+   "rd": "쎄이 씨꾸라? 도마니 띠 도 이 쏠디.",
+   "ko": "진짜? 내일 돈 줄게.",
+   "note": "soldi = 돈",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "sicura",
+     "sicuro",
+     ""
+    ],
+    [
+     "domani",
+     "domani",
+     ""
+    ],
+    [
+     "soldi",
+     "soldo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Ma no, sono pochi soldi.",
+   "rd": "마 노, 쏘노 뽀끼 쏠디.",
+   "ko": "아냐, 얼마 안 돼.",
+   "note": "pochi soldi = 적은 돈",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "soldi",
+     "soldo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "No, no. Ci tengo.",
+   "rd": "노, 노. 치 뗑고.",
+   "ko": "아니, 아니. 꼭 갚을래.",
+   "note": "tenerci = 신경 쓰다, 중요하다",
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "tengo",
+     "tenere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Come vuoi. Ma allora voglio un gelato!",
+   "rd": "꼬메 부오이. 마 알로라 볼리오 운 젤라또!",
+   "ko": "마음대로 해. 대신 젤라토 사 줘!",
+   "note": "gelato = 젤라토",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "come",
+     "come",
+     ""
+    ],
+    [
+     "vuoi",
+     "volere",
+     ""
+    ],
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "voglio",
+     "volere",
+     ""
+    ],
+    [
+     "gelato",
+     "gelato",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Va bene, ti porto un gelato.",
+   "rd": "바 베네, 띠 뽀르또 운 젤라또.",
+   "ko": "알았어, 젤라토 사 줄게.",
+   "note": "portare = 가져다주다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "porto",
+     "portare",
+     ""
+    ],
+    [
+     "gelato",
+     "gelato",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Grande, eh! Molto grande!",
+   "rd": "그란데, 에! 몰또 그란데!",
+   "ko": "큰 걸로! 아주 큰 걸로!",
+   "note": "grande = 큰",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "grande",
+     "grande",
+     ""
+    ],
+    [
+     "eh",
+     "eh",
+     ""
+    ],
+    [
+     "molto",
+     "molto",
+     ""
+    ],
+    [
+     "grande",
+     "grande",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

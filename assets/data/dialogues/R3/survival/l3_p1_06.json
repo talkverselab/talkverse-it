@@ -1,0 +1,630 @@
+{
+ "id": "l3_p1_06",
+ "region": "R3",
+ "island": "survival",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 1,
+ "title": "요리 수업 첫날",
+ "emoji": "🍝",
+ "scene": "요리 강좌 첫날, 늦을까 봐 뛰어 들어온 엘레나와 옆자리가 된다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Elena"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "È qui il corso di cucina?",
+  "Meno male!",
+  "È la tua prima lezione?",
+  "Ma come si fa a bruciare l'acqua?",
+  "Allora oggi faremo una bella squadra.",
+  "Ci sto."
+ ],
+ "key_expressions": [
+  {
+   "it": "È qui il corso di cucina?",
+   "def_it": "si chiede per sapere se si è arrivati nel posto giusto",
+   "ko": "요리 강좌 여기야?",
+   "turn": 1
+  },
+  {
+   "it": "Meno male!",
+   "def_it": "si dice quando una cosa va meglio del previsto",
+   "ko": "다행이다!",
+   "turn": 3
+  },
+  {
+   "it": "È la tua prima lezione?",
+   "def_it": "si chiede se una persona è nuova al corso",
+   "ko": "너도 첫 수업이야?",
+   "turn": 5
+  },
+  {
+   "it": "Ma come si fa a bruciare l'acqua?",
+   "def_it": "si chiede ridendo di una cosa che sembra impossibile",
+   "ko": "아니 물을 어떻게 태워?",
+   "turn": 8
+  },
+  {
+   "it": "Allora oggi faremo una bella squadra.",
+   "def_it": "lavoreremo bene insieme (anche in modo scherzoso)",
+   "ko": "그럼 오늘 우리 환상의 팀이 되겠네.",
+   "turn": 10
+  },
+  {
+   "it": "Ci sto.",
+   "def_it": "si dice per accettare una proposta",
+   "ko": "콜, 좋아.",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Scusa, è qui il corso di cucina? Sono in ritardo?",
+   "rd": "스꾸자, 에 뀌 일 꼬르쏘 디 꾸치나? 쏘노 인 리따르도?",
+   "ko": "저기, 요리 강좌 여기야? 나 늦었어?",
+   "note": "corso = 강좌",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "scusa",
+     "scusa",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "corso",
+     "corso",
+     ""
+    ],
+    [
+     "cucina",
+     "cucina",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "ritardo",
+     "ritardo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Sì, è qui. Tranquilla, il maestro non è ancora arrivato.",
+   "rd": "씨, 에 뀌. 트란뀔라, 일 마에스트로 논 에 안꼬라 아리바또.",
+   "ko": "응, 여기야. 걱정 마, 선생님 아직 안 오셨어.",
+   "note": "tranquilla = 걱정 마(여성에게)",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "tranquilla",
+     "tranquillo",
+     ""
+    ],
+    [
+     "maestro",
+     "maestro",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "ancora",
+     "ancora",
+     ""
+    ],
+    [
+     "arrivato",
+     "arrivare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Meno male! Mi sono persa due volte. Questa zona è impossibile.",
+   "rd": "메노 말레! 미 쏘노 뻬르싸 두에 볼떼. 꿰스따 쪼나 에 임뽀씨빌레.",
+   "ko": "다행이다! 두 번이나 길 잃었어. 이 동네 진짜 말도 안 돼.",
+   "note": "meno male = 다행이다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "meno",
+     "meno",
+     ""
+    ],
+    [
+     "male",
+     "male",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "persa",
+     "perdere",
+     ""
+    ],
+    [
+     "volte",
+     "volta",
+     ""
+    ],
+    [
+     "zona",
+     "zona",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "impossibile",
+     "impossibile",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Anch'io. Sono arrivato venti minuti prima, per paura.",
+   "rd": "안끼오. 쏘노 아리바또 벤띠 미누띠 프리마, 뻬르 빠우라.",
+   "ko": "나도. 늦을까 봐 20분 일찍 왔어.",
+   "note": "per paura = 걱정돼서",
+   "it_f": "Anch'io. Sono arrivata venti minuti prima, per paura.",
+   "rd_f": "안끼오. 쏘노 아리바따 벤띠 미누띠 프리마, 뻬르 빠우라.",
+   "ko_f": "나도. 늦을까 봐 20분 일찍 왔어.",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "anch",
+     "anch",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "arrivato",
+     "arrivare",
+     ""
+    ],
+    [
+     "minuti",
+     "minuto",
+     ""
+    ],
+    [
+     "prima",
+     "prima",
+     ""
+    ],
+    [
+     "paura",
+     "paura",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Io mi chiamo Elena. È la tua prima lezione?",
+   "rd": "이오 미 끼아모 엘레나. 에 라 뚜아 프리마 레찌오네?",
+   "ko": "난 엘레나야. 너도 첫 수업이야?",
+   "note": "lezione = 수업",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "chiamo",
+     "chiamare",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "prima",
+     "primo",
+     ""
+    ],
+    [
+     "lezione",
+     "lezione",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Sì. Io in cucina so fare solo il caffè.",
+   "rd": "씨. 이오 인 꾸치나 쏘 파레 쏠로 일 까페.",
+   "ko": "응. 난 부엌에서 커피밖에 못 만들어.",
+   "note": "so fare = 할 줄 알아",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "cucina",
+     "cucina",
+     ""
+    ],
+    [
+     "so",
+     "sapere",
+     ""
+    ],
+    [
+     "fare",
+     "fare",
+     ""
+    ],
+    [
+     "solo",
+     "solo",
+     ""
+    ],
+    [
+     "caffè",
+     "caffè",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Io peggio. L'ultima volta ho bruciato l'acqua.",
+   "rd": "이오 뻬조. 룰띠마 볼따 오 브루챠또 라꽈.",
+   "ko": "난 더 심해. 지난번엔 물을 태웠어.",
+   "note": "bruciare = 태우다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "peggio",
+     "peggio",
+     ""
+    ],
+    [
+     "ultima",
+     "ultimo",
+     ""
+    ],
+    [
+     "volta",
+     "volta",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "bruciato",
+     "bruciare",
+     ""
+    ],
+    [
+     "acqua",
+     "acqua",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Ma come si fa a bruciare l'acqua?",
+   "rd": "마 꼬메 씨 파 아 브루챠레 라꽈?",
+   "ko": "아니 물을 어떻게 태워?",
+   "note": "come si fa a = 어떻게 ~해",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "fa",
+     "fare",
+     ""
+    ],
+    [
+     "bruciare",
+     "bruciare",
+     ""
+    ],
+    [
+     "acqua",
+     "acqua",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Non lo so, ma ci sono riuscita. Chiedi a mia madre.",
+   "rd": "논 로 쏘, 마 치 쏘노 리우시따. 끼에디 아 미아 마드레.",
+   "ko": "몰라, 근데 해냈어. 우리 엄마한테 물어봐.",
+   "note": "ci sono riuscita = 해냈다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "so",
+     "sapere",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "riuscita",
+     "riuscire",
+     ""
+    ],
+    [
+     "chiedi",
+     "chiedere",
+     ""
+    ],
+    [
+     "madre",
+     "madre",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Allora oggi faremo una bella squadra.",
+   "rd": "알로라 오찌 파레모 우나 벨라 스꽈드라.",
+   "ko": "그럼 오늘 우리 환상의 팀이 되겠네.",
+   "note": "faremo = 될 거야(미래)",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "oggi",
+     "oggi",
+     ""
+    ],
+    [
+     "faremo",
+     "fare",
+     ""
+    ],
+    [
+     "bella",
+     "bello",
+     ""
+    ],
+    [
+     "squadra",
+     "squadra",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Dicono che oggi c'è la carne. Io non la mangio.",
+   "rd": "디꼬노 께 오찌 체 라 까르네. 이오 논 라 만조.",
+   "ko": "오늘 고기 한대. 난 고기 안 먹어.",
+   "note": "carne = 고기",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "dicono",
+     "dire",
+     ""
+    ],
+    [
+     "oggi",
+     "oggi",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "carne",
+     "carne",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "mangio",
+     "mangiare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Davvero? Allora la tua parte la mangio io.",
+   "rd": "다베로? 알로라 라 뚜아 빠르떼 라 만조 이오.",
+   "ko": "진짜? 그럼 네 몫은 내가 먹을게.",
+   "note": "la tua parte = 네 몫",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "davvero",
+     "davvero",
+     ""
+    ],
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "parte",
+     "parte",
+     ""
+    ],
+    [
+     "mangio",
+     "mangiare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Ci sto. Però i piatti li lavi tu.",
+   "rd": "치 스또. 뻬로 이 삐아띠 리 라비 뚜.",
+   "ko": "콜. 대신 설거지는 네가 해.",
+   "note": "lavare i piatti = 설거지하다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "sto",
+     "stare",
+     ""
+    ],
+    [
+     "però",
+     "però",
+     ""
+    ],
+    [
+     "piatti",
+     "piatto",
+     ""
+    ],
+    [
+     "lavi",
+     "lavi",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "it": "Ecco il maestro! Zitti, comincia.",
+   "rd": "에꼬 일 마에스트로! 찌띠, 꼬민챠.",
+   "ko": "선생님 오셨다! 쉿, 시작한다.",
+   "note": "zitti = 조용히",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "ecco",
+     "ecco",
+     ""
+    ],
+    [
+     "maestro",
+     "maestro",
+     ""
+    ],
+    [
+     "zitti",
+     "zitto",
+     ""
+    ],
+    [
+     "comincia",
+     "cominciare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

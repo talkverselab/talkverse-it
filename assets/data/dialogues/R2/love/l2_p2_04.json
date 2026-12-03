@@ -1,0 +1,504 @@
+{
+ "id": "l2_p2_04",
+ "region": "R2",
+ "island": "love",
+ "kind": "shadow",
+ "level": "L2",
+ "part": 2,
+ "title": "축구냐 할머니 저녁이냐",
+ "emoji": "⚽",
+ "scene": "줄리아 할머니 댁 저녁 약속이 있는 날, 학습자가 루카와 축구 경기를 보러 가겠다고 해서 다툰다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "È un'occasione unica.",
+  "Hai ragione.",
+  "Non volevo farti arrabbiare.",
+  "Sono solo un po' triste.",
+  "Gli dico di no.",
+  "Lasci la partita per me?"
+ ],
+ "key_expressions": [
+  {
+   "it": "È un'occasione unica.",
+   "def_it": "una cosa che non capita un'altra volta",
+   "ko": "다시 없는 기회야.",
+   "turn": 4
+  },
+  {
+   "it": "Hai ragione.",
+   "def_it": "dici che l'altra persona dice una cosa giusta",
+   "ko": "네 말이 맞아.",
+   "turn": 6
+  },
+  {
+   "it": "Non volevo farti arrabbiare.",
+   "def_it": "non era tua intenzione fare male all'altra persona",
+   "ko": "너 화나게 하려던 건 아니었어.",
+   "turn": 6
+  },
+  {
+   "it": "Sono solo un po' triste.",
+   "def_it": "non sei arrabbiato, ma ti senti male dentro",
+   "ko": "그냥 좀 속상해.",
+   "turn": 7
+  },
+  {
+   "it": "Gli dico di no.",
+   "def_it": "rispondi di no a un uomo",
+   "ko": "그 애한테 안 된다고 할게.",
+   "turn": 8
+  },
+  {
+   "it": "Lasci la partita per me?",
+   "def_it": "chiedi se rinuncia alla partita per te",
+   "ko": "나 때문에 경기 포기해?",
+   "turn": 9
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Quindi stasera non vieni a cena da mia nonna?",
+   "rd": "뀐디 스따제라 논 비에니 아 체나 다 미아 논나?",
+   "ko": "그러니까 오늘 저녁 우리 할머니 댁에 안 온다고?",
+   "note": "nonna = 할머니",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "quindi",
+     "quindi",
+     ""
+    ],
+    [
+     "stasera",
+     "stasera",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "vieni",
+     "venire",
+     ""
+    ],
+    [
+     "cena",
+     "cena",
+     ""
+    ],
+    [
+     "nonna",
+     "nonna|nonno",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Scusa, Luca ha due biglietti per la partita.",
+   "rd": "스꾸자, 루까 아 두에 빌리에띠 뻬르 라 빠르띠따.",
+   "ko": "미안, 루카한테 축구 표가 두 장 있어서.",
+   "note": "biglietto = 표",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "scusa",
+     "scusa",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "biglietti",
+     "biglietto",
+     ""
+    ],
+    [
+     "partita",
+     "partita",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Una partita? Mia nonna è in cucina da stamattina!",
+   "rd": "우나 빠르띠따? 미아 논나 에 인 꾸치나 다 스따마띠나!",
+   "ko": "축구? 우리 할머니는 아침부터 부엌에 계셔!",
+   "note": "da stamattina = 오늘 아침부터",
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "partita",
+     "partita",
+     ""
+    ],
+    [
+     "nonna",
+     "nonna|nonno",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "cucina",
+     "cucina",
+     ""
+    ],
+    [
+     "stamattina",
+     "stamattina",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Lo so, ma è un'occasione unica.",
+   "rd": "로 쏘, 마 에 우노까지오네 우니까.",
+   "ko": "알아, 근데 다시 없는 기회야.",
+   "note": "occasione = 기회",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "so",
+     "sapere",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "occasione",
+     "occasione",
+     ""
+    ],
+    [
+     "unica",
+     "unico",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Anche mia nonna è unica. E ha novant'anni.",
+   "rd": "안께 미아 논나 에 우니까. 에 아 노반딴니.",
+   "ko": "우리 할머니도 단 한 분이야. 그리고 아흔이셔.",
+   "note": "unico = 하나뿐인",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "anche",
+     "anche",
+     ""
+    ],
+    [
+     "nonna",
+     "nonna|nonno",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "unica",
+     "unico",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "anni",
+     "anno",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Hai ragione. Non volevo farti arrabbiare.",
+   "rd": "아이 라조네. 논 볼레보 파르띠 아라비아레.",
+   "ko": "네 말이 맞아. 너 화나게 하려던 건 아니었어.",
+   "note": "far arrabbiare = 화나게 하다",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "ragione",
+     "ragione",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "volevo",
+     "volere",
+     ""
+    ],
+    [
+     "arrabbiare",
+     "arrabbiare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Non sono arrabbiata. Sono solo un po' triste.",
+   "rd": "논 쏘노 아라비아따. 쏘노 쏠로 운 뽀 트리스떼.",
+   "ko": "화난 거 아니야. 그냥 좀 속상해.",
+   "note": "triste = 슬픈, 속상한",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "arrabbiata",
+     "arrabbiare",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "solo",
+     "solo",
+     ""
+    ],
+    [
+     "po",
+     "poco",
+     ""
+    ],
+    [
+     "triste",
+     "triste",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Senti, chiamo Luca e gli dico di no.",
+   "rd": "쎈띠, 끼아모 루까 에 리 디꼬 디 노.",
+   "ko": "있잖아, 루카한테 전화해서 못 간다고 할게.",
+   "note": "gli dico = 그에게 말한다",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "senti",
+     "sentire",
+     ""
+    ],
+    [
+     "chiamo",
+     "chiamare",
+     ""
+    ],
+    [
+     "dico",
+     "dire",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Davvero? Lasci la partita per me?",
+   "rd": "다베로? 라시 라 빠르띠따 뻬르 메?",
+   "ko": "정말? 나 때문에 경기 포기해?",
+   "note": "lasciare = 놔두다, 포기하다",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "davvero",
+     "davvero",
+     ""
+    ],
+    [
+     "lasci",
+     "lasci",
+     ""
+    ],
+    [
+     "partita",
+     "partita",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Sì. Però durante la cena controllo il cellulare.",
+   "rd": "씨. 뻬로 두란떼 라 체나 꼰트롤로 일 첼룰라레.",
+   "ko": "응. 대신 저녁 먹는 동안 휴대폰으로 확인할게.",
+   "note": "durante = ~동안",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "però",
+     "però",
+     ""
+    ],
+    [
+     "cena",
+     "cena",
+     ""
+    ],
+    [
+     "controllo",
+     "controllo",
+     ""
+    ],
+    [
+     "cellulare",
+     "cellulare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Tranquillo, il nonno ha la radio in cucina.",
+   "it_f": "Tranquilla, il nonno ha la radio in cucina.",
+   "rd": "트란뀔로, 일 논노 아 라 라디오 인 꾸치나.",
+   "rd_f": "트란뀔라, 일 논노 아 라 라디오 인 꾸치나.",
+   "ko": "걱정 마, 할아버지가 부엌에 라디오 갖고 계셔.",
+   "ko_f": "걱정 마, 할아버지가 부엌에 라디오 갖고 계셔.",
+   "note": "radio = 라디오",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "tranquillo",
+     "tranquillo",
+     ""
+    ],
+    [
+     "nonno",
+     "nonno",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "radio",
+     "radio",
+     ""
+    ],
+    [
+     "cucina",
+     "cucina",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Allora la partita la sentiamo con il nonno!",
+   "rd": "알로라 라 빠르띠따 라 쎈띠아모 꼰 일 논노!",
+   "ko": "그럼 경기는 할아버지랑 같이 듣자!",
+   "note": "la partita la sentiamo = 경기는 같이 듣자(강조)",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "partita",
+     "partita",
+     ""
+    ],
+    [
+     "sentiamo",
+     "sentire",
+     ""
+    ],
+    [
+     "nonno",
+     "nonno",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

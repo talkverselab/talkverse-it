@@ -1,0 +1,551 @@
+{
+ "id": "l2_p1_04",
+ "region": "R2",
+ "island": "survival",
+ "kind": "shadow",
+ "level": "L2",
+ "part": 1,
+ "title": "호텔은 어디에",
+ "emoji": "🧳",
+ "scene": "캐리어를 끌고 골목에서 헤매다가 동네 아저씨에게 호텔 가는 길을 묻는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Signor Piero"
+ },
+ "register": "formal",
+ "flags": [],
+ "expressions": [
+  "È lontano?",
+  "Come ci arrivo?",
+  "Vada avanti fino alla piazza, poi a destra.",
+  "Ho capito.",
+  "La accompagno io.",
+  "Non voglio farLe perdere tempo."
+ ],
+ "key_expressions": [
+  {
+   "it": "È lontano?",
+   "def_it": "chiedi se un posto è a molta strada da qui",
+   "ko": "멀어요?",
+   "turn": 1
+  },
+  {
+   "it": "Come ci arrivo?",
+   "def_it": "chiedi la strada per un posto",
+   "ko": "거기 어떻게 가요?",
+   "turn": 5
+  },
+  {
+   "it": "Vada avanti fino alla piazza, poi a destra.",
+   "def_it": "spieghi la strada: prima dritto, poi giri",
+   "ko": "광장까지 쭉 가서 오른쪽으로 가세요.",
+   "turn": 6
+  },
+  {
+   "it": "Ho capito.",
+   "def_it": "si dice quando una spiegazione è chiara",
+   "ko": "알겠어요.",
+   "turn": 7
+  },
+  {
+   "it": "La accompagno io.",
+   "def_it": "dici, in modo gentile, che vai con quella persona",
+   "ko": "제가 모셔다드릴게요.",
+   "turn": 10
+  },
+  {
+   "it": "Non voglio farLe perdere tempo.",
+   "def_it": "non vuoi disturbare chi ti aiuta",
+   "ko": "시간 뺏고 싶지 않은데요.",
+   "turn": 11
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Mi scusi, sto cercando l'albergo Stella. È lontano?",
+   "rd": "미 스꾸지, 스또 체르깐도 랄베르고 스뗄라. 에 론따노?",
+   "ko": "실례합니다, 호텔 스텔라를 찾는데요. 멀어요?",
+   "note": "sto cercando = 찾는 중이다",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "scusi",
+     "scusare",
+     ""
+    ],
+    [
+     "sto",
+     "stare",
+     ""
+    ],
+    [
+     "cercando",
+     "cercare",
+     ""
+    ],
+    [
+     "albergo",
+     "albergo",
+     ""
+    ],
+    [
+     "stella",
+     "stella",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "lontano",
+     "lontano",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "L'albergo Stella? Ah, è vicino alla chiesa.",
+   "rd": "랄베르고 스뗄라? 아, 에 비치노 알라 끼에자.",
+   "ko": "호텔 스텔라요? 아, 성당 근처예요.",
+   "note": "vicino a = ~ 근처",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "albergo",
+     "albergo",
+     ""
+    ],
+    [
+     "stella",
+     "stella",
+     ""
+    ],
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "vicino",
+     "vicino",
+     ""
+    ],
+    [
+     "chiesa",
+     "chiesa",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Ho seguito il cellulare, ma mi ha portato qui.",
+   "rd": "오 쎄구이또 일 첼룰라레, 마 미 아 뽀르따또 뀌.",
+   "ko": "휴대폰 지도 따라왔는데 여기로 데려왔어요.",
+   "note": "seguire = 따라가다",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "seguito",
+     "seguire",
+     ""
+    ],
+    [
+     "cellulare",
+     "cellulare",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "portato",
+     "portare",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Eh, qui il cellulare sbaglia sempre. Le strade sono strane.",
+   "rd": "에, 뀌 일 첼룰라레 스발리아 쎔프레. 레 스트라데 쏘노 스트라네.",
+   "ko": "에이, 여기선 휴대폰이 늘 틀려요. 길이 이상하거든요.",
+   "note": "sbagliare = 틀리다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "eh",
+     "eh",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "cellulare",
+     "cellulare",
+     ""
+    ],
+    [
+     "sbaglia",
+     "sbagliare",
+     ""
+    ],
+    [
+     "sempre",
+     "sempre",
+     ""
+    ],
+    [
+     "strade",
+     "strada",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "strane",
+     "strano",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Allora come ci arrivo?",
+   "rd": "알로라 꼬메 치 아리보?",
+   "ko": "그럼 거기 어떻게 가요?",
+   "note": "ci arrivo = 거기 도착하다",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "arrivo",
+     "arrivo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Vada avanti fino alla piazza, poi a destra.",
+   "rd": "바다 아반띠 피노 알라 삐아짜, 뽀이 아 데스트라.",
+   "ko": "광장까지 쭉 가서 오른쪽으로 가세요.",
+   "note": "a destra = 오른쪽으로",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "vada",
+     "andare",
+     ""
+    ],
+    [
+     "avanti",
+     "avanti",
+     ""
+    ],
+    [
+     "fino",
+     "fino",
+     ""
+    ],
+    [
+     "piazza",
+     "piazza",
+     ""
+    ],
+    [
+     "poi",
+     "poi",
+     ""
+    ],
+    [
+     "destra",
+     "destra",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Fino alla piazza, poi a destra. Ho capito.",
+   "rd": "피노 알라 삐아짜, 뽀이 아 데스트라. 오 까삐또.",
+   "ko": "광장까지, 그다음 오른쪽. 알겠어요.",
+   "note": "Ho capito = 알겠어요",
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "fino",
+     "fino",
+     ""
+    ],
+    [
+     "piazza",
+     "piazza",
+     ""
+    ],
+    [
+     "poi",
+     "poi",
+     ""
+    ],
+    [
+     "destra",
+     "destra",
+     ""
+    ],
+    [
+     "ho",
+     "ho",
+     ""
+    ],
+    [
+     "capito",
+     "capire",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Ma con quella valigia... cosa c'è dentro?",
+   "rd": "마 꼰 꿸라 발리쟈... 꼬자 체 덴트로?",
+   "ko": "근데 그 가방… 안에 뭐가 들었어요?",
+   "note": "dentro = 안에",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "valigia",
+     "valigia",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "dentro",
+     "dentro",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Libri, soprattutto. La mamma dice che studio poco.",
+   "rd": "리브리, 쏘프라뚜또. 라 맘마 디체 께 스뚜디오 뽀꼬.",
+   "ko": "주로 책이요. 엄마가 저더러 공부를 안 한대요.",
+   "note": "soprattutto = 주로",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "libri",
+     "libro",
+     ""
+    ],
+    [
+     "soprattutto",
+     "soprattutto",
+     ""
+    ],
+    [
+     "mamma",
+     "mamma",
+     ""
+    ],
+    [
+     "dice",
+     "dire",
+     ""
+    ],
+    [
+     "studio",
+     "studiare",
+     ""
+    ],
+    [
+     "poco",
+     "poco",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Allora la valigia studia più di Lei! Venga, La accompagno io.",
+   "rd": "알로라 라 발리쟈 스뚜디아 삐우 디 레이! 벵가, 라 아꼼빠뇨 이오.",
+   "ko": "그럼 가방이 주인보다 공부를 더 하네요! 이리 와요, 모셔다드릴게요.",
+   "note": "La accompagno = 당신을 모셔다드리다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "valigia",
+     "valigia",
+     ""
+    ],
+    [
+     "studia",
+     "studiare",
+     ""
+    ],
+    [
+     "più",
+     "più",
+     ""
+    ],
+    [
+     "venga",
+     "venire",
+     ""
+    ],
+    [
+     "accompagno",
+     "accompagno",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Davvero? Non voglio farLe perdere tempo.",
+   "rd": "다베로? 논 볼리오 파를레 뻬르데레 뗌뽀.",
+   "ko": "정말요? 시간 뺏고 싶지 않은데요.",
+   "note": "far perdere tempo = 시간을 뺏다",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "davvero",
+     "davvero",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "voglio",
+     "volere",
+     ""
+    ],
+    [
+     "perdere",
+     "perdere",
+     ""
+    ],
+    [
+     "tempo",
+     "tempo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Ma no! Tanto il mio bar è proprio davanti.",
+   "rd": "마 노! 딴또 일 미오 바르 에 프로프리오 다반띠.",
+   "ko": "아니에요! 어차피 내 단골 바가 바로 그 앞이에요.",
+   "note": "tanto = 어차피",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "tanto",
+     "tanto",
+     ""
+    ],
+    [
+     "bar",
+     "bar",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "proprio",
+     "proprio",
+     ""
+    ],
+    [
+     "davanti",
+     "davanti",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

@@ -1,0 +1,598 @@
+{
+ "id": "l3_p4_06",
+ "region": "R3",
+ "island": "culture",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 4,
+ "title": "새 집 꾸미기",
+ "emoji": "🪴",
+ "scene": "키아라가 학습자의 새 아파트에 처음 놀러 와서 집을 둘러본다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chiara"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Ci penso io!",
+  "È proprio questo che mi preoccupa.",
+  "Che colore ti piacerebbe qui?",
+  "Sarebbe perfetta per me.",
+  "Non dirglielo mai."
+ ],
+ "key_expressions": [
+  {
+   "it": "Ci penso io!",
+   "def_it": "vuol dire: lascia fare a me, me ne occupo io",
+   "ko": "내가 알아서 할게!",
+   "turn": 3
+  },
+  {
+   "it": "È proprio questo che mi preoccupa.",
+   "def_it": "vuol dire che la cosa appena detta ti fa paura",
+   "ko": "그게 바로 내가 걱정하는 거야.",
+   "turn": 4
+  },
+  {
+   "it": "Che colore ti piacerebbe qui?",
+   "def_it": "chiedi quale colore l'altro vorrebbe",
+   "ko": "여기 무슨 색이 좋을 것 같아?",
+   "turn": 5
+  },
+  {
+   "it": "Sarebbe perfetta per me.",
+   "def_it": "vuol dire che quella cosa va benissimo per te",
+   "ko": "나한테 딱이겠다.",
+   "turn": 10
+  },
+  {
+   "it": "Non dirglielo mai.",
+   "def_it": "chiedi di non raccontare una cosa a quella persona",
+   "ko": "걔한테 절대 말하지 마.",
+   "turn": 14
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Che bello questo appartamento! Ma è tutto bianco.",
+   "rd": "께 벨로 꿰스또 아빠르따멘또! 마 에 뚜또 비안꼬.",
+   "ko": "이 집 너무 좋다! 근데 온통 하얗네.",
+   "note": "appartamento = 아파트, 집",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "bello",
+     "bello",
+     ""
+    ],
+    [
+     "appartamento",
+     "appartamento",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "tutto",
+     "tutto",
+     ""
+    ],
+    [
+     "bianco",
+     "bianco",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Lo so. Ci vivo da due settimane, non ho avuto tempo.",
+   "rd": "로 쏘. 치 비보 다 두에 쎄띠마네, 논 오 아부또 뗌뽀.",
+   "ko": "알아. 이사 온 지 2주라서 시간이 없었어.",
+   "note": "ci vivo = 거기 살다(ci)",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "so",
+     "sapere",
+     ""
+    ],
+    [
+     "vivo",
+     "vivo",
+     ""
+    ],
+    [
+     "settimane",
+     "settimana",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "avuto",
+     "avere",
+     ""
+    ],
+    [
+     "tempo",
+     "tempo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Ci penso io! Sono un'artista, ricordi?",
+   "rd": "치 뻰쏘 이오! 쏘노 우나르띠스따, 리꼬르디?",
+   "ko": "내가 알아서 할게! 나 예술가잖아, 기억나?",
+   "note": "ci penso io = 내가 맡을게",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "penso",
+     "pensare",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "artista",
+     "artista",
+     ""
+    ],
+    [
+     "ricordi",
+     "ricordare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Ecco, è proprio questo che mi preoccupa.",
+   "rd": "에꼬, 에 프로프리오 꿰스또 께 미 프레오꾸빠.",
+   "ko": "그러니까, 그게 바로 내가 걱정하는 거야.",
+   "note": "mi preoccupa = 걱정된다",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "ecco",
+     "ecco",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "proprio",
+     "proprio",
+     ""
+    ],
+    [
+     "preoccupa",
+     "preoccupare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Che simpatico. Allora, che colore ti piacerebbe qui?",
+   "rd": "께 씸빠띠꼬. 알로라, 께 꼴로레 띠 삐아체레베 뀌?",
+   "ko": "참 재밌다. 자, 여기 무슨 색이 좋을 것 같아?",
+   "note": "ti piacerebbe = 좋을 것 같아(조건법)",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "simpatico",
+     "simpatico",
+     ""
+    ],
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "colore",
+     "colore",
+     ""
+    ],
+    [
+     "piacerebbe",
+     "piacere",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ]
+   ],
+   "it_f": "Che simpatica. Allora, che colore ti piacerebbe qui?",
+   "rd_f": "께 씸빠띠까. 알로라, 께 꼴로레 띠 삐아체레베 뀌?",
+   "ko_f": "참 재밌다. 자, 여기 무슨 색이 좋을 것 같아?",
+   "segs": [
+    [
+     "annoyed",
+     "Che simpatico."
+    ],
+    [
+     "cheerful",
+     "Allora, che colore ti piacerebbe qui?"
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Boh, qualcosa di semplice. Un verde chiaro, forse?",
+   "rd": "보, 꽐꼬자 디 쎔플리체. 운 베르데 끼아로, 포르쎄?",
+   "ko": "글쎄, 단순한 거. 연한 초록 정도?",
+   "note": "chiaro = 연한, 밝은",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "boh",
+     "boh",
+     ""
+    ],
+    [
+     "semplice",
+     "semplice",
+     ""
+    ],
+    [
+     "verde",
+     "verde",
+     ""
+    ],
+    [
+     "chiaro",
+     "chiaro",
+     ""
+    ],
+    [
+     "forse",
+     "forse",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Perfetto! E qui accanto alla finestra mettiamo delle piante.",
+   "rd": "뻬르페또! 에 뀌 아깐또 알라 피네스트라 메띠아모 델레 삐안떼.",
+   "ko": "완벽해! 그리고 여기 창문 옆엔 식물 좀 두자.",
+   "note": "accanto a = ~옆에",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "perfetto",
+     "perfetto",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "accanto",
+     "accanto",
+     ""
+    ],
+    [
+     "finestra",
+     "finestra",
+     ""
+    ],
+    [
+     "mettiamo",
+     "mettire",
+     ""
+    ],
+    [
+     "piante",
+     "pianta",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Piante? Le dimentico sempre. Moriranno in una settimana.",
+   "rd": "삐안떼? 레 디멘띠꼬 쎔프레. 모리란노 인 우나 쎄띠마나.",
+   "ko": "식물? 나 맨날 까먹어. 일주일이면 죽을 거야.",
+   "note": "moriranno = 죽을 거다(미래)",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "piante",
+     "pianta",
+     ""
+    ],
+    [
+     "dimentico",
+     "dimentico",
+     ""
+    ],
+    [
+     "sempre",
+     "sempre",
+     ""
+    ],
+    [
+     "moriranno",
+     "moriranno",
+     ""
+    ],
+    [
+     "settimana",
+     "settimana",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Allora te ne regalo una che non muore mai.",
+   "rd": "알로라 떼 네 레갈로 우나 께 논 무오레 마이.",
+   "ko": "그럼 절대 안 죽는 걸로 하나 선물해 줄게.",
+   "note": "te ne regalo una = 그중 하나 줄게(ne)",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "regalo",
+     "regalare",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "muore",
+     "morire",
+     ""
+    ],
+    [
+     "mai",
+     "mai",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Esiste davvero? Sarebbe perfetta per me.",
+   "rd": "에지스떼 다베로? 싸레베 뻬르페따 뻬르 메.",
+   "ko": "그런 게 진짜 있어? 나한테 딱이겠다.",
+   "note": "sarebbe = ~일 거다(조건법)",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "esiste",
+     "esistere",
+     ""
+    ],
+    [
+     "davvero",
+     "davvero",
+     ""
+    ],
+    [
+     "sarebbe",
+     "essere",
+     ""
+    ],
+    [
+     "perfetta",
+     "perfetto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "E quel quadro lo spostiamo su quel muro.",
+   "rd": "에 꿸 꽈드로 로 스뽀스띠아모 쑤 꿸 무로.",
+   "ko": "그리고 저 그림은 저쪽 벽으로 옮기자.",
+   "note": "spostiamo = 옮기다",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "quadro",
+     "quadro",
+     ""
+    ],
+    [
+     "spostiamo",
+     "spostare",
+     ""
+    ],
+    [
+     "muro",
+     "muro",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Quello? L'ha fatto mio cugino, è un po' strano.",
+   "rd": "꿸로? 라 파또 미오 꾸지노, 에 운 뽀 스트라노.",
+   "ko": "저거? 사촌이 그린 건데, 좀 이상하지.",
+   "note": "cugino = 사촌",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "fatto",
+     "fare",
+     ""
+    ],
+    [
+     "cugino",
+     "cugino",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "po",
+     "poco",
+     ""
+    ],
+    [
+     "strano",
+     "strano",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Un po'? Sembra un gatto con nove zampe!",
+   "rd": "운 뽀? 쎔브라 운 가또 꼰 노베 짬뻬!",
+   "ko": "좀? 다리 아홉 개 달린 고양이 같은데!",
+   "note": "sembra = ~처럼 보인다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "po",
+     "poco",
+     ""
+    ],
+    [
+     "sembra",
+     "sembrare",
+     ""
+    ],
+    [
+     "gatto",
+     "gatto",
+     ""
+    ],
+    [
+     "zampe",
+     "zampa",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "it": "È un albero! Non dirglielo mai, si offende.",
+   "rd": "에 운 알베로! 논 디를리엘로 마이, 씨 오펜데.",
+   "ko": "나무거든! 걔한테 절대 말하지 마, 삐져.",
+   "note": "si offende = 기분 상해하다",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "albero",
+     "albero",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "dirglielo",
+     "dirglielo",
+     ""
+    ],
+    [
+     "mai",
+     "mai",
+     ""
+    ],
+    [
+     "offende",
+     "offendere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

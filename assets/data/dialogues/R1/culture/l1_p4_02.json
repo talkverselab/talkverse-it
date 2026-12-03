@@ -1,0 +1,371 @@
+{
+ "id": "l1_p4_02",
+ "free": true,
+ "region": "R1",
+ "island": "culture",
+ "kind": "shadow",
+ "level": "L1",
+ "part": 4,
+ "title": "이 노래 뭐야?",
+ "emoji": "🎵",
+ "scene": "키아라의 방, 크게 틀어 둔 음악이 계단까지 들린다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chiara"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Non la conosci?",
+  "Mai sentita.",
+  "La sento tutto il giorno.",
+  "Si sente!",
+  "Lascia stare.",
+  "Allora te la mando subito!"
+ ],
+ "key_expressions": [
+  {
+   "it": "Non la conosci?",
+   "def_it": "lo chiedi quando pensi che tutti sanno questa cosa",
+   "ko": "이거 몰라?",
+   "turn": 2
+  },
+  {
+   "it": "Mai sentita.",
+   "def_it": "non l'ho sentita mai prima",
+   "ko": "처음 들어.",
+   "turn": 3
+  },
+  {
+   "it": "La sento tutto il giorno.",
+   "def_it": "la ascolto dalla mattina alla sera",
+   "ko": "하루 종일 들어.",
+   "turn": 4
+  },
+  {
+   "it": "Si sente!",
+   "def_it": "si capisce bene, è chiaro a tutti",
+   "ko": "티 나!",
+   "turn": 5
+  },
+  {
+   "it": "Lascia stare.",
+   "def_it": "non fare niente, va bene così",
+   "ko": "그냥 둬.",
+   "turn": 7
+  },
+  {
+   "it": "Allora te la mando subito!",
+   "def_it": "te la do adesso con il telefono",
+   "ko": "그럼 바로 보내 줄게!",
+   "turn": 8
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Chiara, che cos'è questa musica?",
+   "rd": "끼아라, 께 꼬제 꿰스따 무지까?",
+   "ko": "키아라, 이 음악 뭐야?",
+   "note": "la musica = 음악",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "musica",
+     "musica",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Non la conosci? È troppo bella!",
+   "rd": "논 라 꼬노시? 에 트로뽀 벨라!",
+   "ko": "몰라? 완전 좋아!",
+   "note": "troppo bella = 너무 좋다(구어 강조)",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "conosci",
+     "conosci",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "troppo",
+     "troppo",
+     ""
+    ],
+    [
+     "bella",
+     "bello",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Mai sentita. Però la voce è bella.",
+   "rd": "마이 쎈띠따. 뻬로 라 보체 에 벨라.",
+   "ko": "처음 들어. 근데 목소리 좋다.",
+   "note": "mai sentita = 들어 본 적 없어",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "mai",
+     "mai",
+     ""
+    ],
+    [
+     "sentita",
+     "sentire",
+     ""
+    ],
+    [
+     "però",
+     "però",
+     ""
+    ],
+    [
+     "voce",
+     "voce",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "bella",
+     "bello",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Vero? La sento tutto il giorno.",
+   "rd": "베로? 라 쎈또 뚜또 일 조르노.",
+   "ko": "그치? 하루 종일 들어.",
+   "note": "tutto il giorno = 하루 종일",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "vero",
+     "vero",
+     ""
+    ],
+    [
+     "sento",
+     "sentire",
+     ""
+    ],
+    [
+     "giorno",
+     "giorno",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Si sente! Anche da fuori.",
+   "rd": "씨 쎈떼! 안께 다 푸오리.",
+   "ko": "티 나! 밖에서도 들려.",
+   "note": "si sente = 들려, 티 나",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "sente",
+     "sentire",
+     ""
+    ],
+    [
+     "anche",
+     "anche",
+     ""
+    ],
+    [
+     "fuori",
+     "fuori",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Ah, è troppo? Scusa, scusa!",
+   "rd": "아, 에 트로뽀? 스꾸자, 스꾸자!",
+   "ko": "아, 너무 커? 미안 미안!",
+   "note": "è troppo? = 너무 커?(지나쳐?)",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "troppo",
+     "troppo",
+     ""
+    ],
+    [
+     "scusa",
+     "scusa",
+     ""
+    ],
+    [
+     "scusa",
+     "scusa",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "No, lascia stare. Mi piace.",
+   "rd": "노, 라샤 스따레. 미 삐아체.",
+   "ko": "아냐, 그냥 둬. 좋아.",
+   "note": "lascia stare = 그냥 둬",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "lascia",
+     "lasciare",
+     ""
+    ],
+    [
+     "stare",
+     "stare",
+     ""
+    ],
+    [
+     "piace",
+     "piacere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Allora te la mando subito!",
+   "rd": "알로라 떼 라 만도 쑤비또!",
+   "ko": "그럼 바로 보내 줄게!",
+   "note": "te la mando = 너한테 그걸 보낼게",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "mando",
+     "mando",
+     ""
+    ],
+    [
+     "subito",
+     "subito",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Così la mettiamo in macchina.",
+   "rd": "꼬지 라 메띠아모 인 마끼나.",
+   "ko": "그럼 차에서 틀자.",
+   "note": "mettere = (음악을) 틀다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "così",
+     "così",
+     ""
+    ],
+    [
+     "mettiamo",
+     "mettire",
+     ""
+    ],
+    [
+     "macchina",
+     "macchina",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Sì! E cantiamo insieme!",
+   "rd": "씨! 에 깐띠아모 인씨에메!",
+   "ko": "응! 같이 부르자!",
+   "note": "cantare = 노래하다",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "cantiamo",
+     "cantare",
+     ""
+    ],
+    [
+     "insieme",
+     "insieme",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

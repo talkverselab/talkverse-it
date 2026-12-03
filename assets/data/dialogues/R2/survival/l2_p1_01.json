@@ -1,0 +1,518 @@
+{
+ "id": "l2_p1_01",
+ "region": "R2",
+ "island": "survival",
+ "kind": "shadow",
+ "level": "L2",
+ "part": 1,
+ "title": "위층 아주머니와 노래하는 개",
+ "emoji": "🐕",
+ "scene": "이사 온 다음 날 아침, 아파트 계단에서 위층에 사는 아주머니를 처음 만난다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Signora Rita"
+ },
+ "register": "formal",
+ "flags": [],
+ "expressions": [
+  "Ha fatto tanto rumore?",
+  "Io abito proprio sopra di Lei.",
+  "Canta quando gli manco io.",
+  "Nessun problema.",
+  "Lei è troppo gentile!"
+ ],
+ "key_expressions": [
+  {
+   "it": "Ha fatto tanto rumore?",
+   "def_it": "chiedi se qualcuno ha disturbato con i suoni",
+   "ko": "많이 시끄러웠어요?",
+   "turn": 5
+  },
+  {
+   "it": "Io abito proprio sopra di Lei.",
+   "def_it": "dici che la tua casa è al piano di sopra",
+   "ko": "제가 바로 위층에 살아요.",
+   "turn": 3
+  },
+  {
+   "it": "Canta quando gli manco io.",
+   "def_it": "il cane canta perché è triste senza di me",
+   "ko": "내가 없으면 보고 싶어서 노래해요.",
+   "turn": 7
+  },
+  {
+   "it": "Nessun problema.",
+   "def_it": "si dice per dire che va tutto bene",
+   "ko": "괜찮아요.",
+   "turn": 10
+  },
+  {
+   "it": "Lei è troppo gentile!",
+   "def_it": "si dice a chi fa una cosa buona per te",
+   "ko": "너무 친절하시네요!",
+   "turn": 11
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Buongiorno! Lei è il nuovo ragazzo del terzo piano?",
+   "it_f": "Buongiorno! Lei è la nuova ragazza del terzo piano?",
+   "rd": "부온조르노! 레이 에 일 누오보 라가쪼 델 떼르쪼 삐아노?",
+   "rd_f": "부온조르노! 레이 에 라 누오바 라가짜 델 떼르쪼 삐아노?",
+   "ko": "안녕하세요! 3층에 새로 온 청년이죠?",
+   "ko_f": "안녕하세요! 3층에 새로 온 아가씨죠?",
+   "note": "terzo piano = 3층",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "buongiorno",
+     "buongiorno",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "nuovo",
+     "nuovo",
+     ""
+    ],
+    [
+     "ragazzo",
+     "ragazzo",
+     ""
+    ],
+    [
+     "terzo",
+     "terzo",
+     ""
+    ],
+    [
+     "piano",
+     "piano",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Sì, buongiorno! Sono arrivato appena ieri sera.",
+   "it_f": "Sì, buongiorno! Sono arrivata appena ieri sera.",
+   "rd": "씨, 부온조르노! 쏘노 아리바또 아뻬나 이에리 쎄라.",
+   "rd_f": "씨, 부온조르노! 쏘노 아리바따 아뻬나 이에리 쎄라.",
+   "ko": "네, 안녕하세요! 어제 저녁에 막 왔어요.",
+   "ko_f": "네, 안녕하세요! 어제 저녁에 막 왔어요.",
+   "note": "appena = 막",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "buongiorno",
+     "buongiornare",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "arrivato",
+     "arrivare",
+     ""
+    ],
+    [
+     "appena",
+     "appena",
+     ""
+    ],
+    [
+     "ieri",
+     "ieri",
+     ""
+    ],
+    [
+     "sera",
+     "sera",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Benvenuto! Io abito proprio sopra di Lei.",
+   "it_f": "Benvenuta! Io abito proprio sopra di Lei.",
+   "rd": "벤베누또! 이오 아비또 프로프리오 쏘프라 디 레이.",
+   "rd_f": "벤베누따! 이오 아비또 프로프리오 쏘프라 디 레이.",
+   "ko": "환영해요! 내가 바로 위층에 살아요.",
+   "ko_f": "환영해요! 내가 바로 위층에 살아요.",
+   "note": "abitare = 살다",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "benvenuto",
+     "benvenuto",
+     ""
+    ],
+    [
+     "abito",
+     "abitare",
+     ""
+    ],
+    [
+     "proprio",
+     "proprio",
+     ""
+    ],
+    [
+     "sopra",
+     "sopra",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Ah, piacere! Allora stanotte ho sentito il Suo cane?",
+   "rd": "아, 삐아체레! 알로라 스따노떼 오 쎈띠또 일 쑤오 까네?",
+   "ko": "아, 반가워요! 그럼 어젯밤 그 소리가 댁의 개였어요?",
+   "note": "stanotte = 간밤에",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "piacere",
+     "piacere",
+     ""
+    ],
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "stanotte",
+     "stanotte",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "sentito",
+     "sentire",
+     ""
+    ],
+    [
+     "cane",
+     "cane",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Mamma mia, mi dispiace! Ha fatto tanto rumore?",
+   "rd": "맘마 미아, 미 디스삐아체! 아 파또 딴또 루모레?",
+   "ko": "어머, 미안해요! 많이 시끄러웠어요?",
+   "note": "fare rumore = 시끄럽게 하다",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "mamma",
+     "mamma",
+     ""
+    ],
+    [
+     "dispiace",
+     "dispiacere",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "fatto",
+     "fare",
+     ""
+    ],
+    [
+     "rumore",
+     "rumore",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Un po'. Ha cantato fino alle tre.",
+   "rd": "운 뽀. 아 깐따또 피노 알레 트레.",
+   "ko": "좀요. 세 시까지 노래하던데요.",
+   "note": "cantare = 노래하다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "po",
+     "poco",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "cantato",
+     "cantare",
+     ""
+    ],
+    [
+     "fino",
+     "fino",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Si chiama Tenore. Canta quando gli manco io.",
+   "rd": "씨 끼아마 떼노레. 깐따 꽌도 리 만꼬 이오.",
+   "ko": "이름이 테노레예요. 내가 없으면 보고 싶어서 노래해요.",
+   "note": "gli manco = 그가 나를 그리워하다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "chiama",
+     "chiamare",
+     ""
+    ],
+    [
+     "tenore",
+     "tenore",
+     ""
+    ],
+    [
+     "canta",
+     "cantare",
+     ""
+    ],
+    [
+     "manco",
+     "manco",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Ah, ecco. E stasera Lei esce di nuovo?",
+   "rd": "아, 에꼬. 에 스따제라 레이 에셰 디 누오보?",
+   "ko": "아, 그렇군요. 오늘 저녁에도 나가세요?",
+   "note": "di nuovo = 또",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "ecco",
+     "ecco",
+     ""
+    ],
+    [
+     "stasera",
+     "stasera",
+     ""
+    ],
+    [
+     "esce",
+     "uscire",
+     ""
+    ],
+    [
+     "nuovo",
+     "nuovo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Purtroppo sì, ho una cena da mia sorella.",
+   "rd": "뿌르트로뽀 씨, 오 우나 체나 다 미아 쏘렐라.",
+   "ko": "아쉽게도요, 동생네서 저녁을 먹거든요.",
+   "note": "purtroppo = 아쉽게도",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "purtroppo",
+     "purtroppo",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "cena",
+     "cena",
+     ""
+    ],
+    [
+     "sorella",
+     "sorella",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Nessun problema. Se vuole, posso tenerlo io.",
+   "rd": "네쑨 프로블레마. 쎄 부올레, 뽀쏘 떼네를로 이오.",
+   "ko": "괜찮아요. 원하시면 제가 맡아 드릴게요.",
+   "note": "tenerlo = 그 애를 맡다",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "problema",
+     "problema",
+     ""
+    ],
+    [
+     "vuole",
+     "volere",
+     ""
+    ],
+    [
+     "posso",
+     "potere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Davvero? Lei è troppo gentile! Le porto un dolce.",
+   "rd": "다베로? 레이 에 트로뽀 젠띨레! 레 뽀르또 운 돌체.",
+   "ko": "정말요? 너무 친절하시네요! 디저트 갖다줄게요.",
+   "note": "Le porto = 당신께 갖다주다",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "davvero",
+     "davvero",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "troppo",
+     "troppo",
+     ""
+    ],
+    [
+     "gentile",
+     "gentile",
+     ""
+    ],
+    [
+     "porto",
+     "porto",
+     ""
+    ],
+    [
+     "dolce",
+     "dolce",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Perfetto. Così almeno stasera canta con me.",
+   "rd": "뻬르페또. 꼬지 알메노 스따제라 깐따 꼰 메.",
+   "ko": "좋아요. 그럼 오늘 밤엔 적어도 저랑 같이 노래하겠네요.",
+   "note": "almeno = 적어도",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "perfetto",
+     "perfetto",
+     ""
+    ],
+    [
+     "così",
+     "così",
+     ""
+    ],
+    [
+     "almeno",
+     "almeno",
+     ""
+    ],
+    [
+     "stasera",
+     "stasera",
+     ""
+    ],
+    [
+     "canta",
+     "cantare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

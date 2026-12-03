@@ -1,0 +1,504 @@
+{
+ "id": "l2_p6_08",
+ "region": "R2",
+ "island": "life",
+ "kind": "shadow",
+ "level": "L2",
+ "part": 6,
+ "title": "와인만 빼고 다 포함",
+ "emoji": "🍷",
+ "scene": "동네 트라토리아. 혼자 저녁을 먹으러 온 학습자를 웨이터가 맞는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Cameriere"
+ },
+ "register": "formal",
+ "flags": [],
+ "expressions": [
+  "C'è anche un'altra scelta?",
+  "Può avere tutto ciò che vuole.",
+  "Può levare la testa?",
+  "Il servizio è compreso nel prezzo?",
+  "Ottima scelta.",
+  "Preferisce un tavolo dentro o fuori?"
+ ],
+ "key_expressions": [
+  {
+   "it": "C'è anche un'altra scelta?",
+   "def_it": "chiedi se puoi prendere una cosa diversa",
+   "ko": "다른 건 없나요?",
+   "turn": 4
+  },
+  {
+   "it": "Può avere tutto ciò che vuole.",
+   "def_it": "può chiedere qualsiasi cosa",
+   "ko": "원하시는 건 뭐든 됩니다.",
+   "turn": 5
+  },
+  {
+   "it": "Può levare la testa?",
+   "def_it": "chiedi di portare il pesce senza la testa",
+   "ko": "머리는 떼 주실 수 있어요?",
+   "turn": 6
+  },
+  {
+   "it": "Il servizio è compreso nel prezzo?",
+   "def_it": "chiedi se devi pagare altro per il servizio",
+   "ko": "서비스료는 가격에 포함인가요?",
+   "turn": 8
+  },
+  {
+   "it": "Ottima scelta.",
+   "def_it": "Lei ha deciso molto bene",
+   "ko": "탁월한 선택이세요.",
+   "turn": 11
+  },
+  {
+   "it": "Preferisce un tavolo dentro o fuori?",
+   "def_it": "chiedi a un cliente dove vuole sedersi",
+   "ko": "안쪽 자리가 좋으세요, 바깥 자리가 좋으세요?",
+   "turn": 1
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Buonasera! Preferisce un tavolo dentro o fuori?",
+   "rd": "부오나제라! 프레페리셰 운 따볼로 덴트로 오 푸오리?",
+   "ko": "어서 오세요! 안쪽 자리가 좋으세요, 바깥 자리가 좋으세요?",
+   "note": "preferire = 더 좋아하다",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "buonasera",
+     "buonasera",
+     ""
+    ],
+    [
+     "preferisce",
+     "preferire",
+     ""
+    ],
+    [
+     "tavolo",
+     "tavolo",
+     ""
+    ],
+    [
+     "dentro",
+     "dentro",
+     ""
+    ],
+    [
+     "fuori",
+     "fuori",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Io preferisco fuori, grazie. Che cosa c'è di buono?",
+   "rd": "이오 프레페리스꼬 푸오리, 그라찌에. 께 꼬자 체 디 부오노?",
+   "ko": "바깥이 좋아요, 감사합니다. 뭐가 맛있어요?",
+   "note": "di buono = 맛있는 것",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "preferisco",
+     "preferire",
+     ""
+    ],
+    [
+     "fuori",
+     "fuori",
+     ""
+    ],
+    [
+     "grazie",
+     "grazie",
+     ""
+    ],
+    [
+     "cosa",
+     "cosa",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "buono",
+     "buono",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Oggi abbiamo un pesce che è una bellezza.",
+   "rd": "오찌 아비아모 운 뻬셰 께 에 우나 벨레짜.",
+   "ko": "오늘 생선이 아주 끝내줍니다.",
+   "note": "pesce = 생선",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "oggi",
+     "oggi",
+     ""
+    ],
+    [
+     "abbiamo",
+     "avere",
+     ""
+    ],
+    [
+     "pesce",
+     "pesce",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "bellezza",
+     "bellezza",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Ah. C'è anche un'altra scelta?",
+   "rd": "아. 체 안께 우날트라 셸따?",
+   "ko": "아. 다른 것도 있나요?",
+   "note": "scelta = 선택",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "anche",
+     "anche",
+     ""
+    ],
+    [
+     "altra",
+     "altro",
+     ""
+    ],
+    [
+     "scelta",
+     "scelta",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Certo. Può avere tutto ciò che vuole.",
+   "rd": "체르또. 뿌오 아베레 뚜또 쵸 께 부올레.",
+   "ko": "그럼요. 원하시는 건 뭐든 됩니다.",
+   "note": "tutto ciò che = ~하는 모든 것",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "certo",
+     "certo",
+     ""
+    ],
+    [
+     "può",
+     "potere",
+     ""
+    ],
+    [
+     "avere",
+     "avere",
+     ""
+    ],
+    [
+     "vuole",
+     "volere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "No, va bene il pesce. Può levare la testa?",
+   "rd": "노, 바 베네 일 뻬셰. 뿌오 레바레 라 떼스따?",
+   "ko": "아니에요, 생선으로 할게요. 머리는 떼 주실 수 있어요?",
+   "note": "levare = 빼다",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "pesce",
+     "pesce",
+     ""
+    ],
+    [
+     "può",
+     "potere",
+     ""
+    ],
+    [
+     "levare",
+     "levare",
+     ""
+    ],
+    [
+     "testa",
+     "testa",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Nessun problema. Un pezzo di pane, intanto?",
+   "rd": "네쑨 프로블레마. 운 뻬쪼 디 빠네, 인딴또?",
+   "ko": "문제없습니다. 그동안 빵 한 조각 드릴까요?",
+   "note": "pezzo = 조각",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "problema",
+     "problema",
+     ""
+    ],
+    [
+     "pezzo",
+     "pezzo",
+     ""
+    ],
+    [
+     "pane",
+     "pane",
+     ""
+    ],
+    [
+     "intanto",
+     "intanto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Sì, grazie. Il servizio è compreso nel prezzo?",
+   "rd": "씨, 그라찌에. 일 쎄르비찌오 에 꼼프레조 넬 프레쪼?",
+   "ko": "네, 주세요. 서비스료는 가격에 포함인가요?",
+   "note": "compreso = 포함된",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "grazie",
+     "grazie",
+     ""
+    ],
+    [
+     "servizio",
+     "servizio",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "compreso",
+     "comprendere",
+     ""
+    ],
+    [
+     "prezzo",
+     "prezzo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Sì, tutto compreso. Salvo il vino.",
+   "rd": "씨, 뚜또 꼼프레조. 쌀보 일 비노.",
+   "ko": "네, 다 포함입니다. 와인만 빼고요.",
+   "note": "salvo = ~만 빼고",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "compreso",
+     "comprendere",
+     ""
+    ],
+    [
+     "salvo",
+     "salvo",
+     ""
+    ],
+    [
+     "vino",
+     "vino",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Allora un bicchiere solo, per evitare sorprese.",
+   "rd": "알로라 운 비끼에레 쏠로, 뻬르 에비따레 쏘르프레제.",
+   "ko": "그럼 한 잔만요, 나중에 놀라지 않게.",
+   "note": "evitare = 피하다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "bicchiere",
+     "bicchiere",
+     ""
+    ],
+    [
+     "solo",
+     "solo",
+     ""
+    ],
+    [
+     "evitare",
+     "evitare",
+     ""
+    ],
+    [
+     "sorprese",
+     "sorpresa",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Ottima scelta. Lei è un cliente facile!",
+   "it_f": "Ottima scelta. Lei è una cliente facile!",
+   "rd": "오띠마 셸따. 레이 에 운 클리엔떼 파칠레!",
+   "rd_f": "오띠마 셸따. 레이 에 우나 클리엔떼 파칠레!",
+   "ko": "탁월한 선택이세요. 손님은 참 편한 분이네요!",
+   "ko_f": "탁월한 선택이세요. 손님은 참 편한 분이네요!",
+   "note": "cliente = 손님",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "ottima",
+     "ottimo",
+     ""
+    ],
+    [
+     "scelta",
+     "scelta",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "cliente",
+     "cliente",
+     ""
+    ],
+    [
+     "facile",
+     "facile",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Aspetti il dolce, prima di dirlo.",
+   "rd": "아스뻬띠 일 돌체, 프리마 디 디를로.",
+   "ko": "그 말은 디저트 때까지 기다렸다 하세요.",
+   "note": "prima di = ~하기 전에",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "aspetti",
+     "aspetto",
+     ""
+    ],
+    [
+     "dolce",
+     "dolce",
+     ""
+    ],
+    [
+     "prima",
+     "prima",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

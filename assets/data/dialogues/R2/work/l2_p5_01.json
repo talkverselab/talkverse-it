@@ -1,0 +1,451 @@
+{
+ "id": "l2_p5_01",
+ "region": "R2",
+ "island": "work",
+ "kind": "shadow",
+ "level": "L2",
+ "part": 5,
+ "title": "성적이 나온 날",
+ "emoji": "📝",
+ "scene": "대학 복도. 학습자와 키아라가 같이 본 시험의 점수가 게시판에 붙었다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chiara"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Non ho il coraggio di guardare.",
+  "Stai scherzando!",
+  "Com'è andata?",
+  "Hai studiato più di me!",
+  "Ho studiato il libro sbagliato.",
+  "Ti offro un caffè."
+ ],
+ "key_expressions": [
+  {
+   "it": "Non ho il coraggio di guardare.",
+   "def_it": "ho paura di vedere il risultato",
+   "ko": "볼 용기가 안 나.",
+   "turn": 2
+  },
+  {
+   "it": "Stai scherzando!",
+   "def_it": "non è possibile, non dici sul serio",
+   "ko": "농담이지!",
+   "turn": 6
+  },
+  {
+   "it": "Com'è andata?",
+   "def_it": "chiedi il risultato di una cosa",
+   "ko": "어떻게 됐어?",
+   "turn": 8
+  },
+  {
+   "it": "Hai studiato più di me!",
+   "def_it": "tu hai passato più tempo sui libri di me",
+   "ko": "나보다 공부 더 했잖아!",
+   "turn": 10
+  },
+  {
+   "it": "Ho studiato il libro sbagliato.",
+   "def_it": "ho letto il libro che non serviva",
+   "ko": "엉뚱한 책을 공부했어.",
+   "turn": 11
+  },
+  {
+   "it": "Ti offro un caffè.",
+   "def_it": "pago io il caffè per te",
+   "ko": "커피 살게.",
+   "turn": 12
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Hai visto? Sono usciti i voti della prova!",
+   "rd": "아이 비스또? 쏘노 우시띠 이 보띠 델라 프로바!",
+   "ko": "봤어? 시험 점수 나왔어!",
+   "note": "sono usciti = 나왔다",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "visto",
+     "vedere",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "usciti",
+     "uscire",
+     ""
+    ],
+    [
+     "voti",
+     "voto",
+     ""
+    ],
+    [
+     "prova",
+     "prova",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Non ho il coraggio di guardare.",
+   "rd": "논 오 일 꼬라조 디 구아르다레.",
+   "ko": "볼 용기가 안 나.",
+   "note": "non ho il coraggio di = ~할 용기가 없다",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "coraggio",
+     "coraggio",
+     ""
+    ],
+    [
+     "guardare",
+     "guardare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Dai, lo guardo io. Sei il numero sette?",
+   "rd": "다이, 로 구아르도 이오. 쎄이 일 누메로 쎄떼?",
+   "ko": "에이, 내가 볼게. 너 7번이지?",
+   "note": "lo guardo io = 내가 볼게",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "guardo",
+     "guardo",
+     ""
+    ],
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "numero",
+     "numero",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Sì, sette. Allora? Parla!",
+   "rd": "씨, 쎄떼. 알로라? 빠를라!",
+   "ko": "응, 7번. 그래서? 말해!",
+   "note": "Parla! = 말해!",
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "parla",
+     "parlare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Mi dispiace tanto... hai preso trenta!",
+   "rd": "미 디스삐아체 딴또... 아이 프레조 트렌따!",
+   "ko": "어쩌냐… 30점 받았어!",
+   "note": "hai preso = 받았다",
+   "emotion": "teasing",
+   "segs": [
+    [
+     "sad",
+     "Mi dispiace tanto..."
+    ],
+    [
+     "teasing",
+     " hai preso trenta!"
+    ]
+   ],
+   "lemmas": [
+    [
+     "dispiace",
+     "dispiacere",
+     ""
+    ],
+    [
+     "tanto",
+     "tanto",
+     ""
+    ],
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "preso",
+     "prendere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Trenta? Stai scherzando!",
+   "rd": "트렌따? 스따이 스께르짠도!",
+   "ko": "30점? 농담이지!",
+   "note": "stai scherzando = 농담하는 거지",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "stai",
+     "stai",
+     ""
+    ],
+    [
+     "scherzando",
+     "scherzare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "No, è vero! È il più alto di tutti.",
+   "rd": "노, 에 베로! 에 일 삐우 알또 디 뚜띠.",
+   "ko": "아니, 진짜야! 제일 높은 점수야.",
+   "note": "il più alto = 가장 높은",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "vero",
+     "vero",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "più",
+     "più",
+     ""
+    ],
+    [
+     "alto",
+     "alto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "E tu? Com'è andata?",
+   "rd": "에 뚜? 꼬메 안다따?",
+   "ko": "너는? 어떻게 됐어?",
+   "note": "com'è andata = 어떻게 됐어",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "com",
+     "come",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "andata",
+     "andare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Io? Diciotto. Basta per passare.",
+   "rd": "이오? 디쵸또. 바스따 뻬르 빠싸레.",
+   "ko": "나? 18점. 딱 통과할 만큼.",
+   "note": "basta per = ~하기에 충분하다",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "basta",
+     "bastare",
+     ""
+    ],
+    [
+     "passare",
+     "passare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Ma come? Hai studiato più di me!",
+   "rd": "마 꼬메? 아이 스뚜디아또 삐우 디 메!",
+   "ko": "어떻게? 나보다 공부 더 했잖아!",
+   "note": "più di me = 나보다 더",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "come",
+     "come",
+     ""
+    ],
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "studiato",
+     "studiare",
+     ""
+    ],
+    [
+     "più",
+     "più",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Sì, ma ho studiato il libro sbagliato.",
+   "rd": "씨, 마 오 스뚜디아또 일 리브로 스발리아또.",
+   "ko": "응, 근데 엉뚱한 책을 공부했어.",
+   "note": "sbagliato = 잘못된",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "studiato",
+     "studiare",
+     ""
+    ],
+    [
+     "libro",
+     "libro",
+     ""
+    ],
+    [
+     "sbagliato",
+     "sbagliato",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Non ci posso credere. Dai, ti offro un caffè.",
+   "rd": "논 치 뽀쏘 크레데레. 다이, 띠 오프로 운 까페.",
+   "ko": "말도 안 돼. 자, 커피 살게.",
+   "note": "ti offro = 너한테 살게",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "posso",
+     "potere",
+     ""
+    ],
+    [
+     "credere",
+     "credere",
+     ""
+    ],
+    [
+     "offro",
+     "offrire",
+     ""
+    ],
+    [
+     "caffè",
+     "caffè",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

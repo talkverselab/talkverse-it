@@ -1,0 +1,545 @@
+{
+ "id": "l3_p3_04",
+ "region": "R3",
+ "island": "friends",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 3,
+ "title": "고양이 좀 봐 줄래?",
+ "emoji": "🐱",
+ "scene": "휴가 가는 동안 고양이 밥을 부탁하러 단골 바의 마르코를 찾아간다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marco"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Posso chiederti un favore?",
+  "Beato te.",
+  "Potresti dare da mangiare al mio gatto?",
+  "Una volta basta.",
+  "E cosa ci guadagno io?",
+  "Affare fatto."
+ ],
+ "key_expressions": [
+  {
+   "it": "Posso chiederti un favore?",
+   "def_it": "si chiede prima di domandare un aiuto",
+   "ko": "부탁 하나 해도 돼?",
+   "turn": 1
+  },
+  {
+   "it": "Beato te.",
+   "def_it": "si dice a chi ha una fortuna che noi non abbiamo",
+   "ko": "좋겠다.",
+   "turn": 4
+  },
+  {
+   "it": "Potresti dare da mangiare al mio gatto?",
+   "def_it": "chiedi gentilmente di nutrire il tuo animale",
+   "ko": "내 고양이 밥 좀 줄 수 있어?",
+   "turn": 5
+  },
+  {
+   "it": "Una volta basta.",
+   "def_it": "non serve farlo di più, una volta è sufficiente",
+   "ko": "한 번이면 돼.",
+   "turn": 9
+  },
+  {
+   "it": "E cosa ci guadagno io?",
+   "def_it": "si chiede scherzando che cosa si riceve in cambio",
+   "ko": "그럼 난 뭘 얻는데?",
+   "turn": 10
+  },
+  {
+   "it": "Affare fatto.",
+   "def_it": "si dice per accettare uno scambio",
+   "ko": "콜.",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Marco, scusa se ti disturbo. Posso chiederti un favore?",
+   "rd": "마르꼬, 스꾸자 쎄 띠 디스뚜르보. 뽀쏘 끼에데르띠 운 파보레?",
+   "ko": "마르코, 귀찮게 해서 미안. 부탁 하나 해도 돼?",
+   "note": "disturbare = 귀찮게 하다",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "scusa",
+     "scusa",
+     ""
+    ],
+    [
+     "disturbo",
+     "disturbo",
+     ""
+    ],
+    [
+     "posso",
+     "potere",
+     ""
+    ],
+    [
+     "favore",
+     "favore",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Peggio dei miei clienti? Impossibile. Dimmi.",
+   "rd": "뻬조 데이 미에이 클리엔띠? 임뽀씨빌레. 딤미.",
+   "ko": "내 손님들보다 더하겠어? 그럴 리가. 말해 봐.",
+   "note": "dimmi = 말해 봐",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "peggio",
+     "peggio",
+     ""
+    ],
+    [
+     "clienti",
+     "cliente",
+     ""
+    ],
+    [
+     "impossibile",
+     "impossibile",
+     ""
+    ],
+    [
+     "dimmi",
+     "dimmi",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "La settimana prossima vado in vacanza al mare.",
+   "rd": "라 쎄띠마나 프로씨마 바도 인 바깐짜 알 마레.",
+   "ko": "다음 주에 바다로 휴가 가.",
+   "note": "vacanza = 휴가",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "settimana",
+     "settimana",
+     ""
+    ],
+    [
+     "prossima",
+     "prossimo",
+     ""
+    ],
+    [
+     "vado",
+     "vado",
+     ""
+    ],
+    [
+     "vacanza",
+     "vacanza",
+     ""
+    ],
+    [
+     "mare",
+     "mare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Beato te. E io qui a fare caffè.",
+   "rd": "베아또 떼. 에 이오 뀌 아 파레 까페.",
+   "ko": "좋겠다. 난 여기서 커피나 내리고.",
+   "note": "beato te = 좋겠다",
+   "it_f": "Beata te. E io qui a fare caffè.",
+   "rd_f": "베아따 떼. 에 이오 뀌 아 파레 까페.",
+   "ko_f": "좋겠다. 난 여기서 커피나 내리고.",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "beato",
+     "beato",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "fare",
+     "fare",
+     ""
+    ],
+    [
+     "caffè",
+     "caffè",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Ecco... potresti dare da mangiare al mio gatto?",
+   "rd": "에꼬... 뽀트레스띠 다레 다 만쟈레 알 미오 가또?",
+   "ko": "그게... 내 고양이 밥 좀 줄 수 있어?",
+   "note": "potresti = ~해 줄 수 있어?(조건법)",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "ecco",
+     "ecco",
+     ""
+    ],
+    [
+     "potresti",
+     "potresti",
+     ""
+    ],
+    [
+     "dare",
+     "dare",
+     ""
+    ],
+    [
+     "mangiare",
+     "mangiare",
+     ""
+    ],
+    [
+     "gatto",
+     "gatto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Io? Ma i gatti mi odiano. Tutti quanti.",
+   "rd": "이오? 마 이 가띠 미 오디아노. 뚜띠 꽌띠.",
+   "ko": "내가? 고양이들은 날 싫어해. 한 마리도 빠짐없이.",
+   "note": "tutti quanti = 하나같이 다",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "gatti",
+     "gatto",
+     ""
+    ],
+    [
+     "odiano",
+     "odiare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Il mio no. È tranquillo, riposa tutto il giorno.",
+   "rd": "일 미오 노. 에 트란뀔로, 리뽀자 뚜또 일 조르노.",
+   "ko": "우리 애는 안 그래. 얌전해, 하루 종일 쉬어.",
+   "note": "riposare = 쉬다",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "tranquillo",
+     "tranquillo",
+     ""
+    ],
+    [
+     "riposa",
+     "riposare",
+     ""
+    ],
+    [
+     "giorno",
+     "giorno",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Come me, allora. Quante volte al giorno ci devo andare?",
+   "rd": "꼬메 메, 알로라. 꽌떼 볼떼 알 조르노 치 데보 안다레?",
+   "ko": "나랑 똑같네. 하루에 몇 번 가야 돼?",
+   "note": "ci devo andare = 거기 가야 해",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "volte",
+     "volta",
+     ""
+    ],
+    [
+     "giorno",
+     "giorno",
+     ""
+    ],
+    [
+     "devo",
+     "dovere",
+     ""
+    ],
+    [
+     "andare",
+     "andare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Una volta basta. Le chiavi te le lascio domani.",
+   "rd": "우나 볼따 바스따. 레 끼아비 떼 레 라쇼 도마니.",
+   "ko": "한 번이면 돼. 열쇠는 내일 맡길게.",
+   "note": "te le lascio = 너한테 맡길게",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "volta",
+     "volta",
+     ""
+    ],
+    [
+     "basta",
+     "bastare",
+     ""
+    ],
+    [
+     "chiavi",
+     "chiave",
+     ""
+    ],
+    [
+     "lascio",
+     "lasciare",
+     ""
+    ],
+    [
+     "domani",
+     "domani",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "E cosa ci guadagno io?",
+   "rd": "에 꼬자 치 구아다뇨 이오?",
+   "ko": "그럼 난 뭘 얻는데?",
+   "note": "guadagnarci = 이득을 보다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "guadagno",
+     "guadagno",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Ti porterò qualcosa dal mare. Qualunque cosa vuoi.",
+   "rd": "띠 뽀르떼로 꽐꼬자 달 마레. 꽐룬꿰 꼬자 부오이.",
+   "ko": "바다에서 뭐 사다 줄게. 원하는 건 뭐든.",
+   "note": "qualunque = 어떤 ~든",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "porterò",
+     "porterare",
+     ""
+    ],
+    [
+     "mare",
+     "mare",
+     ""
+    ],
+    [
+     "cosa",
+     "cosa",
+     ""
+    ],
+    [
+     "vuoi",
+     "volere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Un vino buono. E niente regali stupidi, eh.",
+   "rd": "운 비노 부오노. 에 니엔떼 레갈리 스뚜삐디, 에.",
+   "ko": "좋은 와인. 그리고 이상한 기념품은 사절이다.",
+   "note": "niente = ~는 됐어",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "vino",
+     "vino",
+     ""
+    ],
+    [
+     "buono",
+     "buono",
+     ""
+    ],
+    [
+     "regali",
+     "regalo",
+     ""
+    ],
+    [
+     "stupidi",
+     "stupido",
+     ""
+    ],
+    [
+     "eh",
+     "eh",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "it": "Affare fatto. Ah, si chiama Barone. Il gatto.",
+   "rd": "아파레 파또. 아, 씨 끼아마 바로네. 일 가또.",
+   "ko": "콜. 아, 이름은 바로네야. 고양이.",
+   "note": "barone = 남작",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "affare",
+     "affare",
+     ""
+    ],
+    [
+     "fatto",
+     "fare",
+     ""
+    ],
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "chiama",
+     "chiamare",
+     ""
+    ],
+    [
+     "barone",
+     "barone",
+     ""
+    ],
+    [
+     "gatto",
+     "gatto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "it": "Barone? Allora dovrò anche chiamarlo signore?",
+   "rd": "바로네? 알로라 도브로 안께 끼아마를로 씨뇨레?",
+   "ko": "남작? 그럼 나리라고 불러야 돼?",
+   "note": "dovrò = 해야 할 거야(미래)",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "barone",
+     "barone",
+     ""
+    ],
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "dovrò",
+     "dovrò",
+     ""
+    ],
+    [
+     "anche",
+     "anche",
+     ""
+    ],
+    [
+     "signore",
+     "signore",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

@@ -1,0 +1,587 @@
+{
+ "id": "l3_p4_05",
+ "region": "R3",
+ "island": "culture",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 4,
+ "title": "일요일엔 산으로",
+ "emoji": "⛰️",
+ "scene": "단골 바에서 바리스타 마르코가 일요일에 가게를 닫고 산에 간다고 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marco"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Ce la fai a camminare sei ore?",
+  "L'aria fresca ti farà bene.",
+  "Che numero porti?",
+  "Problema risolto.",
+  "Non arrivare in ritardo.",
+  "Ci penserò stanotte."
+ ],
+ "key_expressions": [
+  {
+   "it": "Ce la fai a camminare sei ore?",
+   "def_it": "chiedi se l'altro è capace di camminare tanto",
+   "ko": "여섯 시간 걸을 수 있겠어?",
+   "turn": 3
+  },
+  {
+   "it": "L'aria fresca ti farà bene.",
+   "def_it": "stare all'aperto sarà buono per la tua salute",
+   "ko": "맑은 공기 쐬면 몸에 좋을 거야.",
+   "turn": 7
+  },
+  {
+   "it": "Che numero porti?",
+   "def_it": "chiedi la misura delle scarpe",
+   "ko": "신발 몇 사이즈 신어?",
+   "turn": 9
+  },
+  {
+   "it": "Problema risolto.",
+   "def_it": "vuol dire che adesso la difficoltà non c'è più",
+   "ko": "해결 끝.",
+   "turn": 11
+  },
+  {
+   "it": "Non arrivare in ritardo.",
+   "def_it": "chiedi all'altro di essere puntuale",
+   "ko": "늦지 마.",
+   "turn": 13
+  },
+  {
+   "it": "Ci penserò stanotte.",
+   "def_it": "dici che deciderai più tardi, dopo averci pensato",
+   "ko": "오늘 밤에 생각해 볼게.",
+   "turn": 14
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Domenica chiudo il bar. Me ne vado in montagna.",
+   "rd": "도메니까 끼우도 일 바르. 메 네 바도 인 몬따냐.",
+   "ko": "일요일엔 가게 닫아. 산에 갈 거야.",
+   "note": "me ne vado = 떠나다(ne)",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "domenica",
+     "domenica",
+     ""
+    ],
+    [
+     "chiudo",
+     "chiudo",
+     ""
+    ],
+    [
+     "bar",
+     "bar",
+     ""
+    ],
+    [
+     "vado",
+     "vado",
+     ""
+    ],
+    [
+     "montagna",
+     "montagna",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "In montagna? Che bello! Posso venire anch'io?",
+   "rd": "인 몬따냐? 께 벨로! 뽀쏘 베니레 안끼오?",
+   "ko": "산? 좋다! 나도 가도 돼?",
+   "note": "anch'io = 나도",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "montagna",
+     "montagna",
+     ""
+    ],
+    [
+     "bello",
+     "bello",
+     ""
+    ],
+    [
+     "posso",
+     "potere",
+     ""
+    ],
+    [
+     "venire",
+     "venire",
+     ""
+    ],
+    [
+     "anch",
+     "anche",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Dipende. Ce la fai a camminare sei ore?",
+   "rd": "디뻰데. 체 라 파이 아 깜미나레 쎄이 오레?",
+   "ko": "글쎄. 여섯 시간 걸을 수 있겠어?",
+   "note": "ce la fai = 해낼 수 있다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "dipende",
+     "dipendere",
+     ""
+    ],
+    [
+     "fai",
+     "fare",
+     ""
+    ],
+    [
+     "camminare",
+     "camminare",
+     ""
+    ],
+    [
+     "ore",
+     "ora",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Sei ore? Ehm, certamente, se ci fermiamo spesso.",
+   "rd": "쎄이 오레? 엠, 체르따멘떼, 쎄 치 페르미아모 스뻬쏘.",
+   "ko": "여섯 시간? 음, 물론이지, 자주 쉬면.",
+   "note": "certamente = 물론",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "ore",
+     "ora",
+     ""
+    ],
+    [
+     "ehm",
+     "ehm",
+     ""
+    ],
+    [
+     "certamente",
+     "certamente",
+     ""
+    ],
+    [
+     "fermiamo",
+     "fermiamo",
+     ""
+    ],
+    [
+     "spesso",
+     "spesso",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Ci fermiamo una volta sola, a metà strada.",
+   "rd": "치 페르미아모 우나 볼따 쏠라, 아 메따 스트라다.",
+   "ko": "딱 한 번 쉬어, 중간에.",
+   "note": "a metà strada = 중간에",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "fermiamo",
+     "fermere",
+     ""
+    ],
+    [
+     "volta",
+     "volta",
+     ""
+    ],
+    [
+     "sola",
+     "solo",
+     ""
+    ],
+    [
+     "metà",
+     "metà",
+     ""
+    ],
+    [
+     "strada",
+     "strada",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Una volta sola? Non respirerò più, te lo dico.",
+   "rd": "우나 볼따 쏠라? 논 레스삐레로 삐우, 떼 로 디꼬.",
+   "ko": "딱 한 번? 나 숨 넘어간다, 진짜로.",
+   "note": "respirerò = 숨 쉴 거다(미래)",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "volta",
+     "volta",
+     ""
+    ],
+    [
+     "sola",
+     "solo",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "respirerò",
+     "respirerare",
+     ""
+    ],
+    [
+     "più",
+     "più",
+     ""
+    ],
+    [
+     "dico",
+     "dicare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Su, l'aria fresca ti farà bene. Ti abituerai.",
+   "rd": "쑤, 라리아 프레스까 띠 파라 베네. 띠 아비뚜에라이.",
+   "ko": "자, 맑은 공기 쐬면 몸에 좋을 거야. 익숙해질 거고.",
+   "note": "ti farà bene = 몸에 좋을 거다",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "su",
+     "su",
+     ""
+    ],
+    [
+     "aria",
+     "aria",
+     ""
+    ],
+    [
+     "fresca",
+     "fresco",
+     ""
+    ],
+    [
+     "farà",
+     "fare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "abituerai",
+     "abituerai",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Va bene. Cosa devo portare? Ho solo scarpe da città.",
+   "rd": "바 베네. 꼬자 데보 뽀르따레? 오 쏠로 스까르뻬 다 치따.",
+   "ko": "알았어. 뭐 챙겨 가? 난 시내용 신발밖에 없는데.",
+   "note": "scarpe = 신발",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "devo",
+     "dovere",
+     ""
+    ],
+    [
+     "portare",
+     "portare",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "solo",
+     "solo",
+     ""
+    ],
+    [
+     "scarpe",
+     "scarpa",
+     ""
+    ],
+    [
+     "città",
+     "città",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Allora ti do le mie. Che numero porti?",
+   "rd": "알로라 띠 도 레 미에. 께 누메로 뽀르띠?",
+   "ko": "그럼 내 거 줄게. 신발 몇 사이즈 신어?",
+   "note": "che numero porti = 몇 사이즈 신어",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "do",
+     "do",
+     ""
+    ],
+    [
+     "numero",
+     "numero",
+     ""
+    ],
+    [
+     "porti",
+     "portare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Quarantadue. Ma le tue saranno troppo grandi.",
+   "rd": "꽈란따두에. 마 레 뚜에 싸란노 트로뽀 그란디.",
+   "ko": "42. 근데 네 건 너무 클 텐데.",
+   "note": "saranno = ~일 거다(추측 미래)",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "saranno",
+     "essere",
+     ""
+    ],
+    [
+     "troppo",
+     "troppo",
+     ""
+    ],
+    [
+     "grandi",
+     "grande",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Metterai due paia di calze. Problema risolto.",
+   "rd": "메떼라이 두에 빠이아 디 깔쩨. 프로블레마 리졸또.",
+   "ko": "양말 두 켤레 신어. 해결 끝.",
+   "note": "calze = 양말",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "metterai",
+     "metterai",
+     ""
+    ],
+    [
+     "paia",
+     "paia",
+     ""
+    ],
+    [
+     "calze",
+     "calza",
+     ""
+    ],
+    [
+     "problema",
+     "problema",
+     ""
+    ],
+    [
+     "risolto",
+     "risolto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Va bene. A che ora ci vediamo, allora?",
+   "rd": "바 베네. 아 께 오라 치 베디아모, 알로라?",
+   "ko": "좋아. 그럼 몇 시에 만나?",
+   "note": "ci vediamo = 만나다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "ora",
+     "ora",
+     ""
+    ],
+    [
+     "vediamo",
+     "vedere",
+     ""
+    ],
+    [
+     "allora",
+     "allora",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Alle sei, alla stazione. E non arrivare in ritardo.",
+   "rd": "알레 쎄이, 알라 스따찌오네. 에 논 아리바레 인 리따르도.",
+   "ko": "여섯 시, 역에서. 늦지 말고.",
+   "note": "in ritardo = 늦게",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "stazione",
+     "stazione",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "arrivare",
+     "arrivare",
+     ""
+    ],
+    [
+     "ritardo",
+     "ritardo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "it": "Alle sei di domenica? Ci penserò stanotte.",
+   "rd": "알레 쎄이 디 도메니까? 치 뻰쎄로 스따노떼.",
+   "ko": "일요일 여섯 시? 오늘 밤에 생각해 볼게.",
+   "note": "ci penserò = 생각해 볼게(ci+미래)",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "domenica",
+     "domenica",
+     ""
+    ],
+    [
+     "penserò",
+     "penserò",
+     ""
+    ],
+    [
+     "stanotte",
+     "stanotte",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

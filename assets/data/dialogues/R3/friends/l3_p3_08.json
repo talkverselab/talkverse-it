@@ -1,0 +1,627 @@
+{
+ "id": "l3_p3_08",
+ "region": "R3",
+ "island": "friends",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 3,
+ "title": "아픈 루카의 방",
+ "emoji": "🤒",
+ "scene": "감기로 누워 있는 룸메이트 루카에게 따뜻한 마실 것을 들고 간다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Luca"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Ti disturbo?",
+  "Entra pure.",
+  "Si vede!",
+  "Meno male.",
+  "Che settimana, eh?",
+  "Adesso non ne ho nemmeno voglia.",
+  "Vedrai che ti rimetterai presto."
+ ],
+ "key_expressions": [
+  {
+   "it": "Ti disturbo?",
+   "def_it": "domanda gentile prima di entrare o di parlare con qualcuno",
+   "ko": "방해되는 거 아냐?",
+   "turn": 1
+  },
+  {
+   "it": "Entra pure.",
+   "def_it": "puoi entrare, non c'è problema",
+   "ko": "들어와, 괜찮아.",
+   "turn": 2
+  },
+  {
+   "it": "Si vede!",
+   "def_it": "è chiaro, basta guardarti",
+   "ko": "딱 보이네!",
+   "turn": 3
+  },
+  {
+   "it": "Meno male.",
+   "def_it": "per fortuna, sono contento che è così",
+   "ko": "다행이다.",
+   "turn": 7
+  },
+  {
+   "it": "Che settimana, eh?",
+   "def_it": "si dice dopo giorni pieni di problemi",
+   "ko": "무슨 이런 한 주가 다 있냐?",
+   "turn": 8
+  },
+  {
+   "it": "Adesso non ne ho nemmeno voglia.",
+   "def_it": "in questo momento non lo desidero per niente",
+   "ko": "지금은 생각도 없어.",
+   "turn": 10
+  },
+  {
+   "it": "Vedrai che ti rimetterai presto.",
+   "def_it": "sono sicuro che starai bene fra poco",
+   "ko": "금방 나을 거야, 두고 봐.",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Luca, ti disturbo? Ti ho portato qualcosa di caldo.",
+   "rd": "루까, 띠 디스뚜르보? 띠 오 뽀르따또 꽐꼬자 디 깔도.",
+   "ko": "루카, 방해되는 거 아냐? 따뜻한 것 좀 가져왔어.",
+   "note": "disturbare = 방해하다",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "disturbo",
+     "disturbiro",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "portato",
+     "portare",
+     ""
+    ],
+    [
+     "caldo",
+     "caldo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Entra pure. Sono malato, non mi alzo da ieri.",
+   "rd": "엔트라 뿌레. 쏘노 말라또, 논 미 알쪼 다 이에리.",
+   "ko": "들어와. 나 아파, 어제부터 못 일어났어.",
+   "note": "malato = 아픈",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "entra",
+     "entrare",
+     ""
+    ],
+    [
+     "pure",
+     "pure",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "malato",
+     "malare",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "alzo",
+     "alzore",
+     ""
+    ],
+    [
+     "ieri",
+     "ieri",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Si vede! Hai il naso rosso e la faccia bianca.",
+   "rd": "씨 베데! 아이 일 나조 로쏘 에 라 파챠 비안까.",
+   "ko": "딱 보이네! 코는 빨갛고 얼굴은 하얗다.",
+   "note": "naso = 코, faccia = 얼굴",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "vede",
+     "vedere",
+     ""
+    ],
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "naso",
+     "naso",
+     ""
+    ],
+    [
+     "rosso",
+     "rosso",
+     ""
+    ],
+    [
+     "faccia",
+     "faccia",
+     ""
+    ],
+    [
+     "bianca",
+     "bianco",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Ho trentotto gradi di febbre. E una sete terribile.",
+   "rd": "오 트렌또또 그라디 디 페브레. 에 우나 쎄떼 떼리빌레.",
+   "ko": "열이 삼십팔 도야. 목도 엄청 말라.",
+   "note": "febbre = 열, sete = 목마름",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "gradi",
+     "grado",
+     ""
+    ],
+    [
+     "febbre",
+     "febbre",
+     ""
+    ],
+    [
+     "sete",
+     "sete",
+     ""
+    ],
+    [
+     "terribile",
+     "terribile",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Bevi, allora. Hai chiamato il dottore?",
+   "rd": "베비, 알로라. 아이 끼아마또 일 도또레?",
+   "ko": "그럼 마셔. 의사한테는 전화했어?",
+   "note": "dottore = 의사",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "bevi",
+     "bevi",
+     ""
+    ],
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "chiamato",
+     "chiamare",
+     ""
+    ],
+    [
+     "dottore",
+     "dottore",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Sì. Dice che non è una malattia grave.",
+   "rd": "씨. 디체 께 논 에 우나 말라띠아 그라베.",
+   "ko": "응. 심각한 병은 아니래.",
+   "note": "malattia = 병",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "dice",
+     "dire",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "malattia",
+     "malattia",
+     ""
+    ],
+    [
+     "grave",
+     "grave",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Meno male. E quel dente che ti faceva male?",
+   "rd": "메노 말레. 에 꿸 덴떼 께 띠 파체바 말레?",
+   "ko": "다행이다. 그 아프다던 이는?",
+   "note": "dente = 이, 치아",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "meno",
+     "meno",
+     ""
+    ],
+    [
+     "male",
+     "male",
+     ""
+    ],
+    [
+     "dente",
+     "dente",
+     ""
+    ],
+    [
+     "faceva",
+     "fare",
+     ""
+    ],
+    [
+     "male",
+     "male",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Me lo sono tolto tre giorni fa. Che settimana, eh?",
+   "rd": "메 로 쏘노 똘또 트레 조르니 파. 께 쎄띠마나, 에?",
+   "ko": "사흘 전에 뽑았어. 무슨 이런 한 주가 다 있냐?",
+   "note": "me lo sono tolto = 뽑았다(재귀 근과거)",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "tolto",
+     "togliere",
+     ""
+    ],
+    [
+     "giorni",
+     "giorno",
+     ""
+    ],
+    [
+     "fa",
+     "fa",
+     ""
+    ],
+    [
+     "settimana",
+     "settimana",
+     ""
+    ],
+    [
+     "eh",
+     "eh",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Povero te! Almeno adesso smetterai di fumare.",
+   "rd": "뽀베로 떼! 알메노 아데쏘 스메떼라이 디 푸마레.",
+   "ko": "불쌍해라! 그래도 이제 담배는 끊겠네.",
+   "note": "smettere di fumare = 담배를 끊다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "povero",
+     "povero",
+     ""
+    ],
+    [
+     "almeno",
+     "almeno",
+     ""
+    ],
+    [
+     "adesso",
+     "adesso",
+     ""
+    ],
+    [
+     "smetterai",
+     "smetterare",
+     ""
+    ],
+    [
+     "fumare",
+     "fumare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Adesso non ne ho nemmeno voglia. Giuro.",
+   "rd": "아데쏘 논 네 오 넴메노 볼리아. 주로.",
+   "ko": "지금은 생각도 없어. 진짜야.",
+   "note": "non ne ho voglia = 그럴 마음이 없다",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "adesso",
+     "adesso",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "nemmeno",
+     "nemmeno",
+     ""
+    ],
+    [
+     "voglia",
+     "voglia",
+     ""
+    ],
+    [
+     "giuro",
+     "giuro",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Bravo. Senti, apro la finestra e pulisco un po'.",
+   "rd": "브라보. 쎈띠, 아프로 라 피네스트라 에 뿔리스꼬 운 뽀.",
+   "ko": "잘했어. 있잖아, 창문 열고 청소 좀 할게.",
+   "note": "pulire = 청소하다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "bravo",
+     "bravo",
+     ""
+    ],
+    [
+     "senti",
+     "sentire",
+     ""
+    ],
+    [
+     "apro",
+     "aprere",
+     ""
+    ],
+    [
+     "finestra",
+     "finestra",
+     ""
+    ],
+    [
+     "pulisco",
+     "puliscere",
+     ""
+    ],
+    [
+     "po",
+     "poco",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "No, stai lontano! C'è il rischio di prenderla.",
+   "rd": "노, 스따이 론따노! 체 일 리스끼오 디 프렌데를라.",
+   "ko": "아냐, 멀리 있어! 옮을 위험이 있어.",
+   "note": "rischio = 위험",
+   "it_f": "No, stai lontana! C'è il rischio di prenderla.",
+   "rd_f": "노, 스따이 론따나! 체 일 리스끼오 디 프렌데를라.",
+   "ko_f": "아냐, 멀리 있어! 옮을 위험이 있어.",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "stai",
+     "stai",
+     ""
+    ],
+    [
+     "lontano",
+     "lontano",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "rischio",
+     "rischio",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "it": "Non importa. Vedrai che ti rimetterai presto.",
+   "rd": "논 임뽀르따. 베드라이 께 띠 리메떼라이 프레스또.",
+   "ko": "상관없어. 금방 나을 거야, 두고 봐.",
+   "note": "rimettersi = 회복하다",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "importa",
+     "importare",
+     ""
+    ],
+    [
+     "vedrai",
+     "vedrai",
+     ""
+    ],
+    [
+     "rimetterai",
+     "rimetterai",
+     ""
+    ],
+    [
+     "presto",
+     "presto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "it": "Domenica sarò in forma: la pizza la offro io.",
+   "rd": "도메니까 싸로 인 포르마: 라 삐짜 라 오프로 이오.",
+   "ko": "일요일엔 멀쩡해질 거야. 피자는 내가 쏜다.",
+   "note": "essere in forma = 컨디션이 좋다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "domenica",
+     "domenica",
+     ""
+    ],
+    [
+     "sarò",
+     "essere",
+     ""
+    ],
+    [
+     "forma",
+     "forma",
+     ""
+    ],
+    [
+     "pizza",
+     "pizza",
+     ""
+    ],
+    [
+     "offro",
+     "offrire",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

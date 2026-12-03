@@ -1,0 +1,549 @@
+{
+ "id": "l3_p4_02",
+ "region": "R3",
+ "island": "culture",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 4,
+ "title": "반칙이잖아!",
+ "emoji": "⚽",
+ "scene": "거실에서 루카와 함께 텔레비전으로 축구 경기를 본다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Luca"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Era fallo!",
+  "È solo il primo tempo.",
+  "Non ci posso credere.",
+  "Me lo sentivo.",
+  "Scommettiamo?",
+  "Da che parte stai?"
+ ],
+ "key_expressions": [
+  {
+   "it": "Era fallo!",
+   "def_it": "si dice quando un giocatore ha commesso un'azione contro le regole",
+   "ko": "반칙이잖아!",
+   "turn": 1
+  },
+  {
+   "it": "È solo il primo tempo.",
+   "def_it": "la partita non è finita, siamo appena a metà",
+   "ko": "아직 전반전이야.",
+   "turn": 4
+  },
+  {
+   "it": "Non ci posso credere.",
+   "def_it": "si dice quando una cosa ti sembra impossibile",
+   "ko": "믿을 수가 없어.",
+   "turn": 9
+  },
+  {
+   "it": "Me lo sentivo.",
+   "def_it": "si dice quando avevi capito prima che una cosa sarebbe successa",
+   "ko": "그럴 줄 알았어.",
+   "turn": 9
+  },
+  {
+   "it": "Scommettiamo?",
+   "def_it": "proponi all'altro di giocare dei soldi o qualcosa su chi ha ragione",
+   "ko": "내기할래?",
+   "turn": 10
+  },
+  {
+   "it": "Da che parte stai?",
+   "def_it": "chiedi a qualcuno per chi tifa o chi difende",
+   "ko": "너 누구 편이야?",
+   "turn": 11
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Ma dai! Era fallo! L'hai visto anche tu, no?",
+   "rd": "마 다이! 에라 팔로! 라이 비스또 안께 뚜, 노?",
+   "ko": "아 진짜! 반칙이잖아! 너도 봤지?",
+   "note": "fallo = 반칙",
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "era",
+     "essere",
+     ""
+    ],
+    [
+     "fallo",
+     "fallo",
+     ""
+    ],
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "visto",
+     "vedere",
+     ""
+    ],
+    [
+     "anche",
+     "anche",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Ho visto solo te che urlavi alla televisione.",
+   "rd": "오 비스또 쏠로 떼 께 우를라비 알라 뗄레비지오네.",
+   "ko": "난 네가 TV에 대고 소리 지르는 것만 봤어.",
+   "note": "urlavi = 소리 지르고 있었다(반과거)",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "visto",
+     "vedere",
+     ""
+    ],
+    [
+     "solo",
+     "solo",
+     ""
+    ],
+    [
+     "urlavi",
+     "urlavare",
+     ""
+    ],
+    [
+     "televisione",
+     "televisione",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Perché l'arbitro non vede niente! È incredibile.",
+   "rd": "뻬르께 라르비트로 논 베데 니엔떼! 에 인크레디빌레.",
+   "ko": "심판이 아무것도 못 보니까! 말도 안 돼.",
+   "note": "arbitro = 심판",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "arbitro",
+     "arbitro",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "vede",
+     "vedere",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "incredibile",
+     "incredibile",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Calmati, Luca. È solo il primo tempo.",
+   "rd": "깔마띠, 루까. 에 쏠로 일 프리모 뗌뽀.",
+   "ko": "진정해, 루카. 아직 전반전이야.",
+   "note": "calmati = 진정해(재귀 명령)",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "calmati",
+     "calmare",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "solo",
+     "solo",
+     ""
+    ],
+    [
+     "primo",
+     "primo",
+     ""
+    ],
+    [
+     "tempo",
+     "tempo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Lo so, ma se perdiamo stasera, la squadra è finita.",
+   "rd": "로 쏘, 마 쎄 뻬르디아모 스따제라, 라 스꽈드라 에 피니따.",
+   "ko": "알아, 근데 오늘 지면 우리 팀 끝이야.",
+   "note": "squadra = 팀",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "so",
+     "sapere",
+     ""
+    ],
+    [
+     "perdiamo",
+     "perdere",
+     ""
+    ],
+    [
+     "stasera",
+     "stasera",
+     ""
+    ],
+    [
+     "squadra",
+     "squadra",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "finita",
+     "finire",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Non esagerare, mancano ancora dieci partite.",
+   "rd": "논 에자제라레, 만까노 안꼬라 디에치 빠르띠떼.",
+   "ko": "오버하지 마, 아직 열 경기 남았어.",
+   "note": "mancano = 남아 있다",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "esagerare",
+     "esagerare",
+     ""
+    ],
+    [
+     "mancano",
+     "mancare",
+     ""
+    ],
+    [
+     "ancora",
+     "ancora",
+     ""
+    ],
+    [
+     "partite",
+     "partita",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Guarda, guarda! Corre da solo verso la porta!",
+   "rd": "구아르다, 구아르다! 꼬레 다 쏠로 베르쏘 라 뽀르따!",
+   "ko": "봐 봐! 혼자서 골대 쪽으로 달려!",
+   "note": "verso = ~쪽으로",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "guarda",
+     "guardare",
+     ""
+    ],
+    [
+     "guarda",
+     "guardare",
+     ""
+    ],
+    [
+     "corre",
+     "correre",
+     ""
+    ],
+    [
+     "solo",
+     "solo",
+     ""
+    ],
+    [
+     "porta",
+     "porta",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Vai! Tira! Ma no, l'ha tirata in cielo!",
+   "rd": "바이! 띠라! 마 노, 라 띠라따 인 치엘로!",
+   "ko": "가! 차! 아 안 돼, 하늘로 차 버렸어!",
+   "note": "tira = 차, 쏴(tirare)",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "vai",
+     "andare",
+     ""
+    ],
+    [
+     "tira",
+     "tirare",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "tirata",
+     "tirare",
+     ""
+    ],
+    [
+     "cielo",
+     "cielo",
+     ""
+    ]
+   ],
+   "segs": [
+    [
+     "excited",
+     "Vai! Tira!"
+    ],
+    [
+     "sad",
+     "Ma no, l'ha tirata in cielo!"
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Non ci posso credere. Me lo sentivo.",
+   "rd": "논 치 뽀쏘 크레데레. 메 로 쎈띠보.",
+   "ko": "믿을 수가 없어. 그럴 줄 알았어.",
+   "note": "me lo sentivo = 그런 예감이 들었다",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "posso",
+     "potere",
+     ""
+    ],
+    [
+     "credere",
+     "credere",
+     ""
+    ],
+    [
+     "sentivo",
+     "sentire",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Scommettiamo? Finirà uno a zero per loro.",
+   "rd": "스꼼메띠아모? 피니라 우노 아 쩨로 뻬르 로로.",
+   "ko": "내기할래? 쟤네가 1대0으로 이길걸.",
+   "note": "finirà = 끝날 거다(미래)",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "scommettiamo",
+     "scommettire",
+     ""
+    ],
+    [
+     "finirà",
+     "finire",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Ma da che parte stai, scusa?",
+   "rd": "마 다 께 빠르떼 스따이, 스꾸자?",
+   "ko": "근데 너 대체 누구 편이야?",
+   "note": "da che parte stai = 누구 편이야",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "parte",
+     "parte",
+     ""
+    ],
+    [
+     "stai",
+     "staare",
+     ""
+    ],
+    [
+     "scusa",
+     "scusa",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Dalla parte della pizza. È arrivata, apro io.",
+   "rd": "달라 빠르떼 델라 삐짜. 에 아리바따, 아프로 이오.",
+   "ko": "피자 편. 피자 왔다, 내가 열게.",
+   "note": "apro io = 내가 열게",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "parte",
+     "parte",
+     ""
+    ],
+    [
+     "pizza",
+     "pizza",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "arrivata",
+     "arrivare",
+     ""
+    ],
+    [
+     "apro",
+     "aprere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Almeno lei non mi farà soffrire. Prendi due bicchieri.",
+   "rd": "알메노 레이 논 미 파라 쏘프리레. 프렌디 두에 비끼에리.",
+   "ko": "적어도 피자는 날 괴롭히진 않겠지. 잔 두 개 가져와.",
+   "note": "mi farà soffrire = 날 괴롭게 할 거다(미래)",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "almeno",
+     "almeno",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "farà",
+     "fare",
+     ""
+    ],
+    [
+     "soffrire",
+     "soffrire",
+     ""
+    ],
+    [
+     "prendi",
+     "prendere",
+     ""
+    ],
+    [
+     "bicchieri",
+     "bicchiere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

@@ -1,0 +1,574 @@
+{
+ "id": "l3_p1_05",
+ "region": "R3",
+ "island": "survival",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 1,
+ "title": "생일 파티에서 사촌을 소개받다",
+ "emoji": "🎂",
+ "scene": "키아라의 생일 파티에 도착해 선물을 건네고, 키아라의 사촌 파올로를 소개받는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chiara",
+  "C": "Paolo"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Tanti auguri, Chiara!",
+  "Ma non dovevi!",
+  "Niente di speciale.",
+  "Ti presento mio cugino Paolo.",
+  "Dev'essere un mestiere difficile.",
+  "Vi ho sentito!"
+ ],
+ "key_expressions": [
+  {
+   "it": "Tanti auguri, Chiara!",
+   "def_it": "si dice il giorno del compleanno di qualcuno",
+   "ko": "생일 축하해, 키아라!",
+   "turn": 2
+  },
+  {
+   "it": "Ma non dovevi!",
+   "def_it": "si dice quando si riceve un regalo che non ci si aspettava",
+   "ko": "뭘 이런 걸 다!",
+   "turn": 3
+  },
+  {
+   "it": "Niente di speciale.",
+   "def_it": "si dice per dare poca importanza a una cosa",
+   "ko": "별거 아니야.",
+   "turn": 4
+  },
+  {
+   "it": "Ti presento mio cugino Paolo.",
+   "def_it": "si dice per far conoscere due persone",
+   "ko": "내 사촌 파올로 소개할게.",
+   "turn": 5
+  },
+  {
+   "it": "Dev'essere un mestiere difficile.",
+   "def_it": "immagino che quel lavoro non sia facile",
+   "ko": "어려운 일이겠다.",
+   "turn": 12
+  },
+  {
+   "it": "Vi ho sentito!",
+   "def_it": "si dice a chi parla di noi pensando che non ascoltiamo",
+   "ko": "다 들었어!",
+   "turn": 14
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "{name}! Sei venuto! Entra, entra, siamo tutti di là.",
+   "rd": "{name}! 쎄이 베누또! 엔트라, 엔트라, 씨아모 뚜띠 디 라.",
+   "ko": "{name}! 왔구나! 들어와, 들어와, 다들 저쪽에 있어.",
+   "note": "di là = 저쪽에",
+   "it_f": "{name}! Sei venuta! Entra, entra, siamo tutti di là.",
+   "rd_f": "{name}! 쎄이 베누따! 엔트라, 엔트라, 씨아모 뚜띠 디 라.",
+   "ko_f": "{name}! 왔구나! 들어와, 들어와, 다들 저쪽에 있어.",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "venuto",
+     "venere",
+     ""
+    ],
+    [
+     "entra",
+     "entrare",
+     ""
+    ],
+    [
+     "entra",
+     "entrare",
+     ""
+    ],
+    [
+     "siamo",
+     "essere",
+     ""
+    ],
+    [
+     "là",
+     "là",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Tanti auguri, Chiara! Questo è per te.",
+   "rd": "딴띠 아우구리, 끼아라! 꿰스또 에 뻬르 떼.",
+   "ko": "생일 축하해, 키아라! 이거 너 줄 거야.",
+   "note": "tanti auguri = 축하해",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "auguri",
+     "augurio",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Ma non dovevi! Che cos'è? Lo apro subito.",
+   "rd": "마 논 도베비! 께 꼬제? 로 아프로 쑤비또.",
+   "ko": "뭘 이런 걸 다! 뭐야? 바로 뜯어 볼게.",
+   "note": "non dovevi = 안 그래도 됐는데",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "dovevi",
+     "dovevi",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "apro",
+     "aprere",
+     ""
+    ],
+    [
+     "subito",
+     "subito",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Niente di speciale. Sono colori per la tua arte.",
+   "rd": "니엔떼 디 스뻬챨레. 쏘노 꼴로리 뻬르 라 뚜아 아르떼.",
+   "ko": "별거 아니야. 네 작품에 쓸 물감이야.",
+   "note": "colori = 물감, 색",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "speciale",
+     "speciale",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "colori",
+     "colore",
+     ""
+    ],
+    [
+     "arte",
+     "arte",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Che carini! Ah, ti presento mio cugino Paolo.",
+   "rd": "께 까리니! 아, 띠 프레젠또 미오 꾸지노 빠올로.",
+   "ko": "너무 예쁘다! 아, 내 사촌 파올로 소개할게.",
+   "note": "ti presento = 소개할게",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "carini",
+     "carinare",
+     ""
+    ],
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "presento",
+     "presentare",
+     ""
+    ],
+    [
+     "cugino",
+     "cugino",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "it": "Piacere. Tu sei l'amico di Giulia, vero?",
+   "rd": "삐아체레. 뚜 쎄이 라미꼬 디 줄리아, 베로?",
+   "ko": "반가워. 네가 줄리아 친구구나, 맞지?",
+   "note": "piacere = 반가워",
+   "it_f": "Piacere. Tu sei l'amica di Giulia, vero?",
+   "rd_f": "삐아체레. 뚜 쎄이 라미까 디 줄리아, 베로?",
+   "ko_f": "반가워. 네가 줄리아 친구구나, 맞지?",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "piacere",
+     "piacere",
+     ""
+    ],
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "amico",
+     "amico",
+     ""
+    ],
+    [
+     "vero",
+     "vero",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Sì, esatto. Ma come fai a saperlo?",
+   "rd": "씨, 에자또. 마 꼬메 파이 아 싸뻬를로?",
+   "ko": "응, 맞아. 근데 어떻게 알아?",
+   "note": "come fai a saperlo = 어떻게 알아",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "esatto",
+     "esatto",
+     ""
+    ],
+    [
+     "fai",
+     "fare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "it": "Chiara parla solo di te e di gelato.",
+   "rd": "끼아라 빠를라 쏠로 디 떼 에 디 젤라또.",
+   "ko": "키아라는 너랑 젤라토 얘기밖에 안 해.",
+   "note": "solo di = ~ 얘기만",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "parla",
+     "parlare",
+     ""
+    ],
+    [
+     "solo",
+     "solo",
+     ""
+    ],
+    [
+     "gelato",
+     "gelato",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Non è vero! Ogni tanto parlo anche d'arte.",
+   "rd": "논 에 베로! 오니 딴또 빠를로 안께 다르떼.",
+   "ko": "아니거든! 가끔 미술 얘기도 하거든.",
+   "note": "ogni tanto = 가끔",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "vero",
+     "vero",
+     ""
+    ],
+    [
+     "tanto",
+     "tanto",
+     ""
+    ],
+    [
+     "parlo",
+     "parlare",
+     ""
+    ],
+    [
+     "anche",
+     "anche",
+     ""
+    ],
+    [
+     "arte",
+     "arte",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "E tu cosa fai, Paolo? Studi anche tu?",
+   "rd": "에 뚜 꼬자 파이, 빠올로? 스뚜디 안께 뚜?",
+   "ko": "넌 뭐 해, 파올로? 너도 학생이야?",
+   "note": "anche tu = 너도",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "cosa",
+     "cosa",
+     ""
+    ],
+    [
+     "fai",
+     "fare",
+     ""
+    ],
+    [
+     "studi",
+     "studio",
+     ""
+    ],
+    [
+     "anche",
+     "anche",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "it": "No, faccio l'ingegnere. Costruisco case, niente di speciale.",
+   "rd": "노, 파쵸 린제녜레. 꼬스트루이스꼬 까제, 니엔떼 디 스뻬챨레.",
+   "ko": "아니, 엔지니어야. 집 짓는 거, 별거 아니야.",
+   "note": "costruire = 짓다",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "faccio",
+     "fare",
+     ""
+    ],
+    [
+     "ingegnere",
+     "ingegnere",
+     ""
+    ],
+    [
+     "costruisco",
+     "costruisco",
+     ""
+    ],
+    [
+     "case",
+     "casa",
+     ""
+    ],
+    [
+     "speciale",
+     "speciale",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Ma è interessante! Dev'essere un mestiere difficile.",
+   "rd": "마 에 인떼레싼떼! 데베쎄레 운 메스띠에레 디피칠레.",
+   "ko": "재밌는데! 어려운 일이겠다.",
+   "note": "mestiere = 일, 직업",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "interessante",
+     "interessante",
+     ""
+    ],
+    [
+     "dev",
+     "dovere",
+     ""
+    ],
+    [
+     "essere",
+     "essere",
+     ""
+    ],
+    [
+     "mestiere",
+     "mestiere",
+     ""
+    ],
+    [
+     "difficile",
+     "difficile",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "it": "Più facile che capire mia cugina, credimi.",
+   "rd": "삐우 파칠레 께 까삐레 미아 꾸지나, 크레디미.",
+   "ko": "내 사촌 이해하는 것보단 쉬워, 진짜로.",
+   "note": "credimi = 진짜야, 내 말 믿어",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "più",
+     "più",
+     ""
+    ],
+    [
+     "facile",
+     "facile",
+     ""
+    ],
+    [
+     "capire",
+     "capire",
+     ""
+    ],
+    [
+     "cugina",
+     "cugina",
+     ""
+    ],
+    [
+     "credimi",
+     "credimi",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "it": "Ehi, vi ho sentito! Andate a prendere da bere, va'.",
+   "rd": "에이, 비 오 쎈띠또! 안다떼 아 프렌데레 다 베레, 바.",
+   "ko": "야, 다 들었어! 가서 마실 거나 가져와.",
+   "note": "da bere = 마실 것",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "ehi",
+     "ehi",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "sentito",
+     "sentire",
+     ""
+    ],
+    [
+     "andate",
+     "andare",
+     ""
+    ],
+    [
+     "prendere",
+     "prendere",
+     ""
+    ],
+    [
+     "bere",
+     "bere",
+     ""
+    ],
+    [
+     "va",
+     "andare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

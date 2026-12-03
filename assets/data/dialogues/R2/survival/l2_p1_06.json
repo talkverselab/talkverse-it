@@ -1,0 +1,486 @@
+{
+ "id": "l2_p1_06",
+ "region": "R2",
+ "island": "survival",
+ "kind": "shadow",
+ "level": "L2",
+ "part": 1,
+ "title": "기차에서 만난 할아버지",
+ "emoji": "🚆",
+ "scene": "피렌체행 기차, 빈자리 옆에 신문을 펼쳐 둔 할아버지와 말을 트게 된다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Signor Aldo"
+ },
+ "register": "formal",
+ "flags": [],
+ "expressions": [
+  "Permesso, posso sedermi qui?",
+  "Prego, si sieda!",
+  "Alla mia età si dimentica tutto!",
+  "Ma dai, Lei è ancora giovane!",
+  "Ai miei tempi il caffè costava cento lire.",
+  "Arrivederci e buon viaggio!"
+ ],
+ "key_expressions": [
+  {
+   "it": "Permesso, posso sedermi qui?",
+   "def_it": "chiedi con gentilezza se il posto è libero",
+   "ko": "실례합니다, 여기 앉아도 될까요?",
+   "turn": 1
+  },
+  {
+   "it": "Prego, si sieda!",
+   "def_it": "dici a una persona che può prendere posto",
+   "ko": "그럼요, 앉으세요!",
+   "turn": 2
+  },
+  {
+   "it": "Alla mia età si dimentica tutto!",
+   "def_it": "dici che sei vecchio e non ricordi più le cose",
+   "ko": "내 나이엔 다 잊어버려요!",
+   "turn": 8
+  },
+  {
+   "it": "Ma dai, Lei è ancora giovane!",
+   "def_it": "dici a qualcuno che non è vecchio",
+   "ko": "에이, 아직 젊으신데요!",
+   "turn": 9
+  },
+  {
+   "it": "Ai miei tempi il caffè costava cento lire.",
+   "def_it": "racconti com'era la vita quando eri giovane",
+   "ko": "나 젊을 땐 커피가 백 리라였어요.",
+   "turn": 10
+  },
+  {
+   "it": "Arrivederci e buon viaggio!",
+   "def_it": "saluti una persona che continua il viaggio",
+   "ko": "안녕히 가세요, 좋은 여행 되시고요!",
+   "turn": 12
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Permesso, posso sedermi qui?",
+   "rd": "뻬르메쏘, 뽀쏘 쎄데르미 뀌?",
+   "ko": "실례합니다, 여기 앉아도 될까요?",
+   "note": "Permesso? = 실례합니다",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "permesso",
+     "permettere",
+     ""
+    ],
+    [
+     "posso",
+     "potere",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Prego, si sieda! Prendo subito il mio giornale.",
+   "rd": "프레고, 씨 씨에다! 프렌도 쑤비또 일 미오 조르날레.",
+   "ko": "그럼요, 앉으세요! 신문 얼른 치울게요.",
+   "note": "giornale = 신문",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "prego",
+     "pregare",
+     ""
+    ],
+    [
+     "sieda",
+     "siedare",
+     ""
+    ],
+    [
+     "prendo",
+     "prendere",
+     ""
+    ],
+    [
+     "subito",
+     "subito",
+     ""
+    ],
+    [
+     "giornale",
+     "giornale",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Grazie mille. Anche Lei scende a Firenze?",
+   "rd": "그라찌에 밀레. 안께 레이 셴데 아 피렌쩨?",
+   "ko": "감사합니다. 어르신도 피렌체에서 내리세요?",
+   "note": "scendere = 내리다",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "grazie",
+     "grazie",
+     ""
+    ],
+    [
+     "anche",
+     "anche",
+     ""
+    ],
+    [
+     "scende",
+     "scendere",
+     ""
+    ],
+    [
+     "firenze",
+     "firenza",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "No, torno al mio paese. È la mia terra.",
+   "rd": "노, 또르노 알 미오 빠에제. 에 라 미아 떼라.",
+   "ko": "아뇨, 고향 마을로 돌아가요. 내 땅이지요.",
+   "note": "paese = 마을, 고향",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "torno",
+     "tornare",
+     ""
+    ],
+    [
+     "paese",
+     "paese",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "terra",
+     "terra",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Che bello! Ha sempre vissuto lì?",
+   "rd": "께 벨로! 아 쎔프레 비쑤또 리?",
+   "ko": "좋으시겠어요! 계속 거기서 사셨어요?",
+   "note": "vivere = 살다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "bello",
+     "bello",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "sempre",
+     "sempre",
+     ""
+    ],
+    [
+     "vissuto",
+     "vivere",
+     ""
+    ],
+    [
+     "lì",
+     "lì",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "No, da giovane ho lavorato tanti anni all'estero.",
+   "rd": "노, 다 조바네 오 라보라또 딴띠 안니 알레스떼로.",
+   "ko": "아뇨, 젊을 땐 외국에서 오래 일했어요.",
+   "note": "da giovane = 젊었을 때",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "giovane",
+     "giovane",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "lavorato",
+     "lavorare",
+     ""
+    ],
+    [
+     "anni",
+     "anno",
+     ""
+    ],
+    [
+     "estero",
+     "estero",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Veramente? E parla ancora altre lingue?",
+   "rd": "베라멘떼? 에 빠를라 안꼬라 알트레 링구에?",
+   "ko": "정말요? 지금도 다른 나라 말을 하세요?",
+   "note": "veramente = 정말로",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "veramente",
+     "veramente",
+     ""
+    ],
+    [
+     "parla",
+     "parlare",
+     ""
+    ],
+    [
+     "ancora",
+     "ancora",
+     ""
+    ],
+    [
+     "lingue",
+     "lingua",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Un po' di tedesco. Alla mia età si dimentica tutto!",
+   "rd": "운 뽀 디 떼데스꼬. 알라 미아 에따 씨 디멘띠까 뚜또!",
+   "ko": "독일어 조금요. 내 나이엔 다 잊어버려요!",
+   "note": "età = 나이",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "po",
+     "poco",
+     ""
+    ],
+    [
+     "tedesco",
+     "tedesco",
+     ""
+    ],
+    [
+     "età",
+     "età",
+     ""
+    ],
+    [
+     "dimentica",
+     "dimenticare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Ma dai, Lei è ancora giovane!",
+   "rd": "마 다이, 레이 에 안꼬라 조바네!",
+   "ko": "에이, 아직 젊으신데요!",
+   "note": "ancora = 아직",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "ancora",
+     "ancora",
+     ""
+    ],
+    [
+     "giovane",
+     "giovane",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Magari! Ai miei tempi il caffè costava cento lire.",
+   "rd": "마가리! 아이 미에이 뗌삐 일 까페 꼬스따바 첸또 리레.",
+   "ko": "그랬으면 좋겠네! 나 젊을 땐 커피가 백 리라였어요.",
+   "note": "lira = 리라(옛 이탈리아 돈)",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "magari",
+     "magari",
+     ""
+    ],
+    [
+     "tempi",
+     "tempo",
+     ""
+    ],
+    [
+     "caffè",
+     "caffè",
+     ""
+    ],
+    [
+     "costava",
+     "costare",
+     ""
+    ],
+    [
+     "lire",
+     "lira",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Cento lire? Oggi non bastano due euro!",
+   "rd": "첸또 리레? 오찌 논 바스따노 두에 에우로!",
+   "ko": "백 리라요? 요즘은 이 유로로도 모자라요!",
+   "note": "bastare = 충분하다",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "lire",
+     "lira",
+     ""
+    ],
+    [
+     "oggi",
+     "oggi",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "bastano",
+     "bastare",
+     ""
+    ],
+    [
+     "euro",
+     "euro",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Eh sì. Ecco, io scendo qui. Arrivederci e buon viaggio!",
+   "rd": "에 씨. 에꼬, 이오 셴도 뀌. 아리베데르치 에 부온 비아조!",
+   "ko": "그러게요. 아, 난 여기서 내려요. 안녕히 가세요, 좋은 여행 되시고요!",
+   "note": "buon viaggio = 좋은 여행 되세요",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "eh",
+     "eh",
+     ""
+    ],
+    [
+     "ecco",
+     "ecco",
+     ""
+    ],
+    [
+     "scendo",
+     "scere",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "buon",
+     "buono",
+     ""
+    ],
+    [
+     "viaggio",
+     "viaggio",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

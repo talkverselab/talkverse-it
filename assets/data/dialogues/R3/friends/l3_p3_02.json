@@ -1,0 +1,638 @@
+{
+ "id": "l3_p3_02",
+ "region": "R3",
+ "island": "friends",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 3,
+ "title": "열쇠를 두고 나왔다",
+ "emoji": "🔑",
+ "scene": "집 밖에 갇힌 날, 축구 경기장에 있는 룸메이트 루카에게 전화를 건다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Luca"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Non ti sento!",
+  "Sono chiuso fuori casa!",
+  "Parla più forte!",
+  "E quanto ci vorrà?",
+  "Non ci provare nemmeno!",
+  "Te la racconterò stasera."
+ ],
+ "key_expressions": [
+  {
+   "it": "Non ti sento!",
+   "def_it": "si dice al telefono quando c'è rumore",
+   "ko": "안 들려!",
+   "turn": 1
+  },
+  {
+   "it": "Sono chiuso fuori casa!",
+   "def_it": "non posso entrare perché non ho le chiavi",
+   "ko": "나 집 밖에 갇혔어!",
+   "turn": 2
+  },
+  {
+   "it": "Parla più forte!",
+   "def_it": "chiedi all'altra persona di alzare la voce",
+   "ko": "크게 말해!",
+   "turn": 3
+  },
+  {
+   "it": "E quanto ci vorrà?",
+   "def_it": "si chiede quanto tempo serve",
+   "ko": "그럼 얼마나 걸려?",
+   "turn": 6
+  },
+  {
+   "it": "Non ci provare nemmeno!",
+   "def_it": "non pensare neanche di farlo",
+   "ko": "꿈도 꾸지 마!",
+   "turn": 9
+  },
+  {
+   "it": "Te la racconterò stasera.",
+   "def_it": "ti dirò tutta la storia più tardi",
+   "ko": "저녁에 말해 줄게.",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Pronto? {name}? Non ti sento, c'è un casino qui!",
+   "rd": "프론또? {name}? 논 띠 쎈또, 체 운 까지노 뀌!",
+   "ko": "여보세요? {name}? 안 들려, 여기 완전 시끄러워!",
+   "note": "casino = 난리, 소란",
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "pronto",
+     "pronto",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "sento",
+     "sentire",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "casino",
+     "casino",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Luca! Sono chiuso fuori casa! Hai le chiavi?",
+   "rd": "루까! 쏘노 끼우조 푸오리 까자! 아이 레 끼아비?",
+   "ko": "루카! 나 집 밖에 갇혔어! 열쇠 있어?",
+   "note": "chiuso fuori = 밖에 갇힌",
+   "it_f": "Luca! Sono chiusa fuori casa! Hai le chiavi?",
+   "rd_f": "루까! 쏘노 끼우자 푸오리 까자! 아이 레 끼아비?",
+   "ko_f": "루카! 나 집 밖에 갇혔어! 열쇠 있어?",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "chiuso",
+     "chiudere",
+     ""
+    ],
+    [
+     "casa",
+     "casa",
+     ""
+    ],
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "chiavi",
+     "chiave",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Cosa? Sei chiuso dove? Parla più forte!",
+   "rd": "꼬자? 쎄이 끼우조 도베? 빠를라 삐우 포르떼!",
+   "ko": "뭐? 어디 갇혔다고? 크게 말해!",
+   "note": "parla più forte = 더 크게 말해",
+   "it_f": "Cosa? Sei chiusa dove? Parla più forte!",
+   "rd_f": "꼬자? 쎄이 끼우자 도베? 빠를라 삐우 포르떼!",
+   "ko_f": "뭐? 어디 갇혔다고? 크게 말해!",
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "chiuso",
+     "chiudere",
+     ""
+    ],
+    [
+     "dove",
+     "dove",
+     ""
+    ],
+    [
+     "parla",
+     "parlare",
+     ""
+    ],
+    [
+     "più",
+     "più",
+     ""
+    ],
+    [
+     "forte",
+     "forte",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Fuori casa! Le chiavi sono rimaste dentro!",
+   "rd": "푸오리 까자! 레 끼아비 쏘노 리마스떼 덴트로!",
+   "ko": "집 밖! 열쇠는 안에 두고 왔어!",
+   "note": "sono rimaste = 남아 있다",
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "casa",
+     "casa",
+     ""
+    ],
+    [
+     "chiavi",
+     "chiave",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "rimaste",
+     "rimanere",
+     ""
+    ],
+    [
+     "dentro",
+     "dentro",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Mamma mia. Io sono alla partita, è appena iniziata.",
+   "rd": "맘마 미아. 이오 쏘노 알라 빠르띠따, 에 아뻬나 이니찌아따.",
+   "ko": "어쩌냐. 나 경기 보러 왔어, 방금 시작했어.",
+   "note": "partita = 경기",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "mamma",
+     "mamma",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "partita",
+     "partita",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "appena",
+     "appena",
+     ""
+    ],
+    [
+     "iniziata",
+     "iniziare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "E quanto ci vorrà? Qui fuori fa un freddo...",
+   "rd": "에 꽌또 치 보라? 뀌 푸오리 파 운 프레도...",
+   "ko": "그럼 얼마나 걸려? 밖에 진짜 추워...",
+   "note": "quanto ci vorrà = 얼마나 걸릴까",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "vorrà",
+     "vorre",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "fuori",
+     "fuori",
+     ""
+    ],
+    [
+     "fa",
+     "fa",
+     ""
+    ],
+    [
+     "freddo",
+     "freddo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Dipende. Se vinciamo, novanta minuti. Se perdiamo, torno prima.",
+   "rd": "디뻰데. 쎄 빈챠모, 노반따 미누띠. 쎄 뻬르디아모, 또르노 프리마.",
+   "ko": "그때그때 달라. 이기면 90분. 지면 일찍 가.",
+   "note": "dipende = 상황에 달렸다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "dipende",
+     "dipendere",
+     ""
+    ],
+    [
+     "vinciamo",
+     "vincare",
+     ""
+    ],
+    [
+     "minuti",
+     "minuto",
+     ""
+    ],
+    [
+     "perdiamo",
+     "perdere",
+     ""
+    ],
+    [
+     "torno",
+     "tornare",
+     ""
+    ],
+    [
+     "prima",
+     "prima",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Allora forza l'altra squadra!",
+   "rd": "알로라 포르짜 랄트라 스꽈드라!",
+   "ko": "그럼 상대 팀 파이팅!",
+   "note": "forza = 힘내라, 파이팅",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "forza",
+     "forza",
+     ""
+    ],
+    [
+     "altra",
+     "altro",
+     ""
+    ],
+    [
+     "squadra",
+     "squadra",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Non ci provare nemmeno! Senti, chiama la signora Rita.",
+   "rd": "논 치 프로바레 넴메노! 쎈띠, 끼아마 라 씨뇨라 리따.",
+   "ko": "꿈도 꾸지 마! 있잖아, 리타 아주머니한테 전화해.",
+   "note": "non ci provare = 꿈도 꾸지 마",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "provare",
+     "provare",
+     ""
+    ],
+    [
+     "nemmeno",
+     "nemmeno",
+     ""
+    ],
+    [
+     "senti",
+     "sentire",
+     ""
+    ],
+    [
+     "chiama",
+     "chiamare",
+     ""
+    ],
+    [
+     "signora",
+     "signore",
+     ""
+    ],
+    [
+     "rita",
+     "rito",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "La vicina? Perché, ha le nostre chiavi?",
+   "rd": "라 비치나? 뻬르께, 아 레 노스트레 끼아비?",
+   "ko": "이웃 아주머니? 왜, 그분한테 우리 열쇠 있어?",
+   "note": "vicina = 이웃(여)",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "vicina",
+     "vicino",
+     ""
+    ],
+    [
+     "perché",
+     "perché",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "chiavi",
+     "chiave",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Sì, gliele ho lasciate l'estate scorsa. Per il gatto.",
+   "rd": "씨, 리엘레 오 라샤떼 레스따떼 스꼬르싸. 뻬르 일 가또.",
+   "ko": "응, 작년 여름에 맡겼어. 고양이 때문에.",
+   "note": "gliele = 그녀에게 그것들을",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "lasciate",
+     "lasciare",
+     ""
+    ],
+    [
+     "estate",
+     "estate",
+     ""
+    ],
+    [
+     "scorsa",
+     "scorso",
+     ""
+    ],
+    [
+     "gatto",
+     "gatto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Quale gatto? Noi non abbiamo un gatto!",
+   "rd": "꽐레 가또? 노이 논 아비아모 운 가또!",
+   "ko": "무슨 고양이? 우리 고양이 없잖아!",
+   "note": "quale = 어떤",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "gatto",
+     "gatto",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "abbiamo",
+     "avere",
+     ""
+    ],
+    [
+     "gatto",
+     "gatto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Lunga storia. Te la racconterò stasera. Ora fammi guardare!",
+   "rd": "룽가 스또리아. 떼 라 라꼰떼로 스따제라. 오라 팜미 구아르다레!",
+   "ko": "얘기가 길어. 저녁에 말해 줄게. 이제 경기 좀 보자!",
+   "note": "te la racconterò = 얘기해 줄게(미래)",
+   "emotion": "amused",
+   "segs": [
+    [
+     "amused",
+     "Lunga storia. Te la racconterò stasera."
+    ],
+    [
+     "shout",
+     "Ora fammi guardare!"
+    ]
+   ],
+   "lemmas": [
+    [
+     "lunga",
+     "lungo",
+     ""
+    ],
+    [
+     "storia",
+     "storia",
+     ""
+    ],
+    [
+     "racconterò",
+     "racconterare",
+     ""
+    ],
+    [
+     "stasera",
+     "stasera",
+     ""
+    ],
+    [
+     "ora",
+     "ora",
+     ""
+    ],
+    [
+     "fammi",
+     "fammre",
+     ""
+    ],
+    [
+     "guardare",
+     "guardare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "it": "Ok, ci provo subito. Buona partita!",
+   "rd": "오크, 치 프로보 쑤비또. 부오나 빠르띠따!",
+   "ko": "알았어, 바로 해 볼게. 경기 잘 봐!",
+   "note": "ci provo = 해 볼게",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "ok",
+     "ok",
+     ""
+    ],
+    [
+     "provo",
+     "provare",
+     ""
+    ],
+    [
+     "subito",
+     "subito",
+     ""
+    ],
+    [
+     "buona",
+     "buono",
+     ""
+    ],
+    [
+     "partita",
+     "partita",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

@@ -1,0 +1,549 @@
+{
+ "id": "l2_p1_03",
+ "region": "R2",
+ "island": "survival",
+ "kind": "shadow",
+ "level": "L2",
+ "part": 1,
+ "title": "바닷가에서 사진 한 장",
+ "emoji": "📸",
+ "scene": "여행 둘째 날 아침 바닷가, 지나가던 또래(키아라)에게 사진을 부탁한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chiara"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Mi fai una foto?",
+  "Così va bene?",
+  "Fammi vedere.",
+  "Sei qui in viaggio anche tu?",
+  "Che fortuna!",
+  "Ti accompagno io."
+ ],
+ "key_expressions": [
+  {
+   "it": "Mi fai una foto?",
+   "def_it": "chiedi a qualcuno di fotografarti",
+   "ko": "사진 한 장 찍어 줄래?",
+   "turn": 1
+  },
+  {
+   "it": "Così va bene?",
+   "def_it": "chiedi se la tua posizione è giusta",
+   "ko": "이렇게 하면 돼?",
+   "turn": 3
+  },
+  {
+   "it": "Fammi vedere.",
+   "def_it": "chiedi di guardare una cosa",
+   "ko": "보여 줘.",
+   "turn": 5
+  },
+  {
+   "it": "Sei qui in viaggio anche tu?",
+   "def_it": "chiedi se anche l'altra persona è turista",
+   "ko": "너도 여행 왔어?",
+   "turn": 7
+  },
+  {
+   "it": "Che fortuna!",
+   "def_it": "si dice quando a qualcuno capita una cosa bella",
+   "ko": "좋겠다!",
+   "turn": 9
+  },
+  {
+   "it": "Ti accompagno io.",
+   "def_it": "dici che vai insieme all'altra persona",
+   "ko": "내가 데려다줄게.",
+   "turn": 12
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Scusa, mi fai una foto? Col mare dietro.",
+   "rd": "스꾸자, 미 파이 우나 포또? 꼴 마레 디에트로.",
+   "ko": "저기, 사진 한 장 찍어 줄래? 바다 나오게.",
+   "note": "fare una foto = 사진 찍다",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "scusa",
+     "scusa",
+     ""
+    ],
+    [
+     "fai",
+     "fare",
+     ""
+    ],
+    [
+     "foto",
+     "foto",
+     ""
+    ],
+    [
+     "mare",
+     "mare",
+     ""
+    ],
+    [
+     "dietro",
+     "dietro",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Certo! Il sole è troppo forte. Vai un po' a sinistra.",
+   "rd": "체르또! 일 쏠레 에 트로뽀 포르떼. 바이 운 뽀 아 씨니스트라.",
+   "ko": "그럼! 해가 너무 세다. 왼쪽으로 조금 가 봐.",
+   "note": "a sinistra = 왼쪽으로",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "certo",
+     "certo",
+     ""
+    ],
+    [
+     "sole",
+     "sole",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "troppo",
+     "troppo",
+     ""
+    ],
+    [
+     "forte",
+     "forte",
+     ""
+    ],
+    [
+     "vai",
+     "andare",
+     ""
+    ],
+    [
+     "po",
+     "poco",
+     ""
+    ],
+    [
+     "sinistra",
+     "sinistra",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Così va bene?",
+   "rd": "꼬지 바 베네?",
+   "ko": "이렇게 하면 돼?",
+   "note": "va bene = 괜찮다",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "così",
+     "così",
+     ""
+    ],
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Perfetto. Uno, due, tre... Ah no, è passato un cane!",
+   "rd": "뻬르페또. 우노, 두에, 트레... 아 노, 에 빠싸또 운 까네!",
+   "ko": "완벽해. 하나, 둘, 셋… 아 안 돼, 개가 지나갔어!",
+   "note": "passare = 지나가다",
+   "emotion": "surprised",
+   "segs": [
+    [
+     "cheerful",
+     "Perfetto. Uno, due, tre..."
+    ],
+    [
+     "surprised",
+     "Ah no, è passato un cane!"
+    ]
+   ],
+   "lemmas": [
+    [
+     "perfetto",
+     "perfetto",
+     ""
+    ],
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "passato",
+     "passare",
+     ""
+    ],
+    [
+     "cane",
+     "cane",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Fammi vedere. Ma guarda, il cane sembra felice!",
+   "rd": "팜미 베데레. 마 구아르다, 일 까네 쎔브라 펠리체!",
+   "ko": "보여 줘. 이것 봐, 개가 행복해 보여!",
+   "note": "Fammi vedere = 보여 줘",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "fammi",
+     "fammre",
+     ""
+    ],
+    [
+     "vedere",
+     "vedere",
+     ""
+    ],
+    [
+     "guarda",
+     "guardare",
+     ""
+    ],
+    [
+     "cane",
+     "cane",
+     ""
+    ],
+    [
+     "sembra",
+     "sembrare",
+     ""
+    ],
+    [
+     "felice",
+     "felice",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Infatti è venuto meglio di te. Scherzo!",
+   "rd": "인파띠 에 베누또 멜리오 디 떼. 스께르쪼!",
+   "ko": "그러게, 너보다 잘 나왔네. 농담이야!",
+   "note": "Scherzo! = 농담이야!",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "infatti",
+     "infatti",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "venuto",
+     "venire",
+     ""
+    ],
+    [
+     "meglio",
+     "meglio",
+     ""
+    ],
+    [
+     "scherzo",
+     "scherzo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Grazie, sei gentile. Sei qui in viaggio anche tu?",
+   "rd": "그라찌에, 쎄이 젠띨레. 쎄이 뀌 인 비아조 안께 뚜?",
+   "ko": "고마워, 친절하다. 너도 여행 왔어?",
+   "note": "in viaggio = 여행 중",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "grazie",
+     "grazie",
+     ""
+    ],
+    [
+     "sei",
+     "sei",
+     ""
+    ],
+    [
+     "gentile",
+     "gentile",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "viaggio",
+     "viaggio",
+     ""
+    ],
+    [
+     "anche",
+     "anche",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "No, io abito qui vicino. Vengo al mare ogni mattina.",
+   "rd": "노, 이오 아비또 뀌 비치노. 벵고 알 마레 오니 마띠나.",
+   "ko": "아니, 난 이 근처 살아. 아침마다 바다에 와.",
+   "note": "qui vicino = 이 근처",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "abito",
+     "abitare",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "vicino",
+     "vicino",
+     ""
+    ],
+    [
+     "vengo",
+     "venire",
+     ""
+    ],
+    [
+     "mare",
+     "mare",
+     ""
+    ],
+    [
+     "mattina",
+     "mattina",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Che fortuna! Io sono arrivato solo ieri.",
+   "it_f": "Che fortuna! Io sono arrivata solo ieri.",
+   "rd": "께 포르뚜나! 이오 쏘노 아리바또 쏠로 이에리.",
+   "rd_f": "께 포르뚜나! 이오 쏘노 아리바따 쏠로 이에리.",
+   "ko": "좋겠다! 나는 어제 막 왔어.",
+   "ko_f": "좋겠다! 나는 어제 막 왔어.",
+   "note": "Che fortuna! = 좋겠다!",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "fortuna",
+     "fortuna",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "arrivato",
+     "arrivare",
+     ""
+    ],
+    [
+     "solo",
+     "solo",
+     ""
+    ],
+    [
+     "ieri",
+     "ieri",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Allora non conosci niente qui. Io sono Chiara!",
+   "rd": "알로라 논 꼬노시 니엔떼 뀌. 이오 쏘노 끼아라!",
+   "ko": "그럼 여기 아무것도 모르겠네. 난 키아라야!",
+   "note": "conoscere = (장소를) 알다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "conosci",
+     "conoscere",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Piacere, {name}. Mi consigli un bar per stasera?",
+   "rd": "삐아체레, {name}. 미 꼰씰리 운 바르 뻬르 스따제라?",
+   "ko": "반가워, 난 {name}. 오늘 저녁에 갈 바 하나 추천해 줄래?",
+   "note": "consigliare = 추천하다",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "piacere",
+     "piacere",
+     ""
+    ],
+    [
+     "consigli",
+     "consigli",
+     ""
+    ],
+    [
+     "bar",
+     "bar",
+     ""
+    ],
+    [
+     "stasera",
+     "stasera",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Ti accompagno io. Però il primo caffè lo offri tu!",
+   "rd": "띠 아꼼빠뇨 이오. 뻬로 일 프리모 까페 로 오프리 뚜!",
+   "ko": "내가 데려가 줄게. 대신 첫 커피는 네가 사!",
+   "note": "offrire = 한턱내다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "accompagno",
+     "accompagnare",
+     ""
+    ],
+    [
+     "però",
+     "però",
+     ""
+    ],
+    [
+     "primo",
+     "primo",
+     ""
+    ],
+    [
+     "caffè",
+     "caffè",
+     ""
+    ],
+    [
+     "offri",
+     "offrire",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

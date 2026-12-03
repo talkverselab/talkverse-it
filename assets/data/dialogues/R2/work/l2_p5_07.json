@@ -1,0 +1,500 @@
+{
+ "id": "l2_p5_07",
+ "region": "R2",
+ "island": "work",
+ "kind": "shadow",
+ "level": "L2",
+ "part": 5,
+ "title": "출석과 올라가다",
+ "emoji": "📚",
+ "scene": "이탈리아어 수업 시간. 학습자가 막 들어오자마자 선생님이 출석을 부른다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Professoressa Conti"
+ },
+ "register": "formal",
+ "flags": [],
+ "expressions": [
+  "Presente!",
+  "Ho ancora un dubbio.",
+  "Dica pure.",
+  "Mi fa un esempio?",
+  "Vede che è capace?",
+  "Continui così, senza paura."
+ ],
+ "key_expressions": [
+  {
+   "it": "Presente!",
+   "def_it": "si risponde così in classe quando dicono il tuo nome",
+   "ko": "네, 왔어요!",
+   "turn": 2
+  },
+  {
+   "it": "Ho ancora un dubbio.",
+   "def_it": "c'è una cosa che non ho capito bene",
+   "ko": "아직 헷갈리는 게 하나 있어요.",
+   "turn": 4
+  },
+  {
+   "it": "Dica pure.",
+   "def_it": "parli, La ascolto",
+   "ko": "말씀하세요.",
+   "turn": 5
+  },
+  {
+   "it": "Mi fa un esempio?",
+   "def_it": "chiedi una frase per capire meglio",
+   "ko": "예를 하나 들어 볼래요?",
+   "turn": 7
+  },
+  {
+   "it": "Vede che è capace?",
+   "def_it": "Le dico che sa farlo bene",
+   "ko": "거봐요, 할 줄 알잖아요.",
+   "turn": 9
+  },
+  {
+   "it": "Continui così, senza paura.",
+   "def_it": "vada avanti nello stesso modo",
+   "ko": "겁내지 말고 계속 그렇게 하세요.",
+   "turn": 11
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Buongiorno a tutti. {name}? È presente?",
+   "rd": "부온조르노 아 뚜띠. {name}? 에 프레젠떼?",
+   "ko": "여러분 안녕하세요. {name}? 왔어요?",
+   "note": "presente = 출석한",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "buongiorno",
+     "buongiornare",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "presente",
+     "presente",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Presente! Scusi, sono arrivato adesso.",
+   "it_f": "Presente! Scusi, sono arrivata adesso.",
+   "rd": "프레젠떼! 스꾸지, 쏘노 아리바또 아데쏘.",
+   "rd_f": "프레젠떼! 스꾸지, 쏘노 아리바따 아데쏘.",
+   "ko": "네, 왔어요! 죄송해요, 방금 도착했어요.",
+   "ko_f": "네, 왔어요! 죄송해요, 방금 도착했어요.",
+   "note": "Presente! = (출석) 네!",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "presente",
+     "presente",
+     ""
+    ],
+    [
+     "scusi",
+     "scusare",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "arrivato",
+     "arrivare",
+     ""
+    ],
+    [
+     "adesso",
+     "adesso",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Si sieda. Oggi dobbiamo ripetere il passato.",
+   "rd": "씨 씨에다. 오찌 도비아모 리뻬떼레 일 빠싸또.",
+   "ko": "앉으세요. 오늘은 과거형을 복습해야 해요.",
+   "note": "ripetere = 복습하다, 되풀이하다",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "sieda",
+     "siedare",
+     ""
+    ],
+    [
+     "oggi",
+     "oggi",
+     ""
+    ],
+    [
+     "dobbiamo",
+     "dovere",
+     ""
+    ],
+    [
+     "ripetere",
+     "ripetere",
+     ""
+    ],
+    [
+     "passato",
+     "passato",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Scusi, su questo ho ancora un dubbio.",
+   "rd": "스꾸지, 쑤 꿰스또 오 안꼬라 운 두비오.",
+   "ko": "저기요, 이거 아직 헷갈리는 게 하나 있어요.",
+   "note": "dubbio = 의문",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "scusi",
+     "scusare",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "ancora",
+     "ancora",
+     ""
+    ],
+    [
+     "dubbio",
+     "dubbio",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Dica pure. La maggior parte sbaglia qui.",
+   "rd": "디까 뿌레. 라 마조르 빠르떼 스발리아 뀌.",
+   "ko": "말씀하세요. 대부분 여기서 틀려요.",
+   "note": "la maggior parte = 대부분",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "dica",
+     "dicare",
+     ""
+    ],
+    [
+     "pure",
+     "pure",
+     ""
+    ],
+    [
+     "maggior",
+     "maggiore",
+     ""
+    ],
+    [
+     "parte",
+     "parte",
+     ""
+    ],
+    [
+     "sbaglia",
+     "sbagliare",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Si dice «ho salito» o «sono salito»?",
+   "rd": "씨 디체 \"오 쌀리또\" 오 \"쏘노 쌀리또\"?",
+   "ko": "「ho salito」예요, 「sono salito」예요?",
+   "note": "salire = 올라가다",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "dice",
+     "dire",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "salito",
+     "salire",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "salito",
+     "salire",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Tutti e due. Mi fa un esempio?",
+   "rd": "뚜띠 에 두에. 미 파 운 에젬삐오?",
+   "ko": "둘 다 돼요. 예를 하나 들어 볼래요?",
+   "note": "tutti e due = 둘 다",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "fa",
+     "fare",
+     ""
+    ],
+    [
+     "esempio",
+     "esempio",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "«Ieri sono salito al terzo piano.»",
+   "it_f": "«Ieri sono salita al terzo piano.»",
+   "rd": "\"이에리 쏘노 쌀리또 알 떼르쪼 삐아노.\"",
+   "rd_f": "\"이에리 쏘노 쌀리따 알 떼르쪼 삐아노.\"",
+   "ko": "「어제 3층에 올라갔어요.」",
+   "ko_f": "「어제 3층에 올라갔어요.」",
+   "note": "terzo piano = 3층",
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "ieri",
+     "ieri",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "salito",
+     "salire",
+     ""
+    ],
+    [
+     "terzo",
+     "terzo",
+     ""
+    ],
+    [
+     "piano",
+     "piano",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Giusto! Vede che è capace?",
+   "rd": "주스또! 베데 께 에 까빠체?",
+   "ko": "맞아요! 거봐요, 할 줄 알잖아요.",
+   "note": "capace = 할 줄 아는",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "giusto",
+     "giusto",
+     ""
+    ],
+    [
+     "vede",
+     "vedere",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "capace",
+     "capace",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Un miracolo. Di solito faccio solo errori.",
+   "rd": "운 미라꼴로. 디 쏠리또 파쵸 쏠로 에로리.",
+   "ko": "기적이네요. 보통은 틀리기만 하거든요.",
+   "note": "errore = 실수",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "miracolo",
+     "miracolo",
+     ""
+    ],
+    [
+     "solito",
+     "solito",
+     ""
+    ],
+    [
+     "faccio",
+     "fare",
+     ""
+    ],
+    [
+     "solo",
+     "solo",
+     ""
+    ],
+    [
+     "errori",
+     "errore",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Gli errori servono. Continui così, senza paura.",
+   "rd": "리 에로리 쎄르보노. 꼰띠누이 꼬지, 쎈짜 빠우라.",
+   "ko": "틀려야 늘어요. 겁내지 말고 계속 그렇게 하세요.",
+   "note": "servire = 쓸모 있다",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "errori",
+     "errore",
+     ""
+    ],
+    [
+     "servono",
+     "servire",
+     ""
+    ],
+    [
+     "continui",
+     "continuare",
+     ""
+    ],
+    [
+     "così",
+     "così",
+     ""
+    ],
+    [
+     "paura",
+     "paura",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Grazie. Domani però arrivo per primo!",
+   "it_f": "Grazie. Domani però arrivo per prima!",
+   "rd": "그라찌에. 도마니 뻬로 아리보 뻬르 프리모!",
+   "rd_f": "그라찌에. 도마니 뻬로 아리보 뻬르 프리마!",
+   "ko": "감사합니다. 근데 내일은 제가 일등으로 올게요!",
+   "ko_f": "감사합니다. 근데 내일은 제가 일등으로 올게요!",
+   "note": "per primo = 맨 먼저",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "grazie",
+     "grazie",
+     ""
+    ],
+    [
+     "domani",
+     "domani",
+     ""
+    ],
+    [
+     "però",
+     "però",
+     ""
+    ],
+    [
+     "arrivo",
+     "arrivo",
+     ""
+    ],
+    [
+     "primo",
+     "primo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

@@ -1,0 +1,330 @@
+{
+ "id": "l1_p5_04",
+ "region": "R1",
+ "island": "work",
+ "kind": "shadow",
+ "level": "L1",
+ "part": 5,
+ "title": "줄리아의 집들이",
+ "emoji": "🏠",
+ "scene": "줄리아가 새 집으로 이사한 날 저녁, 학습자가 제일 먼저 도착한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Giulia! Che bella casa!",
+  "Fai come a casa tua.",
+  "Ecco, questo è per te.",
+  "Ma non dovevi!",
+  "Niente di che. Aprilo!",
+  "Ci stiamo tutti, vedrai!"
+ ],
+ "key_expressions": [
+  {
+   "it": "Giulia! Che bella casa!",
+   "def_it": "lo dici entrando in una casa che ti piace",
+   "ko": "집 진짜 좋다!",
+   "turn": 1
+  },
+  {
+   "it": "Fai come a casa tua.",
+   "def_it": "stai tranquillo, è come la tua casa",
+   "ko": "편하게 있어.",
+   "turn": 2
+  },
+  {
+   "it": "Ecco, questo è per te.",
+   "def_it": "lo dici quando dai un regalo",
+   "ko": "자, 이거 너 줄 거야.",
+   "turn": 3
+  },
+  {
+   "it": "Ma non dovevi!",
+   "def_it": "lo dici quando ricevi un regalo",
+   "ko": "뭘 이런 걸 다!",
+   "turn": 4
+  },
+  {
+   "it": "Niente di che. Aprilo!",
+   "def_it": "è una piccola cosa",
+   "ko": "별거 아니야. 열어 봐!",
+   "turn": 5
+  },
+  {
+   "it": "Ci stiamo tutti, vedrai!",
+   "def_it": "c'è posto per tutti",
+   "ko": "다 들어가, 두고 봐!",
+   "turn": 10
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Giulia! Che bella casa!",
+   "rd": "줄리아! 께 벨라 까자!",
+   "ko": "줄리아! 집 진짜 좋다!",
+   "note": "che bella casa = 집 진짜 좋다",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "bella",
+     "bello",
+     ""
+    ],
+    [
+     "casa",
+     "casa",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Grazie! Entra, entra. Fai come a casa tua.",
+   "rd": "그라찌에! 엔트라, 엔트라. 파이 꼬메 아 까자 뚜아.",
+   "ko": "고마워! 들어와 들어와. 편하게 있어.",
+   "note": "fai come a casa tua = 네 집처럼 편하게 있어",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "grazie",
+     "grazie",
+     ""
+    ],
+    [
+     "entra",
+     "entrare",
+     ""
+    ],
+    [
+     "entra",
+     "entrare",
+     ""
+    ],
+    [
+     "fai",
+     "fare",
+     ""
+    ],
+    [
+     "come",
+     "come",
+     ""
+    ],
+    [
+     "casa",
+     "casa",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Ecco, questo è per te.",
+   "rd": "에꼬, 꿰스또 에 뻬르 떼.",
+   "ko": "자, 이거 너 줄 거야.",
+   "note": "per te = 너를 위한",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "ecco",
+     "ecco",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Ma non dovevi! Cos'è?",
+   "rd": "마 논 도베비! 꼬제?",
+   "ko": "뭘 이런 걸 다! 뭐야?",
+   "note": "non dovevi = 안 그래도 됐는데",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "dovevi",
+     "dovevi",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Niente di che. Aprilo!",
+   "rd": "니엔떼 디 께. 아프릴로!",
+   "ko": "별거 아니야. 열어 봐!",
+   "note": "niente di che = 별거 아니야",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "aprilo",
+     "aprilo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Oh, che bello! Lo metto subito qui.",
+   "rd": "오, 께 벨로! 로 메또 쑤비또 뀌.",
+   "ko": "와, 예쁘다! 바로 여기 둘게.",
+   "note": "lo metto qui = 여기 둘게",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "oh",
+     "oh",
+     ""
+    ],
+    [
+     "bello",
+     "bello",
+     ""
+    ],
+    [
+     "metto",
+     "mettere",
+     ""
+    ],
+    [
+     "subito",
+     "subito",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Quante persone vengono questa sera?",
+   "rd": "꽌떼 뻬르쏘네 벵고노 꿰스따 쎄라?",
+   "ko": "오늘 저녁에 몇 명 와?",
+   "note": "quante persone = 몇 명",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "persone",
+     "persona",
+     ""
+    ],
+    [
+     "vengono",
+     "venire",
+     ""
+    ],
+    [
+     "sera",
+     "sera",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Tutti i miei amici. Forse venti.",
+   "rd": "뚜띠 이 미에이 아미치. 포르쎄 벤띠.",
+   "ko": "내 친구들 다. 스무 명쯤?",
+   "note": "forse = 아마",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "amici",
+     "amico",
+     ""
+    ],
+    [
+     "forse",
+     "forse",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Venti? In questa casa?",
+   "rd": "벤띠? 인 꿰스따 까자?",
+   "ko": "스무 명? 이 집에?",
+   "note": "in questa casa = 이 집에",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "casa",
+     "casa",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Ci stiamo tutti, vedrai!",
+   "rd": "치 스띠아모 뚜띠, 베드라이!",
+   "ko": "다 들어가, 두고 봐!",
+   "note": "ci stiamo = (자리에) 다 들어간다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "stiamo",
+     "stare",
+     ""
+    ],
+    [
+     "vedrai",
+     "vedere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

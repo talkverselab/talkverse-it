@@ -1,0 +1,354 @@
+{
+ "id": "l1_p5_01",
+ "free": true,
+ "region": "R1",
+ "island": "work",
+ "kind": "shadow",
+ "level": "L1",
+ "part": 5,
+ "title": "시험 전날 밤",
+ "emoji": "📚",
+ "scene": "시험 전날 저녁, 줄리아가 공부하는지 보러 들른다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Lo so, lo so. Non dirmelo.",
+  "Vuoi una mano?",
+  "Davvero? Ti voglio bene!",
+  "Però niente telefono, eh!",
+  "Ok, ok. Lo metto via.",
+  "Bravo. Dai, al lavoro!"
+ ],
+ "key_expressions": [
+  {
+   "it": "Lo so, lo so. Non dirmelo.",
+   "def_it": "lo so già, non serve dire niente",
+   "ko": "알아 알아. 말하지 마.",
+   "turn": 4
+  },
+  {
+   "it": "Vuoi una mano?",
+   "def_it": "vuoi un aiuto?",
+   "ko": "도와줄까?",
+   "turn": 5
+  },
+  {
+   "it": "Davvero? Ti voglio bene!",
+   "def_it": "lo dici a un amico quando sei contento di lui",
+   "ko": "진짜? 너 최고야!",
+   "turn": 6
+  },
+  {
+   "it": "Però niente telefono, eh!",
+   "def_it": "non devi usare il telefono",
+   "ko": "근데 휴대폰은 금지야!",
+   "turn": 7
+  },
+  {
+   "it": "Ok, ok. Lo metto via.",
+   "def_it": "lo metto in un posto dove non lo vedo",
+   "ko": "알았어 알았어. 치워 둘게.",
+   "turn": 8
+  },
+  {
+   "it": "Bravo. Dai, al lavoro!",
+   "def_it": "adesso cominciamo a lavorare",
+   "ko": "잘했어. 자, 시작하자!",
+   "turn": 9
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Allora, domani c'è l'esame?",
+   "rd": "알로라, 도마니 체 레자메?",
+   "ko": "그래서, 내일 시험이지?",
+   "note": "l'esame = 시험",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "domani",
+     "domani",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "esame",
+     "esame",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Sì. E non so ancora niente!",
+   "rd": "씨. 에 논 쏘 안꼬라 니엔떼!",
+   "ko": "응. 근데 아직 아무것도 몰라!",
+   "note": "non so niente = 아무것도 몰라",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "so",
+     "sapere",
+     ""
+    ],
+    [
+     "ancora",
+     "ancora",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Ma dai! Hai avuto un mese!",
+   "rd": "마 다이! 아이 아부또 운 메제!",
+   "ko": "에이! 한 달이나 있었잖아!",
+   "note": "hai avuto = 있었잖아(avere)",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "avuto",
+     "avere",
+     ""
+    ],
+    [
+     "mese",
+     "mese",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Lo so, lo so. Non dirmelo.",
+   "rd": "로 쏘, 로 쏘. 논 디르멜로.",
+   "ko": "알아 알아. 말하지 마.",
+   "note": "non dirmelo = 나한테 그 말 하지 마",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "so",
+     "sapere",
+     ""
+    ],
+    [
+     "so",
+     "sapere",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "dirmelo",
+     "dirmelo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Vuoi una mano?",
+   "rd": "부오이 우나 마노?",
+   "ko": "도와줄까?",
+   "note": "una mano = 도움(손)",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "vuoi",
+     "volere",
+     ""
+    ],
+    [
+     "mano",
+     "mano",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Davvero? Ti voglio bene!",
+   "rd": "다베로? 띠 볼리오 베네!",
+   "ko": "진짜? 너 최고야!",
+   "note": "ti voglio bene = 너 좋아해(친구·가족)",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "davvero",
+     "davvero",
+     ""
+    ],
+    [
+     "voglio",
+     "volere",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Però niente telefono, eh!",
+   "rd": "뻬로 니엔떼 뗄레포노, 에!",
+   "ko": "근데 휴대폰은 금지야!",
+   "note": "niente telefono = 휴대폰 금지",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "però",
+     "però",
+     ""
+    ],
+    [
+     "telefono",
+     "telefono",
+     ""
+    ],
+    [
+     "eh",
+     "eh",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Ok, ok. Lo metto via.",
+   "rd": "오크, 오크. 로 메또 비아.",
+   "ko": "알았어 알았어. 치워 둘게.",
+   "note": "mettere via = 치우다",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "ok",
+     "ok",
+     ""
+    ],
+    [
+     "ok",
+     "ok",
+     ""
+    ],
+    [
+     "metto",
+     "mettere",
+     ""
+    ],
+    [
+     "via",
+     "via",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Bravo. Dai, al lavoro!",
+   "rd": "브라보. 다이, 알 라보로!",
+   "ko": "잘했어. 자, 시작하자!",
+   "note": "al lavoro = 일하자, 시작하자",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "bravo",
+     "bravo",
+     ""
+    ],
+    [
+     "lavoro",
+     "lavoro",
+     ""
+    ]
+   ],
+   "it_f": "Brava. Dai, al lavoro!",
+   "rd_f": "브라바. 다이, 알 라보로!",
+   "ko_f": "잘했어. 자, 시작하자!",
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Già? Ancora un momento?",
+   "rd": "쟈? 안꼬라 운 모멘또?",
+   "ko": "벌써? 조금만 더 있다가?",
+   "note": "ancora un momento = 조금만 더",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "già",
+     "già",
+     ""
+    ],
+    [
+     "ancora",
+     "ancora",
+     ""
+    ],
+    [
+     "momento",
+     "momento",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

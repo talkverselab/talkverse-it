@@ -1,0 +1,562 @@
+{
+ "id": "l3_p1_08",
+ "region": "R3",
+ "island": "survival",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 1,
+ "title": "택시 기사님과 호텔까지",
+ "emoji": "🚕",
+ "scene": "기차가 갑자기 멈춰서 택시를 타고 호텔로 가며 기사와 이야기한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Tassista"
+ },
+ "register": "formal",
+ "flags": [],
+ "expressions": [
+  "Dove La porto?",
+  "No, ma me lo domandano tutti!",
+  "Mezz'ora, se non c'è traffico.",
+  "Succede spesso.",
+  "Posso chiederLe un'informazione?",
+  "Volentieri, Le lascio il mio numero."
+ ],
+ "key_expressions": [
+  {
+   "it": "Dove La porto?",
+   "def_it": "domanda del tassista per sapere la destinazione",
+   "ko": "어디로 모실까요?",
+   "turn": 1
+  },
+  {
+   "it": "No, ma me lo domandano tutti!",
+   "def_it": "si dice quando molte persone ti fanno la stessa domanda",
+   "ko": "아니요, 근데 다들 그렇게 물어봐요!",
+   "turn": 4
+  },
+  {
+   "it": "Mezz'ora, se non c'è traffico.",
+   "def_it": "trenta minuti, quando le strade sono libere",
+   "ko": "차만 안 막히면 삼십 분이요.",
+   "turn": 7
+  },
+  {
+   "it": "Succede spesso.",
+   "def_it": "è una cosa che capita molte volte",
+   "ko": "자주 있는 일이에요.",
+   "turn": 9
+  },
+  {
+   "it": "Posso chiederLe un'informazione?",
+   "def_it": "modo gentile per fare una domanda a uno sconosciuto",
+   "ko": "뭐 하나 여쭤봐도 될까요?",
+   "turn": 10
+  },
+  {
+   "it": "Volentieri, Le lascio il mio numero.",
+   "def_it": "con piacere, Le do il mio numero di telefono",
+   "ko": "그럼요, 제 번호 드릴게요.",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Buonasera! Dove La porto?",
+   "rd": "부오나제라! 도베 라 뽀르또?",
+   "ko": "안녕하세요! 어디로 모실까요?",
+   "note": "Dove La porto? = 어디로 모실까요?",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "buonasera",
+     "buonasera",
+     ""
+    ],
+    [
+     "dove",
+     "dove",
+     ""
+    ],
+    [
+     "porto",
+     "porto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Buonasera. A questo hotel, ecco l'indirizzo.",
+   "rd": "부오나제라. 아 꿰스또 오뗄, 에꼬 린디리쪼.",
+   "ko": "안녕하세요. 이 호텔이요, 주소 여기 있어요.",
+   "note": "indirizzo = 주소",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "buonasera",
+     "buonasera",
+     ""
+    ],
+    [
+     "hotel",
+     "hotel",
+     ""
+    ],
+    [
+     "ecco",
+     "ecco",
+     ""
+    ],
+    [
+     "indirizzo",
+     "indirizzo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Ah, lo conosco bene. Lei è spagnolo, vero?",
+   "rd": "아, 로 꼬노스꼬 베네. 레이 에 스빠뇰로, 베로?",
+   "ko": "아, 잘 알죠. 스페인 분이시죠?",
+   "note": "spagnolo = 스페인 사람",
+   "it_f": "Ah, lo conosco bene. Lei è spagnola, vero?",
+   "rd_f": "아, 로 꼬노스꼬 베네. 레이 에 스빠뇰라, 베로?",
+   "ko_f": "아, 잘 알죠. 스페인 분이시죠?",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "conosco",
+     "conoscere",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "spagnolo",
+     "spagnolo",
+     ""
+    ],
+    [
+     "vero",
+     "vero",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "No, ma me lo domandano tutti!",
+   "rd": "노, 마 메 로 도만다노 뚜띠!",
+   "ko": "아니요, 근데 다들 그렇게 물어봐요!",
+   "note": "domandare = 묻다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "domandano",
+     "domandare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Mi scusi! Sarà per come parla italiano.",
+   "rd": "미 스꾸지! 싸라 뻬르 꼬메 빠를라 이딸리아노.",
+   "ko": "죄송해요! 이탈리아어 말투 때문인가 봐요.",
+   "note": "sarà = 아마 ~일 거예요(추측의 미래)",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "scusi",
+     "scusare",
+     ""
+    ],
+    [
+     "sarà",
+     "essere",
+     ""
+    ],
+    [
+     "parla",
+     "parlare",
+     ""
+    ],
+    [
+     "italiano",
+     "italiano",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Si figuri. Senta, quanto durerà la corsa?",
+   "rd": "씨 피구리. 쎈따, 꽌또 두레라 라 꼬르싸?",
+   "ko": "괜찮아요. 저기, 가는 데 얼마나 걸릴까요?",
+   "note": "corsa = (택시) 한 번 타는 거리",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "figuri",
+     "figurare",
+     ""
+    ],
+    [
+     "senta",
+     "sentire",
+     ""
+    ],
+    [
+     "quanto",
+     "quanto",
+     ""
+    ],
+    [
+     "durerà",
+     "durare",
+     ""
+    ],
+    [
+     "corsa",
+     "corsa",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Mezz'ora, se non c'è traffico. Ma a quest'ora...",
+   "rd": "메쪼라, 쎄 논 체 트라피꼬. 마 아 꿰스또라...",
+   "ko": "차만 안 막히면 삼십 분이요. 근데 이 시간엔...",
+   "note": "mezz'ora = 삼십 분",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "mezz",
+     "mezz",
+     ""
+    ],
+    [
+     "ora",
+     "ora",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "traffico",
+     "traffico",
+     ""
+    ],
+    [
+     "ora",
+     "ora",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Volevo prendere il treno, ma la linea si è fermata all'improvviso.",
+   "rd": "볼레보 프렌데레 일 트레노, 마 라 리네아 씨 에 페르마따 알림프로비조.",
+   "ko": "기차 타려고 했는데, 노선이 갑자기 멈췄어요.",
+   "note": "all'improvviso = 갑자기",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "volevo",
+     "volere",
+     ""
+    ],
+    [
+     "prendere",
+     "prendere",
+     ""
+    ],
+    [
+     "treno",
+     "treno",
+     ""
+    ],
+    [
+     "linea",
+     "linea",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "fermata",
+     "fermare",
+     ""
+    ],
+    [
+     "improvviso",
+     "improvviso",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Succede spesso. Per fortuna ha trovato un taxi libero!",
+   "rd": "쑤체데 스뻬쏘. 뻬르 포르뚜나 아 트로바또 운 따크스이 리베로!",
+   "ko": "자주 있는 일이에요. 그래도 빈 택시를 잡으셨네요!",
+   "note": "per fortuna = 다행히",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "succede",
+     "succedere",
+     ""
+    ],
+    [
+     "spesso",
+     "spesso",
+     ""
+    ],
+    [
+     "fortuna",
+     "fortuna",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "trovato",
+     "trovare",
+     ""
+    ],
+    [
+     "taxi",
+     "taxi",
+     ""
+    ],
+    [
+     "libero",
+     "libero",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Posso chiederLe un'informazione? Conosce un buon locale lì vicino?",
+   "rd": "뽀쏘 끼에데를레 우닌포르마찌오네? 꼬노셰 운 부온 로깔레 리 비치노?",
+   "ko": "뭐 하나 여쭤봐도 될까요? 그 근처에 괜찮은 식당 아세요?",
+   "note": "locale = 가게, 식당",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "posso",
+     "potere",
+     ""
+    ],
+    [
+     "informazione",
+     "informazione",
+     ""
+    ],
+    [
+     "conosce",
+     "conoscere",
+     ""
+    ],
+    [
+     "buon",
+     "buono",
+     ""
+    ],
+    [
+     "locale",
+     "locale",
+     ""
+    ],
+    [
+     "lì",
+     "lì",
+     ""
+    ],
+    [
+     "vicino",
+     "vicino",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Ce n'è uno ottimo dietro l'hotel. Ci vado anch'io.",
+   "rd": "체 네 우노 오띠모 디에트로 로뗄. 치 바도 안끼오.",
+   "ko": "호텔 뒤에 아주 좋은 데가 하나 있어요. 저도 가요.",
+   "note": "ce n'è uno = 하나 있어요",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "ottimo",
+     "ottimo",
+     ""
+    ],
+    [
+     "hotel",
+     "hotel",
+     ""
+    ],
+    [
+     "vado",
+     "vado",
+     ""
+    ],
+    [
+     "anch",
+     "anch",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Perfetto. E domani, al ritorno, potrei chiamare Lei?",
+   "rd": "뻬르페또. 에 도마니, 알 리또르노, 뽀트레이 끼아마레 레이?",
+   "ko": "좋네요. 그리고 내일 돌아갈 때 기사님 불러도 될까요?",
+   "note": "al ritorno = 돌아갈 때",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "perfetto",
+     "perfetto",
+     ""
+    ],
+    [
+     "domani",
+     "domani",
+     ""
+    ],
+    [
+     "ritorno",
+     "ritorno",
+     ""
+    ],
+    [
+     "potrei",
+     "potrei",
+     ""
+    ],
+    [
+     "chiamare",
+     "chiamare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Volentieri, Le lascio il mio numero. Le do un passaggio io!",
+   "rd": "볼렌띠에리, 레 라쇼 일 미오 누메로. 레 도 운 빠싸조 이오!",
+   "ko": "그럼요, 제 번호 드릴게요. 제가 태워 드리죠!",
+   "note": "dare un passaggio = 태워 주다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "volentieri",
+     "volentieri",
+     ""
+    ],
+    [
+     "lascio",
+     "lasciare",
+     ""
+    ],
+    [
+     "numero",
+     "numero",
+     ""
+    ],
+    [
+     "do",
+     "do",
+     ""
+    ],
+    [
+     "passaggio",
+     "passaggio",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

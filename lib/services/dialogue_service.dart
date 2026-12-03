@@ -119,7 +119,12 @@ class Dialogue {
   });
 
   /// 남자 인물(목소리 성별) — 고정 인물 `CHARACTERS.md`. 그 밖은 여자.
-  static const _male = {'Marco', 'Luca', 'Nonno Bruno', 'Signor Bassi', 'Signor Ferri', 'Dottor Bruni'};
+  static const _male = {
+    'Marco', 'Luca', 'Nonno Bruno', 'Signor Bassi', 'Signor Ferri', 'Dottor Bruni',
+    // 새 회화(섀도잉 편)의 장면 인물
+    'Davide', 'Matteo', 'Paolo', 'Sandro', 'Signor Aldo', 'Signor Bruno', 'Signor Piero', 'Signor Franco', 'Direttore Bassi', 'Dottor Ferri',
+    'Cameriere', 'Venditore', 'Commesso', 'Tassista', 'Signore', 'Il signore del banco',
+  };
 
   factory Dialogue.fromJson(Map<String, dynamic> j) {
     final speakers = ((j['speakers'] as Map?) ?? const {}).map((k, v) => MapEntry(k.toString(), v.toString()));

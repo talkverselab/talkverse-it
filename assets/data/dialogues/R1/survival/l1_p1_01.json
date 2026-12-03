@@ -1,0 +1,357 @@
+{
+ "id": "l1_p1_01",
+ "free": true,
+ "region": "R1",
+ "island": "survival",
+ "kind": "shadow",
+ "level": "L1",
+ "part": 1,
+ "title": "계단에서 만난 새 이웃",
+ "emoji": "🏠",
+ "scene": "이사 온 지 이틀, 아파트 계단에서 아래층 이웃 아주머니를 만난다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Anna"
+ },
+ "register": "formal",
+ "flags": [],
+ "expressions": [
+  "Lei è nuovo qui?",
+  "Sono arrivato due giorni fa.",
+  "Mi chiami pure Anna.",
+  "Dove si mangia bene qui?",
+  "Si mangia da Dio!",
+  "Gli dica che La mando io!"
+ ],
+ "key_expressions": [
+  {
+   "it": "Lei è nuovo qui?",
+   "def_it": "chiedi a una persona se è appena arrivata in un posto",
+   "ko": "여기 새로 오셨어요?",
+   "turn": 1
+  },
+  {
+   "it": "Sono arrivato due giorni fa.",
+   "def_it": "dici da quanto tempo sei in un posto",
+   "ko": "이틀 전에 왔어요.",
+   "turn": 2
+  },
+  {
+   "it": "Mi chiami pure Anna.",
+   "def_it": "dici all'altra persona di usare il tuo nome",
+   "ko": "그냥 안나라고 부르세요.",
+   "turn": 5
+  },
+  {
+   "it": "Dove si mangia bene qui?",
+   "def_it": "chiedi un buon posto per mangiare",
+   "ko": "여기 어디가 맛있어요?",
+   "turn": 6
+  },
+  {
+   "it": "Si mangia da Dio!",
+   "def_it": "si dice quando il cibo è buonissimo",
+   "ko": "진짜 끝내주게 맛있어요!",
+   "turn": 7
+  },
+  {
+   "it": "Gli dica che La mando io!",
+   "def_it": "di' il mio nome, così ti trattano bene",
+   "ko": "제가 보냈다고 하세요!",
+   "turn": 9
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Buongiorno! Lei è nuovo qui?",
+   "rd": "부온조르노! 레이 에 누오보 뀌?",
+   "ko": "안녕하세요! 여기 새로 오셨어요?",
+   "note": "nuovo = 새로운",
+   "it_f": "Buongiorno! Lei è nuova qui?",
+   "rd_f": "부온조르노! 레이 에 누오바 뀌?",
+   "ko_f": "안녕하세요! 여기 새로 오셨어요?",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "buongiorno",
+     "buongiorno",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "nuovo",
+     "nuovo",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Sì, sono arrivato due giorni fa.",
+   "rd": "씨, 쏘노 아리바또 두에 조르니 파.",
+   "ko": "네, 이틀 전에 왔어요.",
+   "note": "due giorni fa = 이틀 전",
+   "it_f": "Sì, sono arrivata due giorni fa.",
+   "rd_f": "씨, 쏘노 아리바따 두에 조르니 파.",
+   "ko_f": "네, 이틀 전에 왔어요.",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "arrivato",
+     "arrivare",
+     ""
+    ],
+    [
+     "giorni",
+     "giorno",
+     ""
+    ],
+    [
+     "fa",
+     "fa",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Che piacere! Io sto qui sotto.",
+   "rd": "께 삐아체레! 이오 스또 뀌 쏘또.",
+   "ko": "반가워요! 저는 바로 아래층에 살아요.",
+   "note": "qui sotto = 바로 아래",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "piacere",
+     "piacere",
+     ""
+    ],
+    [
+     "sto",
+     "stare",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "sotto",
+     "sotto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Piacere, sono {name}. E Lei?",
+   "rd": "삐아체레, 쏘노 {name}. 에 레이?",
+   "ko": "반갑습니다, {name}예요. 성함이…?",
+   "note": "E Lei? = 그쪽은요?",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "piacere",
+     "piacere",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Bruni. Ma mi chiami pure Anna.",
+   "rd": "브루니. 마 미 끼아미 뿌레 안나.",
+   "ko": "브루니예요. 그냥 안나라고 불러요.",
+   "note": "pure = 편하게 ~하세요",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "chiami",
+     "chiamare",
+     ""
+    ],
+    [
+     "pure",
+     "pure",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Senta, dove si mangia bene qui?",
+   "rd": "쎈따, 도베 씨 만쟈 베네 뀌?",
+   "ko": "저기, 이 근처 어디가 맛있어요?",
+   "note": "senta = 저기요(Lei)",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "senta",
+     "sentire",
+     ""
+    ],
+    [
+     "dove",
+     "dove",
+     ""
+    ],
+    [
+     "mangia",
+     "mangiare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Da Franco, qui sotto. Si mangia da Dio!",
+   "rd": "다 프란꼬, 뀌 쏘또. 씨 만쟈 다 디오!",
+   "ko": "프랑코네요, 바로 아래. 끝내주게 맛있어요!",
+   "note": "da Dio = 끝내주게",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "franco",
+     "franco",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "sotto",
+     "sotto",
+     ""
+    ],
+    [
+     "mangia",
+     "mangiare",
+     ""
+    ],
+    [
+     "dio",
+     "dio",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Davvero? Allora ci vado stasera.",
+   "rd": "다베로? 알로라 치 바도 스따제라.",
+   "ko": "진짜요? 그럼 오늘 저녁에 가 볼게요.",
+   "note": "stasera = 오늘 저녁",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "davvero",
+     "davvero",
+     ""
+    ],
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "vado",
+     "vado",
+     ""
+    ],
+    [
+     "stasera",
+     "stasera",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Bravo! Gli dica che La mando io!",
+   "rd": "브라보! 리 디까 께 라 만도 이오!",
+   "ko": "좋아요! 제가 보냈다고 하세요!",
+   "note": "La mando io = 제가 보낸 거예요",
+   "it_f": "Brava! Gli dica che La mando io!",
+   "rd_f": "브라바! 리 디까 께 라 만도 이오!",
+   "ko_f": "좋아요! 제가 보냈다고 하세요!",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "bravo",
+     "bravo",
+     ""
+    ],
+    [
+     "dica",
+     "dicare",
+     ""
+    ],
+    [
+     "mando",
+     "mandere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

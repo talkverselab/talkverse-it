@@ -1,0 +1,505 @@
+{
+ "id": "l2_p3_01",
+ "region": "R2",
+ "island": "friends",
+ "kind": "shadow",
+ "level": "L2",
+ "part": 3,
+ "title": "루카의 어릴 적 친구",
+ "emoji": "🍺",
+ "scene": "경기 시작 전 동네 바, 루카가 어릴 때부터 친구인 마테오를 소개해 준다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Luca",
+  "C": "Matteo"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Ti presento Matteo.",
+  "Siamo cresciuti insieme.",
+  "Finalmente ti conosco.",
+  "Non è vero!",
+  "Colpa mia.",
+  "Com'era Luca da ragazzino?"
+ ],
+ "key_expressions": [
+  {
+   "it": "Ti presento Matteo.",
+   "def_it": "fai conoscere Matteo a qualcuno",
+   "ko": "마테오 소개할게.",
+   "turn": 1
+  },
+  {
+   "it": "Siamo cresciuti insieme.",
+   "def_it": "eravate bambini nello stesso posto",
+   "ko": "우리 같이 자랐어.",
+   "turn": 1
+  },
+  {
+   "it": "Finalmente ti conosco.",
+   "def_it": "aspettavi da tempo di conoscere questa persona",
+   "ko": "드디어 만나네.",
+   "turn": 2
+  },
+  {
+   "it": "Non è vero!",
+   "def_it": "dici che una cosa è falsa",
+   "ko": "아니거든!",
+   "turn": 5
+  },
+  {
+   "it": "Colpa mia.",
+   "def_it": "dici che lo sbaglio è tuo",
+   "ko": "내 잘못이야.",
+   "turn": 7
+  },
+  {
+   "it": "Com'era Luca da ragazzino?",
+   "def_it": "chiedi come era una persona da piccola",
+   "ko": "루카 어릴 때 어땠어?",
+   "turn": 10
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "{name}, ti presento Matteo. Siamo cresciuti insieme.",
+   "rd": "{name}, 띠 프레젠또 마떼오. 씨아모 크레슈띠 인씨에메.",
+   "ko": "{name}, 마테오 소개할게. 우리 같이 자랐어.",
+   "note": "crescere = 자라다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "presento",
+     "presentare",
+     ""
+    ],
+    [
+     "siamo",
+     "essere",
+     ""
+    ],
+    [
+     "cresciuti",
+     "crescere",
+     ""
+    ],
+    [
+     "insieme",
+     "insieme",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "C",
+   "it": "Ciao! Finalmente ti conosco. Luca parla sempre di te.",
+   "rd": "챠오! 피날멘떼 띠 꼬노스꼬. 루까 빠를라 쎔프레 디 떼.",
+   "ko": "안녕! 드디어 만나네. 루카가 맨날 네 얘기해.",
+   "note": "finalmente = 드디어",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "ciao",
+     "ciao",
+     ""
+    ],
+    [
+     "finalmente",
+     "finalmente",
+     ""
+    ],
+    [
+     "conosco",
+     "conoscere",
+     ""
+    ],
+    [
+     "parla",
+     "parlare",
+     ""
+    ],
+    [
+     "sempre",
+     "sempre",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Davvero? Cose belle, spero.",
+   "rd": "다베로? 꼬제 벨레, 스뻬로.",
+   "ko": "진짜? 좋은 얘기였으면 좋겠다.",
+   "note": "sperare = 바라다",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "davvero",
+     "davvero",
+     ""
+    ],
+    [
+     "cose",
+     "cosa",
+     ""
+    ],
+    [
+     "belle",
+     "bello",
+     ""
+    ],
+    [
+     "spero",
+     "sperare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "it": "Insomma... dice che mangi tutta la sua roba.",
+   "rd": "인쏨마... 디체 께 만지 뚜따 라 쑤아 로바.",
+   "ko": "글쎄… 네가 걔 음식을 다 먹는다던데.",
+   "note": "roba = 것, 물건",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "insomma",
+     "insomma",
+     ""
+    ],
+    [
+     "dice",
+     "dire",
+     ""
+    ],
+    [
+     "mangi",
+     "mangire",
+     ""
+    ],
+    [
+     "roba",
+     "roba",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Non è vero! L'ho fatto una volta sola.",
+   "rd": "논 에 베로! 로 파또 우나 볼따 쏠라.",
+   "ko": "아니거든! 딱 한 번 그랬어.",
+   "note": "una volta sola = 딱 한 번",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "vero",
+     "vero",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "fatto",
+     "fare",
+     ""
+    ],
+    [
+     "volta",
+     "volta",
+     ""
+    ],
+    [
+     "sola",
+     "solo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Una volta? Ieri è sparito anche il mio pane.",
+   "rd": "우나 볼따? 이에리 에 스빠리또 안께 일 미오 빠네.",
+   "ko": "한 번? 어제는 내 빵도 없어졌는데.",
+   "note": "sparire = 사라지다",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "volta",
+     "volta",
+     ""
+    ],
+    [
+     "ieri",
+     "ieri",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "sparito",
+     "sparire",
+     ""
+    ],
+    [
+     "anche",
+     "anche",
+     ""
+    ],
+    [
+     "pane",
+     "pane",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Va bene, va bene. Colpa mia.",
+   "rd": "바 베네, 바 베네. 꼴빠 미아.",
+   "ko": "알았어, 알았어. 내 잘못이야.",
+   "note": "Colpa mia = 내 잘못",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "colpa",
+     "colpa",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "it": "Tranquillo, a scuola io gli rubavo sempre il pranzo.",
+   "it_f": "Tranquilla, a scuola io gli rubavo sempre il pranzo.",
+   "rd": "트란뀔로, 아 스꾸올라 이오 리 루바보 쎔프레 일 프란쪼.",
+   "rd_f": "트란뀔라, 아 스꾸올라 이오 리 루바보 쎔프레 일 프란쪼.",
+   "ko": "괜찮아, 나도 학교에서 맨날 걔 점심 뺏어 먹었어.",
+   "ko_f": "괜찮아, 나도 학교에서 맨날 걔 점심 뺏어 먹었어.",
+   "note": "rubavo = 훔치곤 했다(반과거)",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "tranquillo",
+     "tranquillo",
+     ""
+    ],
+    [
+     "scuola",
+     "scuola",
+     ""
+    ],
+    [
+     "rubavo",
+     "rubare",
+     ""
+    ],
+    [
+     "sempre",
+     "sempre",
+     ""
+    ],
+    [
+     "pranzo",
+     "pranzo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "È vero! E io piangevo tutti i giorni.",
+   "rd": "에 베로! 에 이오 삐안제보 뚜띠 이 조르니.",
+   "ko": "맞아! 그리고 난 매일 울었지.",
+   "note": "piangevo = 울곤 했다(반과거)",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "vero",
+     "vero",
+     ""
+    ],
+    [
+     "piangevo",
+     "piangere",
+     ""
+    ],
+    [
+     "giorni",
+     "giorno",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Allora Matteo, com'era Luca da ragazzino?",
+   "rd": "알로라 마떼오, 꼬메라 루까 다 라가찌노?",
+   "ko": "그럼 마테오, 루카 어릴 때 어땠어?",
+   "note": "da ragazzino = 어렸을 때",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "era",
+     "essere",
+     ""
+    ],
+    [
+     "ragazzino",
+     "ragazzino",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "it": "Uguale. Correva dietro a una palla tutto il giorno.",
+   "rd": "우구알레. 꼬레바 디에트로 아 우나 빨라 뚜또 일 조르노.",
+   "ko": "똑같아. 하루 종일 공 쫓아다녔지.",
+   "note": "uguale = 똑같은",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "uguale",
+     "uguale",
+     ""
+    ],
+    [
+     "correva",
+     "correre",
+     ""
+    ],
+    [
+     "dietro",
+     "dietro",
+     ""
+    ],
+    [
+     "palla",
+     "palla",
+     ""
+    ],
+    [
+     "giorno",
+     "giorno",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "E lo faccio ancora! Dai, comincia la partita.",
+   "rd": "에 로 파쵸 안꼬라! 다이, 꼬민챠 라 빠르띠따.",
+   "ko": "지금도 그래! 자, 경기 시작한다.",
+   "note": "cominciare = 시작하다",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "faccio",
+     "fare",
+     ""
+    ],
+    [
+     "ancora",
+     "ancora",
+     ""
+    ],
+    [
+     "comincia",
+     "cominciare",
+     ""
+    ],
+    [
+     "partita",
+     "partita",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

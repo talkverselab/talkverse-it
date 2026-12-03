@@ -1,0 +1,625 @@
+{
+ "id": "l3_p1_04",
+ "region": "R3",
+ "island": "survival",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 1,
+ "title": "극장 가는 길을 묻다",
+ "emoji": "🎭",
+ "scene": "좁은 옛 골목에서 길을 잃고, 지나가던 할아버지에게 극장 가는 길을 묻는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Signor Bruno"
+ },
+ "register": "formal",
+ "flags": [],
+ "expressions": [
+  "Mi sono perso.",
+  "Come ci arrivo?",
+  "Venga, l'accompagno io.",
+  "Non vorrei disturbarla.",
+  "Ma quale disturbo!",
+  "Ci sono andato l'anno scorso."
+ ],
+ "key_expressions": [
+  {
+   "it": "Mi sono perso.",
+   "def_it": "non so più dove sono e non trovo la strada",
+   "ko": "길을 잃었어요.",
+   "turn": 1
+  },
+  {
+   "it": "Come ci arrivo?",
+   "def_it": "si chiede la strada per andare in un posto",
+   "ko": "거기 어떻게 가요?",
+   "turn": 5
+  },
+  {
+   "it": "Venga, l'accompagno io.",
+   "def_it": "si offre di andare insieme a qualcuno fino a un posto (con Lei)",
+   "ko": "따라오세요, 제가 모셔다드릴게요.",
+   "turn": 6
+  },
+  {
+   "it": "Non vorrei disturbarla.",
+   "def_it": "modo gentile per dire che non si vuole dare fastidio",
+   "ko": "폐 끼치고 싶지 않은데요.",
+   "turn": 7
+  },
+  {
+   "it": "Ma quale disturbo!",
+   "def_it": "si dice per rispondere che non è affatto un problema",
+   "ko": "폐는 무슨요!",
+   "turn": 8
+  },
+  {
+   "it": "Ci sono andato l'anno scorso.",
+   "def_it": "ho già visitato quel posto un anno fa",
+   "ko": "작년에 가 봤어요.",
+   "turn": 14
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Mi scusi, sa dov'è il teatro? Mi sono perso.",
+   "rd": "미 스꾸지, 싸 도베 일 떼아트로? 미 쏘노 뻬르쏘.",
+   "ko": "실례합니다, 극장이 어디 있는지 아세요? 길을 잃었어요.",
+   "note": "mi sono perso = 길을 잃었다",
+   "it_f": "Mi scusi, sa dov'è il teatro? Mi sono persa.",
+   "rd_f": "미 스꾸지, 싸 도베 일 떼아트로? 미 쏘노 뻬르싸.",
+   "ko_f": "실례합니다, 극장이 어디 있는지 아세요? 길을 잃었어요.",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "scusi",
+     "scusare",
+     ""
+    ],
+    [
+     "sa",
+     "sapere",
+     ""
+    ],
+    [
+     "dov",
+     "dove",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "teatro",
+     "teatro",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "perso",
+     "perdere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Il teatro comunale? È qui vicino, ma la strada è un po' strana.",
+   "rd": "일 떼아트로 꼬무날레? 에 뀌 비치노, 마 라 스트라다 에 운 뽀 스트라나.",
+   "ko": "시립 극장? 바로 근처인데, 길이 좀 이상해요.",
+   "note": "qui vicino = 이 근처",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "teatro",
+     "teatro",
+     ""
+    ],
+    [
+     "comunale",
+     "comunale",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "vicino",
+     "vicino",
+     ""
+    ],
+    [
+     "strada",
+     "strada",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "po",
+     "poco",
+     ""
+    ],
+    [
+     "strana",
+     "strano",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Ho guardato il telefono tre volte, ma niente.",
+   "rd": "오 구아르다또 일 뗄레포노 트레 볼떼, 마 니엔떼.",
+   "ko": "휴대폰을 세 번이나 봤는데, 소용없어요.",
+   "note": "ma niente = 그래도 안 돼요",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "guardato",
+     "guardare",
+     ""
+    ],
+    [
+     "telefono",
+     "telefono",
+     ""
+    ],
+    [
+     "volte",
+     "volta",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Il telefono qui non serve. Le strade sono troppo antiche.",
+   "rd": "일 뗄레포노 뀌 논 쎄르베. 레 스트라데 쏘노 트로뽀 안띠께.",
+   "ko": "여기선 휴대폰 소용없어요. 길이 너무 오래돼서.",
+   "note": "antico = 오래된",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "telefono",
+     "telefono",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "serve",
+     "servire",
+     ""
+    ],
+    [
+     "strade",
+     "strada",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "troppo",
+     "troppo",
+     ""
+    ],
+    [
+     "antiche",
+     "antico",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Allora come ci arrivo? Lo spettacolo comincia alle otto.",
+   "rd": "알로라 꼬메 치 아리보? 로 스뻬따꼴로 꼬민챠 알레 오또.",
+   "ko": "그럼 어떻게 가죠? 공연이 여덟 시에 시작해요.",
+   "note": "come ci arrivo = 거기 어떻게 가요",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "arrivo",
+     "arrivo",
+     ""
+    ],
+    [
+     "spettacolo",
+     "spettacolo",
+     ""
+    ],
+    [
+     "comincia",
+     "cominciare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Venga, l'accompagno io. Tanto devo passare di lì.",
+   "rd": "벵가, 라꼼빠뇨 이오. 딴또 데보 빠싸레 디 리.",
+   "ko": "따라와요, 내가 데려다줄게요. 어차피 그쪽으로 가야 해요.",
+   "note": "l'accompagno = 데려다줄게요",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "venga",
+     "venire",
+     ""
+    ],
+    [
+     "accompagno",
+     "accompagno",
+     ""
+    ],
+    [
+     "tanto",
+     "tanto",
+     ""
+    ],
+    [
+     "devo",
+     "dovere",
+     ""
+    ],
+    [
+     "passare",
+     "passare",
+     ""
+    ],
+    [
+     "lì",
+     "lì",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Davvero? Non vorrei disturbarla.",
+   "rd": "다베로? 논 보레이 디스뚜르바를라.",
+   "ko": "정말요? 폐 끼치고 싶지 않은데요.",
+   "note": "non vorrei = ~하고 싶지 않은데요(조건법)",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "davvero",
+     "davvero",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "vorrei",
+     "volere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Ma quale disturbo! Faccio due passi, mi fa bene.",
+   "rd": "마 꽐레 디스뚜르보! 파쵸 두에 빠씨, 미 파 베네.",
+   "ko": "폐는 무슨! 좀 걷는 거죠, 나한테도 좋아요.",
+   "note": "fare due passi = 좀 걷다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "disturbo",
+     "disturbo",
+     ""
+    ],
+    [
+     "faccio",
+     "fare",
+     ""
+    ],
+    [
+     "passi",
+     "passo",
+     ""
+    ],
+    [
+     "fa",
+     "fare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "È gentilissimo. Lei abita in questa zona?",
+   "rd": "에 젠띨리씨모. 레이 아비따 인 꿰스따 쪼나?",
+   "ko": "정말 친절하세요. 이 동네 사세요?",
+   "note": "zona = 동네",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "gentilissimo",
+     "gentile",
+     ""
+    ],
+    [
+     "abita",
+     "abitare",
+     ""
+    ],
+    [
+     "zona",
+     "zona",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Da sempre. Conosco ogni muro, ogni gatto.",
+   "rd": "다 쎔프레. 꼬노스꼬 오니 무로, 오니 가또.",
+   "ko": "평생요. 담벼락 하나, 고양이 한 마리까지 다 알아요.",
+   "note": "da sempre = 늘, 평생",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "sempre",
+     "sempre",
+     ""
+    ],
+    [
+     "conosco",
+     "conoscere",
+     ""
+    ],
+    [
+     "muro",
+     "muro",
+     ""
+    ],
+    [
+     "gatto",
+     "gatto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "E sa anche cosa danno stasera al teatro?",
+   "rd": "에 싸 안께 꼬자 단노 스따제라 알 떼아트로?",
+   "ko": "오늘 밤 극장에서 뭐 하는지도 아세요?",
+   "note": "cosa danno = 뭘 상연해요",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "sa",
+     "sapere",
+     ""
+    ],
+    [
+     "anche",
+     "anche",
+     ""
+    ],
+    [
+     "danno",
+     "dare",
+     ""
+    ],
+    [
+     "stasera",
+     "stasera",
+     ""
+    ],
+    [
+     "teatro",
+     "teatro",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Mia moglie ci va stasera. Dice che è divertente.",
+   "rd": "미아 몰리에 치 바 스따제라. 디체 께 에 디베르뗀떼.",
+   "ko": "아내가 오늘 밤 거기 가요. 재밌대요.",
+   "note": "divertente = 재미있는",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "moglie",
+     "moglie",
+     ""
+    ],
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "stasera",
+     "stasera",
+     ""
+    ],
+    [
+     "dice",
+     "dire",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "divertente",
+     "divertente",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "it": "E lei non ci va con sua moglie?",
+   "rd": "에 레이 논 치 바 꼰 쑤아 몰리에?",
+   "ko": "같이 안 가세요?",
+   "note": "ci va = 거기 가요",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "moglie",
+     "moglie",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "it": "Io? Ci sono andato l'anno scorso. Ho dormito tutto il tempo.",
+   "rd": "이오? 치 쏘노 안다또 란노 스꼬르쏘. 오 도르미또 뚜또 일 뗌뽀.",
+   "ko": "나요? 작년에 가 봤어요. 내내 잤지 뭐예요.",
+   "note": "l'anno scorso = 작년",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "andato",
+     "andare",
+     ""
+    ],
+    [
+     "anno",
+     "anno",
+     ""
+    ],
+    [
+     "scorso",
+     "scorso",
+     ""
+    ],
+    [
+     "ho",
+     "ho",
+     ""
+    ],
+    [
+     "dormito",
+     "dormire",
+     ""
+    ],
+    [
+     "tempo",
+     "tempo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

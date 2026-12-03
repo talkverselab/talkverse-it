@@ -1,0 +1,477 @@
+{
+ "id": "l2_p3_09",
+ "region": "R2",
+ "island": "friends",
+ "kind": "shadow",
+ "level": "L2",
+ "part": 3,
+ "title": "풋살장의 구멍",
+ "emoji": "⚽",
+ "scene": "저녁, 셰어하우스 현관. 루카가 풋살 한 자리가 비었다며 학습자를 끌고 간다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Luca"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Sono assolutamente inutile.",
+  "Ci manca uno, dai.",
+  "Tu pensi a difendere, io ad attaccare.",
+  "È solo un gioco.",
+  "Sono tornato a casa a pezzi.",
+  "Non ti buttare giù prima di cominciare!"
+ ],
+ "key_expressions": [
+  {
+   "it": "Sono assolutamente inutile.",
+   "def_it": "non so fare proprio niente di buono",
+   "ko": "난 정말 아무 쓸모 없어.",
+   "turn": 2
+  },
+  {
+   "it": "Ci manca uno, dai.",
+   "def_it": "siamo uno in meno, abbiamo bisogno di te",
+   "ko": "한 명 모자라, 좀 와.",
+   "turn": 3
+  },
+  {
+   "it": "Tu pensi a difendere, io ad attaccare.",
+   "def_it": "tu resti dietro, io vado avanti",
+   "ko": "넌 수비, 난 공격.",
+   "turn": 5
+  },
+  {
+   "it": "È solo un gioco.",
+   "def_it": "non è una cosa seria, non preoccuparti",
+   "ko": "그냥 게임이잖아.",
+   "turn": 9
+  },
+  {
+   "it": "Sono tornato a casa a pezzi.",
+   "def_it": "sono tornato stanchissimo",
+   "ko": "완전 녹초가 돼서 집에 왔어.",
+   "turn": 10
+  },
+  {
+   "it": "Non ti buttare giù prima di cominciare!",
+   "def_it": "non diventare triste senza provare",
+   "ko": "시작도 전에 기죽지 마!",
+   "turn": 11
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "{name}, stasera vuoi giocare con noi a calcetto?",
+   "rd": "{name}, 스따제라 부오이 조까레 꼰 노이 아 깔체또?",
+   "ko": "{name}, 오늘 저녁에 우리랑 풋살 할래?",
+   "note": "calcetto = 풋살",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "stasera",
+     "stasera",
+     ""
+    ],
+    [
+     "vuoi",
+     "volere",
+     ""
+    ],
+    [
+     "giocare",
+     "giocare",
+     ""
+    ],
+    [
+     "calcetto",
+     "calcetto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Io? In campo sono assolutamente inutile.",
+   "rd": "이오? 인 깜뽀 쏘노 아쏠루따멘떼 이누띨레.",
+   "ko": "내가? 난 경기장에선 정말 아무 쓸모 없어.",
+   "note": "campo = 경기장",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "campo",
+     "campo",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "assolutamente",
+     "assolutamente",
+     ""
+    ],
+    [
+     "inutile",
+     "inutile",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Ma va'! Ci manca uno, dai.",
+   "rd": "마 바! 치 만까 우노, 다이.",
+   "ko": "에이! 한 명 모자라, 좀 와.",
+   "note": "ci manca uno = 한 명이 모자라다",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "manca",
+     "mancare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Va bene. Ma chi è il capitano?",
+   "rd": "바 베네. 마 끼 에 일 까삐따노?",
+   "ko": "알았어. 근데 주장은 누구야?",
+   "note": "capitano = 주장",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "capitano",
+     "capitano",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Io, chiaro. Tu pensi a difendere, io ad attaccare.",
+   "rd": "이오, 끼아로. 뚜 뻰씨 아 디펜데레, 이오 아드 아따까레.",
+   "ko": "나지, 당연히. 넌 수비, 난 공격.",
+   "note": "difendere = 막다 / attaccare = 공격하다",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "chiaro",
+     "chiaro",
+     ""
+    ],
+    [
+     "pensi",
+     "pensare",
+     ""
+    ],
+    [
+     "difendere",
+     "difendere",
+     ""
+    ],
+    [
+     "attaccare",
+     "attaccare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Ho paura di colpire la palla con la faccia.",
+   "rd": "오 빠우라 디 꼴삐레 라 빨라 꼰 라 파챠.",
+   "ko": "공을 얼굴로 받을까 봐 겁나.",
+   "note": "colpire = 치다, 맞히다",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "paura",
+     "paura",
+     ""
+    ],
+    [
+     "colpire",
+     "colpire",
+     ""
+    ],
+    [
+     "palla",
+     "palla",
+     ""
+    ],
+    [
+     "faccia",
+     "faccia",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Meglio! Così fai paura ai nemici.",
+   "rd": "멜리오! 꼬지 파이 빠우라 아이 네미치.",
+   "ko": "더 좋지! 그럼 적들이 겁먹잖아.",
+   "note": "nemico = 적",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "meglio",
+     "meglio",
+     ""
+    ],
+    [
+     "così",
+     "così",
+     ""
+    ],
+    [
+     "fai",
+     "fare",
+     ""
+    ],
+    [
+     "paura",
+     "paura",
+     ""
+    ],
+    [
+     "nemici",
+     "nemico",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Sono grossi, gli altri?",
+   "rd": "쏘노 그로씨, 리 알트리?",
+   "ko": "상대 팀 애들 덩치 커?",
+   "note": "grosso = 덩치 큰",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "grossi",
+     "grosso",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Un po'. Ma è solo un gioco, tranquillo.",
+   "it_f": "Un po'. Ma è solo un gioco, tranquilla.",
+   "rd": "운 뽀. 마 에 쏠로 운 조꼬, 트란뀔로.",
+   "rd_f": "운 뽀. 마 에 쏠로 운 조꼬, 트란뀔라.",
+   "ko": "좀. 근데 그냥 게임이잖아, 걱정 마.",
+   "ko_f": "좀. 근데 그냥 게임이잖아, 걱정 마.",
+   "note": "gioco = 놀이, 게임",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "po",
+     "poco",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "solo",
+     "solo",
+     ""
+    ],
+    [
+     "gioco",
+     "gioco",
+     ""
+    ],
+    [
+     "tranquillo",
+     "tranquillo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "L'ultima volta sono tornato a casa a pezzi.",
+   "it_f": "L'ultima volta sono tornata a casa a pezzi.",
+   "rd": "룰띠마 볼따 쏘노 또르나또 아 까자 아 뻬찌.",
+   "rd_f": "룰띠마 볼따 쏘노 또르나따 아 까자 아 뻬찌.",
+   "ko": "지난번엔 완전 녹초가 돼서 집에 왔단 말이야.",
+   "ko_f": "지난번엔 완전 녹초가 돼서 집에 왔단 말이야.",
+   "note": "a pezzi = 녹초가 된",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "ultima",
+     "ultimo",
+     ""
+    ],
+    [
+     "volta",
+     "volta",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "tornato",
+     "tornare",
+     ""
+    ],
+    [
+     "casa",
+     "casa",
+     ""
+    ],
+    [
+     "pezzi",
+     "pezzo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Non ti buttare giù prima di cominciare!",
+   "rd": "논 띠 부따레 주 프리마 디 꼬민챠레!",
+   "ko": "시작도 전에 기죽지 마!",
+   "note": "buttarsi giù = 기죽다",
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "buttare",
+     "buttare",
+     ""
+    ],
+    [
+     "giù",
+     "giù",
+     ""
+    ],
+    [
+     "prima",
+     "prima",
+     ""
+    ],
+    [
+     "cominciare",
+     "cominciare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Ok. Il tempo di togliermi le scarpe buone.",
+   "rd": "오크. 일 뗌뽀 디 똘리에르미 레 스까르뻬 부오네.",
+   "ko": "알았어. 좋은 신발 벗을 시간만 줘.",
+   "note": "togliersi = 벗다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "ok",
+     "ok",
+     ""
+    ],
+    [
+     "tempo",
+     "tempo",
+     ""
+    ],
+    [
+     "scarpe",
+     "scarpa",
+     ""
+    ],
+    [
+     "buone",
+     "buono",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

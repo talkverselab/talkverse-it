@@ -1,0 +1,585 @@
+{
+ "id": "l3_p1_03",
+ "region": "R3",
+ "island": "survival",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 1,
+ "title": "섬으로 가는 배에서",
+ "emoji": "⛴️",
+ "scene": "여름 섬으로 가는 배에서 옆자리 여행자 사라와 이야기를 나눈다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Sara"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Siediti pure.",
+  "Come hai fatto a capirlo?",
+  "Ogni estate ci torno da lei.",
+  "Sembra un sogno.",
+  "Se vuoi, ti ci porto.",
+  "Non se ne perde uno."
+ ],
+ "key_expressions": [
+  {
+   "it": "Siediti pure.",
+   "def_it": "si dice per invitare qualcuno a sedersi senza problemi",
+   "ko": "편하게 앉아.",
+   "turn": 2
+  },
+  {
+   "it": "Come hai fatto a capirlo?",
+   "def_it": "si chiede quando qualcuno indovina una cosa",
+   "ko": "어떻게 알았어?",
+   "turn": 6
+  },
+  {
+   "it": "Ogni estate ci torno da lei.",
+   "def_it": "tutti gli anni d'estate vado di nuovo in quel posto",
+   "ko": "여름마다 거기 다시 가.",
+   "turn": 8
+  },
+  {
+   "it": "Sembra un sogno.",
+   "def_it": "è così bello che non sembra vero",
+   "ko": "꿈같다.",
+   "turn": 11
+  },
+  {
+   "it": "Se vuoi, ti ci porto.",
+   "def_it": "posso accompagnarti in quel posto",
+   "ko": "원하면 데려가 줄게.",
+   "turn": 12
+  },
+  {
+   "it": "Non se ne perde uno.",
+   "def_it": "non manca mai, va a tutti",
+   "ko": "하나도 안 빼먹어.",
+   "turn": 14
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Scusa, questo posto è libero? La nave è pienissima.",
+   "rd": "스꾸자, 꿰스또 뽀스또 에 리베로? 라 나베 에 삐에니씨마.",
+   "ko": "저기, 이 자리 비었어? 배가 완전 꽉 찼네.",
+   "note": "libero = 비어 있는",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "scusa",
+     "scusa",
+     ""
+    ],
+    [
+     "posto",
+     "posto",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "libero",
+     "libero",
+     ""
+    ],
+    [
+     "nave",
+     "nave",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "pienissima",
+     "pieno",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Sì, siediti pure. Vai anche tu sull'isola?",
+   "rd": "씨, 씨에디띠 뿌레. 바이 안께 뚜 쑬리졸라?",
+   "ko": "응, 앉아. 너도 섬에 가?",
+   "note": "siediti pure = 편하게 앉아",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "siediti",
+     "siedito",
+     ""
+    ],
+    [
+     "pure",
+     "pure",
+     ""
+    ],
+    [
+     "vai",
+     "andare",
+     ""
+    ],
+    [
+     "anche",
+     "anche",
+     ""
+    ],
+    [
+     "isola",
+     "isola",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Sì, per tre giorni. È la mia prima volta.",
+   "rd": "씨, 뻬르 트레 조르니. 에 라 미아 프리마 볼따.",
+   "ko": "응, 사흘 동안. 처음 가 보는 거야.",
+   "note": "la prima volta = 처음",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "giorni",
+     "giorno",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "prima",
+     "primo",
+     ""
+    ],
+    [
+     "volta",
+     "volta",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Allora sei fortunato. È il posto più bello del mondo.",
+   "rd": "알로라 쎄이 포르뚜나또. 에 일 뽀스또 삐우 벨로 델 몬도.",
+   "ko": "그럼 운 좋은 거야. 세상에서 제일 예쁜 곳이거든.",
+   "note": "fortunato = 운 좋은",
+   "it_f": "Allora sei fortunata. È il posto più bello del mondo.",
+   "rd_f": "알로라 쎄이 포르뚜나따. 에 일 뽀스또 삐우 벨로 델 몬도.",
+   "ko_f": "그럼 운 좋은 거야. 세상에서 제일 예쁜 곳이거든.",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "fortunato",
+     "fortunato",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "posto",
+     "posto",
+     ""
+    ],
+    [
+     "più",
+     "più",
+     ""
+    ],
+    [
+     "bello",
+     "bello",
+     ""
+    ],
+    [
+     "mondo",
+     "mondo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Lo dici perché ci sei nata?",
+   "rd": "로 디치 뻬르께 치 쎄이 나따?",
+   "ko": "거기서 태어나서 그렇게 말하는 거지?",
+   "note": "ci sei nata = 거기서 태어났다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "dici",
+     "dici",
+     ""
+    ],
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "nata",
+     "nascere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Ma come hai fatto a capirlo? Mia nonna abita lì.",
+   "rd": "마 꼬메 아이 파또 아 까삐를로? 미아 논나 아비따 리.",
+   "ko": "어떻게 알았어? 우리 할머니가 거기 사셔.",
+   "note": "come hai fatto a = 어떻게 ~했어",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "fatto",
+     "fare",
+     ""
+    ],
+    [
+     "nonna",
+     "nonna|nonno",
+     ""
+    ],
+    [
+     "abita",
+     "abitare",
+     ""
+    ],
+    [
+     "lì",
+     "lì",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Parli dell'isola come di una persona.",
+   "rd": "빠를리 델리졸라 꼬메 디 우나 뻬르쏘나.",
+   "ko": "섬 얘기를 무슨 사람 얘기하듯 하잖아.",
+   "note": "come di = ~처럼",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "parli",
+     "parlare",
+     ""
+    ],
+    [
+     "isola",
+     "isola",
+     ""
+    ],
+    [
+     "persona",
+     "persona",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Hai ragione. Ogni estate ci torno da lei.",
+   "rd": "아이 라조네. 오니 에스따떼 치 또르노 다 레이.",
+   "ko": "맞아. 여름마다 할머니한테 거기 다시 가.",
+   "note": "ci torno = 거기로 돌아가",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "ragione",
+     "ragione",
+     ""
+    ],
+    [
+     "estate",
+     "estate",
+     ""
+    ],
+    [
+     "torno",
+     "tornare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Cosa mi consiglieresti di vedere in tre giorni?",
+   "rd": "꼬자 미 꼰씰리에레스띠 디 베데레 인 트레 조르니?",
+   "ko": "사흘 동안 뭘 보면 좋을까?",
+   "note": "consiglieresti = 추천해 줄래(조건법)",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "consiglieresti",
+     "consiglieresti",
+     ""
+    ],
+    [
+     "vedere",
+     "vedere",
+     ""
+    ],
+    [
+     "giorni",
+     "giorno",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "La zona del porto vecchio. E la sera, il teatro sul mare.",
+   "rd": "라 쪼나 델 뽀르또 베끼오. 에 라 쎄라, 일 떼아트로 쑬 마레.",
+   "ko": "옛 항구 쪽. 그리고 저녁엔 바다 위 극장.",
+   "note": "zona = 지역, 쪽",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "zona",
+     "zona",
+     ""
+    ],
+    [
+     "porto",
+     "porto",
+     ""
+    ],
+    [
+     "vecchio",
+     "vecchio",
+     ""
+    ],
+    [
+     "sera",
+     "sera",
+     ""
+    ],
+    [
+     "teatro",
+     "teatro",
+     ""
+    ],
+    [
+     "mare",
+     "mare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Un teatro sul mare? Sembra un sogno.",
+   "rd": "운 떼아트로 쑬 마레? 쎔브라 운 쏘뇨.",
+   "ko": "바다 위 극장? 꿈같다.",
+   "note": "sembra un sogno = 꿈같다",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "teatro",
+     "teatro",
+     ""
+    ],
+    [
+     "mare",
+     "mare",
+     ""
+    ],
+    [
+     "sembra",
+     "sembrare",
+     ""
+    ],
+    [
+     "sogno",
+     "sogno",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "C'è uno spettacolo domani. Se vuoi, ti ci porto.",
+   "rd": "체 우노 스뻬따꼴로 도마니. 쎄 부오이, 띠 치 뽀르또.",
+   "ko": "내일 공연 있어. 원하면 데려가 줄게.",
+   "note": "ti ci porto = 너를 거기 데려가",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "spettacolo",
+     "spettacolo",
+     ""
+    ],
+    [
+     "domani",
+     "domani",
+     ""
+    ],
+    [
+     "vuoi",
+     "volere",
+     ""
+    ],
+    [
+     "porto",
+     "portare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "it": "Con piacere! Ma tua nonna non sarà gelosa?",
+   "rd": "꼰 삐아체레! 마 뚜아 논나 논 싸라 젤로자?",
+   "ko": "좋지! 근데 너희 할머니가 질투하시진 않을까?",
+   "note": "geloso = 질투하는",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "piacere",
+     "piacere",
+     ""
+    ],
+    [
+     "nonna",
+     "nonno",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "sarà",
+     "essere",
+     ""
+    ],
+    [
+     "gelosa",
+     "geloso",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "it": "Gelosa? Verrà con noi, figurati. Non se ne perde uno.",
+   "rd": "젤로자? 베라 꼰 노이, 피구라띠. 논 쎄 네 뻬르데 우노.",
+   "ko": "질투? 같이 오실걸, 무슨. 공연은 하나도 안 빼먹으셔.",
+   "note": "non se ne perde uno = 하나도 안 놓친다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "gelosa",
+     "geloso",
+     ""
+    ],
+    [
+     "verrà",
+     "venire",
+     ""
+    ],
+    [
+     "figurati",
+     "figurare",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "perde",
+     "perdere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

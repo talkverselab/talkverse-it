@@ -1,0 +1,556 @@
+{
+ "id": "l3_p3_07",
+ "region": "R3",
+ "island": "friends",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 3,
+ "title": "줄리아 깜짝 생일 파티 작전",
+ "emoji": "🎉",
+ "scene": "키아라와 줄리아의 깜짝 파티를 준비하는데, 하필 그때 줄리아에게서 전화가 온다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chiara",
+  "C": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Il dolce l'hai ordinato?",
+  "Ci penso io.",
+  "Non potevi inventare qualcosa di meglio?",
+  "Mi sta chiamando Giulia!",
+  "Sto facendo la spesa.",
+  "Ma perché hai quella voce strana?"
+ ],
+ "key_expressions": [
+  {
+   "it": "Il dolce l'hai ordinato?",
+   "def_it": "si chiede se qualcuno ha già prenotato la torta",
+   "ko": "케이크 주문했어?",
+   "turn": 1
+  },
+  {
+   "it": "Ci penso io.",
+   "def_it": "me ne occupo io, non ti preoccupare",
+   "ko": "내가 알아서 할게.",
+   "turn": 5
+  },
+  {
+   "it": "Non potevi inventare qualcosa di meglio?",
+   "def_it": "la tua idea non è molto credibile",
+   "ko": "더 나은 거 지어낼 수 없었어?",
+   "turn": 6
+  },
+  {
+   "it": "Mi sta chiamando Giulia!",
+   "def_it": "il telefono suona ed è lei",
+   "ko": "줄리아한테서 전화 와!",
+   "turn": 8
+  },
+  {
+   "it": "Sto facendo la spesa.",
+   "def_it": "sono al negozio a comprare da mangiare",
+   "ko": "장 보는 중이야.",
+   "turn": 12
+  },
+  {
+   "it": "Ma perché hai quella voce strana?",
+   "def_it": "la tua voce non sembra normale, cosa succede?",
+   "ko": "목소리가 왜 그래?",
+   "turn": 11
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Allora, abbiamo organizzato tutto? Il dolce l'hai ordinato?",
+   "rd": "알로라, 아비아모 오르가니짜또 뚜또? 일 돌체 라이 오르디나또?",
+   "ko": "자, 다 준비됐지? 케이크 주문했어?",
+   "note": "organizzare = 준비하다, 계획하다",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "abbiamo",
+     "avere",
+     ""
+    ],
+    [
+     "organizzato",
+     "organizzare",
+     ""
+    ],
+    [
+     "dolce",
+     "dolce",
+     ""
+    ],
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "ordinato",
+     "ordinare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Sì, passo a prenderlo domani alle sei.",
+   "rd": "씨, 빠쏘 아 프렌데를로 도마니 알레 쎄이.",
+   "ko": "응, 내일 여섯 시에 찾으러 가.",
+   "note": "passare a prendere = 찾으러 가다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "passo",
+     "passare",
+     ""
+    ],
+    [
+     "domani",
+     "domani",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Perfetto. Gli altri arriveranno alle otto. Lei alle otto e mezza.",
+   "rd": "뻬르페또. 리 알트리 아리베란노 알레 오또. 레이 알레 오또 에 메짜.",
+   "ko": "좋아. 다른 애들은 여덟 시에 올 거고. 줄리아는 여덟 시 반.",
+   "note": "arriveranno = 도착할 거야(미래)",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "perfetto",
+     "perfetto",
+     ""
+    ],
+    [
+     "arriveranno",
+     "arrivare",
+     ""
+    ],
+    [
+     "mezza",
+     "mezzo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "E come la portiamo qui senza farle capire niente?",
+   "rd": "에 꼬메 라 뽀르띠아모 뀌 쎈짜 파를레 까삐레 니엔떼?",
+   "ko": "근데 눈치 못 채게 어떻게 여기로 데려와?",
+   "note": "senza farle capire = 눈치 못 채게",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "portiamo",
+     "portare",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "capire",
+     "capire",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Ci penso io. Le dirò che mi sono rotta un dito.",
+   "rd": "치 뻰쏘 이오. 레 디로 께 미 쏘노 로따 운 디또.",
+   "ko": "그건 내가 알아서 할게. 손가락이 부러졌다고 할 거야.",
+   "note": "ci penso io = 내가 알아서 할게",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "penso",
+     "pensare",
+     ""
+    ],
+    [
+     "dirò",
+     "dire",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "rotta",
+     "rotta",
+     ""
+    ],
+    [
+     "dito",
+     "dito",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Un dito rotto? Non potevi inventare qualcosa di meglio?",
+   "rd": "운 디또 로또? 논 뽀떼비 인벤따레 꽐꼬자 디 멜리오?",
+   "ko": "손가락 부러졌다고? 더 나은 거 지어낼 수 없었어?",
+   "note": "inventare = 지어내다",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "dito",
+     "dito",
+     ""
+    ],
+    [
+     "rotto",
+     "rotto",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "potevi",
+     "potevi",
+     ""
+    ],
+    [
+     "inventare",
+     "inventare",
+     ""
+    ],
+    [
+     "meglio",
+     "meglio",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Fidati. Sono un'artista, so recitare.",
+   "rd": "피다띠. 쏘노 우나르띠스따, 쏘 레치따레.",
+   "ko": "믿어 봐. 나 예술가야, 연기 좀 해.",
+   "note": "recitare = 연기하다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "fidati",
+     "fidare",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "artista",
+     "artista",
+     ""
+    ],
+    [
+     "so",
+     "sapere",
+     ""
+    ],
+    [
+     "recitare",
+     "recitare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Aspetta, mi sta chiamando Giulia! Cosa faccio?",
+   "rd": "아스뻬따, 미 스따 끼아만도 줄리아! 꼬자 파쵸?",
+   "ko": "잠깐, 줄리아한테서 전화 와! 어떡해?",
+   "note": "cosa faccio = 어떡해",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "aspetta",
+     "aspettare",
+     ""
+    ],
+    [
+     "sta",
+     "stare",
+     ""
+    ],
+    [
+     "chiamando",
+     "chiamare",
+     ""
+    ],
+    [
+     "faccio",
+     "fare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Rispondi, ma stai calmo!",
+   "rd": "리스뽄디, 마 스따이 깔모!",
+   "ko": "받아, 근데 침착해!",
+   "note": "stai calmo = 침착해",
+   "it_f": "Rispondi, ma stai calma!",
+   "rd_f": "리스뽄디, 마 스따이 깔마!",
+   "ko_f": "받아, 근데 침착해!",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "rispondi",
+     "rispondi",
+     ""
+    ],
+    [
+     "stai",
+     "stare",
+     ""
+    ],
+    [
+     "calmo",
+     "calmo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Pronto, Giulia? Ciao! Tutto bene?",
+   "rd": "프론또, 줄리아? 챠오! 뚜또 베네?",
+   "ko": "여보세요, 줄리아? 안녕! 잘 지내?",
+   "note": "tutto bene = 잘 지내",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "pronto",
+     "pronto",
+     ""
+    ],
+    [
+     "ciao",
+     "ciao",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "it": "Ciao! Ma perché hai quella voce strana? Sei con qualcuno?",
+   "rd": "챠오! 마 뻬르께 아이 꿸라 보체 스트라나? 쎄이 꼰 꽐꾸노?",
+   "ko": "안녕! 근데 목소리가 왜 그래? 누구랑 있어?",
+   "note": "voce strana = 이상한 목소리",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "ciao",
+     "ciao",
+     ""
+    ],
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "voce",
+     "voce",
+     ""
+    ],
+    [
+     "strana",
+     "strano",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "No, no! Sono in un negozio. Sto facendo la spesa.",
+   "rd": "노, 노! 쏘노 인 운 네고찌오. 스또 파첸도 라 스뻬자.",
+   "ko": "아니, 아니! 가게야. 장 보는 중이야.",
+   "note": "fare la spesa = 장 보다",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "negozio",
+     "negozio",
+     ""
+    ],
+    [
+     "sto",
+     "stare",
+     ""
+    ],
+    [
+     "facendo",
+     "fare",
+     ""
+    ],
+    [
+     "spesa",
+     "spesa",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "it": "Ah sì? Ma io sento la voce di Chiara.",
+   "rd": "아 씨? 마 이오 쎈또 라 보체 디 끼아라.",
+   "ko": "아 그래? 근데 키아라 목소리가 들리는데.",
+   "note": "sentire = 들리다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "sento",
+     "sentire",
+     ""
+    ],
+    [
+     "voce",
+     "voce",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "it": "Ah, sì! È qui con me. Si è rotta un dito, poverina.",
+   "rd": "아, 씨! 에 뀌 꼰 메. 씨 에 로따 운 디또, 뽀베리나.",
+   "ko": "아, 맞다! 나랑 같이 있어. 손가락이 부러졌대, 불쌍하게.",
+   "note": "si è rotta = 부러졌다(재귀 근과거)",
+   "emotion": "flustered",
+   "segs": [
+    [
+     "flustered",
+     "Ah, sì! È qui con me."
+    ],
+    [
+     "sad",
+     "Si è rotta un dito, poverina."
+    ]
+   ],
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "rotta",
+     "rotta",
+     ""
+    ],
+    [
+     "dito",
+     "dito",
+     ""
+    ],
+    [
+     "poverina",
+     "poverino",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

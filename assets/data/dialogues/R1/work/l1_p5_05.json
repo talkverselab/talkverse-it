@@ -1,0 +1,376 @@
+{
+ "id": "l1_p5_05",
+ "region": "R1",
+ "island": "work",
+ "kind": "shadow",
+ "level": "L1",
+ "part": 5,
+ "title": "바 아르바이트 첫날",
+ "emoji": "☕",
+ "scene": "마르코의 바, 학습자가 아르바이트 첫날 카운터 뒤에 선다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marco"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Più o meno.",
+  "Ho un po' di paura.",
+  "Niente paura.",
+  "E allora? Fallo tu!",
+  "Certo. Piano piano, così.",
+  "Allora ne faccio un altro!"
+ ],
+ "key_expressions": [
+  {
+   "it": "Più o meno.",
+   "def_it": "non bene e non male",
+   "ko": "그럭저럭.",
+   "turn": 2
+  },
+  {
+   "it": "Ho un po' di paura.",
+   "def_it": "sono un po' preoccupato",
+   "ko": "좀 무서워.",
+   "turn": 2
+  },
+  {
+   "it": "Niente paura.",
+   "def_it": "non avere paura",
+   "ko": "걱정 마.",
+   "turn": 3
+  },
+  {
+   "it": "E allora? Fallo tu!",
+   "def_it": "tocca a te farlo",
+   "ko": "그래서? 네가 만들어!",
+   "turn": 5
+  },
+  {
+   "it": "Certo. Piano piano, così.",
+   "def_it": "piano piano = senza correre",
+   "ko": "당연하지. 천천히, 이렇게.",
+   "turn": 7
+  },
+  {
+   "it": "Allora ne faccio un altro!",
+   "def_it": "ne preparo ancora uno",
+   "ko": "그럼 하나 더 만들게!",
+   "turn": 10
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Allora, sei pronto per il primo giorno?",
+   "rd": "알로라, 쎄이 프론또 뻬르 일 프리모 조르노?",
+   "ko": "그래서, 첫날 준비됐어?",
+   "note": "pronto = 준비된",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "pronto",
+     "pronto",
+     ""
+    ],
+    [
+     "primo",
+     "primo",
+     ""
+    ],
+    [
+     "giorno",
+     "giorno",
+     ""
+    ]
+   ],
+   "it_f": "Allora, sei pronta per il primo giorno?",
+   "rd_f": "알로라, 쎄이 프론따 뻬르 일 프리모 조르노?",
+   "ko_f": "그래서, 첫날 준비됐어?",
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Più o meno. Ho un po' di paura.",
+   "rd": "삐우 오 메노. 오 운 뽀 디 빠우라.",
+   "ko": "그럭저럭. 좀 무서워.",
+   "note": "più o meno = 그럭저럭",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "più",
+     "più",
+     ""
+    ],
+    [
+     "meno",
+     "meno",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "po",
+     "poco",
+     ""
+    ],
+    [
+     "paura",
+     "paura",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Niente paura. Guarda me.",
+   "rd": "니엔떼 빠우라. 구아르다 메.",
+   "ko": "걱정 마. 나 봐.",
+   "note": "niente paura = 겁먹지 마",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "paura",
+     "paura",
+     ""
+    ],
+    [
+     "guarda",
+     "guardare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Ok. Il signore là vuole un caffè.",
+   "rd": "오크. 일 씨뇨레 라 부올레 운 까페.",
+   "ko": "알았어. 저기 아저씨가 커피 달래.",
+   "note": "il signore = 아저씨, 남자 손님",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "ok",
+     "ok",
+     ""
+    ],
+    [
+     "signore",
+     "signore",
+     ""
+    ],
+    [
+     "là",
+     "là",
+     ""
+    ],
+    [
+     "vuole",
+     "volere",
+     ""
+    ],
+    [
+     "caffè",
+     "caffè",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "E allora? Fallo tu!",
+   "rd": "에 알로라? 팔로 뚜!",
+   "ko": "그래서? 네가 만들어!",
+   "note": "fallo tu = 네가 해",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "fallo",
+     "fallo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Io? Adesso? Subito?",
+   "rd": "이오? 아데쏘? 쑤비또?",
+   "ko": "나? 지금? 바로?",
+   "note": "subito = 바로",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "adesso",
+     "adesso",
+     ""
+    ],
+    [
+     "subito",
+     "subito",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Certo. Piano piano, così.",
+   "rd": "체르또. 삐아노 삐아노, 꼬지.",
+   "ko": "당연하지. 천천히, 이렇게.",
+   "note": "piano piano = 천천히",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "certo",
+     "certo",
+     ""
+    ],
+    [
+     "piano",
+     "piano",
+     ""
+    ],
+    [
+     "piano",
+     "piano",
+     ""
+    ],
+    [
+     "così",
+     "così",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Ecco... com'è?",
+   "rd": "에꼬... 꼬메?",
+   "ko": "자... 어때?",
+   "note": "com'è = 어때",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "ecco",
+     "ecco",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Mmm... il signore è ancora vivo. Bravo!",
+   "rd": "믐... 일 씨뇨레 에 안꼬라 비보. 브라보!",
+   "ko": "음... 손님 아직 살아 계시네. 잘했어!",
+   "note": "ancora vivo = 아직 살아 있다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "mmm",
+     "mmm",
+     ""
+    ],
+    [
+     "signore",
+     "signore",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "ancora",
+     "ancora",
+     ""
+    ],
+    [
+     "vivo",
+     "vivo",
+     ""
+    ],
+    [
+     "bravo",
+     "bravo",
+     ""
+    ]
+   ],
+   "it_f": "Mmm... il signore è ancora vivo. Brava!",
+   "rd_f": "믐... 일 씨뇨레 에 안꼬라 비보. 브라바!",
+   "ko_f": "음... 손님 아직 살아 계시네. 잘했어!",
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Allora ne faccio un altro!",
+   "rd": "알로라 네 파쵸 운 알트로!",
+   "ko": "그럼 하나 더 만들게!",
+   "note": "ne faccio un altro = 하나 더 만들게",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "faccio",
+     "fare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

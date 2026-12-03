@@ -1,0 +1,339 @@
+{
+ "id": "l1_p4_03",
+ "free": true,
+ "region": "R1",
+ "island": "culture",
+ "kind": "shadow",
+ "level": "L1",
+ "part": 4,
+ "title": "영화 보러 갈래?",
+ "emoji": "🎬",
+ "scene": "저녁 약속 전, 줄리아가 영화를 보자고 전화한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "{name}, ti va un film questa sera?",
+  "Dai, ti piacerà, vedrai.",
+  "A che ora?",
+  "Ci vediamo lì?",
+  "Prendo io i posti.",
+  "Però se piangi, non ti conosco."
+ ],
+ "key_expressions": [
+  {
+   "it": "{name}, ti va un film questa sera?",
+   "def_it": "ti va = hai voglia di",
+   "ko": "오늘 저녁에 영화 볼래?",
+   "turn": 1
+  },
+  {
+   "it": "Dai, ti piacerà, vedrai.",
+   "def_it": "sono sicura che ti piace, lo vedi tu stesso",
+   "ko": "에이, 좋아할 거야, 두고 봐.",
+   "turn": 5
+  },
+  {
+   "it": "A che ora?",
+   "def_it": "si usa per chiedere l'ora di un appuntamento",
+   "ko": "몇 시에?",
+   "turn": 6
+  },
+  {
+   "it": "Ci vediamo lì?",
+   "def_it": "ci troviamo in quel posto",
+   "ko": "거기서 볼까?",
+   "turn": 7
+  },
+  {
+   "it": "Prendo io i posti.",
+   "def_it": "penso io a trovare due posti",
+   "ko": "자리는 내가 잡을게.",
+   "turn": 8
+  },
+  {
+   "it": "Però se piangi, non ti conosco.",
+   "def_it": "per scherzo: faccio finta di non essere con te",
+   "ko": "근데 너 울면 나 너 모르는 사람이다.",
+   "turn": 10
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "{name}, ti va un film questa sera?",
+   "rd": "{name}, 띠 바 운 필름 꿰스따 쎄라?",
+   "ko": "{name}, 오늘 저녁에 영화 볼래?",
+   "note": "ti va ~? = ~ 할래?",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "film",
+     "film",
+     ""
+    ],
+    [
+     "sera",
+     "sera",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Sì, dai! Che film?",
+   "rd": "씨, 다이! 께 필름?",
+   "ko": "좋아! 무슨 영화?",
+   "note": "dai = 좋아, 그래(맞장구)",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "film",
+     "film",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Una storia d'amore. Molto bella.",
+   "rd": "우나 스또리아 다모레. 몰또 벨라.",
+   "ko": "사랑 이야기야. 엄청 좋대.",
+   "note": "storia d'amore = 사랑 이야기",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "storia",
+     "storia",
+     ""
+    ],
+    [
+     "amore",
+     "amore",
+     ""
+    ],
+    [
+     "molto",
+     "molto",
+     ""
+    ],
+    [
+     "bella",
+     "bello",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Ancora una storia d'amore?",
+   "rd": "안꼬라 우나 스또리아 다모레?",
+   "ko": "또 사랑 이야기야?",
+   "note": "ancora = 또",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "ancora",
+     "ancora",
+     ""
+    ],
+    [
+     "storia",
+     "storia",
+     ""
+    ],
+    [
+     "amore",
+     "amore",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Dai, ti piacerà, vedrai.",
+   "rd": "다이, 띠 삐아체라, 베드라이.",
+   "ko": "에이, 좋아할 거야, 두고 봐.",
+   "note": "vedrai = 두고 봐, 보게 될 거야",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "piacerà",
+     "piacere",
+     ""
+    ],
+    [
+     "vedrai",
+     "vedere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Va bene. A che ora?",
+   "rd": "바 베네. 아 께 오라?",
+   "ko": "알았어. 몇 시에?",
+   "note": "a che ora = 몇 시에",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "ora",
+     "ora",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Alle nove. Ci vediamo lì?",
+   "rd": "알레 노베. 치 베디아모 리?",
+   "ko": "아홉 시. 거기서 볼까?",
+   "note": "ci vediamo = 만나자",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "vediamo",
+     "vedere",
+     ""
+    ],
+    [
+     "lì",
+     "lì",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Ok. Prendo io i posti.",
+   "rd": "오크. 프렌도 이오 이 뽀스띠.",
+   "ko": "좋아. 자리는 내가 잡을게.",
+   "note": "prendere i posti = 자리를 잡다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "ok",
+     "ok",
+     ""
+    ],
+    [
+     "prendo",
+     "prendere",
+     ""
+    ],
+    [
+     "posti",
+     "posto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Bravo! E io porto qualcosa da mangiare.",
+   "rd": "브라보! 에 이오 뽀르또 꽐꼬자 다 만쟈레.",
+   "ko": "좋아! 난 먹을 거 가져갈게.",
+   "note": "qualcosa da mangiare = 먹을 것",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "bravo",
+     "bravo",
+     ""
+    ],
+    [
+     "porto",
+     "portare",
+     ""
+    ],
+    [
+     "mangiare",
+     "mangiare",
+     ""
+    ]
+   ],
+   "it_f": "Brava! E io porto qualcosa da mangiare.",
+   "rd_f": "브라바! 에 이오 뽀르또 꽐꼬자 다 만쟈레.",
+   "ko_f": "좋아! 난 먹을 거 가져갈게.",
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Però se piangi, non ti conosco.",
+   "rd": "뻬로 쎄 삐안지, 논 띠 꼬노스꼬.",
+   "ko": "근데 너 울면 나 너 모르는 사람이다.",
+   "note": "piangere = 울다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "però",
+     "però",
+     ""
+    ],
+    [
+     "piangi",
+     "piangi",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "conosco",
+     "conoscere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

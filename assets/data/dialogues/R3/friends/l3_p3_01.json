@@ -1,0 +1,653 @@
+{
+ "id": "l3_p3_01",
+ "region": "R3",
+ "island": "friends",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 3,
+ "title": "젤라토 가게에서 키아라를 소개받다",
+ "emoji": "🍦",
+ "scene": "줄리아가 단짝 키아라를 젤라토 가게에서 처음 소개해 준다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chiara",
+  "C": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Te ne ho parlato.",
+  "Finalmente ti conosco.",
+  "Non ci sono abituato.",
+  "Oggi mi consiglierai tu qualcosa di particolare.",
+  "Non crederle.",
+  "Mi fido di te."
+ ],
+ "key_expressions": [
+  {
+   "it": "Te ne ho parlato.",
+   "def_it": "ti ho già detto qualcosa di questa persona o cosa",
+   "ko": "내가 얘기했지.",
+   "turn": 1
+  },
+  {
+   "it": "Finalmente ti conosco.",
+   "def_it": "si dice quando si incontra una persona di cui si è sentito molto parlare",
+   "ko": "드디어 만났네.",
+   "turn": 2
+  },
+  {
+   "it": "Non ci sono abituato.",
+   "def_it": "questa cosa non è ancora normale per me",
+   "ko": "익숙하지 않을 뿐이야.",
+   "turn": 5
+  },
+  {
+   "it": "Oggi mi consiglierai tu qualcosa di particolare.",
+   "def_it": "chiedi all'altra persona di scegliere per te una cosa speciale",
+   "ko": "오늘은 네가 특별한 걸로 추천해 줘.",
+   "turn": 8
+  },
+  {
+   "it": "Non crederle.",
+   "def_it": "non devi credere a quello che dice lei",
+   "ko": "걔 말 믿지 마.",
+   "turn": 12
+  },
+  {
+   "it": "Mi fido di te.",
+   "def_it": "ti do la mia fiducia, decido di crederti",
+   "ko": "너 믿을게.",
+   "turn": 14
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "it": "Chiara, finalmente! Questo è {name}, te ne ho parlato.",
+   "rd": "끼아라, 피날멘떼! 꿰스또 에 {name}, 떼 네 오 빠를라또.",
+   "ko": "키아라, 드디어! 얘가 {name}이야, 내가 얘기했지.",
+   "note": "te ne ho parlato = 너한테 그 얘기 했다",
+   "it_f": "Chiara, finalmente! Questa è {name}, te ne ho parlato.",
+   "rd_f": "끼아라, 피날멘떼! 꿰스따 에 {name}, 떼 네 오 빠를라또.",
+   "ko_f": "키아라, 드디어! 얘가 {name}이야, 내가 얘기했지.",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "finalmente",
+     "finalmente",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "parlato",
+     "parlare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Ah, eccolo! Finalmente ti conosco. Giulia parla sempre di te.",
+   "rd": "아, 에꼴로! 피날멘떼 띠 꼬노스꼬. 줄리아 빠를라 쎔프레 디 떼.",
+   "ko": "아, 너구나! 드디어 만났네. 줄리아가 맨날 네 얘기 해.",
+   "note": "finalmente = 드디어",
+   "it_f": "Ah, eccola! Finalmente ti conosco. Giulia parla sempre di te.",
+   "rd_f": "아, 에꼴라! 피날멘떼 띠 꼬노스꼬. 줄리아 빠를라 쎔프레 디 떼.",
+   "ko_f": "아, 너구나! 드디어 만났네. 줄리아가 맨날 네 얘기 해.",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "eccolo",
+     "eccolo",
+     ""
+    ],
+    [
+     "finalmente",
+     "finalmente",
+     ""
+    ],
+    [
+     "conosco",
+     "conoscere",
+     ""
+    ],
+    [
+     "parla",
+     "parlare",
+     ""
+    ],
+    [
+     "sempre",
+     "sempre",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Spero bene! Piacere, Chiara.",
+   "rd": "스뻬로 베네! 삐아체레, 끼아라.",
+   "ko": "좋은 얘기면 좋겠다! 반가워, 키아라.",
+   "note": "spero bene = 좋은 얘기였으면",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "spero",
+     "sperare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "piacere",
+     "piacere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Solo cose belle, tranquillo. Però dicono che non ti piace il gelato.",
+   "rd": "쏠로 꼬제 벨레, 트란뀔로. 뻬로 디꼬노 께 논 띠 삐아체 일 젤라또.",
+   "ko": "좋은 얘기만, 걱정 마. 근데 너 젤라토 안 좋아한다며.",
+   "note": "dicono che = ~라던데",
+   "it_f": "Solo cose belle, tranquilla. Però dicono che non ti piace il gelato.",
+   "rd_f": "쏠로 꼬제 벨레, 트란뀔라. 뻬로 디꼬노 께 논 띠 삐아체 일 젤라또.",
+   "ko_f": "좋은 얘기만, 걱정 마. 근데 너 젤라토 안 좋아한다며.",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "solo",
+     "solo",
+     ""
+    ],
+    [
+     "cose",
+     "cosa",
+     ""
+    ],
+    [
+     "belle",
+     "bello",
+     ""
+    ],
+    [
+     "tranquillo",
+     "tranquillo",
+     ""
+    ],
+    [
+     "però",
+     "però",
+     ""
+    ],
+    [
+     "dicono",
+     "dire",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "piace",
+     "piacere",
+     ""
+    ],
+    [
+     "gelato",
+     "gelato",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Non è che non mi piace. Non ci sono abituato.",
+   "rd": "논 에 께 논 미 삐아체. 논 치 쏘노 아비뚜아또.",
+   "ko": "싫은 게 아니라. 익숙하지 않을 뿐이야.",
+   "note": "non ci sono abituato = 그거에 익숙하지 않다",
+   "it_f": "Non è che non mi piace. Non ci sono abituata.",
+   "rd_f": "논 에 께 논 미 삐아체. 논 치 쏘노 아비뚜아따.",
+   "ko_f": "싫은 게 아니라. 익숙하지 않을 뿐이야.",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "piace",
+     "piacere",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "abituato",
+     "abituare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Abituato? Io ne mangio tre al giorno, anche quando fa freddo.",
+   "rd": "아비뚜아또? 이오 네 만조 트레 알 조르노, 안께 꽌도 파 프레도.",
+   "ko": "익숙? 난 하루에 세 개 먹어, 추운 날에도.",
+   "note": "ne mangio tre = 세 개 먹어",
+   "it_f": "Abituata? Io ne mangio tre al giorno, anche quando fa freddo.",
+   "rd_f": "아비뚜아따? 이오 네 만조 트레 알 조르노, 안께 꽌도 파 프레도.",
+   "ko_f": "익숙? 난 하루에 세 개 먹어, 추운 날에도.",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "abituato",
+     "abituare",
+     ""
+    ],
+    [
+     "mangio",
+     "mangiare",
+     ""
+    ],
+    [
+     "giorno",
+     "giorno",
+     ""
+    ],
+    [
+     "anche",
+     "anche",
+     ""
+    ],
+    [
+     "fa",
+     "fare",
+     ""
+    ],
+    [
+     "freddo",
+     "freddo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "it": "È vero. Per lei un giorno senza gelato è un giorno perso.",
+   "rd": "에 베로. 뻬르 레이 운 조르노 쎈짜 젤라또 에 운 조르노 뻬르쏘.",
+   "ko": "진짜야. 얘한텐 젤라토 없는 날은 버린 날이야.",
+   "note": "perso = 잃어버린",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "vero",
+     "vero",
+     ""
+    ],
+    [
+     "giorno",
+     "giorno",
+     ""
+    ],
+    [
+     "gelato",
+     "gelato",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "giorno",
+     "giorno",
+     ""
+    ],
+    [
+     "perso",
+     "perso",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Allora oggi mi consiglierai tu qualcosa di particolare.",
+   "rd": "알로라 오찌 미 꼰씰리에라이 뚜 꽐꼬자 디 빠르띠꼴라레.",
+   "ko": "그럼 오늘은 네가 특별한 걸로 추천해 줘.",
+   "note": "consiglierai = 추천해 줄 거지(미래)",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "oggi",
+     "oggi",
+     ""
+    ],
+    [
+     "consiglierai",
+     "consiglierai",
+     ""
+    ],
+    [
+     "particolare",
+     "particolare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Con piacere! Prima regola: mai meno di due gusti.",
+   "rd": "꼰 삐아체레! 프리마 레골라: 마이 메노 디 두에 구스띠.",
+   "ko": "기꺼이! 첫 번째 규칙: 맛은 무조건 두 개 이상.",
+   "note": "regola = 규칙",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "piacere",
+     "piacere",
+     ""
+    ],
+    [
+     "prima",
+     "primo",
+     ""
+    ],
+    [
+     "regola",
+     "regola",
+     ""
+    ],
+    [
+     "mai",
+     "mai",
+     ""
+    ],
+    [
+     "meno",
+     "meno",
+     ""
+    ],
+    [
+     "gusti",
+     "gusto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "E se due gusti non vanno d'accordo?",
+   "rd": "에 쎄 두에 구스띠 논 반노 다꼬르도?",
+   "ko": "근데 두 맛이 안 어울리면?",
+   "note": "andare d'accordo = 잘 어울리다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "gusti",
+     "gusto",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "vanno",
+     "andare",
+     ""
+    ],
+    [
+     "accordo",
+     "accordo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Impossibile. Tutti i gusti stanno bene insieme. Esattamente come i colori.",
+   "rd": "임뽀씨빌레. 뚜띠 이 구스띠 스딴노 베네 인씨에메. 에자따멘떼 꼬메 이 꼴로리.",
+   "ko": "불가능해. 모든 맛은 다 어울려. 딱 색깔처럼.",
+   "note": "esattamente = 정확히, 딱",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "impossibile",
+     "impossibile",
+     ""
+    ],
+    [
+     "gusti",
+     "gusto",
+     ""
+    ],
+    [
+     "stanno",
+     "stare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "insieme",
+     "insieme",
+     ""
+    ],
+    [
+     "esattamente",
+     "esattamente",
+     ""
+    ],
+    [
+     "colori",
+     "colore",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "it": "Non crederle. L'ho vista mangiare il gelato col pane.",
+   "rd": "논 크레데를레. 로 비스따 만쟈레 일 젤라또 꼴 빠네.",
+   "ko": "믿지 마. 얘 젤라토를 빵이랑 먹는 것도 봤어.",
+   "note": "non crederle = 걔 말 믿지 마",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "vista",
+     "vedere",
+     ""
+    ],
+    [
+     "mangiare",
+     "mangiare",
+     ""
+    ],
+    [
+     "gelato",
+     "gelato",
+     ""
+    ],
+    [
+     "pane",
+     "pane",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "È una cosa siciliana! Lo sanno tutti!",
+   "rd": "에 우나 꼬자 씨칠리아나! 로 싼노 뚜띠!",
+   "ko": "그건 시칠리아식이야! 다 아는 거거든!",
+   "note": "siciliano = 시칠리아의",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "cosa",
+     "cosa",
+     ""
+    ],
+    [
+     "siciliana",
+     "siciliano",
+     ""
+    ],
+    [
+     "sanno",
+     "sapere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "it": "Va bene, mi fido di te. Due gusti, scegli tu.",
+   "rd": "바 베네, 미 피도 디 떼. 두에 구스띠, 셸리 뚜.",
+   "ko": "알았어, 너 믿을게. 두 가지, 네가 골라.",
+   "note": "mi fido di te = 너를 믿어",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "fido",
+     "fidare",
+     ""
+    ],
+    [
+     "gusti",
+     "gusto",
+     ""
+    ],
+    [
+     "scegli",
+     "scegliere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

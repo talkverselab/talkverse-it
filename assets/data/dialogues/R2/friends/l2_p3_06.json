@@ -1,0 +1,516 @@
+{
+ "id": "l2_p3_06",
+ "region": "R2",
+ "island": "friends",
+ "kind": "shadow",
+ "level": "L2",
+ "part": 3,
+ "title": "루카의 대형 사고",
+ "emoji": "🚓",
+ "scene": "저녁 무렵, 루카가 다급한 목소리로 전화를 걸어 온다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Luca"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Sono nei guai.",
+  "Che hai combinato questa volta?",
+  "Non ti arrestano mica per questo.",
+  "La situazione è grave.",
+  "Sbagliare è umano, ma tu sei un cretino!",
+  "Per caso hai duecento euro?"
+ ],
+ "key_expressions": [
+  {
+   "it": "Sono nei guai.",
+   "def_it": "dici che hai un problema serio",
+   "ko": "나 큰일 났어.",
+   "turn": 1
+  },
+  {
+   "it": "Che hai combinato questa volta?",
+   "def_it": "chiedi a un amico che errore ha fatto di nuovo",
+   "ko": "이번엔 또 무슨 짓을 했어?",
+   "turn": 2
+  },
+  {
+   "it": "Non ti arrestano mica per questo.",
+   "def_it": "dici che la cosa non è così seria per la polizia",
+   "ko": "그런 걸로 잡아가진 않아.",
+   "turn": 6
+  },
+  {
+   "it": "La situazione è grave.",
+   "def_it": "dici che il problema è serio",
+   "ko": "상황이 심각해.",
+   "turn": 7
+  },
+  {
+   "it": "Sbagliare è umano, ma tu sei un cretino!",
+   "def_it": "dici a un amico, quasi ridendo, che il suo errore è troppo stupido",
+   "ko": "실수는 누구나 하지만 넌 그냥 바보야!",
+   "turn": 10
+  },
+  {
+   "it": "Per caso hai duecento euro?",
+   "def_it": "chiedi dei soldi senza sembrare troppo diretto",
+   "ko": "혹시 이백 유로 있어?",
+   "turn": 11
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "{name}, sono nei guai. Guai seri.",
+   "rd": "{name}, 쏘노 네이 구아이. 구아이 쎄리.",
+   "ko": "{name}, 나 큰일 났어. 진짜 큰일.",
+   "note": "guaio = 곤란한 일",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "guai",
+     "guaio",
+     ""
+    ],
+    [
+     "guai",
+     "guaio",
+     ""
+    ],
+    [
+     "seri",
+     "serio",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Oddio, Luca. Che hai combinato questa volta?",
+   "rd": "오디오, 루까. 께 아이 꼼비나또 꿰스따 볼따?",
+   "ko": "아이고, 루카. 이번엔 또 무슨 짓을 했어?",
+   "note": "combinare = (일을) 저지르다",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "oddio",
+     "oddio",
+     ""
+    ],
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "combinato",
+     "combinare",
+     ""
+    ],
+    [
+     "volta",
+     "volta",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Ho preso l'auto di mio padre senza chiedere.",
+   "rd": "오 프레조 라우또 디 미오 빠드레 쎈짜 끼에데레.",
+   "ko": "아빠 차를 말도 없이 끌고 나왔어.",
+   "note": "auto = 자동차",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "preso",
+     "prendere",
+     ""
+    ],
+    [
+     "auto",
+     "auto",
+     ""
+    ],
+    [
+     "padre",
+     "padre",
+     ""
+    ],
+    [
+     "chiedere",
+     "chiedere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "E allora? Dov'è il problema?",
+   "rd": "에 알로라? 도베 일 프로블레마?",
+   "ko": "그래서? 뭐가 문제인데?",
+   "note": "e allora? = 그래서?",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "dov",
+     "dove",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "problema",
+     "problema",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Mi ha fermato un poliziotto. Non avevo i documenti!",
+   "rd": "미 아 페르마또 운 뽈리찌오또. 논 아베보 이 도꾸멘띠!",
+   "ko": "경찰이 날 세웠어. 신분증도 면허증도 없었어!",
+   "note": "documenti = 신분증, 서류",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "fermato",
+     "fermare",
+     ""
+    ],
+    [
+     "poliziotto",
+     "poliziotto",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "avevo",
+     "avere",
+     ""
+    ],
+    [
+     "documenti",
+     "documento",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Calmati. Non ti arrestano mica per questo.",
+   "rd": "깔마띠. 논 띠 아레스따노 미까 뻬르 꿰스또.",
+   "ko": "진정해. 그런 걸로 잡아가진 않아.",
+   "note": "mica = (부정 강조) 설마",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "calmati",
+     "calmato",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "arrestano",
+     "arrestare",
+     ""
+    ],
+    [
+     "mica",
+     "mica",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "No, ma la situazione è grave. Devo pagare duecento euro!",
+   "rd": "노, 마 라 씨뚜아찌오네 에 그라베. 데보 빠가레 두에첸또 에우로!",
+   "ko": "그건 아닌데 상황이 심각해. 이백 유로 내야 돼!",
+   "note": "grave = 심각한",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "situazione",
+     "situazione",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "grave",
+     "grave",
+     ""
+    ],
+    [
+     "devo",
+     "dovere",
+     ""
+    ],
+    [
+     "pagare",
+     "pagare",
+     ""
+    ],
+    [
+     "euro",
+     "euro",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Duecento euro? E tuo padre lo sa?",
+   "rd": "두에첸또 에우로? 에 뚜오 빠드레 로 싸?",
+   "ko": "이백 유로? 아버지는 아셔?",
+   "note": "lo sa = 그걸 안다",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "euro",
+     "euro",
+     ""
+    ],
+    [
+     "tuo",
+     "tuo",
+     ""
+    ],
+    [
+     "padre",
+     "padre",
+     ""
+    ],
+    [
+     "sa",
+     "sapere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Ancora no. Bisogna riportare l'auto prima di cena.",
+   "rd": "안꼬라 노. 비조냐 리뽀르따레 라우또 프리마 디 체나.",
+   "ko": "아직 몰라. 저녁 먹기 전에 차를 갖다 놔야 해.",
+   "note": "bisogna = ~해야 한다",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "ancora",
+     "ancora",
+     ""
+    ],
+    [
+     "bisogna",
+     "bisognare",
+     ""
+    ],
+    [
+     "riportare",
+     "riportare",
+     ""
+    ],
+    [
+     "auto",
+     "auto",
+     ""
+    ],
+    [
+     "prima",
+     "prima",
+     ""
+    ],
+    [
+     "cena",
+     "cena",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Sbagliare è umano, ma tu sei un cretino!",
+   "rd": "스발리아레 에 우마노, 마 뚜 쎄이 운 크레띠노!",
+   "ko": "실수는 누구나 하지만 넌 그냥 바보야!",
+   "note": "umano = 인간적인, 사람다운",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "sbagliare",
+     "sbagliare",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "umano",
+     "umano",
+     ""
+    ],
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "cretino",
+     "cretino",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Lo so. Senti… per caso hai duecento euro?",
+   "rd": "로 쏘. 쎈띠… 뻬르 까조 아이 두에첸또 에우로?",
+   "ko": "알아. 저기… 혹시 이백 유로 있어?",
+   "note": "per caso = 혹시",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "so",
+     "sapere",
+     ""
+    ],
+    [
+     "senti",
+     "sentire",
+     ""
+    ],
+    [
+     "caso",
+     "caso",
+     ""
+    ],
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "euro",
+     "euro",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Lo sapevo! Va bene, ma li voglio indietro presto.",
+   "rd": "로 싸뻬보! 바 베네, 마 리 볼리오 인디에트로 프레스또.",
+   "ko": "그럴 줄 알았어! 알았어, 대신 빨리 갚아.",
+   "note": "indietro = 돌려받는",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "sapevo",
+     "sapere",
+     ""
+    ],
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "voglio",
+     "volere",
+     ""
+    ],
+    [
+     "indietro",
+     "indietro",
+     ""
+    ],
+    [
+     "presto",
+     "presto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

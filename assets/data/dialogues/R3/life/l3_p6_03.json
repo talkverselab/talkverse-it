@@ -1,0 +1,519 @@
+{
+ "id": "l3_p6_03",
+ "region": "R3",
+ "island": "life",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 6,
+ "title": "벼룩시장 흥정",
+ "emoji": "🖼️",
+ "scene": "일요일 아침 벼룩시장, 오래된 작은 그림 하나가 눈에 들어온다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Venditore"
+ },
+ "register": "formal",
+ "flags": [],
+ "expressions": [
+  "L'arte non si compra a metri.",
+  "Di più non posso.",
+  "Settanta, ultimo prezzo.",
+  "Mi vuole rovinare?",
+  "Se è un ricordo di famiglia, non lo prendo.",
+  "Allora siamo d'accordo."
+ ],
+ "key_expressions": [
+  {
+   "it": "L'arte non si compra a metri.",
+   "def_it": "vuol dire che un'opera non vale per la sua grandezza",
+   "ko": "예술은 크기로 사는 게 아니에요.",
+   "turn": 4
+  },
+  {
+   "it": "Di più non posso.",
+   "def_it": "vuol dire che quella è la tua cifra massima",
+   "ko": "더는 안 돼요.",
+   "turn": 7
+  },
+  {
+   "it": "Settanta, ultimo prezzo.",
+   "def_it": "il venditore dice che non scenderà più",
+   "ko": "70, 마지막 가격이에요.",
+   "turn": 8
+  },
+  {
+   "it": "Mi vuole rovinare?",
+   "def_it": "si dice per scherzo quando l'offerta è troppo bassa",
+   "ko": "저 망하게 하시려고요?",
+   "turn": 8
+  },
+  {
+   "it": "Se è un ricordo di famiglia, non lo prendo.",
+   "def_it": "non vuoi portare via una cosa importante per la sua famiglia",
+   "ko": "가족 추억이 담긴 거면 안 살게요.",
+   "turn": 11
+  },
+  {
+   "it": "Allora siamo d'accordo.",
+   "def_it": "vuol dire che avete trovato un accordo",
+   "ko": "그럼 합의 본 거죠.",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Scusi, quanto costa quel quadro piccolo in basso?",
+   "rd": "스꾸지, 꽌또 꼬스따 꿸 꽈드로 삐꼴로 인 바쏘?",
+   "ko": "저기요, 저 밑에 있는 작은 그림 얼마예요?",
+   "note": "in basso = 아래쪽에",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "scusi",
+     "scusare",
+     ""
+    ],
+    [
+     "quanto",
+     "quanto",
+     ""
+    ],
+    [
+     "costa",
+     "costare",
+     ""
+    ],
+    [
+     "quadro",
+     "quadro",
+     ""
+    ],
+    [
+     "piccolo",
+     "piccolo",
+     ""
+    ],
+    [
+     "basso",
+     "basso",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Quello? È antico, sa. Cento euro.",
+   "rd": "꿸로? 에 안띠꼬, 싸. 첸또 에우로.",
+   "ko": "저거요? 오래된 거예요. 100유로요.",
+   "note": "antico = 오래된, 옛날의",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "antico",
+     "antico",
+     ""
+    ],
+    [
+     "sa",
+     "sapere",
+     ""
+    ],
+    [
+     "euro",
+     "euro",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Cento? Ma è grande come un libro!",
+   "rd": "첸또? 마 에 그란데 꼬메 운 리브로!",
+   "ko": "100유로요? 책만 한데요!",
+   "note": "grande come = ~만 한",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "grande",
+     "grande",
+     ""
+    ],
+    [
+     "libro",
+     "libro",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "L'arte non si compra a metri, sa.",
+   "rd": "라르떼 논 씨 꼼프라 아 메트리, 싸.",
+   "ko": "예술은 크기로 사는 게 아니에요.",
+   "note": "a metri = 미터 단위로",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "arte",
+     "arte",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "compra",
+     "comprare",
+     ""
+    ],
+    [
+     "metri",
+     "metro",
+     ""
+    ],
+    [
+     "sa",
+     "sapere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Giusto. Ma il mio portafoglio sì.",
+   "rd": "주스또. 마 일 미오 뽀르따폴리오 씨.",
+   "ko": "맞아요. 근데 제 지갑은 크기로 사거든요.",
+   "note": "portafoglio = 지갑",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "giusto",
+     "giusto",
+     ""
+    ],
+    [
+     "portafoglio",
+     "portafoglio",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Ah, questa è buona! Va bene, per Lei ottanta.",
+   "rd": "아, 꿰스따 에 부오나! 바 베네, 뻬르 레이 오딴따.",
+   "ko": "하, 그거 좋네요! 좋아요, 손님께는 80.",
+   "note": "per Lei = 손님에게는",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "buona",
+     "buono",
+     ""
+    ],
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Ne avrei cinquanta. Di più non posso.",
+   "rd": "네 아브레이 친꽌따. 디 삐우 논 뽀쏘.",
+   "ko": "50유로 정도 있는데요. 더는 안 돼요.",
+   "note": "ne avrei = 그만큼 있을 텐데(ne+조건법)",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "avrei",
+     "avrei",
+     ""
+    ],
+    [
+     "più",
+     "più",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "posso",
+     "potere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Cinquanta? Mi vuole rovinare? Settanta, ultimo prezzo.",
+   "rd": "친꽌따? 미 부올레 로비나레? 쎄딴따, 울띠모 프레쪼.",
+   "ko": "50? 저 망하게 하시려고요? 70, 마지막 가격이에요.",
+   "note": "ultimo prezzo = 마지막 가격",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "vuole",
+     "volere",
+     ""
+    ],
+    [
+     "rovinare",
+     "rovinare",
+     ""
+    ],
+    [
+     "ultimo",
+     "ultimo",
+     ""
+    ],
+    [
+     "prezzo",
+     "prezzo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Sessanta, e prendo anche quel cappello vecchio.",
+   "rd": "쎄싼따, 에 프렌도 안께 꿸 까뻴로 베끼오.",
+   "ko": "60, 그럼 저 낡은 모자도 살게요.",
+   "note": "cappello = 모자",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "prendo",
+     "prendere",
+     ""
+    ],
+    [
+     "anche",
+     "anche",
+     ""
+    ],
+    [
+     "cappello",
+     "cappello",
+     ""
+    ],
+    [
+     "vecchio",
+     "vecchio",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Il cappello? Era di mio nonno, però va bene.",
+   "rd": "일 까뻴로? 에라 디 미오 논노, 뻬로 바 베네.",
+   "ko": "모자요? 할아버지 거였는데, 그래도 좋아요.",
+   "note": "però = 그래도, 하지만",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "cappello",
+     "cappello",
+     ""
+    ],
+    [
+     "era",
+     "essere",
+     ""
+    ],
+    [
+     "nonno",
+     "nonno",
+     ""
+    ],
+    [
+     "però",
+     "però",
+     ""
+    ],
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ]
+   ],
+   "segs": [
+    [
+     "surprised",
+     "Il cappello? Era di mio nonno,"
+    ],
+    [
+     "sad",
+     "però va bene."
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Se è un ricordo di famiglia, non lo prendo.",
+   "rd": "쎄 에 운 리꼬르도 디 파밀리아, 논 로 프렌도.",
+   "ko": "가족 추억이 담긴 거면 안 살게요.",
+   "note": "ricordo = 추억, 기억",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "ricordo",
+     "ricordo",
+     ""
+    ],
+    [
+     "famiglia",
+     "famiglia",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "prendo",
+     "prendere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Non si preoccupi, mio nonno ne aveva trenta.",
+   "rd": "논 씨 프레오꾸삐, 미오 논노 네 아베바 트렌따.",
+   "ko": "걱정 마세요, 우리 할아버지는 서른 개나 있었어요.",
+   "note": "ne aveva trenta = 그걸 서른 개 갖고 있었다(ne)",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "preoccupi",
+     "preoccupire",
+     ""
+    ],
+    [
+     "nonno",
+     "nonno",
+     ""
+    ],
+    [
+     "aveva",
+     "avere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "it": "Allora siamo d'accordo. Sessanta per tutti e due.",
+   "rd": "알로라 씨아모 다꼬르도. 쎄싼따 뻬르 뚜띠 에 두에.",
+   "ko": "그럼 합의 본 거죠. 둘 다 해서 60.",
+   "note": "tutti e due = 둘 다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "siamo",
+     "essere",
+     ""
+    ],
+    [
+     "accordo",
+     "accordo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

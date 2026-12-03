@@ -1,0 +1,369 @@
+{
+ "id": "l1_p5_02",
+ "free": true,
+ "region": "R1",
+ "island": "work",
+ "kind": "shadow",
+ "level": "L1",
+ "part": 5,
+ "title": "첫 출근",
+ "emoji": "💼",
+ "scene": "새 사무실 첫날 아침, 옆자리 동료 사라가 먼저 인사한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Sara"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Ciao! Sei quello nuovo?",
+  "Oggi è il primo giorno.",
+  "Dove metto le mie cose?",
+  "Ah, ecco! Hai capito tutto.",
+  "Allora vieni con me. Ti faccio vedere.",
+  "Arrivo subito!"
+ ],
+ "key_expressions": [
+  {
+   "it": "Ciao! Sei quello nuovo?",
+   "def_it": "chiedi se è la persona appena arrivata",
+   "ko": "안녕! 새로 온 사람이야?",
+   "turn": 1
+  },
+  {
+   "it": "Oggi è il primo giorno.",
+   "def_it": "comincio oggi",
+   "ko": "오늘 첫날이야.",
+   "turn": 2
+  },
+  {
+   "it": "Dove metto le mie cose?",
+   "def_it": "chiedi dove lasciare la tua roba",
+   "ko": "내 짐은 어디 둬?",
+   "turn": 4
+  },
+  {
+   "it": "Ah, ecco! Hai capito tutto.",
+   "def_it": "lo dici quando l'altro sa già la cosa giusta",
+   "ko": "아, 역시! 뭘 좀 아네.",
+   "turn": 7
+  },
+  {
+   "it": "Allora vieni con me. Ti faccio vedere.",
+   "def_it": "ti porto lì e ti mostro",
+   "ko": "그럼 따라와. 보여 줄게.",
+   "turn": 9
+  },
+  {
+   "it": "Arrivo subito!",
+   "def_it": "vengo adesso",
+   "ko": "바로 갈게!",
+   "turn": 10
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Ciao! Sei quello nuovo?",
+   "rd": "챠오! 쎄이 꿸로 누오보?",
+   "ko": "안녕! 새로 온 사람이야?",
+   "note": "quello nuovo = 새로 온 사람",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "ciao",
+     "ciao",
+     ""
+    ],
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "nuovo",
+     "nuovo",
+     ""
+    ]
+   ],
+   "it_f": "Ciao! Sei quella nuova?",
+   "rd_f": "챠오! 쎄이 꿸라 누오바?",
+   "ko_f": "안녕! 새로 온 사람이야?",
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Sì, sono {name}. Oggi è il primo giorno.",
+   "rd": "씨, 쏘노 {name}. 오찌 에 일 프리모 조르노.",
+   "ko": "응, 나 {name}. 오늘 첫날이야.",
+   "note": "il primo giorno = 첫날",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "oggi",
+     "oggi",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "primo",
+     "primo",
+     ""
+    ],
+    [
+     "giorno",
+     "giorno",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Io sono Sara. Piacere!",
+   "rd": "이오 쏘노 싸라. 삐아체레!",
+   "ko": "난 사라야. 반가워!",
+   "note": "piacere = 반가워",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "piacere",
+     "piacere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Piacere. Dove metto le mie cose?",
+   "rd": "삐아체레. 도베 메또 레 미에 꼬제?",
+   "ko": "반가워. 내 짐은 어디 둬?",
+   "note": "le mie cose = 내 물건",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "piacere",
+     "piacere",
+     ""
+    ],
+    [
+     "dove",
+     "dove",
+     ""
+    ],
+    [
+     "metto",
+     "mettere",
+     ""
+    ],
+    [
+     "cose",
+     "cosa",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Lì. Quello è il tuo posto.",
+   "rd": "리. 꿸로 에 일 뚜오 뽀스또.",
+   "ko": "저기. 저게 네 자리야.",
+   "note": "il tuo posto = 네 자리",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "lì",
+     "lì",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "posto",
+     "posto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Bello! E per il caffè?",
+   "rd": "벨로! 에 뻬르 일 까페?",
+   "ko": "좋다! 커피는?",
+   "note": "il caffè = 커피",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "bello",
+     "bello",
+     ""
+    ],
+    [
+     "caffè",
+     "caffè",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Ah, ecco! Hai capito tutto.",
+   "rd": "아, 에꼬! 아이 까삐또 뚜또.",
+   "ko": "아, 역시! 뭘 좀 아네.",
+   "note": "hai capito tutto = 다 알고 있네",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "ecco",
+     "ecco",
+     ""
+    ],
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "capito",
+     "capire",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "È sempre la prima cosa che chiedo.",
+   "rd": "에 쎔프레 라 프리마 꼬자 께 끼에도.",
+   "ko": "난 어딜 가나 그것부터 물어봐.",
+   "note": "la prima cosa = 첫 번째 것",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "sempre",
+     "sempre",
+     ""
+    ],
+    [
+     "prima",
+     "primo",
+     ""
+    ],
+    [
+     "cosa",
+     "cosa",
+     ""
+    ],
+    [
+     "chiedo",
+     "chiedere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Allora vieni con me. Ti faccio vedere.",
+   "rd": "알로라 비에니 꼰 메. 띠 파쵸 베데레.",
+   "ko": "그럼 따라와. 보여 줄게.",
+   "note": "ti faccio vedere = 보여 줄게",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "vieni",
+     "venire",
+     ""
+    ],
+    [
+     "faccio",
+     "fare",
+     ""
+    ],
+    [
+     "vedere",
+     "vedere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Arrivo subito!",
+   "rd": "아리보 쑤비또!",
+   "ko": "바로 갈게!",
+   "note": "arrivo = 갈게(가는 중)",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "arrivo",
+     "arrivo",
+     ""
+    ],
+    [
+     "subito",
+     "subito",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

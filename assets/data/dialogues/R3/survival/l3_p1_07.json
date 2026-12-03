@@ -1,0 +1,553 @@
+{
+ "id": "l3_p1_07",
+ "region": "R3",
+ "island": "survival",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 1,
+ "title": "동네 바에서 마르코와 첫 대화",
+ "emoji": "☕",
+ "scene": "이사 온 지 일주일, 아래층 바에 처음 들어가 바리스타 마르코와 인사한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marco"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Abito qui accanto da una settimana.",
+  "Cosa ti preparo?",
+  "Ne dubito.",
+  "Lo dicono tutti.",
+  "Allora ci vediamo domani.",
+  "Me lo ricorderò."
+ ],
+ "key_expressions": [
+  {
+   "it": "Abito qui accanto da una settimana.",
+   "def_it": "sono venuto ad abitare vicino da sette giorni",
+   "ko": "바로 옆에 산 지 일주일 됐어요.",
+   "turn": 2
+  },
+  {
+   "it": "Cosa ti preparo?",
+   "def_it": "il barista chiede che cosa vuoi bere o mangiare",
+   "ko": "뭐 만들어 줄까?",
+   "turn": 3
+  },
+  {
+   "it": "Ne dubito.",
+   "def_it": "non credo che sarà così",
+   "ko": "글쎄요, 그럴까요.",
+   "turn": 10
+  },
+  {
+   "it": "Lo dicono tutti.",
+   "def_it": "tutti dicono la stessa cosa, ma poi cambiano idea",
+   "ko": "다들 그렇게 말해.",
+   "turn": 11
+  },
+  {
+   "it": "Allora ci vediamo domani.",
+   "def_it": "si dice per salutare e dire che ci si rivedrà il giorno dopo",
+   "ko": "그럼 내일 봬요.",
+   "turn": 12
+  },
+  {
+   "it": "Me lo ricorderò.",
+   "def_it": "non lo dimenticherò",
+   "ko": "기억해 둘게.",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Buongiorno! Non ti ho mai visto qui. Sei nuovo?",
+   "rd": "부온조르노! 논 띠 오 마이 비스또 뀌. 쎄이 누오보?",
+   "ko": "어서 와! 여기서 처음 보는데. 새로 왔어?",
+   "note": "nuovo = 새로 온",
+   "it_f": "Buongiorno! Non ti ho mai vista qui. Sei nuova?",
+   "rd_f": "부온조르노! 논 띠 오 마이 비스따 뀌. 쎄이 누오바?",
+   "ko_f": "어서 와! 여기서 처음 보는데. 새로 왔어?",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "buongiorno",
+     "buongiornare",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "mai",
+     "mai",
+     ""
+    ],
+    [
+     "visto",
+     "vedere",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "nuovo",
+     "nuovo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Sì, abito qui accanto da una settimana.",
+   "rd": "씨, 아비또 뀌 아깐또 다 우나 쎄띠마나.",
+   "ko": "네, 바로 옆에 산 지 일주일 됐어요.",
+   "note": "accanto = 옆에",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "abito",
+     "abitare",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "accanto",
+     "accanto",
+     ""
+    ],
+    [
+     "settimana",
+     "settimana",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Allora benvenuto in zona. Cosa ti preparo?",
+   "rd": "알로라 벤베누또 인 쪼나. 꼬자 띠 프레빠로?",
+   "ko": "그럼 이 동네에 온 걸 환영해. 뭐 만들어 줄까?",
+   "note": "cosa ti preparo = 뭐 줄까",
+   "it_f": "Allora benvenuta in zona. Cosa ti preparo?",
+   "rd_f": "알로라 벤베누따 인 쪼나. 꼬자 띠 프레빠로?",
+   "ko_f": "그럼 이 동네에 온 걸 환영해. 뭐 만들어 줄까?",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "benvenuto",
+     "benvenuto",
+     ""
+    ],
+    [
+     "zona",
+     "zona",
+     ""
+    ],
+    [
+     "preparo",
+     "preparare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Un caffè, per favore. Anzi, no, un cappuccino.",
+   "rd": "운 까페, 뻬르 파보레. 안찌, 노, 운 까뿌치노.",
+   "ko": "커피 주세요. 아, 아니다, 카푸치노요.",
+   "note": "anzi = 아니 그보다",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "caffè",
+     "caffè",
+     ""
+    ],
+    [
+     "favore",
+     "favore",
+     ""
+    ],
+    [
+     "anzi",
+     "anzi",
+     ""
+    ],
+    [
+     "cappuccino",
+     "cappuccino",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Alle undici? Qui il cappuccino si beve la mattina.",
+   "rd": "알레 운디치? 뀌 일 까뿌치노 씨 베베 라 마띠나.",
+   "ko": "열한 시에? 여기선 카푸치노는 아침에 마셔.",
+   "note": "si beve = 마신다(일반)",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "cappuccino",
+     "cappuccino",
+     ""
+    ],
+    [
+     "beve",
+     "bevere",
+     ""
+    ],
+    [
+     "mattina",
+     "mattina",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Davvero? Esiste una regola precisa?",
+   "rd": "다베로? 에지스떼 우나 레골라 프레치자?",
+   "ko": "정말요? 정해진 규칙이 있어요?",
+   "note": "regola = 규칙",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "davvero",
+     "davvero",
+     ""
+    ],
+    [
+     "esiste",
+     "esistere",
+     ""
+    ],
+    [
+     "regola",
+     "regola",
+     ""
+    ],
+    [
+     "precisa",
+     "preciso",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Una regola no. Però guarda la signora là.",
+   "rd": "우나 레골라 노. 뻬로 구아르다 라 씨뇨라 라.",
+   "ko": "규칙은 아니고. 근데 저기 아주머니 봐.",
+   "note": "guarda = 봐",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "regola",
+     "regola",
+     ""
+    ],
+    [
+     "però",
+     "però",
+     ""
+    ],
+    [
+     "guarda",
+     "guardare",
+     ""
+    ],
+    [
+     "signora",
+     "signore",
+     ""
+    ],
+    [
+     "là",
+     "là",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Va bene, va bene. Allora un caffè, come gli italiani.",
+   "rd": "바 베네, 바 베네. 알로라 운 까페, 꼬메 리 이딸리아니.",
+   "ko": "알았어요, 알았어요. 그럼 이탈리아 사람처럼 커피로.",
+   "note": "come = ~처럼",
+   "emotion": "flustered",
+   "segs": [
+    [
+     "flustered",
+     "Va bene, va bene."
+    ],
+    [
+     "amused",
+     "Allora un caffè, come gli italiani."
+    ]
+   ],
+   "lemmas": [
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "caffè",
+     "caffè",
+     ""
+    ],
+    [
+     "italiani",
+     "italiano",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Bravo. Fra un mese lo berrai esattamente come noi.",
+   "rd": "브라보. 프라 운 메제 로 베라이 에자따멘떼 꼬메 노이.",
+   "ko": "잘했어. 한 달 뒤엔 딱 우리처럼 마시고 있을걸.",
+   "note": "berrai = 마실 거야(미래)",
+   "it_f": "Brava. Fra un mese lo berrai esattamente come noi.",
+   "rd_f": "브라바. 프라 운 메제 로 베라이 에자따멘떼 꼬메 노이.",
+   "ko_f": "잘했어. 한 달 뒤엔 딱 우리처럼 마시고 있을걸.",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "bravo",
+     "bravo",
+     ""
+    ],
+    [
+     "mese",
+     "mese",
+     ""
+    ],
+    [
+     "berrai",
+     "berrai",
+     ""
+    ],
+    [
+     "esattamente",
+     "esattamente",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Ne dubito. Io il caffè lo prendo dolce.",
+   "rd": "네 두비또. 이오 일 까페 로 프렌도 돌체.",
+   "ko": "글쎄요. 저는 커피 달게 마셔요.",
+   "note": "ne dubito = 글쎄, 그럴까",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "dubito",
+     "dubitare",
+     ""
+    ],
+    [
+     "caffè",
+     "caffè",
+     ""
+    ],
+    [
+     "prendo",
+     "prendere",
+     ""
+    ],
+    [
+     "dolce",
+     "dolce",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Lo dicono tutti. Poi si abituano e tornano ogni mattina.",
+   "rd": "로 디꼬노 뚜띠. 뽀이 씨 아비뚜아노 에 또르나노 오니 마띠나.",
+   "ko": "다들 그렇게 말해. 그러다 익숙해져서 매일 아침 와.",
+   "note": "abituarsi = 익숙해지다",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "dicono",
+     "dire",
+     ""
+    ],
+    [
+     "poi",
+     "poi",
+     ""
+    ],
+    [
+     "abituano",
+     "abituare",
+     ""
+    ],
+    [
+     "tornano",
+     "tornare",
+     ""
+    ],
+    [
+     "mattina",
+     "mattina",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Allora ci vediamo domani. Io sono {name}.",
+   "rd": "알로라 치 베디아모 도마니. 이오 쏘노 {name}.",
+   "ko": "그럼 내일 봬요. 저는 {name}이에요.",
+   "note": "ci vediamo = 또 봐요",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "vediamo",
+     "vedere",
+     ""
+    ],
+    [
+     "domani",
+     "domani",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Marco. Il tuo caffè di domani me lo ricorderò.",
+   "rd": "마르꼬. 일 뚜오 까페 디 도마니 메 로 리꼬르데로.",
+   "ko": "마르코야. 내일 네 커피는 기억해 둘게.",
+   "note": "me lo ricorderò = 기억해 둘게(미래)",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "caffè",
+     "caffè",
+     ""
+    ],
+    [
+     "domani",
+     "domani",
+     ""
+    ],
+    [
+     "ricorderò",
+     "ricorderò",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

@@ -1,0 +1,351 @@
+{
+ "id": "l1_p2_01",
+ "free": true,
+ "region": "R1",
+ "island": "love",
+ "kind": "shadow",
+ "level": "L1",
+ "part": 2,
+ "title": "내일 저녁 시간 있어?",
+ "emoji": "🌙",
+ "scene": "줄리아에게 용기 내서 내일 저녁 같이 먹자고 말한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Domani sera sei libera?",
+  "È un appuntamento?",
+  "Forse sì.",
+  "Alle otto va bene?",
+  "Il posto lo trovi tu.",
+  "Vediamo, eh."
+ ],
+ "key_expressions": [
+  {
+   "it": "Domani sera sei libera?",
+   "def_it": "chiedi se una persona ha tempo domani sera",
+   "ko": "내일 저녁 시간 있어?",
+   "turn": 1
+  },
+  {
+   "it": "È un appuntamento?",
+   "def_it": "chiedi se è un incontro romantico",
+   "ko": "이거 데이트야?",
+   "turn": 4
+  },
+  {
+   "it": "Forse sì.",
+   "def_it": "rispondi di sì, ma con un po' di timidezza",
+   "ko": "그럴지도.",
+   "turn": 5
+  },
+  {
+   "it": "Alle otto va bene?",
+   "def_it": "proponi un'ora per vedersi",
+   "ko": "여덟 시 괜찮아?",
+   "turn": 7
+  },
+  {
+   "it": "Il posto lo trovi tu.",
+   "def_it": "dici all'altro di scegliere dove andare",
+   "ko": "장소는 네가 찾아.",
+   "turn": 8
+  },
+  {
+   "it": "Vediamo, eh.",
+   "def_it": "dici che aspetti di vedere se è vero",
+   "ko": "어디 두고 보자.",
+   "turn": 10
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Giulia, domani sera sei libera?",
+   "rd": "줄리아, 도마니 쎄라 쎄이 리베라?",
+   "ko": "줄리아, 내일 저녁 시간 있어?",
+   "note": "libero = 한가한",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "domani",
+     "domani",
+     ""
+    ],
+    [
+     "sera",
+     "sera",
+     ""
+    ],
+    [
+     "libera",
+     "libero",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Domani? Perché me lo chiedi?",
+   "rd": "도마니? 뻬르께 메 로 끼에디?",
+   "ko": "내일? 그건 왜 물어?",
+   "note": "chiedere = 묻다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "domani",
+     "domani",
+     ""
+    ],
+    [
+     "perché",
+     "perché",
+     ""
+    ],
+    [
+     "chiedi",
+     "chiedare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Così… per mangiare qualcosa insieme.",
+   "rd": "꼬지… 뻬르 만쟈레 꽐꼬자 인씨에메.",
+   "ko": "그냥… 같이 뭐 좀 먹을까 해서.",
+   "note": "così = 그냥",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "così",
+     "così",
+     ""
+    ],
+    [
+     "mangiare",
+     "mangiare",
+     ""
+    ],
+    [
+     "insieme",
+     "insieme",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Aspetta… è un appuntamento?",
+   "rd": "아스뻬따… 에 운 아뿐따멘또?",
+   "ko": "잠깐… 이거 데이트야?",
+   "note": "appuntamento = 데이트, 약속",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "aspetta",
+     "aspettare",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "appuntamento",
+     "appuntamento",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Ma no… o forse sì.",
+   "rd": "마 노… 오 포르쎄 씨.",
+   "ko": "아니… 아님, 그럴지도.",
+   "note": "forse = 아마",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "forse",
+     "forse",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Ah, ho capito. Allora sì!",
+   "rd": "아, 오 까삐또. 알로라 씨!",
+   "ko": "아, 알겠어. 그럼 좋아!",
+   "note": "ho capito = 알겠어",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "capito",
+     "capire",
+     ""
+    ],
+    [
+     "allora",
+     "allora",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Davvero? Alle otto va bene?",
+   "rd": "다베로? 알레 오또 바 베네?",
+   "ko": "진짜? 여덟 시 괜찮아?",
+   "note": "va bene = 괜찮아",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "davvero",
+     "davvero",
+     ""
+    ],
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Alle otto. Ma il posto lo trovi tu.",
+   "rd": "알레 오또. 마 일 뽀스또 로 트로비 뚜.",
+   "ko": "여덟 시. 근데 장소는 네가 찾아.",
+   "note": "trovare = 찾다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "posto",
+     "posto",
+     ""
+    ],
+    [
+     "trovi",
+     "trovare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Certo! Conosco un posto bello bello.",
+   "rd": "체르또! 꼬노스꼬 운 뽀스또 벨로 벨로.",
+   "ko": "당연하지! 진짜 좋은 데 알아.",
+   "note": "bello bello = 아주 좋은",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "certo",
+     "certo",
+     ""
+    ],
+    [
+     "conosco",
+     "conoscere",
+     ""
+    ],
+    [
+     "posto",
+     "posto",
+     ""
+    ],
+    [
+     "bello",
+     "bello",
+     ""
+    ],
+    [
+     "bello",
+     "bello",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Vediamo, eh. Io mangio tanto!",
+   "rd": "베디아모, 에. 이오 만조 딴또!",
+   "ko": "어디 두고 보자. 나 많이 먹는다!",
+   "note": "tanto = 많이",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "vediamo",
+     "vedere",
+     ""
+    ],
+    [
+     "eh",
+     "eh",
+     ""
+    ],
+    [
+     "mangio",
+     "mangiare",
+     ""
+    ],
+    [
+     "tanto",
+     "tanto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

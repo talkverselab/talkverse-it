@@ -1,0 +1,310 @@
+{
+ "id": "l1_p3_06",
+ "region": "R1",
+ "island": "friends",
+ "kind": "shadow",
+ "level": "L1",
+ "part": 3,
+ "title": "새벽 여섯 시 부탁",
+ "emoji": "🚗",
+ "scene": "키아라가 내일 아침 기차를 타야 한다며 역까지 태워 달라고 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chiara"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Ti posso chiedere un favore?",
+  "Dimmi tutto.",
+  "Mi porti in stazione?",
+  "A che ora?",
+  "Ti prego!",
+  "Tutto quello che vuoi."
+ ],
+ "key_expressions": [
+  {
+   "it": "Ti posso chiedere un favore?",
+   "def_it": "chiedi a un amico se può aiutarti",
+   "ko": "부탁 하나 해도 돼?",
+   "turn": 1
+  },
+  {
+   "it": "Dimmi tutto.",
+   "def_it": "dici all'altro di parlare, sei pronto ad ascoltare",
+   "ko": "다 말해 봐.",
+   "turn": 2
+  },
+  {
+   "it": "Mi porti in stazione?",
+   "def_it": "chiedi di andare in stazione con la macchina",
+   "ko": "역까지 태워 줄래?",
+   "turn": 3
+  },
+  {
+   "it": "A che ora?",
+   "def_it": "chiedi l'ora di una cosa",
+   "ko": "몇 시에?",
+   "turn": 4
+  },
+  {
+   "it": "Ti prego!",
+   "def_it": "chiedi una cosa con tanta forza",
+   "ko": "제발!",
+   "turn": 7
+  },
+  {
+   "it": "Tutto quello che vuoi.",
+   "def_it": "dici che puoi dare ogni cosa",
+   "ko": "네가 원하는 거 다.",
+   "turn": 9
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "{name}, ti posso chiedere un favore?",
+   "rd": "{name}, 띠 뽀쏘 끼에데레 운 파보레?",
+   "ko": "{name}, 부탁 하나 해도 돼?",
+   "note": "favore = 부탁",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "posso",
+     "potere",
+     ""
+    ],
+    [
+     "chiedere",
+     "chiedere",
+     ""
+    ],
+    [
+     "favore",
+     "favore",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Certo. Dimmi tutto.",
+   "rd": "체르또. 딤미 뚜또.",
+   "ko": "그럼. 다 말해 봐.",
+   "note": "dimmi = 말해 봐",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "certo",
+     "certo",
+     ""
+    ],
+    [
+     "dimmi",
+     "dimmi",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Domani parto. Mi porti in stazione?",
+   "rd": "도마니 빠르또. 미 뽀르띠 인 스따찌오네?",
+   "ko": "나 내일 떠나. 역까지 태워 줄래?",
+   "note": "stazione = 역",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "domani",
+     "domani",
+     ""
+    ],
+    [
+     "parto",
+     "parto",
+     ""
+    ],
+    [
+     "porti",
+     "portare",
+     ""
+    ],
+    [
+     "stazione",
+     "stazione",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Con la macchina? A che ora?",
+   "rd": "꼰 라 마끼나? 아 께 오라?",
+   "ko": "차로? 몇 시에?",
+   "note": "macchina = 차",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "macchina",
+     "macchina",
+     ""
+    ],
+    [
+     "ora",
+     "ora",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Alle sei… di mattina.",
+   "rd": "알레 쎄이… 디 마띠나.",
+   "ko": "여섯 시… 아침.",
+   "note": "mattina = 아침",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "mattina",
+     "mattina",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Alle sei?! Ma io dormo!",
+   "rd": "알레 쎄이?! 마 이오 도르모!",
+   "ko": "여섯 시?! 나 그때 자는데!",
+   "note": "dormire = 자다",
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "dormo",
+     "dormare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Ti prego, ti prego!",
+   "rd": "띠 프레고, 띠 프레고!",
+   "ko": "제발, 제발!",
+   "note": "ti prego = 제발",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "prego",
+     "pregare",
+     ""
+    ],
+    [
+     "prego",
+     "pregare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "E per me cosa c'è?",
+   "rd": "에 뻬르 메 꼬자 체?",
+   "ko": "그럼 나한텐 뭐 있는데?",
+   "note": "per me = 나한테",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "cosa",
+     "cosa",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Tutto quello che vuoi!",
+   "rd": "뚜또 꿸로 께 부오이!",
+   "ko": "네가 원하는 거 다!",
+   "note": "tutto quello che = ~하는 건 다",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "vuoi",
+     "volere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Va bene. Ma alle sei non parlo, eh!",
+   "rd": "바 베네. 마 알레 쎄이 논 빠를로, 에!",
+   "ko": "알았어. 근데 여섯 시엔 나 말 안 한다!",
+   "note": "non parlo = 말 안 해",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "parlo",
+     "parlere",
+     ""
+    ],
+    [
+     "eh",
+     "eh",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

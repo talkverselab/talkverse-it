@@ -1,0 +1,582 @@
+{
+ "id": "l3_p1_09",
+ "region": "R3",
+ "island": "survival",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 1,
+ "title": "성당 앞 장터의 어르신",
+ "emoji": "⛪",
+ "scene": "작은 마을 성당 앞 자선 장터에서 마을 토박이 어르신을 만난다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Signor Aldo"
+ },
+ "register": "formal",
+ "flags": [],
+ "expressions": [
+  "Lei è di qui?",
+  "È solo uno scherzo.",
+  "Che memoria!",
+  "Ci vuole fede, e un buon caffè.",
+  "Ne prendo due.",
+  "Ci conto!"
+ ],
+ "key_expressions": [
+  {
+   "it": "Lei è di qui?",
+   "def_it": "domanda per sapere se una persona è nata o vive in quel posto",
+   "ko": "여기 분이세요?",
+   "turn": 2
+  },
+  {
+   "it": "È solo uno scherzo.",
+   "def_it": "non è una cosa seria, si dice per ridere",
+   "ko": "그냥 장난이에요.",
+   "turn": 7
+  },
+  {
+   "it": "Che memoria!",
+   "def_it": "si dice a chi ricorda tutto molto bene",
+   "ko": "기억력 대단하시네요!",
+   "turn": 8
+  },
+  {
+   "it": "Ci vuole fede, e un buon caffè.",
+   "def_it": "servono fiducia e pazienza (e un caffè) per andare avanti",
+   "ko": "믿음이 있어야죠, 맛있는 커피도요.",
+   "turn": 9
+  },
+  {
+   "it": "Ne prendo due.",
+   "def_it": "compro due di queste cose",
+   "ko": "두 개 살게요.",
+   "turn": 10
+  },
+  {
+   "it": "Ci conto!",
+   "def_it": "sono sicuro che lo farai, ti aspetto",
+   "ko": "꼭이에요, 기다릴게요!",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Venga, figliolo! È il mercatino di beneficenza della chiesa.",
+   "rd": "벵가, 필리올로! 에 일 메르까띠노 디 베네피첸짜 델라 끼에자.",
+   "ko": "이리 와요, 젊은이! 성당 자선 장터예요.",
+   "note": "figliolo = 얘야, 젊은이(어른이 다정하게)",
+   "it_f": "Venga, figliola! È il mercatino di beneficenza della chiesa.",
+   "rd_f": "벵가, 필리올라! 에 일 메르까띠노 디 베네피첸짜 델라 끼에자.",
+   "ko_f": "이리 와요, 아가씨! 성당 자선 장터예요.",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "venga",
+     "venire",
+     ""
+    ],
+    [
+     "figliolo",
+     "figliolo",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "mercatino",
+     "mercatino",
+     ""
+    ],
+    [
+     "beneficenza",
+     "beneficenza",
+     ""
+    ],
+    [
+     "chiesa",
+     "chiesa",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Buongiorno! Che bella piazza. Lei è di qui?",
+   "rd": "부온조르노! 께 벨라 삐아짜. 레이 에 디 뀌?",
+   "ko": "안녕하세요! 광장이 참 예쁘네요. 여기 분이세요?",
+   "note": "essere di qui = 이곳 사람이다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "buongiorno",
+     "buongiornare",
+     ""
+    ],
+    [
+     "bella",
+     "bello",
+     ""
+    ],
+    [
+     "piazza",
+     "piazza",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Da sempre. Il mio babbo ha costruito mezza piazza.",
+   "rd": "다 쎔프레. 일 미오 바보 아 꼬스트루이또 메짜 삐아짜.",
+   "ko": "평생 여기죠. 우리 아버지가 이 광장 절반을 지었어요.",
+   "note": "babbo = 아빠(토스카나 말)",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "sempre",
+     "sempre",
+     ""
+    ],
+    [
+     "babbo",
+     "babbo",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "costruito",
+     "costruire",
+     ""
+    ],
+    [
+     "mezza",
+     "mezzo",
+     ""
+    ],
+    [
+     "piazza",
+     "piazza",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Davvero? Allora la Sua è una famiglia nobile!",
+   "rd": "다베로? 알로라 라 쑤아 에 우나 파밀리아 노빌레!",
+   "ko": "정말요? 그럼 귀족 집안이시네요!",
+   "note": "nobile = 귀족의",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "davvero",
+     "davvero",
+     ""
+    ],
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "famiglia",
+     "famiglia",
+     ""
+    ],
+    [
+     "nobile",
+     "nobile",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Nobile? Ma no! Da bambini vivevamo in miseria.",
+   "rd": "노빌레? 마 노! 다 밤비니 비베바모 인 미제리아.",
+   "ko": "귀족? 아이고, 아니에요! 어릴 땐 찢어지게 가난했어요.",
+   "note": "miseria = 가난, 비참함",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "nobile",
+     "nobile",
+     ""
+    ],
+    [
+     "bambini",
+     "bambino",
+     ""
+    ],
+    [
+     "vivevamo",
+     "vivevamo",
+     ""
+    ],
+    [
+     "miseria",
+     "miseria",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Però qui tutti La chiamano \"commendatore\"!",
+   "rd": "뻬로 뀌 뚜띠 라 끼아마노 \"꼼멘다또레\"!",
+   "ko": "그런데 여기선 다들 '코멘다토레'라고 부르시던데요!",
+   "note": "commendatore = 훈장 받은 사람을 부르는 높임말",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "però",
+     "però",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "chiamano",
+     "chiamare",
+     ""
+    ],
+    [
+     "commendatore",
+     "commendatore",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "È solo uno scherzo. Facevo il maestro: avevo in classe tutto il paese.",
+   "rd": "에 쏠로 우노 스께르쪼. 파체보 일 마에스트로: 아베보 인 클라쎄 뚜또 일 빠에제.",
+   "ko": "그냥 장난이에요. 선생이었거든요, 온 마을이 내 반 학생이었죠.",
+   "note": "classe = 반, 교실",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "solo",
+     "solo",
+     ""
+    ],
+    [
+     "scherzo",
+     "scherzo",
+     ""
+    ],
+    [
+     "facevo",
+     "facevo",
+     ""
+    ],
+    [
+     "maestro",
+     "maestro",
+     ""
+    ],
+    [
+     "avevo",
+     "avevo",
+     ""
+    ],
+    [
+     "classe",
+     "classe",
+     ""
+    ],
+    [
+     "paese",
+     "paese",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "E si ricorda ancora di tutti? Che memoria!",
+   "rd": "에 씨 리꼬르다 안꼬라 디 뚜띠? 께 메모리아!",
+   "ko": "아직도 다 기억하세요? 기억력 대단하시네요!",
+   "note": "memoria = 기억력",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "ricorda",
+     "ricordare",
+     ""
+    ],
+    [
+     "ancora",
+     "ancora",
+     ""
+    ],
+    [
+     "memoria",
+     "memoria",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Per grazia di Dio, sì. Ci vuole fede, e un buon caffè.",
+   "rd": "뻬르 그라찌아 디 디오, 씨. 치 부올레 페데, 에 운 부온 까페.",
+   "ko": "하느님 은혜로, 그렇죠. 믿음이 있어야죠, 맛있는 커피도요.",
+   "note": "per grazia di Dio = 하느님 은혜로",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "grazia",
+     "grazia",
+     ""
+    ],
+    [
+     "dio",
+     "dio",
+     ""
+    ],
+    [
+     "vuole",
+     "volere",
+     ""
+    ],
+    [
+     "fede",
+     "fede",
+     ""
+    ],
+    [
+     "buon",
+     "buono",
+     ""
+    ],
+    [
+     "caffè",
+     "caffè",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Questi dolci li vende Lei? Ne prendo due.",
+   "rd": "꿰스띠 돌치 리 벤데 레이? 네 프렌도 두에.",
+   "ko": "이 과자 직접 파시는 거예요? 두 개 살게요.",
+   "note": "ne = 그것 중에서",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "dolci",
+     "dolce",
+     ""
+    ],
+    [
+     "vende",
+     "vendere",
+     ""
+    ],
+    [
+     "prendo",
+     "prendere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Grazie! I soldi vanno sia alla chiesa sia al comune.",
+   "rd": "그라찌에! 이 쏠디 반노 씨아 알라 끼에자 씨아 알 꼬무네.",
+   "ko": "고마워요! 돈은 성당에도 가고 시청에도 가요.",
+   "note": "sia... sia... = ~도 ~도",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "grazie",
+     "grazie",
+     ""
+    ],
+    [
+     "soldi",
+     "soldo",
+     ""
+    ],
+    [
+     "vanno",
+     "andare",
+     ""
+    ],
+    [
+     "sia",
+     "sia",
+     ""
+    ],
+    [
+     "chiesa",
+     "chiesa",
+     ""
+    ],
+    [
+     "comune",
+     "comune",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Allora ne prendo quattro. Tornerò anche l'anno prossimo!",
+   "rd": "알로라 네 프렌도 꽈트로. 또르네로 안께 란노 프로씨모!",
+   "ko": "그럼 네 개 살게요. 내년에도 또 올게요!",
+   "note": "tornerò = 돌아올 것이다(미래)",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "prendo",
+     "prendere",
+     ""
+    ],
+    [
+     "tornerò",
+     "tornerò",
+     ""
+    ],
+    [
+     "anche",
+     "anche",
+     ""
+    ],
+    [
+     "anno",
+     "anno",
+     ""
+    ],
+    [
+     "prossimo",
+     "prossimo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Ci conto! Chi viene qui una volta, torna: è destino.",
+   "rd": "치 꼰또! 끼 비에네 뀌 우나 볼따, 또르나: 에 데스띠노.",
+   "ko": "꼭이에요! 여기 한 번 온 사람은 다시 와요, 운명이죠.",
+   "note": "destino = 운명",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "conto",
+     "conto",
+     ""
+    ],
+    [
+     "viene",
+     "venire",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "volta",
+     "volta",
+     ""
+    ],
+    [
+     "torna",
+     "tornare",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "destino",
+     "destino",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

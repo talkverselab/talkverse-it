@@ -1,0 +1,500 @@
+{
+ "id": "l2_p2_02",
+ "region": "R2",
+ "island": "love",
+ "kind": "shadow",
+ "level": "L2",
+ "part": 2,
+ "title": "이십 분 늦은 첫 데이트",
+ "emoji": "🌹",
+ "scene": "첫 데이트 날 저녁 광장, 이십 분 늦게 뛰어온 학습자를 줄리아가 기다리고 있다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Sono in ritardo, lo so.",
+  "Non ridere!",
+  "Dove l'hai preso?",
+  "L'ho comprato mentre correvo.",
+  "Va bene, ti perdono.",
+  "Il tavolo ci aspetta."
+ ],
+ "key_expressions": [
+  {
+   "it": "Sono in ritardo, lo so.",
+   "def_it": "dici che sei arrivato tardi e lo sai",
+   "ko": "늦은 거 알아.",
+   "turn": 1
+  },
+  {
+   "it": "Non ridere!",
+   "def_it": "chiedi all'altra persona di non ridere di te",
+   "ko": "웃지 마!",
+   "turn": 5
+  },
+  {
+   "it": "Dove l'hai preso?",
+   "def_it": "chiedi dove ha trovato una cosa",
+   "ko": "그거 어디서 났어?",
+   "turn": 6
+  },
+  {
+   "it": "L'ho comprato mentre correvo.",
+   "def_it": "hai fatto due cose nello stesso momento",
+   "ko": "뛰어오면서 샀어.",
+   "turn": 7
+  },
+  {
+   "it": "Va bene, ti perdono.",
+   "def_it": "non sei più arrabbiato",
+   "ko": "알았어, 용서해 줄게.",
+   "turn": 10
+  },
+  {
+   "it": "Il tavolo ci aspetta.",
+   "def_it": "c'è un posto pronto per voi al ristorante",
+   "ko": "테이블 잡아 놨어.",
+   "turn": 11
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Giulia! Scusa, scusa! Sono in ritardo, lo so.",
+   "rd": "줄리아! 스꾸자, 스꾸자! 쏘노 인 리따르도, 로 쏘.",
+   "ko": "줄리아! 미안, 미안! 늦은 거 알아.",
+   "note": "essere in ritardo = 늦다",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "scusa",
+     "scusa",
+     ""
+    ],
+    [
+     "scusa",
+     "scusa",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "ritardo",
+     "ritardo",
+     ""
+    ],
+    [
+     "so",
+     "sapere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Venti minuti, {name}. Ti ho aspettato qui da sola.",
+   "rd": "벤띠 미누띠, {name}. 띠 오 아스뻬따또 뀌 다 쏠라.",
+   "ko": "이십 분이야, {name}. 여기서 혼자 기다렸어.",
+   "note": "da sola = 혼자",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "minuti",
+     "minuto",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "aspettato",
+     "aspettare",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "sola",
+     "solo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Lo so. Ho perso il treno e poi ho corso.",
+   "rd": "로 쏘. 오 뻬르쏘 일 트레노 에 뽀이 오 꼬르쏘.",
+   "ko": "알아. 기차 놓쳐서 뛰어왔어.",
+   "note": "correre = 달리다",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "so",
+     "sapere",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "perso",
+     "perdere",
+     ""
+    ],
+    [
+     "treno",
+     "treno",
+     ""
+    ],
+    [
+     "poi",
+     "poi",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "corso",
+     "correre",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Infatti sei tutto rosso in faccia.",
+   "it_f": "Infatti sei tutta rossa in faccia.",
+   "rd": "인파띠 쎄이 뚜또 로쏘 인 파챠.",
+   "rd_f": "인파띠 쎄이 뚜따 로싸 인 파챠.",
+   "ko": "그러게, 얼굴이 완전 빨개.",
+   "ko_f": "그러게, 얼굴이 완전 빨개.",
+   "note": "rosso in faccia = 얼굴이 빨간",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "infatti",
+     "infatti",
+     ""
+    ],
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "rosso",
+     "rosso",
+     ""
+    ],
+    [
+     "faccia",
+     "faccia",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Non ridere! Guarda, ti ho portato un fiore.",
+   "rd": "논 리데레! 구아르다, 띠 오 뽀르따또 운 피오레.",
+   "ko": "웃지 마! 봐, 너 주려고 꽃 가져왔어.",
+   "note": "ti ho portato = 너한테 가져왔어",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "ridere",
+     "ridere",
+     ""
+    ],
+    [
+     "guarda",
+     "guardare",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "portato",
+     "portare",
+     ""
+    ],
+    [
+     "fiore",
+     "fiore",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Un fiore? E dove l'hai preso?",
+   "rd": "운 피오레? 에 도베 라이 프레조?",
+   "ko": "꽃? 그거 어디서 났어?",
+   "note": "l'hai preso = 그걸 구했다",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "fiore",
+     "fiore",
+     ""
+    ],
+    [
+     "dove",
+     "dove",
+     ""
+    ],
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "preso",
+     "prendere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "L'ho comprato mentre correvo.",
+   "rd": "로 꼼프라또 멘트레 꼬레보.",
+   "ko": "뛰어오면서 샀어.",
+   "note": "mentre correvo = 뛰는 동안(반과거)",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "comprato",
+     "comprare",
+     ""
+    ],
+    [
+     "correvo",
+     "correre",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Correvi e compravi fiori? Sei matto.",
+   "it_f": "Correvi e compravi fiori? Sei matta.",
+   "rd": "꼬레비 에 꼼프라비 피오리? 쎄이 마또.",
+   "rd_f": "꼬레비 에 꼼프라비 피오리? 쎄이 마따.",
+   "ko": "뛰면서 꽃을 샀다고? 너 미쳤구나.",
+   "ko_f": "뛰면서 꽃을 샀다고? 너 미쳤구나.",
+   "note": "matto = 미친",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "correvi",
+     "correvare",
+     ""
+    ],
+    [
+     "compravi",
+     "compravo",
+     ""
+    ],
+    [
+     "fiori",
+     "fiore",
+     ""
+    ],
+    [
+     "matto",
+     "matto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Matto per te, forse.",
+   "it_f": "Matta per te, forse.",
+   "rd": "마또 뻬르 떼, 포르쎄.",
+   "rd_f": "마따 뻬르 떼, 포르쎄.",
+   "ko": "너 때문에 미친 거겠지.",
+   "ko_f": "너 때문에 미친 거겠지.",
+   "note": "matto per te = 너한테 푹 빠진",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "matto",
+     "matto",
+     ""
+    ],
+    [
+     "forse",
+     "forse",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Mamma mia, che frase! Va bene, ti perdono.",
+   "rd": "맘마 미아, 께 프라제! 바 베네, 띠 뻬르도노.",
+   "ko": "어머나, 무슨 멘트야! 알았어, 용서해 줄게.",
+   "note": "perdonare = 용서하다",
+   "emotion": "flustered",
+   "segs": [
+    [
+     "flustered",
+     "Mamma mia, che frase!"
+    ],
+    [
+     "gentle",
+     "Va bene, ti perdono."
+    ]
+   ],
+   "lemmas": [
+    [
+     "mamma",
+     "mamma",
+     ""
+    ],
+    [
+     "frase",
+     "frase",
+     ""
+    ],
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "perdono",
+     "perdere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Allora andiamo? Il tavolo ci aspetta.",
+   "rd": "알로라 안디아모? 일 따볼로 치 아스뻬따.",
+   "ko": "그럼 갈까? 테이블 잡아 놨어.",
+   "note": "ci aspetta = 우리를 기다린다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "andiamo",
+     "andare",
+     ""
+    ],
+    [
+     "tavolo",
+     "tavolo",
+     ""
+    ],
+    [
+     "aspetta",
+     "aspettare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Sì, ma stavolta camminiamo piano.",
+   "rd": "씨, 마 스따볼따 깜미니아모 삐아노.",
+   "ko": "응, 근데 이번엔 천천히 걷자.",
+   "note": "piano = 천천히",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "stavolta",
+     "stavolta",
+     ""
+    ],
+    [
+     "camminiamo",
+     "camminere",
+     ""
+    ],
+    [
+     "piano",
+     "piano",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

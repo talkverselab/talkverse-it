@@ -1,0 +1,457 @@
+{
+ "id": "l2_p4_05",
+ "region": "R2",
+ "island": "culture",
+ "kind": "shadow",
+ "level": "L2",
+ "part": 4,
+ "title": "다들 본 내 사진",
+ "emoji": "📱",
+ "scene": "대학 앞 광장. 키아라가 어젯밤 파티 사진을 학습자에게 묻지 않고 친구들에게 보냈다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chiara"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Faceva caldo, tutto qui!",
+  "Comunque è piaciuta a tutti.",
+  "Quante persone l'hanno vista?",
+  "Toglila subito, ti prego!",
+  "Meno male.",
+  "Che vergogna..."
+ ],
+ "key_expressions": [
+  {
+   "it": "Faceva caldo, tutto qui!",
+   "def_it": "faceva caldo e basta, non c'è altro da dire",
+   "ko": "더워서 그런 거야, 그게 다야!",
+   "turn": 5
+  },
+  {
+   "it": "Comunque è piaciuta a tutti.",
+   "def_it": "in ogni caso tutti l'hanno trovata bella",
+   "ko": "아무튼 다들 좋아했어.",
+   "turn": 6
+  },
+  {
+   "it": "Quante persone l'hanno vista?",
+   "def_it": "chiedi il numero di persone che hanno guardato",
+   "ko": "몇 명이나 봤는데?",
+   "turn": 7
+  },
+  {
+   "it": "Toglila subito, ti prego!",
+   "def_it": "chiedi con forza di levare una cosa adesso",
+   "ko": "당장 내려, 제발!",
+   "turn": 9
+  },
+  {
+   "it": "Meno male.",
+   "def_it": "si dice quando un problema è finito bene",
+   "ko": "다행이다.",
+   "turn": 11
+  },
+  {
+   "it": "Che vergogna...",
+   "def_it": "si dice quando ti senti male davanti agli altri",
+   "ko": "창피해…",
+   "turn": 11
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Chiara, hai mandato la mia foto a tutti?",
+   "rd": "끼아라, 아이 만다또 라 미아 포또 아 뚜띠?",
+   "ko": "키아라, 내 사진 다 뿌렸어?",
+   "note": "hai mandato = 보냈다",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "mandato",
+     "mandare",
+     ""
+    ],
+    [
+     "foto",
+     "foto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Quale foto? Ah, quella della festa!",
+   "rd": "꽐레 포또? 아, 꿸라 델라 페스따!",
+   "ko": "무슨 사진? 아, 파티 때 그거!",
+   "note": "quella della festa = 파티 때 그거",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "foto",
+     "foto",
+     ""
+    ],
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "festa",
+     "festa",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Sì, quella con la faccia strana.",
+   "rd": "씨, 꿸라 꼰 라 파챠 스트라나.",
+   "ko": "응, 얼굴 이상하게 나온 거.",
+   "note": "faccia = 얼굴",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "faccia",
+     "faccia",
+     ""
+    ],
+    [
+     "strana",
+     "strano",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Ma no, eri carino! Un po' rosso, ma carino.",
+   "it_f": "Ma no, eri carina! Un po' rossa, ma carina.",
+   "rd": "마 노, 에리 까리노! 운 뽀 로쏘, 마 까리노.",
+   "rd_f": "마 노, 에리 까리나! 운 뽀 로싸, 마 까리나.",
+   "ko": "아냐, 귀여웠어! 좀 빨갰지만 귀여웠어.",
+   "ko_f": "아냐, 귀여웠어! 좀 빨갰지만 귀여웠어.",
+   "note": "eri = 너였다(반과거)",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "eri",
+     "erio",
+     ""
+    ],
+    [
+     "carino",
+     "carino",
+     ""
+    ],
+    [
+     "po",
+     "poco",
+     ""
+    ],
+    [
+     "rosso",
+     "rosso",
+     ""
+    ],
+    [
+     "carino",
+     "carino",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Rosso? Faceva caldo, tutto qui!",
+   "it_f": "Rossa? Faceva caldo, tutto qui!",
+   "rd": "로쏘? 파체바 깔도, 뚜또 뀌!",
+   "rd_f": "로싸? 파체바 깔도, 뚜또 뀌!",
+   "ko": "빨갰다고? 더워서 그런 거야, 그게 다야!",
+   "ko_f": "빨갰다고? 더워서 그런 거야, 그게 다야!",
+   "note": "faceva caldo = 더웠다(반과거)",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "rosso",
+     "rosso",
+     ""
+    ],
+    [
+     "faceva",
+     "fare",
+     ""
+    ],
+    [
+     "caldo",
+     "caldo",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Certo, certo. Comunque è piaciuta a tutti.",
+   "rd": "체르또, 체르또. 꼬문꿰 에 삐아츄따 아 뚜띠.",
+   "ko": "그래, 그래. 아무튼 다들 좋아했어.",
+   "note": "è piaciuta a tutti = 다들 마음에 들어 했다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "certo",
+     "certo",
+     ""
+    ],
+    [
+     "certo",
+     "certo",
+     ""
+    ],
+    [
+     "comunque",
+     "comunque",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "piaciuta",
+     "piaciire",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "A tutti? Quante persone l'hanno vista?",
+   "rd": "아 뚜띠? 꽌떼 뻬르쏘네 란노 비스따?",
+   "ko": "다들? 몇 명이나 봤는데?",
+   "note": "l'hanno vista = 그걸 봤다",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "persone",
+     "persona",
+     ""
+    ],
+    [
+     "hanno",
+     "avere",
+     ""
+    ],
+    [
+     "vista",
+     "vedere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Boh, quasi cento. Anche il professore.",
+   "rd": "보, 꽈지 첸또. 안께 일 프로페쏘레.",
+   "ko": "글쎄, 거의 백 명. 교수님도.",
+   "note": "quasi = 거의",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "boh",
+     "boh",
+     ""
+    ],
+    [
+     "quasi",
+     "quasi",
+     ""
+    ],
+    [
+     "anche",
+     "anche",
+     ""
+    ],
+    [
+     "professore",
+     "professore",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Il professore?! Toglila subito, ti prego!",
+   "rd": "일 프로페쏘레?! 똘릴라 쑤비또, 띠 프레고!",
+   "ko": "교수님이?! 당장 내려, 제발!",
+   "note": "toglila = 그걸 내려",
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "professore",
+     "professore",
+     ""
+    ],
+    [
+     "toglila",
+     "toglilare",
+     ""
+    ],
+    [
+     "subito",
+     "subito",
+     ""
+    ],
+    [
+     "prego",
+     "pregare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Calma! Ecco, l'ho tolta.",
+   "rd": "깔마! 에꼬, 로 똘따.",
+   "ko": "진정해! 자, 내렸어.",
+   "note": "l'ho tolta = 그걸 내렸다",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "calma",
+     "calma",
+     ""
+    ],
+    [
+     "ecco",
+     "ecco",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "tolta",
+     "tolta",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Meno male. Che vergogna...",
+   "rd": "메노 말레. 께 베르고냐...",
+   "ko": "다행이다. 창피해…",
+   "note": "Che vergogna = 창피해",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "meno",
+     "meno",
+     ""
+    ],
+    [
+     "male",
+     "male",
+     ""
+    ],
+    [
+     "vergogna",
+     "vergogna",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Però il professore ha già messo \"mi piace\".",
+   "rd": "뻬로 일 프로페쏘레 아 쟈 메쏘 \"미 삐아체\".",
+   "ko": "근데 교수님이 벌써 '좋아요' 눌렀어.",
+   "note": "mettere \"mi piace\" = 좋아요를 누르다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "però",
+     "però",
+     ""
+    ],
+    [
+     "professore",
+     "professore",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "già",
+     "già",
+     ""
+    ],
+    [
+     "messo",
+     "mettere",
+     ""
+    ],
+    [
+     "piace",
+     "piacere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

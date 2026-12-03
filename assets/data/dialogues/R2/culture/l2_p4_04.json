@@ -1,0 +1,454 @@
+{
+ "id": "l2_p4_04",
+ "region": "R2",
+ "island": "culture",
+ "kind": "shadow",
+ "level": "L2",
+ "part": 4,
+ "title": "새까만 저녁밥",
+ "emoji": "🍳",
+ "scene": "셰어하우스 부엌. 학습자가 저녁을 하다 태웠는데 마침 루카가 들어온다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Luca"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Brucia qualcosa?",
+  "Ero al telefono con mia madre.",
+  "Io ho una fame...",
+  "Volevo farti una sorpresa.",
+  "Lascia stare.",
+  "Stasera offro io."
+ ],
+ "key_expressions": [
+  {
+   "it": "Brucia qualcosa?",
+   "def_it": "chiedi se c'è qualcosa sul fuoco che diventa nero",
+   "ko": "뭐 타?",
+   "turn": 1
+  },
+  {
+   "it": "Ero al telefono con mia madre.",
+   "def_it": "parlavo con mia madre al telefono",
+   "ko": "엄마랑 통화 중이었어.",
+   "turn": 6
+  },
+  {
+   "it": "Io ho una fame...",
+   "def_it": "voglio mangiare subito, ho tanta fame",
+   "ko": "나 배고파 죽겠는데…",
+   "turn": 7
+  },
+  {
+   "it": "Volevo farti una sorpresa.",
+   "def_it": "volevo fare una cosa bella per te, senza dirtelo",
+   "ko": "너 깜짝 놀래 주고 싶었어.",
+   "turn": 8
+  },
+  {
+   "it": "Lascia stare.",
+   "def_it": "non importa, non pensarci più",
+   "ko": "됐어, 신경 쓰지 마.",
+   "turn": 11
+  },
+  {
+   "it": "Stasera offro io.",
+   "def_it": "stasera pago io per tutti",
+   "ko": "오늘 저녁은 내가 쏠게.",
+   "turn": 11
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Che succede? Brucia qualcosa?",
+   "rd": "께 쑤체데? 브루챠 꽐꼬자?",
+   "ko": "무슨 일이야? 뭐 타?",
+   "note": "brucia = 탄다",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "succede",
+     "succedere",
+     ""
+    ],
+    [
+     "brucia",
+     "bruciare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Niente, niente! È solo la cena.",
+   "rd": "니엔떼, 니엔떼! 에 쏠로 라 체나.",
+   "ko": "아무것도 아냐! 그냥 저녁이야.",
+   "note": "solo = 그냥, 단지",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "solo",
+     "solo",
+     ""
+    ],
+    [
+     "cena",
+     "cena",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Questa è la cena? È tutta nera!",
+   "rd": "꿰스따 에 라 체나? 에 뚜따 네라!",
+   "ko": "이게 저녁이라고? 완전 새까맣잖아!",
+   "note": "tutta nera = 온통 까만",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "cena",
+     "cena",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "tutta",
+     "tutto",
+     ""
+    ],
+    [
+     "nera",
+     "nero",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Volevo cucinare come la nonna di Giulia.",
+   "rd": "볼레보 꾸치나레 꼬메 라 논나 디 줄리아.",
+   "ko": "줄리아 할머니처럼 요리해 보고 싶었어.",
+   "note": "cucinare = 요리하다",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "volevo",
+     "volere",
+     ""
+    ],
+    [
+     "cucinare",
+     "cucinare",
+     ""
+    ],
+    [
+     "nonna",
+     "nonna|nonno",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "E lei la brucia così?",
+   "rd": "에 레이 라 브루챠 꼬지?",
+   "ko": "그 할머니도 이렇게 태우셔?",
+   "note": "la brucia = 그걸 태우다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "brucia",
+     "bruciare",
+     ""
+    ],
+    [
+     "così",
+     "così",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Che simpatico. Ero al telefono con mia madre.",
+   "rd": "께 씸빠띠꼬. 에로 알 뗄레포노 꼰 미아 마드레.",
+   "ko": "참 재밌네. 엄마랑 통화 중이었어.",
+   "note": "ero al telefono = 통화 중이었다",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "simpatico",
+     "simpatico",
+     ""
+    ],
+    [
+     "ero",
+     "essere",
+     ""
+    ],
+    [
+     "telefono",
+     "telefono",
+     ""
+    ],
+    [
+     "madre",
+     "madre",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Vabbè, apri la finestra. Io ho una fame...",
+   "rd": "바베, 아프리 라 피네스트라. 이오 오 우나 파메...",
+   "ko": "됐어, 창문 열어. 나 배고파 죽겠는데…",
+   "note": "ho una fame = 배고파 죽겠다",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "vabbè",
+     "vabbè",
+     ""
+    ],
+    [
+     "apri",
+     "aprire",
+     ""
+    ],
+    [
+     "finestra",
+     "finestra",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "fame",
+     "fame",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Mi dispiace. Volevo farti una sorpresa.",
+   "rd": "미 디스삐아체. 볼레보 파르띠 우나 쏘르프레자.",
+   "ko": "미안. 너 깜짝 놀래 주고 싶었어.",
+   "note": "farti una sorpresa = 너를 놀래 주다",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "dispiace",
+     "dispiacere",
+     ""
+    ],
+    [
+     "volevo",
+     "volere",
+     ""
+    ],
+    [
+     "farti",
+     "farti",
+     ""
+    ],
+    [
+     "sorpresa",
+     "sorpresa",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "E ci sei riuscito, guarda!",
+   "it_f": "E ci sei riuscita, guarda!",
+   "rd": "에 치 쎄이 리우시또, 구아르다!",
+   "rd_f": "에 치 쎄이 리우시따, 구아르다!",
+   "ko": "그건 성공했네, 봐!",
+   "ko_f": "그건 성공했네, 봐!",
+   "note": "ci sei riuscito = 해냈다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "riuscito",
+     "riuscire",
+     ""
+    ],
+    [
+     "guarda",
+     "guardare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Dai, smettila. Cosa mangiamo adesso?",
+   "rd": "다이, 스메띨라. 꼬자 만쟈모 아데쏘?",
+   "ko": "아 그만해. 이제 뭐 먹지?",
+   "note": "smettila = 그만해",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "smettila",
+     "smettilare",
+     ""
+    ],
+    [
+     "mangiamo",
+     "mangiare",
+     ""
+    ],
+    [
+     "adesso",
+     "adesso",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Lascia stare. Stasera offro io, andiamo fuori.",
+   "rd": "라샤 스따레. 스따제라 오프로 이오, 안디아모 푸오리.",
+   "ko": "됐어. 오늘 저녁은 내가 쏠게, 나가자.",
+   "note": "offro io = 내가 낼게",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "lascia",
+     "lasciare",
+     ""
+    ],
+    [
+     "stare",
+     "stare",
+     ""
+    ],
+    [
+     "stasera",
+     "stasera",
+     ""
+    ],
+    [
+     "offro",
+     "offrire",
+     ""
+    ],
+    [
+     "andiamo",
+     "andare",
+     ""
+    ],
+    [
+     "fuori",
+     "fuori",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Davvero? Allora brucio la cena più spesso.",
+   "rd": "다베로? 알로라 브루쵸 라 체나 삐우 스뻬쏘.",
+   "ko": "진짜? 그럼 저녁 더 자주 태워야겠다.",
+   "note": "più spesso = 더 자주",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "davvero",
+     "davvero",
+     ""
+    ],
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "brucio",
+     "brucio",
+     ""
+    ],
+    [
+     "cena",
+     "cena",
+     ""
+    ],
+    [
+     "più",
+     "più",
+     ""
+    ],
+    [
+     "spesso",
+     "spesso",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

@@ -1,0 +1,516 @@
+{
+ "id": "l2_p6_06",
+ "region": "R2",
+ "island": "life",
+ "kind": "shadow",
+ "level": "L2",
+ "part": 6,
+ "title": "벼룩시장의 금시계",
+ "emoji": "⌚",
+ "scene": "일요일 아침 벼룩시장, 낡은 물건이 가득한 좌판 앞에서 걸음을 멈춘다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Il signore del banco"
+ },
+ "register": "formal",
+ "flags": [],
+ "expressions": [
+  "Scusi, cos'è questo coso?",
+  "Si accende ancora, guardi!",
+  "Non mi faccia ridere!",
+  "Non posso accettare, così non guadagno nulla!",
+  "Non mi frega, vero?",
+  "Le do i soldi indietro."
+ ],
+ "key_expressions": [
+  {
+   "it": "Scusi, cos'è questo coso?",
+   "def_it": "chiedi che cos'è un oggetto di cui non sai il nome",
+   "ko": "저기요, 이건 뭐예요?",
+   "turn": 2
+  },
+  {
+   "it": "Si accende ancora, guardi!",
+   "def_it": "fai vedere che una vecchia luce funziona",
+   "ko": "아직 불이 들어와요, 보세요!",
+   "turn": 3
+  },
+  {
+   "it": "Non mi faccia ridere!",
+   "def_it": "dici che il prezzo o l'idea dell'altro ti sembra troppo",
+   "ko": "웃기지 마세요!",
+   "turn": 8
+  },
+  {
+   "it": "Non posso accettare, così non guadagno nulla!",
+   "def_it": "dici che il prezzo è troppo basso per te",
+   "ko": "그건 안 돼요, 그럼 남는 게 하나도 없어요!",
+   "turn": 9
+  },
+  {
+   "it": "Non mi frega, vero?",
+   "def_it": "chiedi, un po' ridendo, se l'altro è onesto con te",
+   "ko": "저 속이시는 거 아니죠?",
+   "turn": 10
+  },
+  {
+   "it": "Le do i soldi indietro.",
+   "def_it": "prometti di ridare il denaro se c'è un problema",
+   "ko": "돈 돌려 드릴게요.",
+   "turn": 11
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Buongiorno! Guardi pure, oggi vendo tutto a poco.",
+   "rd": "부온조르노! 구아르디 뿌레, 오찌 벤도 뚜또 아 뽀꼬.",
+   "ko": "어서 오세요! 편하게 보세요, 오늘은 다 싸게 팔아요.",
+   "note": "vendere = 팔다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "buongiorno",
+     "buongiornare",
+     ""
+    ],
+    [
+     "guardi",
+     "guardare",
+     ""
+    ],
+    [
+     "pure",
+     "pure",
+     ""
+    ],
+    [
+     "oggi",
+     "oggi",
+     ""
+    ],
+    [
+     "vendo",
+     "vere",
+     ""
+    ],
+    [
+     "poco",
+     "poco",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Buongiorno. Scusi, cos'è questo coso?",
+   "rd": "부온조르노. 스꾸지, 꼬제 꿰스또 꼬조?",
+   "ko": "안녕하세요. 저기요, 이건 뭐예요?",
+   "note": "coso = (이름 모를) 그거, 물건",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "buongiorno",
+     "buongiornare",
+     ""
+    ],
+    [
+     "scusi",
+     "scusare",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "coso",
+     "coso",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "È una vecchia lampada. Si accende ancora, guardi!",
+   "rd": "에 우나 베끼아 람빠다. 씨 아첸데 안꼬라, 구아르디!",
+   "ko": "오래된 램프예요. 아직 불이 들어와요, 보세요!",
+   "note": "lampada = 램프",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "vecchia",
+     "vecchio",
+     ""
+    ],
+    [
+     "lampada",
+     "lampada",
+     ""
+    ],
+    [
+     "accende",
+     "accendere",
+     ""
+    ],
+    [
+     "ancora",
+     "ancora",
+     ""
+    ],
+    [
+     "guardi",
+     "guardi",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Bella! E questo orologio è d'oro vero?",
+   "rd": "벨라! 에 꿰스또 오롤로조 에 도로 베로?",
+   "ko": "예쁘네요! 그럼 이 시계는 진짜 금이에요?",
+   "note": "oro = 금",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "bella",
+     "bello",
+     ""
+    ],
+    [
+     "orologio",
+     "orologio",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "oro",
+     "oro",
+     ""
+    ],
+    [
+     "vero",
+     "vero",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Certo! Io non vendo roba falsa.",
+   "rd": "체르또! 이오 논 벤도 로바 팔싸.",
+   "ko": "그럼요! 난 가짜는 안 팔아요.",
+   "note": "roba = 물건",
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "certo",
+     "certo",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "vendo",
+     "vere",
+     ""
+    ],
+    [
+     "roba",
+     "roba",
+     ""
+    ],
+    [
+     "falsa",
+     "falso",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Mi scusi. E quanto costa?",
+   "rd": "미 스꾸지. 에 꽌또 꼬스따?",
+   "ko": "죄송해요. 얼마예요?",
+   "note": "quanto costa? = 얼마예요?",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "scusi",
+     "scusare",
+     ""
+    ],
+    [
+     "costa",
+     "costare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Una volta, un milione di lire. Oggi soltanto cinquanta euro.",
+   "rd": "우나 볼따, 운 밀리오네 디 리레. 오찌 쏠딴또 친꽌따 에우로.",
+   "ko": "옛날엔 백만 리라였죠. 오늘은 딱 오십 유로.",
+   "note": "una volta = 옛날에",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "volta",
+     "volta",
+     ""
+    ],
+    [
+     "milione",
+     "milione",
+     ""
+    ],
+    [
+     "lire",
+     "lira",
+     ""
+    ],
+    [
+     "oggi",
+     "oggi",
+     ""
+    ],
+    [
+     "soltanto",
+     "soltanto",
+     ""
+    ],
+    [
+     "euro",
+     "euro",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Cinquanta? Non mi faccia ridere! Facciamo trenta.",
+   "rd": "친꽌따? 논 미 파챠 리데레! 파챠모 트렌따.",
+   "ko": "오십이요? 웃기지 마세요! 삼십으로 해요.",
+   "note": "facciamo… = ~으로 합시다",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "faccia",
+     "fare",
+     ""
+    ],
+    [
+     "ridere",
+     "ridere",
+     ""
+    ],
+    [
+     "facciamo",
+     "fare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Trenta? Non posso accettare, così non guadagno nulla!",
+   "rd": "트렌따? 논 뽀쏘 아체따레, 꼬지 논 구아다뇨 눌라!",
+   "ko": "삼십? 그건 안 돼요, 그럼 남는 게 하나도 없어요!",
+   "note": "accettare = 받아들이다",
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "posso",
+     "potere",
+     ""
+    ],
+    [
+     "accettare",
+     "accettare",
+     ""
+    ],
+    [
+     "così",
+     "così",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "guadagno",
+     "guadagno",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Quaranta, con la lampada. Ma non mi frega, vero?",
+   "rd": "꽈란따, 꼰 라 람빠다. 마 논 미 프레가, 베로?",
+   "ko": "램프까지 해서 사십. 근데 저 속이시는 거 아니죠?",
+   "note": "fregare = 속이다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "lampada",
+     "lampada",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "frega",
+     "fregare",
+     ""
+    ],
+    [
+     "vero",
+     "vero",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Mai! Se non va, Le do i soldi indietro.",
+   "rd": "마이! 쎄 논 바, 레 도 이 쏠디 인디에트로.",
+   "ko": "절대요! 안 되면 돈 돌려 드릴게요.",
+   "note": "dare indietro = 돌려주다",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "mai",
+     "mai",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "do",
+     "do",
+     ""
+    ],
+    [
+     "soldi",
+     "soldo",
+     ""
+    ],
+    [
+     "indietro",
+     "indietro",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Affare fatto. Arrivederci! Torno con un paio di amici.",
+   "rd": "아파레 파또. 아리베데르치! 또르노 꼰 운 빠이오 디 아미치.",
+   "ko": "좋아요, 살게요. 안녕히 계세요! 친구 두어 명 데리고 또 올게요.",
+   "note": "un paio di = 두어 ~",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "affare",
+     "affare",
+     ""
+    ],
+    [
+     "fatto",
+     "fare",
+     ""
+    ],
+    [
+     "torno",
+     "tornare",
+     ""
+    ],
+    [
+     "paio",
+     "paio",
+     ""
+    ],
+    [
+     "amici",
+     "amico",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "id": "l1_p6_01",
+ "free": true,
+ "region": "R1",
+ "island": "life",
+ "kind": "shadow",
+ "level": "L1",
+ "part": 6,
+ "title": "이 재킷 입어 봐도 돼요?",
+ "emoji": "🧥",
+ "scene": "시내 옷 가게, 학습자가 걸려 있는 재킷을 집어 든다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Commessa"
+ },
+ "register": "formal",
+ "flags": [],
+ "expressions": [
+  "Posso provare questa giacca?",
+  "Ne vuole una più grande?",
+  "Nera no, mi dispiace.",
+  "Come mi sta?",
+  "Le sta proprio bene.",
+  "Quanto viene?"
+ ],
+ "key_expressions": [
+  {
+   "it": "Posso provare questa giacca?",
+   "def_it": "chiedi di metterla prima di comprarla",
+   "ko": "이 재킷 입어 봐도 돼요?",
+   "turn": 1
+  },
+  {
+   "it": "Ne vuole una più grande?",
+   "def_it": "chiede se ti serve un'altra più grande",
+   "ko": "더 큰 거 드릴까요?",
+   "turn": 4
+  },
+  {
+   "it": "Nera no, mi dispiace.",
+   "def_it": "non c'è nera, purtroppo",
+   "ko": "검은색은 없어요, 죄송해요.",
+   "turn": 6
+  },
+  {
+   "it": "Come mi sta?",
+   "def_it": "chiedi se ti va bene addosso",
+   "ko": "어때요?",
+   "turn": 7
+  },
+  {
+   "it": "Le sta proprio bene.",
+   "def_it": "è perfetta per lei",
+   "ko": "정말 잘 어울리세요.",
+   "turn": 8
+  },
+  {
+   "it": "Quanto viene?",
+   "def_it": "chiedi quanto si paga",
+   "ko": "얼마예요?",
+   "turn": 9
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Buongiorno. Posso provare questa giacca?",
+   "rd": "부온조르노. 뽀쏘 프로바레 꿰스따 쟈까?",
+   "ko": "안녕하세요. 이 재킷 입어 봐도 돼요?",
+   "note": "la giacca = 재킷",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "buongiorno",
+     "buongiornare",
+     ""
+    ],
+    [
+     "posso",
+     "potere",
+     ""
+    ],
+    [
+     "provare",
+     "provare",
+     ""
+    ],
+    [
+     "giacca",
+     "giacca",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Certo. Vada pure lì.",
+   "rd": "체르또. 바다 뿌레 리.",
+   "ko": "그럼요. 저쪽으로 가세요.",
+   "note": "vada pure = 가세요",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "certo",
+     "certo",
+     ""
+    ],
+    [
+     "vada",
+     "andare",
+     ""
+    ],
+    [
+     "pure",
+     "pure",
+     ""
+    ],
+    [
+     "lì",
+     "lì",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Mmm... è un po' piccola.",
+   "rd": "믐... 에 운 뽀 삐꼴라.",
+   "ko": "음... 좀 작네요.",
+   "note": "piccola = 작은",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "mmm",
+     "mmm",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "po",
+     "poco",
+     ""
+    ],
+    [
+     "piccola",
+     "piccolo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Ne vuole una più grande?",
+   "rd": "네 부올레 우나 삐우 그란데?",
+   "ko": "더 큰 거 드릴까요?",
+   "note": "più grande = 더 큰",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "vuole",
+     "volere",
+     ""
+    ],
+    [
+     "più",
+     "più",
+     ""
+    ],
+    [
+     "grande",
+     "grande",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Sì, grazie. Ce l'ha anche nera?",
+   "rd": "씨, 그라찌에. 체 라 안께 네라?",
+   "ko": "네, 고마워요. 검은색도 있어요?",
+   "note": "nera = 검은색",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "grazie",
+     "grazie",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "anche",
+     "anche",
+     ""
+    ],
+    [
+     "nera",
+     "nero",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Nera no, mi dispiace. Solo questa.",
+   "rd": "네라 노, 미 디스삐아체. 쏠로 꿰스따.",
+   "ko": "검은색은 없어요, 죄송해요. 이것뿐이에요.",
+   "note": "mi dispiace = 죄송해요",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "nera",
+     "nero",
+     ""
+    ],
+    [
+     "dispiace",
+     "dispiacere",
+     ""
+    ],
+    [
+     "solo",
+     "solo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Questa sì! Come mi sta?",
+   "rd": "꿰스따 씨! 꼬메 미 스따?",
+   "ko": "이건 되네요! 어때요?",
+   "note": "come mi sta = 나한테 어때요",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "sta",
+     "stare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Le sta proprio bene.",
+   "rd": "레 스따 프로프리오 베네.",
+   "ko": "정말 잘 어울리세요.",
+   "note": "le sta bene = 잘 어울리세요",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "sta",
+     "stare",
+     ""
+    ],
+    [
+     "proprio",
+     "proprio",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Quanto viene?",
+   "rd": "꽌또 비에네?",
+   "ko": "얼마예요?",
+   "note": "quanto viene = 얼마예요",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "viene",
+     "venire",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Cento. Ma oggi meno venti per cento!",
+   "rd": "첸또. 마 오찌 메노 벤띠 뻬르 첸또!",
+   "ko": "백 유로요. 근데 오늘은 20% 빠져요!",
+   "note": "per cento = 퍼센트",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "oggi",
+     "oggi",
+     ""
+    ],
+    [
+     "meno",
+     "meno",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

@@ -1,0 +1,582 @@
+{
+ "id": "l3_p6_02",
+ "region": "R3",
+ "island": "life",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 6,
+ "title": "구멍 난 가방",
+ "emoji": "👜",
+ "scene": "지난주에 산 가방에 구멍이 나서 가게에 교환하러 간다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Commessa"
+ },
+ "register": "formal",
+ "flags": [],
+ "expressions": [
+  "C'è qualche problema?",
+  "Vorrei fare un cambio, se è possibile.",
+  "Di questo colore non ne abbiamo più.",
+  "Che peccato.",
+  "Va bene, prendo questa."
+ ],
+ "key_expressions": [
+  {
+   "it": "C'è qualche problema?",
+   "def_it": "chiedi con gentilezza se qualcosa non va",
+   "ko": "무슨 문제 있으세요?",
+   "turn": 2
+  },
+  {
+   "it": "Vorrei fare un cambio, se è possibile.",
+   "def_it": "chiedi di cambiare un prodotto con un altro",
+   "ko": "가능하면 교환하고 싶은데요.",
+   "turn": 5
+  },
+  {
+   "it": "Di questo colore non ne abbiamo più.",
+   "def_it": "vuol dire che quel colore è finito in negozio",
+   "ko": "이 색은 더 없어요.",
+   "turn": 6
+  },
+  {
+   "it": "Che peccato.",
+   "def_it": "si dice quando una cosa ti dispiace",
+   "ko": "아쉽네요.",
+   "turn": 7
+  },
+  {
+   "it": "Va bene, prendo questa.",
+   "def_it": "decidi di comprare questa cosa",
+   "ko": "좋아요, 이걸로 할게요.",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Buongiorno. Ho comprato questa borsa la settimana scorsa.",
+   "rd": "부온조르노. 오 꼼프라또 꿰스따 보르싸 라 쎄띠마나 스꼬르싸.",
+   "ko": "안녕하세요. 이 가방 지난주에 샀는데요.",
+   "note": "la settimana scorsa = 지난주",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "buongiorno",
+     "buongiornare",
+     ""
+    ],
+    [
+     "ho",
+     "ho",
+     ""
+    ],
+    [
+     "comprato",
+     "comprare",
+     ""
+    ],
+    [
+     "borsa",
+     "borsa",
+     ""
+    ],
+    [
+     "settimana",
+     "settimana",
+     ""
+    ],
+    [
+     "scorsa",
+     "scorso",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Sì, mi ricordo di Lei. C'è qualche problema?",
+   "rd": "씨, 미 리꼬르도 디 레이. 체 꽐께 프로블레마?",
+   "ko": "네, 기억나요. 무슨 문제 있으세요?",
+   "note": "mi ricordo di = ~를 기억하다",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "ricordo",
+     "ricordare",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "problema",
+     "problema",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Guardi qui, sotto. C'è già un buco.",
+   "rd": "구아르디 뀌, 쏘또. 체 쟈 운 부꼬.",
+   "ko": "여기 밑에 보세요. 벌써 구멍이 났어요.",
+   "note": "buco = 구멍",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "guardi",
+     "guardare",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "sotto",
+     "sotto",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "già",
+     "già",
+     ""
+    ],
+    [
+     "buco",
+     "buco",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Ah, ha ragione. Mi dispiace tantissimo.",
+   "rd": "아, 아 라조네. 미 디스삐아체 딴띠씨모.",
+   "ko": "어머, 그러네요. 정말 죄송해요.",
+   "note": "ha ragione = 맞아요(Lei)",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "ragione",
+     "ragione",
+     ""
+    ],
+    [
+     "dispiace",
+     "dispiacere",
+     ""
+    ],
+    [
+     "tantissimo",
+     "tanto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Vorrei fare un cambio, se è possibile.",
+   "rd": "보레이 파레 운 깜비오, 쎄 에 뽀씨빌레.",
+   "ko": "가능하면 교환하고 싶은데요.",
+   "note": "fare un cambio = 교환하다",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "vorrei",
+     "volere",
+     ""
+    ],
+    [
+     "fare",
+     "fare",
+     ""
+    ],
+    [
+     "cambio",
+     "cambio",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "possibile",
+     "possibile",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Certamente. Però di questo colore non ne abbiamo più.",
+   "rd": "체르따멘떼. 뻬로 디 꿰스또 꼴로레 논 네 아비아모 삐우.",
+   "ko": "물론이죠. 근데 이 색은 더 없어요.",
+   "note": "non ne abbiamo più = 더는 없다(ne)",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "certamente",
+     "certamente",
+     ""
+    ],
+    [
+     "però",
+     "però",
+     ""
+    ],
+    [
+     "colore",
+     "colore",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "abbiamo",
+     "avere",
+     ""
+    ],
+    [
+     "più",
+     "più",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Che peccato. Era proprio il colore che cercavo.",
+   "rd": "께 뻬까또. 에라 프로프리오 일 꼴로레 께 체르까보.",
+   "ko": "아쉽네요. 딱 찾던 색이었는데.",
+   "note": "che peccato = 아쉽다",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "peccato",
+     "peccato",
+     ""
+    ],
+    [
+     "era",
+     "essere",
+     ""
+    ],
+    [
+     "proprio",
+     "proprio",
+     ""
+    ],
+    [
+     "colore",
+     "colore",
+     ""
+    ],
+    [
+     "cercavo",
+     "cercare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Gliela posso ordinare. Arriverà tra una settimana.",
+   "rd": "리엘라 뽀쏘 오르디나레. 아리베라 트라 우나 쎄띠마나.",
+   "ko": "주문해 드릴 수 있어요. 일주일 뒤에 올 거예요.",
+   "note": "arriverà = 올 거예요(미래)",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "posso",
+     "potere",
+     ""
+    ],
+    [
+     "ordinare",
+     "ordinare",
+     ""
+    ],
+    [
+     "arriverà",
+     "arrivare",
+     ""
+    ],
+    [
+     "settimana",
+     "settimana",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Una settimana? Tra tre giorni parto per le vacanze.",
+   "rd": "우나 쎄띠마나? 트라 트레 조르니 빠르또 뻬르 레 바깐쩨.",
+   "ko": "일주일요? 사흘 뒤에 휴가 떠나는데요.",
+   "note": "partire per = ~로 떠나다",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "settimana",
+     "settimana",
+     ""
+    ],
+    [
+     "giorni",
+     "giorno",
+     ""
+    ],
+    [
+     "parto",
+     "parto",
+     ""
+    ],
+    [
+     "vacanze",
+     "vacanza",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Allora potrebbe prendere quella blu, qui accanto. È simile.",
+   "rd": "알로라 뽀트레베 프렌데레 꿸라 블루, 뀌 아깐또. 에 씨밀레.",
+   "ko": "그럼 옆에 있는 파란 거 어떠세요. 비슷해요.",
+   "note": "potrebbe = ~하실 수 있어요(조건법)",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "potrebbe",
+     "potere",
+     ""
+    ],
+    [
+     "prendere",
+     "prendere",
+     ""
+    ],
+    [
+     "blu",
+     "blu",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "accanto",
+     "accanto",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "simile",
+     "simile",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Mmh, è un po' più piccola. Ci entra un libro grande?",
+   "rd": "므, 에 운 뽀 삐우 삐꼴라. 치 엔트라 운 리브로 그란데?",
+   "ko": "음, 좀 작네요. 큰 책 들어가요?",
+   "note": "ci entra = 거기 들어가다(ci)",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "mmh",
+     "mmh",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "po",
+     "poco",
+     ""
+    ],
+    [
+     "più",
+     "più",
+     ""
+    ],
+    [
+     "piccola",
+     "piccolo",
+     ""
+    ],
+    [
+     "entra",
+     "entrare",
+     ""
+    ],
+    [
+     "libro",
+     "libro",
+     ""
+    ],
+    [
+     "grande",
+     "grande",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Ci entra anche un gatto, guardi.",
+   "rd": "치 엔트라 안께 운 가또, 구아르디.",
+   "ko": "고양이도 들어가요, 보세요.",
+   "note": "anche = ~도",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "entra",
+     "entrare",
+     ""
+    ],
+    [
+     "anche",
+     "anche",
+     ""
+    ],
+    [
+     "gatto",
+     "gatto",
+     ""
+    ],
+    [
+     "guardi",
+     "guardo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "it": "Il mio gatto non sarebbe d'accordo. Va bene, prendo questa.",
+   "rd": "일 미오 가또 논 싸레베 다꼬르도. 바 베네, 프렌도 꿰스따.",
+   "ko": "우리 고양이는 싫어할걸요. 좋아요, 이걸로 할게요.",
+   "note": "sarebbe d'accordo = 동의할 것이다(조건법)",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "gatto",
+     "gatto",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "sarebbe",
+     "essere",
+     ""
+    ],
+    [
+     "accordo",
+     "accordo",
+     ""
+    ],
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "prendo",
+     "prendere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

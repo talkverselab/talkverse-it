@@ -1,0 +1,341 @@
+{
+ "id": "l1_p1_07",
+ "region": "R1",
+ "island": "survival",
+ "kind": "shadow",
+ "level": "L1",
+ "part": 1,
+ "title": "광장에서 오랜만에",
+ "emoji": "👋",
+ "scene": "몇 달 만에 광장에서 줄리아와 마주친다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Ma sei tu?",
+  "Quanto tempo!",
+  "Si vede.",
+  "Grazie, eh!",
+  "Pago io.",
+  "Sei cambiato davvero!"
+ ],
+ "key_expressions": [
+  {
+   "it": "Ma sei tu?",
+   "def_it": "si dice quando vedi una persona che non aspettavi",
+   "ko": "어, 너야?",
+   "turn": 1
+  },
+  {
+   "it": "Quanto tempo!",
+   "def_it": "si dice quando non vedi una persona da molto",
+   "ko": "진짜 오랜만이다!",
+   "turn": 2
+  },
+  {
+   "it": "Si vede.",
+   "def_it": "dici che una cosa è chiara a tutti",
+   "ko": "티 나.",
+   "turn": 5
+  },
+  {
+   "it": "Grazie, eh!",
+   "def_it": "si dice, con ironia, dopo una cosa non gentile",
+   "ko": "고맙다, 아주!",
+   "turn": 6
+  },
+  {
+   "it": "Pago io.",
+   "def_it": "dici che offri tu",
+   "ko": "내가 낼게.",
+   "turn": 8
+  },
+  {
+   "it": "Sei cambiato davvero!",
+   "def_it": "dici che una persona non è più come prima",
+   "ko": "너 진짜 변했다!",
+   "turn": 9
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "{name}! Ma sei tu?",
+   "rd": "{name}! 마 쎄이 뚜?",
+   "ko": "{name}! 어, 너야?",
+   "note": "ma sei tu = 너 맞아?",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "sei",
+     "essere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Giulia! Quanto tempo!",
+   "rd": "줄리아! 꽌또 뗌뽀!",
+   "ko": "줄리아! 진짜 오랜만이다!",
+   "note": "quanto tempo = 오랜만",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "tempo",
+     "tempo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Sei sparito! Dove sei stato?",
+   "rd": "쎄이 스빠리또! 도베 쎄이 스따또?",
+   "ko": "너 사라졌었잖아! 어디 있었어?",
+   "note": "sparire = 사라지다",
+   "it_f": "Sei sparita! Dove sei stata?",
+   "rd_f": "쎄이 스빠리따! 도베 쎄이 스따따?",
+   "ko_f": "너 사라졌었잖아! 어디 있었어?",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "sparito",
+     "sparito",
+     ""
+    ],
+    [
+     "dove",
+     "dove",
+     ""
+    ],
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "stato",
+     "stato",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "A casa. Lavoro, lavoro e lavoro.",
+   "rd": "아 까자. 라보로, 라보로 에 라보로.",
+   "ko": "집에. 일, 일, 또 일.",
+   "note": "lavoro = 일",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "casa",
+     "casa",
+     ""
+    ],
+    [
+     "lavoro",
+     "lavoro",
+     ""
+    ],
+    [
+     "lavoro",
+     "lavoro",
+     ""
+    ],
+    [
+     "lavoro",
+     "lavoro",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Si vede. Sei un po' stanco.",
+   "rd": "씨 베데. 쎄이 운 뽀 스딴꼬.",
+   "ko": "티 나. 좀 피곤해 보여.",
+   "note": "stanco = 피곤한",
+   "it_f": "Si vede. Sei un po' stanca.",
+   "rd_f": "씨 베데. 쎄이 운 뽀 스딴까.",
+   "ko_f": "티 나. 좀 피곤해 보여.",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "vede",
+     "vedere",
+     ""
+    ],
+    [
+     "sei",
+     "sei",
+     ""
+    ],
+    [
+     "po",
+     "poco",
+     ""
+    ],
+    [
+     "stanco",
+     "stanco",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Grazie, eh! Tu invece stai bene.",
+   "rd": "그라찌에, 에! 뚜 인베체 스따이 베네.",
+   "ko": "고맙다, 아주! 너는 좋아 보이네.",
+   "note": "stare bene = 좋아 보이다",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "grazie",
+     "grazie",
+     ""
+    ],
+    [
+     "eh",
+     "eh",
+     ""
+    ],
+    [
+     "invece",
+     "invece",
+     ""
+    ],
+    [
+     "stai",
+     "staare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Lo so. Allora, beviamo qualcosa?",
+   "rd": "로 쏘. 알로라, 베비아모 꽐꼬자?",
+   "ko": "알아. 그래서, 뭐 좀 마실래?",
+   "note": "bere = 마시다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "so",
+     "sapere",
+     ""
+    ],
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "beviamo",
+     "bevare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Adesso? Va bene, ma pago io.",
+   "rd": "아데쏘? 바 베네, 마 빠고 이오.",
+   "ko": "지금? 좋아, 근데 내가 낼게.",
+   "note": "pagare = 돈 내다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "adesso",
+     "adesso",
+     ""
+    ],
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "pago",
+     "pagare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Ah, sei cambiato davvero!",
+   "rd": "아, 쎄이 깜비아또 다베로!",
+   "ko": "와, 너 진짜 변했다!",
+   "note": "cambiare = 변하다",
+   "it_f": "Ah, sei cambiata davvero!",
+   "rd_f": "아, 쎄이 깜비아따 다베로!",
+   "ko_f": "와, 너 진짜 변했다!",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "cambiato",
+     "cambiare",
+     ""
+    ],
+    [
+     "davvero",
+     "davvero",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

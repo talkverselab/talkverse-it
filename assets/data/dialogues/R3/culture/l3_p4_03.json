@@ -1,0 +1,585 @@
+{
+ "id": "l3_p4_03",
+ "region": "R3",
+ "island": "culture",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 4,
+ "title": "할머니 소스",
+ "emoji": "🍝",
+ "scene": "일요일 오전, 줄리아가 자기 집 부엌에서 할머니의 소스 만드는 법을 가르쳐 준다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Che devo fare per prima cosa?",
+  "Non vorrei sbagliare proprio il primo giorno.",
+  "Grazie per la fiducia!",
+  "Ne ho visti almeno dieci.",
+  "Moriamo di fame?",
+  "Fidati."
+ ],
+ "key_expressions": [
+  {
+   "it": "Che devo fare per prima cosa?",
+   "def_it": "chiedi da dove cominciare",
+   "ko": "먼저 뭐 하면 돼?",
+   "turn": 2
+  },
+  {
+   "it": "Non vorrei sbagliare proprio il primo giorno.",
+   "def_it": "hai paura di fare un errore subito, all'inizio",
+   "ko": "첫날부터 망치고 싶진 않아.",
+   "turn": 4
+  },
+  {
+   "it": "Grazie per la fiducia!",
+   "def_it": "si dice in modo ironico quando l'altro non crede in te",
+   "ko": "믿어 줘서 참 고맙네!",
+   "turn": 6
+  },
+  {
+   "it": "Ne ho visti almeno dieci.",
+   "def_it": "vuol dire che di quella cosa ne hai visti dieci o di più",
+   "ko": "적어도 열 개는 봤어.",
+   "turn": 8
+  },
+  {
+   "it": "Moriamo di fame?",
+   "def_it": "si dice per scherzo quando si deve aspettare tanto per mangiare",
+   "ko": "굶어 죽으라고?",
+   "turn": 12
+  },
+  {
+   "it": "Fidati.",
+   "def_it": "vuol dire: credi a quello che ti dico",
+   "ko": "믿어 봐.",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Allora, oggi ti insegno il sugo di mia nonna.",
+   "rd": "알로라, 오찌 띠 인쎄뇨 일 쑤고 디 미아 논나.",
+   "ko": "자, 오늘은 우리 할머니 소스 가르쳐 줄게.",
+   "note": "insegno = 가르치다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "oggi",
+     "oggi",
+     ""
+    ],
+    [
+     "insegno",
+     "insegno",
+     ""
+    ],
+    [
+     "sugo",
+     "sugo",
+     ""
+    ],
+    [
+     "nonna",
+     "nonno",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Finalmente! Che devo fare per prima cosa?",
+   "rd": "피날멘떼! 께 데보 파레 뻬르 프리마 꼬자?",
+   "ko": "드디어! 먼저 뭐 하면 돼?",
+   "note": "per prima cosa = 우선, 먼저",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "finalmente",
+     "finalmente",
+     ""
+    ],
+    [
+     "devo",
+     "dovere",
+     ""
+    ],
+    [
+     "fare",
+     "fare",
+     ""
+    ],
+    [
+     "prima",
+     "primo",
+     ""
+    ],
+    [
+     "cosa",
+     "cosa",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Lavati le mani e taglia la carne. Piccola, eh.",
+   "rd": "라바띠 레 마니 에 딸리아 라 까르네. 삐꼴라, 에.",
+   "ko": "손 씻고 고기 썰어. 작게, 알았지.",
+   "note": "lavati = 씻어(재귀 명령)",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "lavati",
+     "lavare",
+     ""
+    ],
+    [
+     "mani",
+     "mano",
+     ""
+    ],
+    [
+     "taglia",
+     "tagliare",
+     ""
+    ],
+    [
+     "carne",
+     "carne",
+     ""
+    ],
+    [
+     "piccola",
+     "piccolo",
+     ""
+    ],
+    [
+     "eh",
+     "eh",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Quanto piccola? Non vorrei sbagliare proprio il primo giorno.",
+   "rd": "꽌또 삐꼴라? 논 보레이 스발리아레 프로프리오 일 프리모 조르노.",
+   "ko": "얼마나 작게? 첫날부터 망치고 싶진 않아.",
+   "note": "non vorrei = ~하고 싶지 않은데(조건법)",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "quanto",
+     "quanto",
+     ""
+    ],
+    [
+     "piccola",
+     "piccolo",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "vorrei",
+     "volere",
+     ""
+    ],
+    [
+     "sbagliare",
+     "sbagliare",
+     ""
+    ],
+    [
+     "proprio",
+     "proprio",
+     ""
+    ],
+    [
+     "primo",
+     "primo",
+     ""
+    ],
+    [
+     "giorno",
+     "giorno",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Tranquillo, al massimo ordiniamo qualcosa.",
+   "rd": "트란뀔로, 알 마씨모 오르디니아모 꽐꼬자.",
+   "ko": "걱정 마, 망하면 뭐 시켜 먹으면 돼.",
+   "note": "al massimo = 최악이라도, 기껏해야",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "tranquillo",
+     "tranquillo",
+     ""
+    ],
+    [
+     "massimo",
+     "massimo",
+     ""
+    ],
+    [
+     "ordiniamo",
+     "ordiniamo",
+     ""
+    ]
+   ],
+   "it_f": "Tranquilla, al massimo ordiniamo qualcosa.",
+   "rd_f": "트란뀔라, 알 마씨모 오르디니아모 꽐꼬자.",
+   "ko_f": "걱정 마, 망하면 뭐 시켜 먹으면 돼.",
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Grazie per la fiducia! Ecco, va bene così?",
+   "rd": "그라찌에 뻬르 라 피두챠! 에꼬, 바 베네 꼬지?",
+   "ko": "믿어 줘서 참 고맙네! 자, 이 정도면 돼?",
+   "note": "fiducia = 믿음",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "grazie",
+     "grazie",
+     ""
+    ],
+    [
+     "fiducia",
+     "fiducia",
+     ""
+    ],
+    [
+     "ecco",
+     "ecco",
+     ""
+    ],
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "così",
+     "così",
+     ""
+    ]
+   ],
+   "segs": [
+    [
+     "annoyed",
+     "Grazie per la fiducia!"
+    ],
+    [
+     "polite",
+     "Ecco, va bene così?"
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Perfetto! Ma chi ti ha insegnato? Sei bravissimo.",
+   "rd": "뻬르페또! 마 끼 띠 아 인쎄냐또? 쎄이 브라비씨모.",
+   "ko": "완벽해! 근데 누가 가르쳐 줬어? 엄청 잘하네.",
+   "note": "bravissimo = 아주 잘하는",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "perfetto",
+     "perfetto",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "insegnato",
+     "insegnare",
+     ""
+    ],
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "bravissimo",
+     "bravo",
+     ""
+    ]
+   ],
+   "it_f": "Perfetto! Ma chi ti ha insegnato? Sei bravissima.",
+   "rd_f": "뻬르페또! 마 끼 띠 아 인쎄냐또? 쎄이 브라비씨마.",
+   "ko_f": "완벽해! 근데 누가 가르쳐 줬어? 엄청 잘하네.",
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Ho guardato dei video. Ne ho visti almeno dieci.",
+   "rd": "오 구아르다또 데이 비데오. 네 오 비스띠 알메노 디에치.",
+   "ko": "영상 좀 봤어. 적어도 열 개는 봤어.",
+   "note": "ne ho visti = 그걸 ~개 봤다(ne)",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "guardato",
+     "guardare",
+     ""
+    ],
+    [
+     "video",
+     "video",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "visti",
+     "vedere",
+     ""
+    ],
+    [
+     "almeno",
+     "almeno",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Si vede. Adesso lo mettiamo sul fuoco per tre ore.",
+   "rd": "씨 베데. 아데쏘 로 메띠아모 쑬 푸오꼬 뻬르 트레 오레.",
+   "ko": "티 나네. 이제 불에 올려서 세 시간.",
+   "note": "sul fuoco = 불 위에",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "vede",
+     "vedere",
+     ""
+    ],
+    [
+     "adesso",
+     "adesso",
+     ""
+    ],
+    [
+     "mettiamo",
+     "mettere",
+     ""
+    ],
+    [
+     "fuoco",
+     "fuoco",
+     ""
+    ],
+    [
+     "ore",
+     "ora",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Tre ore? Pensavo di mangiare entro le due!",
+   "rd": "트레 오레? 뻰싸보 디 만쟈레 엔트로 레 두에!",
+   "ko": "세 시간? 두 시 전엔 먹을 줄 알았는데!",
+   "note": "entro = ~까지, ~안에",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "ore",
+     "ora",
+     ""
+    ],
+    [
+     "pensavo",
+     "pensare",
+     ""
+    ],
+    [
+     "mangiare",
+     "mangiare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Il sugo vero non ha fretta. Come mia nonna.",
+   "rd": "일 쑤고 베로 논 아 프레따. 꼬메 미아 논나.",
+   "ko": "진짜 소스는 서두르지 않아. 우리 할머니처럼.",
+   "note": "non ha fretta = 서두르지 않는다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "sugo",
+     "sugo",
+     ""
+    ],
+    [
+     "vero",
+     "vero",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "fretta",
+     "fretta",
+     ""
+    ],
+    [
+     "nonna",
+     "nonno",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "E noi intanto che facciamo? Moriamo di fame?",
+   "rd": "에 노이 인딴또 께 파챠모? 모리아모 디 파메?",
+   "ko": "그럼 우린 그동안 뭐 해? 굶어 죽으라고?",
+   "note": "morire di fame = 배고파 죽다",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "intanto",
+     "intanto",
+     ""
+    ],
+    [
+     "facciamo",
+     "fare",
+     ""
+    ],
+    [
+     "moriamo",
+     "moriare",
+     ""
+    ],
+    [
+     "fame",
+     "fame",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Laviamo i piatti e ci riposiamo un po'. Fidati.",
+   "rd": "라비아모 이 삐아띠 에 치 리뽀지아모 운 뽀. 피다띠.",
+   "ko": "설거지하고 좀 쉬자. 믿어 봐.",
+   "note": "ci riposiamo = 우리 쉬자(재귀)",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "laviamo",
+     "lavare",
+     ""
+    ],
+    [
+     "piatti",
+     "piatto",
+     ""
+    ],
+    [
+     "riposiamo",
+     "riposare",
+     ""
+    ],
+    [
+     "po",
+     "poco",
+     ""
+    ],
+    [
+     "fidati",
+     "fidare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

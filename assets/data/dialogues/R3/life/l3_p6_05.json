@@ -1,0 +1,603 @@
+{
+ "id": "l3_p6_05",
+ "region": "R3",
+ "island": "life",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 6,
+ "title": "맛집은 마르코에게",
+ "emoji": "🍖",
+ "scene": "친구들이 놀러 오는 날 저녁을 어디서 먹을지 바리스타 마르코에게 묻는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marco"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Dove li porto a cena?",
+  "Volete un posto famoso o un posto buono?",
+  "Non è la stessa cosa?",
+  "Saremo in sei.",
+  "Ci telefono io.",
+  "Ecco perché è la migliore della città!"
+ ],
+ "key_expressions": [
+  {
+   "it": "Dove li porto a cena?",
+   "def_it": "chiedi in quale ristorante portare i tuoi ospiti",
+   "ko": "저녁 어디 데려가지?",
+   "turn": 1
+  },
+  {
+   "it": "Volete un posto famoso o un posto buono?",
+   "def_it": "chiedi se preferiscono un locale conosciuto o uno dove si mangia bene",
+   "ko": "유명한 데 갈래, 맛있는 데 갈래?",
+   "turn": 2
+  },
+  {
+   "it": "Non è la stessa cosa?",
+   "def_it": "chiedi se due cose sono uguali",
+   "ko": "그게 같은 거 아니야?",
+   "turn": 3
+  },
+  {
+   "it": "Saremo in sei.",
+   "def_it": "vuol dire che le persone saranno sei",
+   "ko": "여섯 명일 거야.",
+   "turn": 11
+  },
+  {
+   "it": "Ci telefono io.",
+   "def_it": "vuol dire che chiami tu quel posto",
+   "ko": "거기 내가 전화할게.",
+   "turn": 12
+  },
+  {
+   "it": "Ecco perché è la migliore della città!",
+   "def_it": "capisci all'improvviso il vero motivo",
+   "ko": "아, 그래서 이 도시 최고구나!",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Marco, domenica vengono degli amici. Dove li porto a cena?",
+   "rd": "마르꼬, 도메니까 벵고노 델리 아미치. 도베 리 뽀르또 아 체나?",
+   "ko": "마르코, 일요일에 친구들 와. 저녁 어디 데려가지?",
+   "note": "li porto = 그들을 데려가다",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "domenica",
+     "domenica",
+     ""
+    ],
+    [
+     "vengono",
+     "venire",
+     ""
+    ],
+    [
+     "amici",
+     "amico",
+     ""
+    ],
+    [
+     "dove",
+     "dove",
+     ""
+    ],
+    [
+     "porto",
+     "portare",
+     ""
+    ],
+    [
+     "cena",
+     "cena",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Dipende. Volete un posto famoso o un posto buono?",
+   "rd": "디뻰데. 볼레떼 운 뽀스또 파모조 오 운 뽀스또 부오노?",
+   "ko": "글쎄. 유명한 데 갈래, 맛있는 데 갈래?",
+   "note": "dipende = 경우에 따라 다르다",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "dipende",
+     "dipendere",
+     ""
+    ],
+    [
+     "volete",
+     "volere",
+     ""
+    ],
+    [
+     "posto",
+     "posto",
+     ""
+    ],
+    [
+     "famoso",
+     "famoso",
+     ""
+    ],
+    [
+     "posto",
+     "posto",
+     ""
+    ],
+    [
+     "buono",
+     "buono",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Perché, non è la stessa cosa?",
+   "rd": "뻬르께, 논 에 라 스떼싸 꼬자?",
+   "ko": "왜, 그게 같은 거 아니야?",
+   "note": "la stessa cosa = 같은 것",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "stessa",
+     "stesso",
+     ""
+    ],
+    [
+     "cosa",
+     "cosa",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Quasi mai. I posti famosi sono pieni di stranieri.",
+   "rd": "꽈지 마이. 이 뽀스띠 파모지 쏘노 삐에니 디 스트라니에리.",
+   "ko": "거의 아니지. 유명한 데는 외국인으로 꽉 찼어.",
+   "note": "pieni di = ~로 가득한",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "quasi",
+     "quasi",
+     ""
+    ],
+    [
+     "mai",
+     "mai",
+     ""
+    ],
+    [
+     "posti",
+     "posto",
+     ""
+    ],
+    [
+     "famosi",
+     "famoso",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "pieni",
+     "pieno",
+     ""
+    ],
+    [
+     "stranieri",
+     "straniero",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Ehm, Marco, anch'io sono straniero.",
+   "rd": "엠, 마르꼬, 안끼오 쏘노 스트라니에로.",
+   "ko": "저기, 마르코, 나도 외국인이거든.",
+   "note": "straniero = 외국인",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "ehm",
+     "ehm",
+     ""
+    ],
+    [
+     "anch",
+     "anche",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "straniero",
+     "straniero",
+     ""
+    ]
+   ],
+   "it_f": "Ehm, Marco, anch'io sono straniera.",
+   "rd_f": "엠, 마르꼬, 안끼오 쏘노 스트라니에라.",
+   "ko_f": "저기, 마르코, 나도 외국인이거든.",
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Tu no, tu ormai sei di qui. Bevi il caffè in piedi.",
+   "rd": "뚜 노, 뚜 오르마이 쎄이 디 뀌. 베비 일 까페 인 삐에디.",
+   "ko": "넌 아니야, 넌 이제 여기 사람이지. 커피도 서서 마시잖아.",
+   "note": "ormai = 이제는",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "ormai",
+     "ormai",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "bevi",
+     "bevi",
+     ""
+    ],
+    [
+     "caffè",
+     "caffè",
+     ""
+    ],
+    [
+     "piedi",
+     "piede",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Grazie! Allora, dove andrei io, da italiano?",
+   "rd": "그라찌에! 알로라, 도베 안드레이 이오, 다 이딸리아노?",
+   "ko": "고마워! 그럼 이탈리아 사람이라면 어디 갈까?",
+   "note": "andrei = 갈 것이다(조건법)",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "grazie",
+     "grazie",
+     ""
+    ],
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "dove",
+     "dove",
+     ""
+    ],
+    [
+     "andrei",
+     "andrere",
+     ""
+    ],
+    [
+     "italiano",
+     "italiano",
+     ""
+    ]
+   ],
+   "it_f": "Grazie! Allora, dove andrei io, da italiana?",
+   "rd_f": "그라찌에! 알로라, 도베 안드레이 이오, 다 이딸리아나?",
+   "ko_f": "고마워! 그럼 이탈리아 사람이라면 어디 갈까?",
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "C'è una trattoria dietro la stazione. Piccola, ma straordinaria.",
+   "rd": "체 우나 트라또리아 디에트로 라 스따찌오네. 삐꼴라, 마 스트라오르디나리아.",
+   "ko": "역 뒤에 작은 식당이 있어. 작은데 끝내줘.",
+   "note": "straordinaria = 대단한, 끝내주는",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "trattoria",
+     "trattoria",
+     ""
+    ],
+    [
+     "stazione",
+     "stazione",
+     ""
+    ],
+    [
+     "piccola",
+     "piccolo",
+     ""
+    ],
+    [
+     "straordinaria",
+     "straordinario",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Dietro la stazione? Non è una zona un po' brutta?",
+   "rd": "디에트로 라 스따찌오네? 논 에 우나 쪼나 운 뽀 브루따?",
+   "ko": "역 뒤? 거기 좀 험한 동네 아니야?",
+   "note": "zona = 지역, 동네",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "stazione",
+     "stazione",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "zona",
+     "zona",
+     ""
+    ],
+    [
+     "po",
+     "poco",
+     ""
+    ],
+    [
+     "brutta",
+     "brutto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Di sera è tranquilla. E la carne è la migliore della città.",
+   "rd": "디 쎄라 에 트란뀔라. 에 라 까르네 에 라 밀리오레 델라 치따.",
+   "ko": "저녁엔 조용해. 그리고 고기가 이 도시에서 제일 맛있어.",
+   "note": "la migliore = 최고의",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "sera",
+     "sera",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "tranquilla",
+     "tranquillo",
+     ""
+    ],
+    [
+     "carne",
+     "carne",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "migliore",
+     "migliore",
+     ""
+    ],
+    [
+     "città",
+     "città",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Devo prenotare? Saremo in sei.",
+   "rd": "데보 프레노따레? 싸레모 인 쎄이.",
+   "ko": "예약해야 돼? 여섯 명일 거야.",
+   "note": "saremo = ~일 거다(미래)",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "devo",
+     "dovere",
+     ""
+    ],
+    [
+     "prenotare",
+     "prenotare",
+     ""
+    ],
+    [
+     "saremo",
+     "sare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Ci telefono io. È di mio cugino.",
+   "rd": "치 뗄레포노 이오. 에 디 미오 꾸지노.",
+   "ko": "거기 내가 전화할게. 내 사촌 가게야.",
+   "note": "ci telefono = 거기 전화하다(ci)",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "telefono",
+     "telefono",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "cugino",
+     "cugino",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "it": "Ah, ecco perché è la migliore della città!",
+   "rd": "아, 에꼬 뻬르께 에 라 밀리오레 델라 치따!",
+   "ko": "아, 그래서 이 도시 최고구나!",
+   "note": "ecco perché = 그래서 ~구나",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "ecco",
+     "ecco",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "migliore",
+     "migliore",
+     ""
+    ],
+    [
+     "città",
+     "città",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "it": "Anche. Ma digli che ti mando io, eh.",
+   "rd": "안께. 마 딜리 께 띠 만도 이오, 에.",
+   "ko": "그것도 있지. 근데 내가 보냈다고 꼭 말해.",
+   "note": "ti mando io = 내가 너를 보낸다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "anche",
+     "anche",
+     ""
+    ],
+    [
+     "digli",
+     "diglio",
+     ""
+    ],
+    [
+     "mando",
+     "mandere",
+     ""
+    ],
+    [
+     "eh",
+     "eh",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

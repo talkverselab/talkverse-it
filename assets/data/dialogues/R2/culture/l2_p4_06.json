@@ -1,0 +1,501 @@
+{
+ "id": "l2_p4_06",
+ "region": "R2",
+ "island": "culture",
+ "kind": "shadow",
+ "level": "L2",
+ "part": 4,
+ "title": "또 전쟁 영화야?",
+ "emoji": "🎬",
+ "scene": "셰어하우스 거실, 루카가 팝콘을 들고 소파에 앉아 텔레비전을 가리킨다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Luca"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Accendi la tv, comincia il film!",
+  "Ancora un film di guerra?",
+  "Lui vuole solo proteggere il suo paese.",
+  "Adesso arriva la scena più terribile.",
+  "In guerra paga sempre il popolo.",
+  "Domani scelgo io."
+ ],
+ "key_expressions": [
+  {
+   "it": "Accendi la tv, comincia il film!",
+   "def_it": "chiedi a qualcuno di far partire la televisione",
+   "ko": "텔레비전 켜, 영화 시작해!",
+   "turn": 1
+  },
+  {
+   "it": "Ancora un film di guerra?",
+   "def_it": "chiedi, un po' stanco, se è di nuovo lo stesso tipo di film",
+   "ko": "또 전쟁 영화야?",
+   "turn": 2
+  },
+  {
+   "it": "Lui vuole solo proteggere il suo paese.",
+   "def_it": "spieghi perché il personaggio combatte",
+   "ko": "걔는 그냥 자기 나라를 지키고 싶은 거야.",
+   "turn": 5
+  },
+  {
+   "it": "Adesso arriva la scena più terribile.",
+   "def_it": "dici che sta per cominciare la parte più dura del film",
+   "ko": "이제 제일 끔찍한 장면이 나와.",
+   "turn": 7
+  },
+  {
+   "it": "In guerra paga sempre il popolo.",
+   "def_it": "dici che i problemi della guerra cadono sulla gente semplice",
+   "ko": "전쟁에서 당하는 건 늘 평범한 사람들이지.",
+   "turn": 9
+  },
+  {
+   "it": "Domani scelgo io.",
+   "def_it": "dici che la prossima volta decidi tu",
+   "ko": "내일은 내가 고를게.",
+   "turn": 12
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Accendi la tv, comincia il film!",
+   "rd": "아첸디 라 트브, 꼬민챠 일 필름!",
+   "ko": "텔레비전 켜, 영화 시작해!",
+   "note": "accendere = 켜다",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "accendi",
+     "accendire",
+     ""
+    ],
+    [
+     "tv",
+     "tv",
+     ""
+    ],
+    [
+     "comincia",
+     "cominciare",
+     ""
+    ],
+    [
+     "film",
+     "film",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Ancora un film di guerra? Luca, basta!",
+   "rd": "안꼬라 운 필름 디 구에라? 루까, 바스따!",
+   "ko": "또 전쟁 영화야? 루카, 그만 좀 해!",
+   "note": "guerra = 전쟁",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "ancora",
+     "ancora",
+     ""
+    ],
+    [
+     "film",
+     "film",
+     ""
+    ],
+    [
+     "guerra",
+     "guerra",
+     ""
+    ],
+    [
+     "basta",
+     "bastare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Questo è bello! Parla di un giovane soldato russo.",
+   "rd": "꿰스또 에 벨로! 빠를라 디 운 조바네 쏠다또 루쏘.",
+   "ko": "이건 재밌어! 젊은 러시아 군인 이야기야.",
+   "note": "soldato = 군인",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "bello",
+     "bello",
+     ""
+    ],
+    [
+     "parla",
+     "parlare",
+     ""
+    ],
+    [
+     "giovane",
+     "giovane",
+     ""
+    ],
+    [
+     "soldato",
+     "soldato",
+     ""
+    ],
+    [
+     "russo",
+     "russo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "E contro chi combatte? Contro i tedeschi?",
+   "rd": "에 꼰트로 끼 꼼바떼? 꼰트로 이 떼데스끼?",
+   "ko": "누구랑 싸우는데? 독일군이랑?",
+   "note": "combattere contro = ~에 맞서 싸우다",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "combatte",
+     "combare",
+     ""
+    ],
+    [
+     "tedeschi",
+     "tedesco",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Esatto. Lui vuole solo proteggere il suo paese.",
+   "rd": "에자또. 루이 부올레 쏠로 프로떼쩨레 일 쑤오 빠에제.",
+   "ko": "맞아. 걔는 그냥 자기 나라를 지키고 싶은 거야.",
+   "note": "proteggere = 지키다",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "esatto",
+     "esatto",
+     ""
+    ],
+    [
+     "vuole",
+     "volere",
+     ""
+    ],
+    [
+     "solo",
+     "solo",
+     ""
+    ],
+    [
+     "proteggere",
+     "proteggere",
+     ""
+    ],
+    [
+     "paese",
+     "paese",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Mamma mia, quel colonnello grida sempre!",
+   "rd": "맘마 미아, 꿸 꼴론넬로 그리다 쎔프레!",
+   "ko": "세상에, 저 대령은 맨날 소리만 질러!",
+   "note": "colonnello = 대령",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "mamma",
+     "mamma",
+     ""
+    ],
+    [
+     "colonnello",
+     "colonnello",
+     ""
+    ],
+    [
+     "grida",
+     "gridare",
+     ""
+    ],
+    [
+     "sempre",
+     "sempre",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Aspetta. Adesso arriva la scena più terribile.",
+   "rd": "아스뻬따. 아데쏘 아리바 라 셰나 삐우 떼리빌레.",
+   "ko": "기다려 봐. 이제 제일 끔찍한 장면이 나와.",
+   "note": "scena = 장면",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "aspetta",
+     "aspettare",
+     ""
+    ],
+    [
+     "adesso",
+     "adesso",
+     ""
+    ],
+    [
+     "arriva",
+     "arrivare",
+     ""
+    ],
+    [
+     "scena",
+     "scena",
+     ""
+    ],
+    [
+     "più",
+     "più",
+     ""
+    ],
+    [
+     "terribile",
+     "terribile",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Oddio, sparano! Hanno distrutto tutta la città!",
+   "rd": "오디오, 스빠라노! 안노 디스트루또 뚜따 라 치따!",
+   "ko": "헉, 총 쏜다! 도시를 다 부숴 버렸어!",
+   "note": "sparare = 쏘다",
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "oddio",
+     "oddio",
+     ""
+    ],
+    [
+     "sparano",
+     "sparare",
+     ""
+    ],
+    [
+     "hanno",
+     "avere",
+     ""
+    ],
+    [
+     "distrutto",
+     "distruggere",
+     ""
+    ],
+    [
+     "città",
+     "città",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Eh sì. In guerra paga sempre il popolo.",
+   "rd": "에 씨. 인 구에라 빠가 쎔프레 일 뽀뽈로.",
+   "ko": "그러게. 전쟁에서 당하는 건 늘 평범한 사람들이지.",
+   "note": "popolo = 백성, 국민",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "eh",
+     "eh",
+     ""
+    ],
+    [
+     "guerra",
+     "guerra",
+     ""
+    ],
+    [
+     "paga",
+     "pagare",
+     ""
+    ],
+    [
+     "sempre",
+     "sempre",
+     ""
+    ],
+    [
+     "popolo",
+     "popolo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "E lui? Non abbandona i compagni al fronte, vero?",
+   "rd": "에 루이? 논 아반도나 이 꼼빠니 알 프론떼, 베로?",
+   "ko": "그럼 걔는? 전선에서 동료들을 버리진 않지?",
+   "note": "fronte = 전선",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "abbandona",
+     "abbandonare",
+     ""
+    ],
+    [
+     "compagni",
+     "compagno",
+     ""
+    ],
+    [
+     "fronte",
+     "fronte",
+     ""
+    ],
+    [
+     "vero",
+     "vero",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Mai! Ma non ti dico come finisce.",
+   "rd": "마이! 마 논 띠 디꼬 꼬메 피니셰.",
+   "ko": "절대 아니지! 근데 결말은 안 알려 줘.",
+   "note": "finire = 끝나다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "mai",
+     "mai",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "dico",
+     "dire",
+     ""
+    ],
+    [
+     "finisce",
+     "finire",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Va bene. Ma domani scelgo io: un film da ridere!",
+   "rd": "바 베네. 마 도마니 셸고 이오: 운 필름 다 리데레!",
+   "ko": "알았어. 대신 내일은 내가 고를게, 웃긴 영화로!",
+   "note": "da ridere = 웃긴",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "domani",
+     "domani",
+     ""
+    ],
+    [
+     "scelgo",
+     "scelgere",
+     ""
+    ],
+    [
+     "film",
+     "film",
+     ""
+    ],
+    [
+     "ridere",
+     "ridere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

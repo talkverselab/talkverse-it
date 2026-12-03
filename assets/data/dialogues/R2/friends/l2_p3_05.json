@@ -1,0 +1,519 @@
+{
+ "id": "l2_p3_05",
+ "region": "R2",
+ "island": "friends",
+ "kind": "shadow",
+ "level": "L2",
+ "part": 3,
+ "title": "오십 유로만 빌려줘",
+ "emoji": "💶",
+ "scene": "집 부엌에서 룸메이트 루카가 조심스럽게 돈을 빌려 달라고 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Luca"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Posso chiederti una cosa?",
+  "Mi presti cinquanta euro?",
+  "Te li rendo la prossima settimana.",
+  "A cosa ti servono?",
+  "È una cosa seria.",
+  "Sei il migliore!"
+ ],
+ "key_expressions": [
+  {
+   "it": "Posso chiederti una cosa?",
+   "def_it": "vuoi fare una domanda o chiedere un aiuto",
+   "ko": "하나 물어봐도 돼?",
+   "turn": 1
+  },
+  {
+   "it": "Mi presti cinquanta euro?",
+   "def_it": "chiedi soldi che poi ridai",
+   "ko": "오십 유로만 빌려줄래?",
+   "turn": 3
+  },
+  {
+   "it": "Te li rendo la prossima settimana.",
+   "def_it": "prometti di ridare i soldi presto",
+   "ko": "다음 주에 갚을게.",
+   "turn": 3
+  },
+  {
+   "it": "A cosa ti servono?",
+   "def_it": "chiedi perché una persona ha bisogno di una cosa",
+   "ko": "어디에 쓰려고?",
+   "turn": 6
+  },
+  {
+   "it": "È una cosa seria.",
+   "def_it": "una cosa è importante, non è uno scherzo",
+   "ko": "중요한 일이네.",
+   "turn": 8
+  },
+  {
+   "it": "Sei il migliore!",
+   "def_it": "dici che una persona è la più brava",
+   "ko": "네가 최고야!",
+   "turn": 11
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "{name}, posso chiederti una cosa un po' strana?",
+   "rd": "{name}, 뽀쏘 끼에데르띠 우나 꼬자 운 뽀 스트라나?",
+   "ko": "{name}, 좀 이상한 거 하나 물어봐도 돼?",
+   "note": "strano = 이상한",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "posso",
+     "potere",
+     ""
+    ],
+    [
+     "chiederti",
+     "chiederti",
+     ""
+    ],
+    [
+     "cosa",
+     "cosa",
+     ""
+    ],
+    [
+     "po",
+     "poco",
+     ""
+    ],
+    [
+     "strana",
+     "strano",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Quando inizi così, ho paura. Dimmi.",
+   "rd": "꽌도 이니찌 꼬지, 오 빠우라. 딤미.",
+   "ko": "네가 그렇게 시작하면 무서워. 말해 봐.",
+   "note": "iniziare = 시작하다",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "inizi",
+     "inizio",
+     ""
+    ],
+    [
+     "così",
+     "così",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "paura",
+     "paura",
+     ""
+    ],
+    [
+     "dimmi",
+     "dimmi",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Mi presti cinquanta euro? Te li rendo la prossima settimana.",
+   "rd": "미 프레스띠 친꽌따 에우로? 떼 리 렌도 라 프로씨마 쎄띠마나.",
+   "ko": "오십 유로만 빌려줄래? 다음 주에 갚을게.",
+   "note": "te li rendo = 너한테 그걸 돌려줄게",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "presti",
+     "presti",
+     ""
+    ],
+    [
+     "euro",
+     "euro",
+     ""
+    ],
+    [
+     "rendo",
+     "rendere",
+     ""
+    ],
+    [
+     "prossima",
+     "prossimo",
+     ""
+    ],
+    [
+     "settimana",
+     "settimana",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Come i venti euro di due settimane fa?",
+   "rd": "꼬메 이 벤띠 에우로 디 두에 쎄띠마네 파?",
+   "ko": "이 주 전에 빌려 간 이십 유로처럼?",
+   "note": "fa = ~전에",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "euro",
+     "euro",
+     ""
+    ],
+    [
+     "settimane",
+     "settimana",
+     ""
+    ],
+    [
+     "fa",
+     "fa",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Ah, quelli! Li ho dimenticati, scusa.",
+   "rd": "아, 꿸리! 리 오 디멘띠까띠, 스꾸자.",
+   "ko": "아, 그거! 잊어버렸어, 미안.",
+   "note": "dimenticare = 잊다",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "dimenticati",
+     "dimenticare",
+     ""
+    ],
+    [
+     "scusa",
+     "scusa",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "E stavolta a cosa ti servono?",
+   "rd": "에 스따볼따 아 꼬자 띠 쎄르보노?",
+   "ko": "그래서 이번엔 어디에 쓰려고?",
+   "note": "servire a = ~에 필요하다",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "stavolta",
+     "stavolta",
+     ""
+    ],
+    [
+     "cosa",
+     "cosa",
+     ""
+    ],
+    [
+     "servono",
+     "servire",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "È il compleanno di mia sorella. Voglio comprarle un regalo.",
+   "rd": "에 일 꼼플레안노 디 미아 쏘렐라. 볼리오 꼼프라를레 운 레갈로.",
+   "ko": "우리 누나 생일이야. 선물 사 주고 싶어.",
+   "note": "comprarle = 그녀에게 사 주다",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "compleanno",
+     "compleanno",
+     ""
+    ],
+    [
+     "sorella",
+     "sorella",
+     ""
+    ],
+    [
+     "voglio",
+     "volere",
+     ""
+    ],
+    [
+     "regalo",
+     "regalo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Ah, allora è una cosa seria. Cosa le prendi?",
+   "rd": "아, 알로라 에 우나 꼬자 쎄리아. 꼬자 레 프렌디?",
+   "ko": "아, 그럼 중요한 일이네. 뭐 사 줄 건데?",
+   "note": "le prendi = 그녀에게 사 주다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "cosa",
+     "cosa",
+     ""
+    ],
+    [
+     "seria",
+     "serio",
+     ""
+    ],
+    [
+     "prendi",
+     "prendi",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Un vestito rosso. L'ha visto in centro e le piace tanto.",
+   "rd": "운 베스띠또 로쏘. 라 비스또 인 첸트로 에 레 삐아체 딴또.",
+   "ko": "빨간 원피스. 시내에서 봤는데 엄청 마음에 들어 해.",
+   "note": "le piace = 그녀 마음에 들다",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "vestito",
+     "vestito",
+     ""
+    ],
+    [
+     "rosso",
+     "rosso",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "visto",
+     "vedere",
+     ""
+    ],
+    [
+     "centro",
+     "centro",
+     ""
+    ],
+    [
+     "piace",
+     "piacere",
+     ""
+    ],
+    [
+     "tanto",
+     "tanto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Va bene, ecco i soldi. Ma scrivo tutto, eh.",
+   "rd": "바 베네, 에꼬 이 쏠디. 마 스크리보 뚜또, 에.",
+   "ko": "알았어, 여기 돈. 근데 다 적어 둔다.",
+   "note": "scrivere = 적다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "ecco",
+     "ecco",
+     ""
+    ],
+    [
+     "soldi",
+     "soldo",
+     ""
+    ],
+    [
+     "scrivo",
+     "scrivere",
+     ""
+    ],
+    [
+     "eh",
+     "eh",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Sei il migliore! Anzi, ti presento mia sorella.",
+   "it_f": "Sei la migliore! Anzi, ti presento mia sorella.",
+   "rd": "쎄이 일 밀리오레! 안찌, 띠 프레젠또 미아 쏘렐라.",
+   "rd_f": "쎄이 라 밀리오레! 안찌, 띠 프레젠또 미아 쏘렐라.",
+   "ko": "네가 최고야! 아니 그보다, 우리 누나 소개해 줄게.",
+   "ko_f": "네가 최고야! 아니 그보다, 우리 누나 소개해 줄게.",
+   "note": "anzi = 아니 그보다",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "migliore",
+     "migliore",
+     ""
+    ],
+    [
+     "anzi",
+     "anzi",
+     ""
+    ],
+    [
+     "presento",
+     "presentare",
+     ""
+    ],
+    [
+     "sorella",
+     "sorella",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "No, grazie. Poi chiede soldi anche lei!",
+   "rd": "노, 그라찌에. 뽀이 끼에데 쏠디 안께 레이!",
+   "ko": "됐어. 그러다 누나도 돈 빌려 달라고 하겠지!",
+   "note": "anche lei = 그녀도",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "grazie",
+     "grazie",
+     ""
+    ],
+    [
+     "poi",
+     "poi",
+     ""
+    ],
+    [
+     "chiede",
+     "chiedere",
+     ""
+    ],
+    [
+     "soldi",
+     "soldo",
+     ""
+    ],
+    [
+     "anche",
+     "anche",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

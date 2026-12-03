@@ -1,0 +1,361 @@
+{
+ "id": "l1_p3_03",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "shadow",
+ "level": "L1",
+ "part": 3,
+ "title": "돌아온 마르코",
+ "emoji": "☕",
+ "scene": "한 달 동안 소식이 없던 마르코가 어느 날 아침 바에 다시 서 있다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marco"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Sei tornato!",
+  "Eccomi qua.",
+  "Senza dire niente!",
+  "Adesso come sta?",
+  "Però scrivi, la prossima volta!",
+  "Oggi offro io."
+ ],
+ "key_expressions": [
+  {
+   "it": "Sei tornato!",
+   "def_it": "si dice quando una persona torna dopo tanto tempo",
+   "ko": "돌아왔구나!",
+   "turn": 1
+  },
+  {
+   "it": "Eccomi qua.",
+   "def_it": "dici che sei arrivato, che sei qui",
+   "ko": "나 왔어.",
+   "turn": 2
+  },
+  {
+   "it": "Senza dire niente!",
+   "def_it": "dici che l'altro non ha avvisato",
+   "ko": "말도 없이!",
+   "turn": 3
+  },
+  {
+   "it": "Adesso come sta?",
+   "def_it": "chiedi come sta un'altra persona ora",
+   "ko": "지금은 좀 어떠셔?",
+   "turn": 7
+  },
+  {
+   "it": "Però scrivi, la prossima volta!",
+   "def_it": "chiedi all'altro di mandare un messaggio dopo",
+   "ko": "다음엔 연락 좀 해!",
+   "turn": 9
+  },
+  {
+   "it": "Oggi offro io.",
+   "def_it": "dici che oggi paghi tu per l'altro",
+   "ko": "오늘은 내가 쏠게.",
+   "turn": 10
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Marco! Sei tornato!",
+   "rd": "마르꼬! 쎄이 또르나또!",
+   "ko": "마르코! 돌아왔구나!",
+   "note": "tornare = 돌아오다",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "tornato",
+     "tornare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Ciao! Eh sì, eccomi qua.",
+   "rd": "챠오! 에 씨, 에꼬미 꽈.",
+   "ko": "안녕! 응, 나 왔어.",
+   "note": "eccomi = 나 여기 있어",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "ciao",
+     "ciao",
+     ""
+    ],
+    [
+     "eh",
+     "eh",
+     ""
+    ],
+    [
+     "eccomi",
+     "eccomi",
+     ""
+    ],
+    [
+     "qua",
+     "qua",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Un mese senza dire niente!",
+   "rd": "운 메제 쎈짜 디레 니엔떼!",
+   "ko": "한 달이나 말도 없이!",
+   "note": "senza = ~없이",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "mese",
+     "mese",
+     ""
+    ],
+    [
+     "dire",
+     "dire",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Lo so, lo so. Scusami.",
+   "rd": "로 쏘, 로 쏘. 스꾸자미.",
+   "ko": "알아, 알아. 미안해.",
+   "note": "scusami = 미안해",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "so",
+     "sapere",
+     ""
+    ],
+    [
+     "so",
+     "sapere",
+     ""
+    ],
+    [
+     "scusami",
+     "scusama",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Ma dove sei stato?",
+   "rd": "마 도베 쎄이 스따또?",
+   "ko": "근데 어디 있었어?",
+   "note": "sei stato = 있었어",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "dove",
+     "dove",
+     ""
+    ],
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "stato",
+     "stato",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Da mia madre. Stava male.",
+   "rd": "다 미아 마드레. 스따바 말레.",
+   "ko": "엄마한테. 엄마가 아프셨어.",
+   "note": "stare male = 아프다",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "madre",
+     "madre",
+     ""
+    ],
+    [
+     "stava",
+     "stare",
+     ""
+    ],
+    [
+     "male",
+     "male",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Oh, mi dispiace. Adesso come sta?",
+   "rd": "오, 미 디스삐아체. 아데쏘 꼬메 스따?",
+   "ko": "아, 저런. 지금은 좀 어떠셔?",
+   "note": "come sta = 어떠셔",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "oh",
+     "oh",
+     ""
+    ],
+    [
+     "dispiace",
+     "dispiacere",
+     ""
+    ],
+    [
+     "adesso",
+     "adesso",
+     ""
+    ],
+    [
+     "sta",
+     "stare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Meglio, molto meglio.",
+   "rd": "멜리오, 몰또 멜리오.",
+   "ko": "나아지셨어, 훨씬.",
+   "note": "meglio = 더 나은",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "meglio",
+     "meglio",
+     ""
+    ],
+    [
+     "molto",
+     "molto",
+     ""
+    ],
+    [
+     "meglio",
+     "meglio",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Bene! Però scrivi, la prossima volta!",
+   "rd": "베네! 뻬로 스크리비, 라 프로씨마 볼따!",
+   "ko": "다행이다! 근데 다음엔 연락 좀 해!",
+   "note": "la prossima volta = 다음번",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "però",
+     "però",
+     ""
+    ],
+    [
+     "scrivi",
+     "scrivo",
+     ""
+    ],
+    [
+     "prossima",
+     "prossimo",
+     ""
+    ],
+    [
+     "volta",
+     "volta",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Hai ragione. Oggi offro io.",
+   "rd": "아이 라조네. 오찌 오프로 이오.",
+   "ko": "네 말이 맞아. 오늘은 내가 쏠게.",
+   "note": "offrire = 사다, 쏘다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "ragione",
+     "ragione",
+     ""
+    ],
+    [
+     "oggi",
+     "oggi",
+     ""
+    ],
+    [
+     "offro",
+     "offrire",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

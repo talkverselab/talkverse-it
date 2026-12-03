@@ -1,0 +1,533 @@
+{
+ "id": "l3_p5_06",
+ "region": "R3",
+ "island": "work",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 5,
+ "title": "내일 발표",
+ "emoji": "📊",
+ "scene": "다음 날 프로젝트 발표가 있는 학습자를 줄리아가 연습시켜 준다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Faccio finta di essere il capo.",
+  "Oggi vi parlerò della nostra zona.",
+  "Immagina di raccontarlo a me.",
+  "Ne tolgo la metà.",
+  "Domani andrà benissimo, vedrai."
+ ],
+ "key_expressions": [
+  {
+   "it": "Faccio finta di essere il capo.",
+   "def_it": "vuol dire che reciti la parte del capo per gioco",
+   "ko": "내가 팀장인 척할게.",
+   "turn": 3
+  },
+  {
+   "it": "Oggi vi parlerò della nostra zona.",
+   "def_it": "apri una presentazione dicendo l'argomento",
+   "ko": "오늘은 우리 지역에 대해 말씀드리겠습니다.",
+   "turn": 4
+  },
+  {
+   "it": "Immagina di raccontarlo a me.",
+   "def_it": "vuol dire: parla in modo semplice, come con un'amica",
+   "ko": "나한테 얘기한다고 생각해.",
+   "turn": 7
+  },
+  {
+   "it": "Ne tolgo la metà.",
+   "def_it": "vuol dire che di quelle cose ne levi una su due",
+   "ko": "반은 뺄게.",
+   "turn": 12
+  },
+  {
+   "it": "Domani andrà benissimo, vedrai.",
+   "def_it": "vuol dire che sei sicuro che tutto andrà bene",
+   "ko": "내일 잘될 거야, 두고 봐.",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Che fai, parli da solo in camera?",
+   "rd": "께 파이, 빠를리 다 쏠로 인 까메라?",
+   "ko": "뭐 해, 방에서 혼잣말해?",
+   "note": "da solo = 혼자",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "fai",
+     "fare",
+     ""
+    ],
+    [
+     "solo",
+     "solo",
+     ""
+    ],
+    [
+     "camera",
+     "camera",
+     ""
+    ]
+   ],
+   "it_f": "Che fai, parli da sola in camera?",
+   "rd_f": "께 파이, 빠를리 다 쏠라 인 까메라?",
+   "ko_f": "뭐 해, 방에서 혼잣말해?",
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Domani devo presentare il progetto. Sto provando.",
+   "rd": "도마니 데보 프레젠따레 일 프로제또. 스또 프로반도.",
+   "ko": "내일 프로젝트 발표해야 해. 연습 중이야.",
+   "note": "sto provando = 연습하는 중이다",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "domani",
+     "domani",
+     ""
+    ],
+    [
+     "devo",
+     "dovere",
+     ""
+    ],
+    [
+     "presentare",
+     "presentare",
+     ""
+    ],
+    [
+     "progetto",
+     "progetto",
+     ""
+    ],
+    [
+     "sto",
+     "stare",
+     ""
+    ],
+    [
+     "provando",
+     "provare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Dai, fammi sentire. Faccio finta di essere il capo.",
+   "rd": "다이, 팜미 쎈띠레. 파쵸 핀따 디 에쎄레 일 까뽀.",
+   "ko": "자, 들려줘. 내가 팀장인 척할게.",
+   "note": "faccio finta = ~인 척하다",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "fammi",
+     "fammre",
+     ""
+    ],
+    [
+     "sentire",
+     "sentire",
+     ""
+    ],
+    [
+     "faccio",
+     "fare",
+     ""
+    ],
+    [
+     "finta",
+     "finta",
+     ""
+    ],
+    [
+     "essere",
+     "essere",
+     ""
+    ],
+    [
+     "capo",
+     "capo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Buongiorno a tutti. Oggi vi parlerò della nostra zona.",
+   "rd": "부온조르노 아 뚜띠. 오찌 비 빠를레로 델라 노스트라 쪼나.",
+   "ko": "여러분 안녕하세요. 오늘은 우리 지역에 대해 말씀드리겠습니다.",
+   "note": "vi parlerò = 말씀드릴 것이다(미래)",
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "buongiorno",
+     "buongiornare",
+     ""
+    ],
+    [
+     "oggi",
+     "oggi",
+     ""
+    ],
+    [
+     "parlerò",
+     "parlare",
+     ""
+    ],
+    [
+     "zona",
+     "zona",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Aspetta. Perché parli come un ispettore?",
+   "rd": "아스뻬따. 뻬르께 빠를리 꼬메 운 이스뻬또레?",
+   "ko": "잠깐. 왜 검사관처럼 말해?",
+   "note": "ispettore = 검사관",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "aspetta",
+     "aspettare",
+     ""
+    ],
+    [
+     "parli",
+     "parlare",
+     ""
+    ],
+    [
+     "ispettore",
+     "ispettore",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Sono nervoso. Quando sono nervoso, parlo così.",
+   "rd": "쏘노 네르보조. 꽌도 쏘노 네르보조, 빠를로 꼬지.",
+   "ko": "긴장돼서. 긴장하면 이렇게 말해.",
+   "note": "nervoso = 긴장한",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "nervoso",
+     "nervoso",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "nervoso",
+     "nervoso",
+     ""
+    ],
+    [
+     "parlo",
+     "parlare",
+     ""
+    ],
+    [
+     "così",
+     "così",
+     ""
+    ]
+   ],
+   "it_f": "Sono nervosa. Quando sono nervosa, parlo così.",
+   "rd_f": "쏘노 네르보자. 꽌도 쏘노 네르보자, 빠를로 꼬지.",
+   "ko_f": "긴장돼서. 긴장하면 이렇게 말해.",
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Respira. Immagina di raccontarlo a me, al bar.",
+   "rd": "레스삐라. 임마지나 디 라꼰따를로 아 메, 알 바르.",
+   "ko": "숨 쉬어. 바에서 나한테 얘기한다고 생각해.",
+   "note": "immagina di = ~한다고 상상해",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "respira",
+     "respirare",
+     ""
+    ],
+    [
+     "immagina",
+     "immaginare",
+     ""
+    ],
+    [
+     "bar",
+     "bar",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Ok. Allora, la nostra zona sta cambiando, e in fretta.",
+   "rd": "오크. 알로라, 라 노스트라 쪼나 스따 깜비안도, 에 인 프레따.",
+   "ko": "알았어. 그러니까, 우리 동네가 바뀌고 있어, 그것도 빠르게.",
+   "note": "in fretta = 빠르게",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "ok",
+     "ok",
+     ""
+    ],
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "zona",
+     "zona",
+     ""
+    ],
+    [
+     "sta",
+     "stare",
+     ""
+    ],
+    [
+     "cambiando",
+     "cambiare",
+     ""
+    ],
+    [
+     "fretta",
+     "fretta",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Ecco! Così ti ascoltano tutti. Hai delle immagini?",
+   "rd": "에꼬! 꼬지 띠 아스꼴따노 뚜띠. 아이 델레 임마지니?",
+   "ko": "그거야! 그러면 다들 들어. 사진 있어?",
+   "note": "immagini = 이미지, 사진",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "ecco",
+     "ecco",
+     ""
+    ],
+    [
+     "così",
+     "così",
+     ""
+    ],
+    [
+     "ascoltano",
+     "ascoltare",
+     ""
+    ],
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "immagini",
+     "immagine",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Sì, venti. Forse sono un po' troppe?",
+   "rd": "씨, 벤띠. 포르쎄 쏘노 운 뽀 트로뻬?",
+   "ko": "응, 스무 장. 좀 많나?",
+   "note": "troppe = 너무 많은",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "forse",
+     "forse",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "po",
+     "poco",
+     ""
+    ],
+    [
+     "troppe",
+     "troppo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Venti in dieci minuti? Sembrerà un film d'azione.",
+   "rd": "벤띠 인 디에치 미누띠? 쎔브레라 운 필름 다찌오네.",
+   "ko": "십 분에 스무 장? 액션 영화 같겠다.",
+   "note": "sembrerà = ~처럼 보일 거다(미래)",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "minuti",
+     "minuto",
+     ""
+    ],
+    [
+     "sembrerà",
+     "sembrere",
+     ""
+    ],
+    [
+     "film",
+     "film",
+     ""
+    ],
+    [
+     "azione",
+     "azione",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Va bene, ne tolgo la metà. Contenta?",
+   "rd": "바 베네, 네 똘고 라 메따. 꼰뗀따?",
+   "ko": "알았어, 반은 뺄게. 됐지?",
+   "note": "ne tolgo = 그중 빼다(ne)",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "tolgo",
+     "tolere",
+     ""
+    ],
+    [
+     "metà",
+     "metà",
+     ""
+    ],
+    [
+     "contenta",
+     "contento",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Contentissima. Domani andrà benissimo, vedrai.",
+   "rd": "꼰뗀띠씨마. 도마니 안드라 베니씨모, 베드라이.",
+   "ko": "아주 만족. 내일 잘될 거야, 두고 봐.",
+   "note": "andrà = 될 거다(미래)",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "contentissima",
+     "contentissima",
+     ""
+    ],
+    [
+     "domani",
+     "domani",
+     ""
+    ],
+    [
+     "andrà",
+     "andare",
+     ""
+    ],
+    [
+     "benissimo",
+     "bene",
+     ""
+    ],
+    [
+     "vedrai",
+     "vedere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

@@ -1,0 +1,587 @@
+{
+ "id": "l3_p6_07",
+ "region": "R3",
+ "island": "life",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 6,
+ "title": "네 가지 맛",
+ "emoji": "🍨",
+ "scene": "키아라가 이 도시 최고라며 학습자를 단골 젤라토 가게로 데려간다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chiara"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Lo dici di ogni posto dove andiamo.",
+  "Non stai esagerando un po'?",
+  "Tu quale prenderesti?",
+  "Non ho mai avuto il coraggio di chiederlo.",
+  "Ne prendiamo un altro?",
+  "Facciamo a metà."
+ ],
+ "key_expressions": [
+  {
+   "it": "Lo dici di ogni posto dove andiamo.",
+   "def_it": "vuol dire che l'altro ripete sempre la stessa cosa",
+   "ko": "너 가는 데마다 그 말 하잖아.",
+   "turn": 2
+  },
+  {
+   "it": "Non stai esagerando un po'?",
+   "def_it": "chiedi se l'altro fa o prende troppo",
+   "ko": "좀 오버하는 거 아니야?",
+   "turn": 6
+  },
+  {
+   "it": "Tu quale prenderesti?",
+   "def_it": "chiedi all'altro cosa sceglierebbe",
+   "ko": "너라면 뭐 고를래?",
+   "turn": 8
+  },
+  {
+   "it": "Non ho mai avuto il coraggio di chiederlo.",
+   "def_it": "vuol dire che non hai mai fatto la domanda per paura o vergogna",
+   "ko": "물어볼 용기가 없었어.",
+   "turn": 11
+  },
+  {
+   "it": "Ne prendiamo un altro?",
+   "def_it": "proponi di prenderne ancora uno",
+   "ko": "하나 더 먹을까?",
+   "turn": 13
+  },
+  {
+   "it": "Facciamo a metà.",
+   "def_it": "proponi di dividere una cosa in due",
+   "ko": "반씩 나눠 먹자.",
+   "turn": 14
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Ci siamo! Qui fanno il gelato più buono della città.",
+   "rd": "치 씨아모! 뀌 판노 일 젤라또 삐우 부오노 델라 치따.",
+   "ko": "다 왔다! 여기가 이 도시에서 젤라토 제일 맛있는 데야.",
+   "note": "ci siamo = 다 왔다",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "siamo",
+     "essere",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "fanno",
+     "fare",
+     ""
+    ],
+    [
+     "gelato",
+     "gelato",
+     ""
+    ],
+    [
+     "più",
+     "più",
+     ""
+    ],
+    [
+     "buono",
+     "buono",
+     ""
+    ],
+    [
+     "città",
+     "città",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Lo dici di ogni posto dove andiamo.",
+   "rd": "로 디치 디 오니 뽀스또 도베 안디아모.",
+   "ko": "너 가는 데마다 그 말 하잖아.",
+   "note": "ogni = 모든, ~마다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "dici",
+     "dici",
+     ""
+    ],
+    [
+     "posto",
+     "posto",
+     ""
+    ],
+    [
+     "dove",
+     "dove",
+     ""
+    ],
+    [
+     "andiamo",
+     "andare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Non è vero! Questa volta è vero davvero.",
+   "rd": "논 에 베로! 꿰스따 볼따 에 베로 다베로.",
+   "ko": "아니거든! 이번엔 진짜 진짜야.",
+   "note": "davvero = 정말로",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "vero",
+     "vero",
+     ""
+    ],
+    [
+     "volta",
+     "volta",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "vero",
+     "vero",
+     ""
+    ],
+    [
+     "davvero",
+     "davvero",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Va bene, ti credo. Tu cosa prendi?",
+   "rd": "바 베네, 띠 크레도. 뚜 꼬자 프렌디?",
+   "ko": "알았어, 믿어 줄게. 넌 뭐 먹어?",
+   "note": "ti credo = 너를 믿다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "credo",
+     "credere",
+     ""
+    ],
+    [
+     "prendi",
+     "prendere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Quattro gusti, naturalmente. Uno per ogni colore.",
+   "rd": "꽈트로 구스띠, 나뚜랄멘떼. 우노 뻬르 오니 꼴로레.",
+   "ko": "당연히 네 가지 맛이지. 색깔마다 하나씩.",
+   "note": "naturalmente = 당연히",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "gusti",
+     "gusto",
+     ""
+    ],
+    [
+     "naturalmente",
+     "naturalmente",
+     ""
+    ],
+    [
+     "colore",
+     "colore",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Quattro? Non stai esagerando un po'?",
+   "rd": "꽈트로? 논 스따이 에자제란도 운 뽀?",
+   "ko": "네 개? 좀 오버하는 거 아니야?",
+   "note": "esagerare = 과장하다, 오버하다",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "stai",
+     "stai",
+     ""
+    ],
+    [
+     "esagerando",
+     "esagerare",
+     ""
+    ],
+    [
+     "po",
+     "poco",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Esagerare con il gelato è impossibile. È una regola.",
+   "rd": "에자제라레 꼰 일 젤라또 에 임뽀씨빌레. 에 우나 레골라.",
+   "ko": "젤라토로 오버하는 건 불가능해. 규칙이야.",
+   "note": "regola = 규칙",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "esagerare",
+     "esagerare",
+     ""
+    ],
+    [
+     "gelato",
+     "gelato",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "impossibile",
+     "impossibile",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "regola",
+     "regola",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Io ne prendo due. Tu quale prenderesti?",
+   "rd": "이오 네 프렌도 두에. 뚜 꽐레 프렌데레스띠?",
+   "ko": "난 두 개 할래. 너라면 뭐 고를래?",
+   "note": "prenderesti = 고르겠니(조건법)",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "prendo",
+     "prendere",
+     ""
+    ],
+    [
+     "prenderesti",
+     "prenderestare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Quello lì, accanto al bianco. Fidati, è straordinario.",
+   "rd": "꿸로 리, 아깐또 알 비안꼬. 피다띠, 에 스트라오르디나리오.",
+   "ko": "저기, 흰 거 옆에 있는 거. 믿어 봐, 대박이야.",
+   "note": "accanto a = ~옆에",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "lì",
+     "lì",
+     ""
+    ],
+    [
+     "accanto",
+     "accanto",
+     ""
+    ],
+    [
+     "bianco",
+     "bianco",
+     ""
+    ],
+    [
+     "fidati",
+     "fidare",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "straordinario",
+     "straordinario",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Dio mio, è buonissimo! Che cos'è?",
+   "rd": "디오 미오, 에 부오니씨모! 께 꼬제?",
+   "ko": "세상에, 진짜 맛있다! 이거 뭐야?",
+   "note": "buonissimo = 아주 맛있는",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "dio",
+     "dio",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "buonissimo",
+     "buone",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Non lo so. Non ho mai avuto il coraggio di chiederlo.",
+   "rd": "논 로 쏘. 논 오 마이 아부또 일 꼬라조 디 끼에데를로.",
+   "ko": "몰라. 물어볼 용기가 없었어.",
+   "note": "coraggio = 용기",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "so",
+     "sapere",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "mai",
+     "mai",
+     ""
+    ],
+    [
+     "avuto",
+     "avere",
+     ""
+    ],
+    [
+     "coraggio",
+     "coraggio",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Ci vieni ogni giorno e non lo sai?",
+   "rd": "치 비에니 오니 조르노 에 논 로 싸이?",
+   "ko": "매일 오면서 그걸 몰라?",
+   "note": "ci vieni = 거기 오다(ci)",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "vieni",
+     "venire",
+     ""
+    ],
+    [
+     "giorno",
+     "giorno",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "sai",
+     "sai",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "È più bello così. Ne prendiamo un altro?",
+   "rd": "에 삐우 벨로 꼬지. 네 프렌디아모 운 알트로?",
+   "ko": "이게 더 낭만 있잖아. 하나 더 먹을까?",
+   "note": "ne prendiamo un altro = 하나 더 먹다(ne)",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "più",
+     "più",
+     ""
+    ],
+    [
+     "bello",
+     "bello",
+     ""
+    ],
+    [
+     "così",
+     "così",
+     ""
+    ],
+    [
+     "prendiamo",
+     "prendere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "it": "Facciamo a metà, se no domani mi sento male.",
+   "rd": "파챠모 아 메따, 쎄 노 도마니 미 쎈또 말레.",
+   "ko": "반씩 나눠 먹자, 안 그러면 내일 배탈 나.",
+   "note": "fare a metà = 반씩 나누다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "facciamo",
+     "fare",
+     ""
+    ],
+    [
+     "metà",
+     "metà",
+     ""
+    ],
+    [
+     "domani",
+     "domani",
+     ""
+    ],
+    [
+     "sento",
+     "sentire",
+     ""
+    ],
+    [
+     "male",
+     "male",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

@@ -1,0 +1,640 @@
+{
+ "id": "l3_p2_04",
+ "region": "R3",
+ "island": "love",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 2,
+ "title": "또 늦었어",
+ "emoji": "⏰",
+ "scene": "레스토랑에서 40분을 기다린 줄리아, 이번 달만 세 번째 지각에 화가 났다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Non è questo il punto.",
+  "Non succederà più, te lo giuro.",
+  "L'hai detto anche la volta scorsa.",
+  "Agli ordini.",
+  "Ma la cena la paghi tu.",
+  "Mi sei mancato."
+ ],
+ "key_expressions": [
+  {
+   "it": "Non è questo il punto.",
+   "def_it": "il problema vero è un altro",
+   "ko": "그게 문제가 아니야.",
+   "turn": 5
+  },
+  {
+   "it": "Non succederà più, te lo giuro.",
+   "def_it": "prometto che non lo farò di nuovo",
+   "ko": "다신 안 그럴게, 맹세해.",
+   "turn": 6
+  },
+  {
+   "it": "L'hai detto anche la volta scorsa.",
+   "def_it": "hai già fatto questa promessa prima",
+   "ko": "지난번에도 그렇게 말했잖아.",
+   "turn": 7
+  },
+  {
+   "it": "Agli ordini.",
+   "def_it": "si dice scherzando per accettare quello che chiede l'altro",
+   "ko": "분부대로.",
+   "turn": 10
+  },
+  {
+   "it": "Ma la cena la paghi tu.",
+   "def_it": "si dice per chiedere all'altro di pagare",
+   "ko": "대신 저녁은 네가 사.",
+   "turn": 11
+  },
+  {
+   "it": "Mi sei mancato.",
+   "def_it": "ho sentito la tua mancanza, volevo vederti",
+   "ko": "보고 싶었어.",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Quaranta minuti, {name}. Il cameriere mi guarda con pietà.",
+   "rd": "꽈란따 미누띠, {name}. 일 까메리에레 미 구아르다 꼰 삐에따.",
+   "ko": "40분이야, {name}. 웨이터가 날 불쌍하게 쳐다봐.",
+   "note": "pietà = 동정",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "minuti",
+     "minuto",
+     ""
+    ],
+    [
+     "cameriere",
+     "cameriere",
+     ""
+    ],
+    [
+     "guarda",
+     "guardare",
+     ""
+    ],
+    [
+     "pietà",
+     "pietà",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Scusa, scusa! La metro si è fermata per mezz'ora.",
+   "rd": "스꾸자, 스꾸자! 라 메트로 씨 에 페르마따 뻬르 메쪼라.",
+   "ko": "미안, 미안! 지하철이 30분 동안 멈췄어.",
+   "note": "si è fermata = 멈췄다(재귀 근과거)",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "scusa",
+     "scusa",
+     ""
+    ],
+    [
+     "scusa",
+     "scusa",
+     ""
+    ],
+    [
+     "metro",
+     "metro",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "fermata",
+     "fermare",
+     ""
+    ],
+    [
+     "mezz",
+     "mezz",
+     ""
+    ],
+    [
+     "ora",
+     "ora",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "È la terza volta questo mese. Ogni volta c'è un motivo.",
+   "rd": "에 라 떼르짜 볼따 꿰스또 메제. 오니 볼따 체 운 모띠보.",
+   "ko": "이번 달만 세 번째야. 매번 이유가 있지.",
+   "note": "motivo = 이유",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "terza",
+     "terzo",
+     ""
+    ],
+    [
+     "volta",
+     "volta",
+     ""
+    ],
+    [
+     "mese",
+     "mese",
+     ""
+    ],
+    [
+     "volta",
+     "volta",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "motivo",
+     "motivo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Ma stavolta è vero! Guarda, ti faccio vedere il messaggio.",
+   "rd": "마 스따볼따 에 베로! 구아르다, 띠 파쵸 베데레 일 메싸조.",
+   "ko": "근데 이번엔 진짜야! 봐, 문자 보여 줄게.",
+   "note": "ti faccio vedere = 보여 줄게",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "stavolta",
+     "stavolta",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "vero",
+     "vero",
+     ""
+    ],
+    [
+     "guarda",
+     "guardare",
+     ""
+    ],
+    [
+     "faccio",
+     "fare",
+     ""
+    ],
+    [
+     "vedere",
+     "vedere",
+     ""
+    ],
+    [
+     "messaggio",
+     "messaggio",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Non è questo il punto. Devi rispettare il mio tempo.",
+   "rd": "논 에 꿰스또 일 뿐또. 데비 리스뻬따레 일 미오 뗌뽀.",
+   "ko": "그게 문제가 아니야. 내 시간도 존중해 줘야지.",
+   "note": "rispettare = 존중하다",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "punto",
+     "punto",
+     ""
+    ],
+    [
+     "devi",
+     "dovere",
+     ""
+    ],
+    [
+     "rispettare",
+     "rispettare",
+     ""
+    ],
+    [
+     "tempo",
+     "tempo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Hai ragione. Non succederà più, te lo giuro.",
+   "rd": "아이 라조네. 논 쑤체데라 삐우, 떼 로 주로.",
+   "ko": "네 말이 맞아. 다신 안 그럴게, 맹세해.",
+   "note": "non succederà più = 다시는 없을 거야",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "ragione",
+     "ragione",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "succederà",
+     "succedare",
+     ""
+    ],
+    [
+     "più",
+     "più",
+     ""
+    ],
+    [
+     "giuro",
+     "giurare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "L'hai detto anche la volta scorsa.",
+   "rd": "라이 데또 안께 라 볼따 스꼬르싸.",
+   "ko": "지난번에도 그렇게 말했잖아.",
+   "note": "la volta scorsa = 지난번",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "detto",
+     "dire",
+     ""
+    ],
+    [
+     "anche",
+     "anche",
+     ""
+    ],
+    [
+     "volta",
+     "volta",
+     ""
+    ],
+    [
+     "scorsa",
+     "scorso",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Lo so. La prossima volta uscirò di casa mezz'ora prima.",
+   "rd": "로 쏘. 라 프로씨마 볼따 우시로 디 까자 메쪼라 프리마.",
+   "ko": "알아. 다음엔 30분 일찍 집에서 나올게.",
+   "note": "uscirò = 나갈 거야(미래)",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "so",
+     "sapere",
+     ""
+    ],
+    [
+     "prossima",
+     "prossimo",
+     ""
+    ],
+    [
+     "volta",
+     "volta",
+     ""
+    ],
+    [
+     "uscirò",
+     "uscirò",
+     ""
+    ],
+    [
+     "casa",
+     "casa",
+     ""
+    ],
+    [
+     "mezz",
+     "mezz",
+     ""
+    ],
+    [
+     "ora",
+     "ora",
+     ""
+    ],
+    [
+     "prima",
+     "prima",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Un'ora prima. E mi scriverai quando parti.",
+   "rd": "우노라 프리마. 에 미 스크리베라이 꽌도 빠르띠.",
+   "ko": "한 시간 일찍. 그리고 출발할 때 문자해.",
+   "note": "mi scriverai = 나한테 문자해(미래)",
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "ora",
+     "ora",
+     ""
+    ],
+    [
+     "prima",
+     "prima",
+     ""
+    ],
+    [
+     "scriverai",
+     "scriveraare",
+     ""
+    ],
+    [
+     "parti",
+     "parte",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Agli ordini. Posso almeno sedermi, adesso?",
+   "rd": "알리 오르디니. 뽀쏘 알메노 쎄데르미, 아데쏘?",
+   "ko": "분부대로. 이제 앉아도 될까?",
+   "note": "agli ordini = 분부대로",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "ordini",
+     "ordine",
+     ""
+    ],
+    [
+     "posso",
+     "potere",
+     ""
+    ],
+    [
+     "almeno",
+     "almeno",
+     ""
+    ],
+    [
+     "adesso",
+     "adesso",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Siediti. Ma la cena la paghi tu.",
+   "rd": "씨에디띠. 마 라 체나 라 빠기 뚜.",
+   "ko": "앉아. 대신 저녁은 네가 사.",
+   "note": "la paghi tu = 네가 내",
+   "emotion": "stiff",
+   "segs": [
+    [
+     "stiff",
+     "Siediti."
+    ],
+    [
+     "teasing",
+     "Ma la cena la paghi tu."
+    ]
+   ],
+   "lemmas": [
+    [
+     "siediti",
+     "siedito",
+     ""
+    ],
+    [
+     "cena",
+     "cena",
+     ""
+    ],
+    [
+     "paghi",
+     "paghi",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Naturalmente. Anche il dolce, se vuoi.",
+   "rd": "나뚜랄멘떼. 안께 일 돌체, 쎄 부오이.",
+   "ko": "당연하지. 디저트도, 원하면.",
+   "note": "naturalmente = 당연히",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "naturalmente",
+     "naturalmente",
+     ""
+    ],
+    [
+     "anche",
+     "anche",
+     ""
+    ],
+    [
+     "dolce",
+     "dolce",
+     ""
+    ],
+    [
+     "vuoi",
+     "volere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Due dolci. E comunque... mi sei mancato, scemo.",
+   "rd": "두에 돌치. 에 꼬문꿰... 미 쎄이 만까또, 셰모.",
+   "ko": "디저트 두 개. 그리고... 보고 싶었어, 바보야.",
+   "note": "mi sei mancato = 보고 싶었어",
+   "it_f": "Due dolci. E comunque... mi sei mancata, scema.",
+   "rd_f": "두에 돌치. 에 꼬문꿰... 미 쎄이 만까따, 셰마.",
+   "ko_f": "디저트 두 개. 그리고... 보고 싶었어, 바보야.",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "dolci",
+     "dolce",
+     ""
+    ],
+    [
+     "comunque",
+     "comunque",
+     ""
+    ],
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "mancato",
+     "mancare",
+     ""
+    ],
+    [
+     "scemo",
+     "scemo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "it": "Anche tu. La prossima volta arriverò prima io, vedrai.",
+   "rd": "안께 뚜. 라 프로씨마 볼따 아리베로 프리마 이오, 베드라이.",
+   "ko": "나도. 다음엔 내가 먼저 와 있을게, 두고 봐.",
+   "note": "arriverò = 도착할 거야(미래)",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "anche",
+     "anche",
+     ""
+    ],
+    [
+     "prossima",
+     "prossimo",
+     ""
+    ],
+    [
+     "volta",
+     "volta",
+     ""
+    ],
+    [
+     "arriverò",
+     "arrivare",
+     ""
+    ],
+    [
+     "prima",
+     "prima",
+     ""
+    ],
+    [
+     "vedrai",
+     "vedere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

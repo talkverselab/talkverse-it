@@ -72,16 +72,20 @@ flutter:
     - assets/data/dialogues/R1/survival/
     - assets/data/dialogues/R1/travel/
     - assets/data/dialogues/R1/work/
+    - assets/data/dialogues/R2/culture/
     - assets/data/dialogues/R2/friends/
     - assets/data/dialogues/R2/life/
     - assets/data/dialogues/R2/love/
+    - assets/data/dialogues/R2/survival/
     - assets/data/dialogues/R2/travel/
     - assets/data/dialogues/R2/work/
+    - assets/data/dialogues/R3/culture/
     - assets/data/dialogues/R3/friends/
     - assets/data/dialogues/R3/life/
     - assets/data/dialogues/R3/love/
     - assets/data/dialogues/R3/survival/
     - assets/data/dialogues/R3/travel/
+    - assets/data/dialogues/R3/work/
     - assets/data/dialogues/R4/culture/
     - assets/data/dialogues/R4/friends/
     - assets/data/dialogues/R4/life/

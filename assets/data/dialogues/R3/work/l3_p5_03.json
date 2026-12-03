@@ -1,0 +1,567 @@
+{
+ "id": "l3_p5_03",
+ "region": "R3",
+ "island": "work",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 5,
+ "title": "퇴근 뒤 한잔",
+ "emoji": "🍹",
+ "scene": "퇴근길, 지친 얼굴로 마르코의 바에 들른다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marco"
+ },
+ "register": "casual",
+ "flags": [
+  "alcohol"
+ ],
+ "expressions": [
+  "Il capo cambia idea e la colpa è tua.",
+  "Domani dovrò ricominciare da capo.",
+  "Non pensarci.",
+  "Come fai a essere sempre così calmo?",
+  "Segreto del mestiere."
+ ],
+ "key_expressions": [
+  {
+   "it": "Il capo cambia idea e la colpa è tua.",
+   "def_it": "quando chi comanda decide in un altro modo, ma la responsabilità va a te",
+   "ko": "팀장이 마음 바꾸고 탓은 너한테.",
+   "turn": 7
+  },
+  {
+   "it": "Domani dovrò ricominciare da capo.",
+   "def_it": "vuol dire che dovrai rifare tutto dall'inizio",
+   "ko": "내일은 처음부터 다시 해야 해.",
+   "turn": 8
+  },
+  {
+   "it": "Non pensarci.",
+   "def_it": "vuol dire: dimentica quel problema per un po'",
+   "ko": "그거 생각하지 마.",
+   "turn": 9
+  },
+  {
+   "it": "Come fai a essere sempre così calmo?",
+   "def_it": "chiedi il segreto della calma dell'altro",
+   "ko": "어떻게 늘 그렇게 차분해?",
+   "turn": 12
+  },
+  {
+   "it": "Segreto del mestiere.",
+   "def_it": "una cosa che sa solo chi fa quel lavoro",
+   "ko": "직업상 비밀이야.",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Che faccia. Brutta giornata in ufficio?",
+   "rd": "께 파챠. 브루따 조르나따 인 우피쵸?",
+   "ko": "얼굴이 왜 그래. 회사에서 힘든 하루였어?",
+   "note": "giornata = 하루",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "faccia",
+     "fare",
+     ""
+    ],
+    [
+     "brutta",
+     "brutto",
+     ""
+    ],
+    [
+     "giornata",
+     "giornata",
+     ""
+    ],
+    [
+     "ufficio",
+     "ufficio",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Lunghissima. Il capo ha rifiutato tutto il mio lavoro.",
+   "rd": "룬기씨마. 일 까뽀 아 리피우따또 뚜또 일 미오 라보로.",
+   "ko": "엄청 길었어. 팀장이 내 작업을 전부 퇴짜 놨어.",
+   "note": "ha rifiutato = 거절했다",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "lunghissima",
+     "lungho",
+     ""
+    ],
+    [
+     "capo",
+     "capo",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "rifiutato",
+     "rifiutare",
+     ""
+    ],
+    [
+     "lavoro",
+     "lavoro",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Siediti. Ti preparo qualcosa di fresco.",
+   "rd": "씨에디띠. 띠 프레빠로 꽐꼬자 디 프레스꼬.",
+   "ko": "앉아. 시원한 거 하나 만들어 줄게.",
+   "note": "siediti = 앉아(재귀 명령)",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "siediti",
+     "siedito",
+     ""
+    ],
+    [
+     "preparo",
+     "preparare",
+     ""
+    ],
+    [
+     "fresco",
+     "fresco",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Sì, grazie. E anche qualcosa da mangiare, per favore.",
+   "rd": "씨, 그라찌에. 에 안께 꽐꼬자 다 만쟈레, 뻬르 파보레.",
+   "ko": "응, 고마워. 먹을 것도 좀 부탁해.",
+   "note": "qualcosa da mangiare = 먹을 것",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "grazie",
+     "grazie",
+     ""
+    ],
+    [
+     "anche",
+     "anche",
+     ""
+    ],
+    [
+     "mangiare",
+     "mangiare",
+     ""
+    ],
+    [
+     "favore",
+     "favore",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Ecco qua. Ma perché l'ha rifiutato?",
+   "rd": "에꼬 꽈. 마 뻬르께 라 리피우따또?",
+   "ko": "자, 여기. 근데 왜 퇴짜 놨대?",
+   "note": "l'ha rifiutato = 그걸 거절했다",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "ecco",
+     "ecco",
+     ""
+    ],
+    [
+     "qua",
+     "qua",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "rifiutato",
+     "rifiutare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Secondo lui i colori erano sbagliati. Erano i suoi colori!",
+   "rd": "쎄꼰도 루이 이 꼴로리 에라노 스발리아띠. 에라노 이 쑤오이 꼴로리!",
+   "ko": "그 사람 말로는 색이 틀렸대. 자기가 고른 색이었는데!",
+   "note": "sbagliati = 틀린",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "colori",
+     "colore",
+     ""
+    ],
+    [
+     "erano",
+     "essere",
+     ""
+    ],
+    [
+     "sbagliati",
+     "sbagliare",
+     ""
+    ],
+    [
+     "erano",
+     "essere",
+     ""
+    ],
+    [
+     "colori",
+     "colore",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Classico. Il capo cambia idea e la colpa è tua.",
+   "rd": "클라씨꼬. 일 까뽀 깜비아 이데아 에 라 꼴빠 에 뚜아.",
+   "ko": "뻔하지. 팀장이 마음 바꾸고 탓은 너한테.",
+   "note": "cambiare idea = 마음을 바꾸다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "classico",
+     "classico",
+     ""
+    ],
+    [
+     "capo",
+     "capo",
+     ""
+    ],
+    [
+     "cambia",
+     "cambiare",
+     ""
+    ],
+    [
+     "idea",
+     "idea",
+     ""
+    ],
+    [
+     "colpa",
+     "colpa",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Esattamente! E domani dovrò ricominciare da capo.",
+   "rd": "에자따멘떼! 에 도마니 도브로 리꼬민챠레 다 까뽀.",
+   "ko": "바로 그거야! 내일은 처음부터 다시 해야 해.",
+   "note": "da capo = 처음부터",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "esattamente",
+     "esattamente",
+     ""
+    ],
+    [
+     "domani",
+     "domani",
+     ""
+    ],
+    [
+     "dovrò",
+     "dovrò",
+     ""
+    ],
+    [
+     "ricominciare",
+     "ricominciare",
+     ""
+    ],
+    [
+     "capo",
+     "capo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Allora stasera non pensarci. Un altro bicchiere?",
+   "rd": "알로라 스따제라 논 뻰싸르치. 운 알트로 비끼에레?",
+   "ko": "그럼 오늘 밤엔 생각하지 마. 한 잔 더?",
+   "note": "non pensarci = 그거 생각하지 마(ci)",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "stasera",
+     "stasera",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "altro",
+     "altro",
+     ""
+    ],
+    [
+     "bicchiere",
+     "bicchiere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Solo uno, se no domani non mi alzo.",
+   "rd": "쏠로 우노, 쎄 노 도마니 논 미 알쪼.",
+   "ko": "딱 한 잔만, 안 그러면 내일 못 일어나.",
+   "note": "mi alzo = 일어나다(재귀)",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "solo",
+     "solo",
+     ""
+    ],
+    [
+     "domani",
+     "domani",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "alzo",
+     "alzore",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Ti capisco. Anch'io domani apro alle sei.",
+   "rd": "띠 까삐스꼬. 안끼오 도마니 아프로 알레 쎄이.",
+   "ko": "이해해. 나도 내일 여섯 시에 문 열어.",
+   "note": "apro = 문을 열다",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "capisco",
+     "capiscare",
+     ""
+    ],
+    [
+     "anch",
+     "anch",
+     ""
+    ],
+    [
+     "domani",
+     "domani",
+     ""
+    ],
+    [
+     "apro",
+     "aprere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Alle sei? Come fai a essere sempre così calmo?",
+   "rd": "알레 쎄이? 꼬메 파이 아 에쎄레 쎔프레 꼬지 깔모?",
+   "ko": "여섯 시? 어떻게 늘 그렇게 차분해?",
+   "note": "come fai a = 어떻게 ~해",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "come",
+     "come",
+     ""
+    ],
+    [
+     "fai",
+     "fare",
+     ""
+    ],
+    [
+     "essere",
+     "essere",
+     ""
+    ],
+    [
+     "sempre",
+     "sempre",
+     ""
+    ],
+    [
+     "così",
+     "così",
+     ""
+    ],
+    [
+     "calmo",
+     "calmo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Segreto del mestiere. Tanto caffè e poche parole.",
+   "rd": "쎄그레또 델 메스띠에레. 딴또 까페 에 뽀께 빠롤레.",
+   "ko": "직업상 비밀이야. 커피는 많이, 말은 적게.",
+   "note": "mestiere = 직업, 일",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "segreto",
+     "segreto",
+     ""
+    ],
+    [
+     "mestiere",
+     "mestiere",
+     ""
+    ],
+    [
+     "caffè",
+     "caffè",
+     ""
+    ],
+    [
+     "parole",
+     "parola",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "it": "Infatti stasera hai già parlato troppo.",
+   "rd": "인파띠 스따제라 아이 쟈 빠를라또 트로뽀.",
+   "ko": "그러게, 오늘 밤엔 벌써 말 너무 많이 했네.",
+   "note": "infatti = 그러게, 실제로",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "infatti",
+     "infatti",
+     ""
+    ],
+    [
+     "stasera",
+     "stasera",
+     ""
+    ],
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "già",
+     "già",
+     ""
+    ],
+    [
+     "parlato",
+     "parlare",
+     ""
+    ],
+    [
+     "troppo",
+     "troppo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

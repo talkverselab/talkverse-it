@@ -1,0 +1,370 @@
+{
+ "id": "l1_p6_05",
+ "region": "R1",
+ "island": "life",
+ "kind": "shadow",
+ "level": "L1",
+ "part": 6,
+ "title": "맛집 좀 알려 줘",
+ "emoji": "🍕",
+ "scene": "아침 바, 학습자가 바리스타 마르코에게 동네 피자집을 묻는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marco"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Marco, dove si mangia bene qui?",
+  "Sì, ma non troppo cara.",
+  "Allora vai da Franco.",
+  "Ma c'è sempre gente.",
+  "Allora devo aspettare tanto?",
+  "No. Digli che ti mando io."
+ ],
+ "key_expressions": [
+  {
+   "it": "Marco, dove si mangia bene qui?",
+   "def_it": "chiedi un buon posto per mangiare",
+   "ko": "여기 어디가 맛있어?",
+   "turn": 1
+  },
+  {
+   "it": "Sì, ma non troppo cara.",
+   "def_it": "non deve costare troppo",
+   "ko": "응, 근데 너무 비싸지 않은 데.",
+   "turn": 3
+  },
+  {
+   "it": "Allora vai da Franco.",
+   "def_it": "vai nel posto di Franco",
+   "ko": "그럼 프랑코네 가.",
+   "turn": 4
+  },
+  {
+   "it": "Ma c'è sempre gente.",
+   "def_it": "ci sono tante persone ogni volta",
+   "ko": "근데 항상 사람이 많아.",
+   "turn": 6
+  },
+  {
+   "it": "Allora devo aspettare tanto?",
+   "def_it": "chiedi se ci vuole molto tempo",
+   "ko": "그럼 오래 기다려야 돼?",
+   "turn": 7
+  },
+  {
+   "it": "No. Digli che ti mando io.",
+   "def_it": "di' a lui che vieni da parte mia",
+   "ko": "아니. 내가 보냈다고 해.",
+   "turn": 8
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Marco, dove si mangia bene qui?",
+   "rd": "마르꼬, 도베 씨 만쟈 베네 뀌?",
+   "ko": "마르코, 여기 어디가 맛있어?",
+   "note": "si mangia bene = 맛있게 먹을 수 있다",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "dove",
+     "dove",
+     ""
+    ],
+    [
+     "mangia",
+     "mangiare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Per cosa? Pizza?",
+   "rd": "뻬르 꼬자? 삐짜?",
+   "ko": "뭐 먹게? 피자?",
+   "note": "per cosa = 뭐 때문에",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "pizza",
+     "pizza",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Sì, ma non troppo cara.",
+   "rd": "씨, 마 논 트로뽀 까라.",
+   "ko": "응, 근데 너무 비싸지 않은 데.",
+   "note": "troppo cara = 너무 비싼",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "troppo",
+     "troppo",
+     ""
+    ],
+    [
+     "cara",
+     "caro",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Allora vai da Franco. È qui sotto.",
+   "rd": "알로라 바이 다 프란꼬. 에 뀌 쏘또.",
+   "ko": "그럼 프랑코네 가. 바로 아래야.",
+   "note": "vai da ~ = ~네 가게로 가",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "vai",
+     "andare",
+     ""
+    ],
+    [
+     "franco",
+     "franco",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "sotto",
+     "sotto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Ah sì? È buona davvero?",
+   "rd": "아 씨? 에 부오나 다베로?",
+   "ko": "그래? 진짜 맛있어?",
+   "note": "davvero = 정말",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "buona",
+     "buono",
+     ""
+    ],
+    [
+     "davvero",
+     "davvero",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "La migliore. Ma c'è sempre gente.",
+   "rd": "라 밀리오레. 마 체 쎔프레 젠떼.",
+   "ko": "최고야. 근데 항상 사람이 많아.",
+   "note": "c'è sempre gente = 늘 사람이 많다",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "migliore",
+     "migliore",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "sempre",
+     "sempre",
+     ""
+    ],
+    [
+     "gente",
+     "gente",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Allora devo aspettare tanto?",
+   "rd": "알로라 데보 아스뻬따레 딴또?",
+   "ko": "그럼 오래 기다려야 돼?",
+   "note": "aspettare tanto = 오래 기다리다",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "devo",
+     "dovere",
+     ""
+    ],
+    [
+     "aspettare",
+     "aspettare",
+     ""
+    ],
+    [
+     "tanto",
+     "tanto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "No. Digli che ti mando io.",
+   "rd": "노. 딜리 께 띠 만도 이오.",
+   "ko": "아니. 내가 보냈다고 해.",
+   "note": "ti mando io = 내가 보낸 거다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "digli",
+     "digle",
+     ""
+    ],
+    [
+     "mando",
+     "mandere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "E così mi dà un posto subito?",
+   "rd": "에 꼬지 미 다 운 뽀스또 쑤비또?",
+   "ko": "그러면 바로 자리 줘?",
+   "note": "mi dà un posto = 자리를 준다",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "così",
+     "così",
+     ""
+    ],
+    [
+     "dà",
+     "dare",
+     ""
+    ],
+    [
+     "posto",
+     "posto",
+     ""
+    ],
+    [
+     "subito",
+     "subito",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "No. Però ti dice ciao.",
+   "rd": "노. 뻬로 띠 디체 챠오.",
+   "ko": "아니. 근데 인사는 해 줄걸.",
+   "note": "ti dice ciao = 너한테 인사한다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "però",
+     "però",
+     ""
+    ],
+    [
+     "dice",
+     "dire",
+     ""
+    ],
+    [
+     "ciao",
+     "ciao",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

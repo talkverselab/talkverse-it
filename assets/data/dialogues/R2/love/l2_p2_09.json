@@ -1,0 +1,461 @@
+{
+ "id": "l2_p2_09",
+ "region": "R2",
+ "island": "love",
+ "kind": "shadow",
+ "level": "L2",
+ "part": 2,
+ "title": "부모님 댁 점심 작전",
+ "emoji": "🍝",
+ "scene": "일요일 아침. 줄리아의 부모님 댁에 처음 점심 먹으러 가기 직전.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Dai, ci dobbiamo sbrigare!",
+  "Non so come mi devo vestire.",
+  "Così va benissimo.",
+  "Con lei non hai niente da temere.",
+  "Su quello non ha pazienza.",
+  "Alla salute!",
+  "Per me è un onore."
+ ],
+ "key_expressions": [
+  {
+   "it": "Dai, ci dobbiamo sbrigare!",
+   "def_it": "dobbiamo fare presto, non c'è tempo",
+   "ko": "얼른, 우리 서둘러야 해!",
+   "turn": 1
+  },
+  {
+   "it": "Non so come mi devo vestire.",
+   "def_it": "non so quali vestiti mettere",
+   "ko": "뭘 입어야 할지 모르겠어.",
+   "turn": 2
+  },
+  {
+   "it": "Così va benissimo.",
+   "def_it": "non devi cambiare niente",
+   "ko": "그대로 딱 좋아.",
+   "turn": 3
+  },
+  {
+   "it": "Con lei non hai niente da temere.",
+   "def_it": "con lei puoi stare tranquillo",
+   "ko": "엄마한텐 겁낼 것 하나도 없어.",
+   "turn": 9
+  },
+  {
+   "it": "Su quello non ha pazienza.",
+   "def_it": "di quella cosa non riesce a parlare con calma",
+   "ko": "그 얘기엔 못 참으셔.",
+   "turn": 7
+  },
+  {
+   "it": "Alla salute!",
+   "def_it": "si dice quando si beve insieme",
+   "ko": "건강을 위하여!",
+   "turn": 11
+  },
+  {
+   "it": "Per me è un onore.",
+   "def_it": "sono molto contento e fiero di questa cosa",
+   "ko": "나한텐 영광이지.",
+   "turn": 12
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Dai, ci dobbiamo sbrigare! I miei genitori aspettano.",
+   "rd": "다이, 치 도비아모 스브리가레! 이 미에이 제니또리 아스뻬따노.",
+   "ko": "얼른, 우리 서둘러야 해! 부모님이 기다리셔.",
+   "note": "sbrigarsi = 서두르다",
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "dobbiamo",
+     "dovere",
+     ""
+    ],
+    [
+     "sbrigare",
+     "sbrigare",
+     ""
+    ],
+    [
+     "genitori",
+     "genitore",
+     ""
+    ],
+    [
+     "aspettano",
+     "aspettare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Un attimo, non so come mi devo vestire.",
+   "rd": "운 아띠모, 논 쏘 꼬메 미 데보 베스띠레.",
+   "ko": "잠깐만, 뭘 입어야 할지 모르겠어.",
+   "note": "vestirsi = 옷을 입다",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "attimo",
+     "attimo",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "so",
+     "sapere",
+     ""
+    ],
+    [
+     "devo",
+     "dovere",
+     ""
+    ],
+    [
+     "vestire",
+     "vestire",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Così va benissimo. Sei una bellezza!",
+   "rd": "꼬지 바 베니씨모. 쎄이 우나 벨레짜!",
+   "ko": "그대로 딱 좋아. 완전 멋져!",
+   "note": "una bellezza = 아주 멋진 것",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "così",
+     "così",
+     ""
+    ],
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "benissimo",
+     "bene",
+     ""
+    ],
+    [
+     "bellezza",
+     "bellezza",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Ho paura di fare qualche errore con i tuoi.",
+   "rd": "오 빠우라 디 파레 꽐께 에로레 꼰 이 뚜오이.",
+   "ko": "너희 부모님 앞에서 실수할까 봐 겁나.",
+   "note": "qualche errore = 실수 몇 개",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "paura",
+     "paura",
+     ""
+    ],
+    [
+     "fare",
+     "fare",
+     ""
+    ],
+    [
+     "errore",
+     "errore",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Evita solo il discorso sul calcio con papà.",
+   "rd": "에비따 쏠로 일 디스꼬르쏘 쑬 깔쵸 꼰 빠빠.",
+   "ko": "아빠랑 축구 얘기만 피해.",
+   "note": "evitare = 피하다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "evita",
+     "evitare",
+     ""
+    ],
+    [
+     "solo",
+     "solo",
+     ""
+    ],
+    [
+     "discorso",
+     "discorso",
+     ""
+    ],
+    [
+     "calcio",
+     "calcio",
+     ""
+    ],
+    [
+     "papà",
+     "papà",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Perché? È un tipo duro?",
+   "rd": "뻬르께? 에 운 띠뽀 두로?",
+   "ko": "왜? 무서운 분이야?",
+   "note": "duro = 딱딱한, 엄한",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "perché",
+     "perché",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "tipo",
+     "tipo",
+     ""
+    ],
+    [
+     "duro",
+     "duro",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "No, ma su quello non ha pazienza.",
+   "rd": "노, 마 쑤 꿸로 논 아 빠찌엔짜.",
+   "ko": "아니, 근데 그 얘기엔 못 참으셔.",
+   "note": "pazienza = 참을성",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "pazienza",
+     "pazienza",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Capito, niente calcio. E con tua madre?",
+   "rd": "까삐또, 니엔떼 깔쵸. 에 꼰 뚜아 마드레?",
+   "ko": "알았어, 축구 금지. 너희 어머니는?",
+   "note": "niente calcio = 축구 얘기 금지",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "capito",
+     "capire",
+     ""
+    ],
+    [
+     "calcio",
+     "calcio",
+     ""
+    ],
+    [
+     "madre",
+     "madre",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Con lei non hai niente da temere.",
+   "rd": "꼰 레이 논 아이 니엔떼 다 떼메레.",
+   "ko": "엄마한텐 겁낼 것 하나도 없어.",
+   "note": "temere = 두려워하다",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "temere",
+     "temere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Le dico che cucina meglio di qualsiasi ristorante?",
+   "rd": "레 디꼬 께 꾸치나 멜리오 디 꽐씨아지 리스또란떼?",
+   "ko": "어느 식당보다도 요리 잘하신다고 말씀드릴까?",
+   "note": "qualsiasi = 어떤 ~든",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "dico",
+     "dire",
+     ""
+    ],
+    [
+     "cucina",
+     "cucina",
+     ""
+    ],
+    [
+     "meglio",
+     "meglio",
+     ""
+    ],
+    [
+     "ristorante",
+     "ristorante",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Bravo. E quando beviamo, dici «Alla salute!»",
+   "it_f": "Brava. E quando beviamo, dici «Alla salute!»",
+   "rd": "브라보. 에 꽌도 베비아모, 디치 \"알라 쌀루떼!\"",
+   "rd_f": "브라바. 에 꽌도 베비아모, 디치 \"알라 쌀루떼!\"",
+   "ko": "그렇지. 그리고 건배할 땐 「알라 살루테!」 하는 거야.",
+   "ko_f": "그렇지. 그리고 건배할 땐 「알라 살루테!」 하는 거야.",
+   "note": "salute = 건강",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "bravo",
+     "bravo",
+     ""
+    ],
+    [
+     "beviamo",
+     "bevare",
+     ""
+    ],
+    [
+     "dici",
+     "dici",
+     ""
+    ],
+    [
+     "salute",
+     "salute",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Per me è un onore. Ma che paura!",
+   "rd": "뻬르 메 에 운 오노레. 마 께 빠우라!",
+   "ko": "나한텐 영광이지. 근데 진짜 떨린다!",
+   "note": "onore = 영광",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "onore",
+     "onore",
+     ""
+    ],
+    [
+     "paura",
+     "paura",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

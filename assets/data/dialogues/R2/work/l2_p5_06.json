@@ -1,0 +1,523 @@
+{
+ "id": "l2_p5_06",
+ "region": "R2",
+ "island": "work",
+ "kind": "shadow",
+ "level": "L2",
+ "part": 5,
+ "title": "하루 쉬어도 될까요",
+ "emoji": "🗂️",
+ "scene": "사무실, 어깨 검진 때문에 휴가를 내려고 소장님 방 문을 두드린다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Direttore Bassi"
+ },
+ "register": "formal",
+ "flags": [],
+ "expressions": [
+  "È una questione personale.",
+  "È accaduto qualcosa di grave?",
+  "No, nulla di grave.",
+  "Basta firmare qui.",
+  "La ringrazio.",
+  "Non importa.",
+  "Mi raccomando!"
+ ],
+ "key_expressions": [
+  {
+   "it": "È una questione personale.",
+   "def_it": "dici che il problema riguarda la tua vita privata, non il lavoro",
+   "ko": "개인적인 일이에요.",
+   "turn": 3
+  },
+  {
+   "it": "È accaduto qualcosa di grave?",
+   "def_it": "chiedi se c'è un problema serio",
+   "ko": "무슨 큰일이라도 생겼어요?",
+   "turn": 4
+  },
+  {
+   "it": "No, nulla di grave.",
+   "def_it": "dici che il problema non è serio",
+   "ko": "아니요, 별일 아니에요.",
+   "turn": 5
+  },
+  {
+   "it": "Basta firmare qui.",
+   "def_it": "dici che serve solo scrivere il nome su questo foglio",
+   "ko": "여기 서명만 하면 돼요.",
+   "turn": 8
+  },
+  {
+   "it": "La ringrazio.",
+   "def_it": "dici grazie in modo gentile a una persona a cui dai del Lei",
+   "ko": "감사합니다.",
+   "turn": 9
+  },
+  {
+   "it": "Non importa.",
+   "def_it": "dici che una cosa non è un problema",
+   "ko": "괜찮아요.",
+   "turn": 10
+  },
+  {
+   "it": "Mi raccomando!",
+   "def_it": "si dice per chiedere a qualcuno di fare attenzione",
+   "ko": "꼭이에요!",
+   "turn": 12
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Permesso? Direttore, ha un minuto per me?",
+   "rd": "뻬르메쏘? 디레또레, 아 운 미누또 뻬르 메?",
+   "ko": "들어가도 될까요? 소장님, 잠깐 시간 되세요?",
+   "note": "direttore = 소장, 책임자",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "permesso",
+     "permettere",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "minuto",
+     "minuto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Certo, entri pure. Di che cosa si tratta?",
+   "rd": "체르또, 엔트리 뿌레. 디 께 꼬자 씨 트라따?",
+   "ko": "그럼요, 들어와요. 무슨 일이죠?",
+   "note": "si tratta di = ~에 관한 일이다",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "certo",
+     "certo",
+     ""
+    ],
+    [
+     "entri",
+     "entrare",
+     ""
+    ],
+    [
+     "pure",
+     "pure",
+     ""
+    ],
+    [
+     "cosa",
+     "cosa",
+     ""
+    ],
+    [
+     "tratta",
+     "trattare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "È una questione personale. Mi serve un giorno libero.",
+   "rd": "에 우나 꿰스띠오네 뻬르쏘날레. 미 쎄르베 운 조르노 리베로.",
+   "ko": "개인적인 일이에요. 하루 쉬어야 해서요.",
+   "note": "questione = 문제, 일",
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "questione",
+     "questione",
+     ""
+    ],
+    [
+     "personale",
+     "personale",
+     ""
+    ],
+    [
+     "serve",
+     "servire",
+     ""
+    ],
+    [
+     "giorno",
+     "giorno",
+     ""
+    ],
+    [
+     "libero",
+     "libero",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Capisco. È accaduto qualcosa di grave?",
+   "rd": "까삐스꼬. 에 아까두또 꽐꼬자 디 그라베?",
+   "ko": "그렇군요. 무슨 큰일이라도 생겼어요?",
+   "note": "accadere = 일어나다",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "capisco",
+     "capisco",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "accaduto",
+     "accadere",
+     ""
+    ],
+    [
+     "grave",
+     "grave",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "No, nulla di grave. Ho una visita per la spalla.",
+   "rd": "노, 눌라 디 그라베. 오 우나 비지따 뻬르 라 스빨라.",
+   "ko": "아니요, 별일 아니에요. 어깨 검진이 있어서요.",
+   "note": "visita = 진료, 검진",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "grave",
+     "grave",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "visita",
+     "visita",
+     ""
+    ],
+    [
+     "spalla",
+     "spalla",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Ah, bene. In generale la salute viene prima. Quando?",
+   "rd": "아, 베네. 인 제네랄레 라 쌀루떼 비에네 프리마. 꽌도?",
+   "ko": "아, 다행이네요. 뭐든 건강이 먼저죠. 언제예요?",
+   "note": "in generale = 대체로",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "generale",
+     "generale",
+     ""
+    ],
+    [
+     "salute",
+     "salute",
+     ""
+    ],
+    [
+     "viene",
+     "venire",
+     ""
+    ],
+    [
+     "prima",
+     "prima",
+     ""
+    ],
+    [
+     "quando",
+     "quando",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Venerdì mattina. È necessario un documento?",
+   "rd": "베네르디 마띠나. 에 네체싸리오 운 도꾸멘또?",
+   "ko": "금요일 오전이요. 서류가 필요한가요?",
+   "note": "necessario = 필요한",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "venerdì",
+     "venerdì",
+     ""
+    ],
+    [
+     "mattina",
+     "mattina",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "necessario",
+     "necessario",
+     ""
+    ],
+    [
+     "documento",
+     "documento",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Basta firmare qui. È un Suo diritto.",
+   "rd": "바스따 피르마레 뀌. 에 운 쑤오 디리또.",
+   "ko": "여기 서명만 하면 돼요. 당연한 권리니까요.",
+   "note": "diritto = 권리",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "basta",
+     "bastare",
+     ""
+    ],
+    [
+     "firmare",
+     "firmare",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "diritto",
+     "diritto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "La ringrazio. Mi dispiace per l'incontro di venerdì.",
+   "rd": "라 린그라찌오. 미 디스삐아체 뻬르 린꼰트로 디 베네르디.",
+   "ko": "감사합니다. 금요일 미팅은 죄송해요.",
+   "note": "incontro = 만남, 미팅",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "ringrazio",
+     "ringraziare",
+     ""
+    ],
+    [
+     "dispiace",
+     "dispiacere",
+     ""
+    ],
+    [
+     "incontro",
+     "incontro",
+     ""
+    ],
+    [
+     "venerdì",
+     "venerdì",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Non importa. Si prenda cura della spalla!",
+   "rd": "논 임뽀르따. 씨 프렌다 꾸라 델라 스빨라!",
+   "ko": "괜찮아요. 어깨 잘 돌봐요!",
+   "note": "prendersi cura di = ~을 돌보다",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "importa",
+     "importare",
+     ""
+    ],
+    [
+     "prenda",
+     "prendere",
+     ""
+    ],
+    [
+     "cura",
+     "cura",
+     ""
+    ],
+    [
+     "spalla",
+     "spalla",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Certo. In ogni caso lunedì posso riprendere il lavoro.",
+   "rd": "체르또. 인 오니 까조 루네디 뽀쏘 리프렌데레 일 라보로.",
+   "ko": "그럼요. 어쨌든 월요일엔 다시 출근할게요.",
+   "note": "riprendere = 다시 시작하다",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "certo",
+     "certo",
+     ""
+    ],
+    [
+     "caso",
+     "caso",
+     ""
+    ],
+    [
+     "lunedì",
+     "lunedì",
+     ""
+    ],
+    [
+     "posso",
+     "potere",
+     ""
+    ],
+    [
+     "riprendere",
+     "riprendere",
+     ""
+    ],
+    [
+     "lavoro",
+     "lavoro",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Bene. E mi raccomando: venerdì niente lavoro da casa!",
+   "rd": "베네. 에 미 라꼬만도: 베네르디 니엔떼 라보로 다 까자!",
+   "ko": "좋아요. 그리고 꼭이에요, 금요일엔 집에서도 일하지 말아요!",
+   "note": "mi raccomando = 꼭 부탁해요",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "raccomando",
+     "raccomandere",
+     ""
+    ],
+    [
+     "venerdì",
+     "venerdì",
+     ""
+    ],
+    [
+     "lavoro",
+     "lavoro",
+     ""
+    ],
+    [
+     "casa",
+     "casa",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

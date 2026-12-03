@@ -1,0 +1,336 @@
+{
+ "id": "l1_p6_02",
+ "free": true,
+ "region": "R1",
+ "island": "life",
+ "kind": "shadow",
+ "level": "L1",
+ "part": 6,
+ "title": "시장에서 흥정하기",
+ "emoji": "🍅",
+ "scene": "아침 시장 과일 가게, 빨갛게 익은 토마토가 쌓여 있다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Venditore"
+ },
+ "register": "formal",
+ "flags": [],
+ "expressions": [
+  "Cosa le do?",
+  "Quanto vengono questi?",
+  "Tre? Un po' cari, no?",
+  "E se ne prendo due?",
+  "Due... facciamo cinque euro.",
+  "Mamma mia, che testa!"
+ ],
+ "key_expressions": [
+  {
+   "it": "Cosa le do?",
+   "def_it": "chiede cosa vuoi comprare",
+   "ko": "뭘 드릴까요?",
+   "turn": 1
+  },
+  {
+   "it": "Quanto vengono questi?",
+   "def_it": "chiedi quanto si paga",
+   "ko": "이건 얼마예요?",
+   "turn": 2
+  },
+  {
+   "it": "Tre? Un po' cari, no?",
+   "def_it": "per te costano troppo",
+   "ko": "좀 비싸지 않아요?",
+   "turn": 4
+  },
+  {
+   "it": "E se ne prendo due?",
+   "def_it": "chiedi un prezzo più basso per due",
+   "ko": "그럼 두 개 사면요?",
+   "turn": 6
+  },
+  {
+   "it": "Due... facciamo cinque euro.",
+   "def_it": "facciamo = va bene questo numero",
+   "ko": "두 개면... 5유로로 하죠.",
+   "turn": 7
+  },
+  {
+   "it": "Mamma mia, che testa!",
+   "def_it": "lo dici quando l'altro non cambia idea",
+   "ko": "어휴, 고집 세시네!",
+   "turn": 9
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Buongiorno! Cosa le do?",
+   "rd": "부온조르노! 꼬자 레 도?",
+   "ko": "안녕하세요! 뭘 드릴까요?",
+   "note": "cosa le do = 뭘 드릴까요",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "buongiorno",
+     "buongiornare",
+     ""
+    ],
+    [
+     "do",
+     "do",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Quanto vengono questi?",
+   "rd": "꽌또 벵고노 꿰스띠?",
+   "ko": "이건 얼마예요?",
+   "note": "quanto vengono = 얼마예요(여럿)",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "quanto",
+     "quanto",
+     ""
+    ],
+    [
+     "vengono",
+     "venire",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Tre euro. Guardi che belli!",
+   "rd": "트레 에우로. 구아르디 께 벨리!",
+   "ko": "3유로예요. 보세요, 얼마나 좋은지!",
+   "note": "guardi = 보세요",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "euro",
+     "euro",
+     ""
+    ],
+    [
+     "guardi",
+     "guardo",
+     ""
+    ],
+    [
+     "belli",
+     "belli",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Tre? Un po' cari, no?",
+   "rd": "트레? 운 뽀 까리, 노?",
+   "ko": "3유로요? 좀 비싸지 않아요?",
+   "note": "cari = 비싼",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "po",
+     "poco",
+     ""
+    ],
+    [
+     "cari",
+     "caro",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Cari? Sono i più buoni qui!",
+   "rd": "까리? 쏘노 이 삐우 부오니 뀌!",
+   "ko": "비싸다고요? 여기서 제일 맛있는데!",
+   "note": "i più buoni = 제일 맛있는",
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "cari",
+     "caro",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "più",
+     "più",
+     ""
+    ],
+    [
+     "buoni",
+     "buono",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "E se ne prendo due?",
+   "rd": "에 쎄 네 프렌도 두에?",
+   "ko": "그럼 두 개 사면요?",
+   "note": "se ne prendo due = 두 개 사면",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "prendo",
+     "prendere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Due... facciamo cinque euro.",
+   "rd": "두에... 파챠모 친꿰 에우로.",
+   "ko": "두 개면... 5유로로 하죠.",
+   "note": "facciamo ~ = ~로 하죠",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "facciamo",
+     "fare",
+     ""
+    ],
+    [
+     "euro",
+     "euro",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Quattro e li prendo subito.",
+   "rd": "꽈트로 에 리 프렌도 쑤비또.",
+   "ko": "4유로면 바로 살게요.",
+   "note": "li prendo = 그거 살게요",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "prendo",
+     "prendere",
+     ""
+    ],
+    [
+     "subito",
+     "subito",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Mamma mia, che testa! Va bene, quattro.",
+   "rd": "맘마 미아, 께 떼스따! 바 베네, 꽈트로.",
+   "ko": "어휴, 고집 세시네! 알았어요, 4유로.",
+   "note": "che testa = 고집도 세다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "mamma",
+     "mamma",
+     ""
+    ],
+    [
+     "testa",
+     "testare",
+     ""
+    ],
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Grande! Allora torno anche domani.",
+   "rd": "그란데! 알로라 또르노 안께 도마니.",
+   "ko": "좋아요! 그럼 내일도 올게요.",
+   "note": "torno = 다시 올게요",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "grande",
+     "grande",
+     ""
+    ],
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "torno",
+     "tornare",
+     ""
+    ],
+    [
+     "anche",
+     "anche",
+     ""
+    ],
+    [
+     "domani",
+     "domani",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

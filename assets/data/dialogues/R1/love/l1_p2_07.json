@@ -1,0 +1,328 @@
+{
+ "id": "l1_p2_07",
+ "region": "R1",
+ "island": "love",
+ "kind": "shadow",
+ "level": "L1",
+ "part": 2,
+ "title": "아까 그 남자 누구야?",
+ "emoji": "🤨",
+ "scene": "줄리아가 낯선 남자의 차에서 내리는 걸 봤다. 괜히 신경이 쓰인다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Chi era quel ragazzo?",
+  "E allora?",
+  "Così, per sapere.",
+  "Sei geloso?",
+  "Ma che dici!",
+  "Mi piaci così."
+ ],
+ "key_expressions": [
+  {
+   "it": "Chi era quel ragazzo?",
+   "def_it": "chiedi chi era la persona di prima",
+   "ko": "아까 그 남자 누구야?",
+   "turn": 1
+  },
+  {
+   "it": "E allora?",
+   "def_it": "chiedi perché una cosa è importante",
+   "ko": "그래서 뭐?",
+   "turn": 4
+  },
+  {
+   "it": "Così, per sapere.",
+   "def_it": "dici che chiedi senza una ragione speciale",
+   "ko": "그냥, 궁금해서.",
+   "turn": 5
+  },
+  {
+   "it": "Sei geloso?",
+   "def_it": "chiedi se l'altro ha paura di perderti",
+   "ko": "너 질투해?",
+   "turn": 6
+  },
+  {
+   "it": "Ma che dici!",
+   "def_it": "dici che l'altro dice una cosa sbagliata",
+   "ko": "무슨 소리야!",
+   "turn": 7
+  },
+  {
+   "it": "Mi piaci così.",
+   "def_it": "dici che ti piace l'altro come è",
+   "ko": "그런 네가 좋아.",
+   "turn": 10
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Giulia, chi era quel ragazzo?",
+   "rd": "줄리아, 끼 에라 꿸 라가쪼?",
+   "ko": "줄리아, 아까 그 남자 누구야?",
+   "note": "quel ragazzo = 그 남자",
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "era",
+     "essere",
+     ""
+    ],
+    [
+     "ragazzo",
+     "ragazzo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Quale ragazzo?",
+   "rd": "꽐레 라가쪼?",
+   "ko": "무슨 남자?",
+   "note": "quale = 어떤",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "ragazzo",
+     "ragazzo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Quello di prima, con la macchina.",
+   "rd": "꿸로 디 프리마, 꼰 라 마끼나.",
+   "ko": "아까 차 타고 온 사람.",
+   "note": "di prima = 아까의",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "prima",
+     "prima",
+     ""
+    ],
+    [
+     "macchina",
+     "macchina",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Ah! E allora?",
+   "rd": "아! 에 알로라?",
+   "ko": "아! 그래서 뭐?",
+   "note": "e allora = 그래서 뭐",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "allora",
+     "allora",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Niente… così, per sapere.",
+   "rd": "니엔떼… 꼬지, 뻬르 싸뻬레.",
+   "ko": "아니… 그냥, 궁금해서.",
+   "note": "per sapere = 알려고",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "così",
+     "così",
+     ""
+    ],
+    [
+     "sapere",
+     "sapere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Sei geloso?",
+   "rd": "쎄이 젤로조?",
+   "ko": "너 질투해?",
+   "note": "geloso = 질투하는",
+   "it_f": "Sei gelosa?",
+   "rd_f": "쎄이 젤로자?",
+   "ko_f": "너 질투해?",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "geloso",
+     "geloso",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Io? Ma che dici!",
+   "rd": "이오? 마 께 디치!",
+   "ko": "내가? 무슨 소리야!",
+   "note": "che dici = 무슨 말이야",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "dici",
+     "dici",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "È mio fratello! Si chiama Paolo.",
+   "rd": "에 미오 프라뗄로! 씨 끼아마 빠올로.",
+   "ko": "우리 오빠야! 이름은 파올로.",
+   "note": "fratello = 오빠, 형제",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "fratello",
+     "fratello",
+     ""
+    ],
+    [
+     "chiama",
+     "chiamare",
+     ""
+    ],
+    [
+     "paolo",
+     "paolo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Ah… tuo fratello. Bene, bene.",
+   "rd": "아… 뚜오 프라뗄로. 베네, 베네.",
+   "ko": "아… 오빠구나. 그래, 그래.",
+   "note": "bene = 좋아",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "fratello",
+     "fratello",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Guarda che faccia! Mi piaci così.",
+   "rd": "구아르다 께 파챠! 미 삐아치 꼬지.",
+   "ko": "표정 좀 봐! 그런 네가 좋아.",
+   "note": "faccia = 얼굴, 표정",
+   "segs": [
+    [
+     "amused",
+     "Guarda che faccia!"
+    ],
+    [
+     "shy",
+     "Mi piaci così."
+    ]
+   ],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "guarda",
+     "guardare",
+     ""
+    ],
+    [
+     "faccia",
+     "fare",
+     ""
+    ],
+    [
+     "piaci",
+     "piaci",
+     ""
+    ],
+    [
+     "così",
+     "così",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

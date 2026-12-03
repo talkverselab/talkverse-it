@@ -1,0 +1,402 @@
+{
+ "id": "l2_p6_01",
+ "region": "R2",
+ "island": "life",
+ "kind": "shadow",
+ "level": "L2",
+ "part": 6,
+ "title": "맞는 사이즈, 안 맞는 가격",
+ "emoji": "👟",
+ "scene": "시내 신발 가게. 학습자가 마음에 드는 신발을 신어 본다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Commessa"
+ },
+ "register": "formal",
+ "flags": [],
+ "expressions": [
+  "Posso aiutarla?",
+  "Che numero porta?",
+  "Provi pure.",
+  "Mi fanno male ai piedi.",
+  "Le stanno benissimo.",
+  "Quanto costano?"
+ ],
+ "key_expressions": [
+  {
+   "it": "Posso aiutarla?",
+   "def_it": "chiedi a un cliente se ha bisogno di qualcosa",
+   "ko": "도와드릴까요?",
+   "turn": 1
+  },
+  {
+   "it": "Che numero porta?",
+   "def_it": "chiedi la misura delle scarpe",
+   "ko": "몇 사이즈 신으세요?",
+   "turn": 3
+  },
+  {
+   "it": "Provi pure.",
+   "def_it": "può provare, non c'è problema",
+   "ko": "편하게 신어 보세요.",
+   "turn": 5
+  },
+  {
+   "it": "Mi fanno male ai piedi.",
+   "def_it": "le scarpe sono piccole e i piedi soffrono",
+   "ko": "발이 아파요.",
+   "turn": 6
+  },
+  {
+   "it": "Le stanno benissimo.",
+   "def_it": "si dice quando un vestito o una scarpa va bene a una persona",
+   "ko": "정말 잘 어울리세요.",
+   "turn": 9
+  },
+  {
+   "it": "Quanto costano?",
+   "def_it": "chiedi il prezzo di più cose",
+   "ko": "얼마예요?",
+   "turn": 10
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Buongiorno! Posso aiutarla?",
+   "rd": "부온조르노! 뽀쏘 아이우따를라?",
+   "ko": "안녕하세요! 도와드릴까요?",
+   "note": "posso aiutarla = 도와드릴까요",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "buongiorno",
+     "buongiornare",
+     ""
+    ],
+    [
+     "posso",
+     "potere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Sì, grazie. Ha queste scarpe in nero?",
+   "rd": "씨, 그라찌에. 아 꿰스떼 스까르뻬 인 네로?",
+   "ko": "네. 이 신발 검은색 있어요?",
+   "note": "in nero = 검은색으로",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "grazie",
+     "grazie",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "scarpe",
+     "scarpa",
+     ""
+    ],
+    [
+     "nero",
+     "nero",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Certo. Che numero porta?",
+   "rd": "체르또. 께 누메로 뽀르따?",
+   "ko": "물론이죠. 몇 사이즈 신으세요?",
+   "note": "che numero porta = 신발 사이즈가 몇이에요",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "certo",
+     "certo",
+     ""
+    ],
+    [
+     "numero",
+     "numero",
+     ""
+    ],
+    [
+     "porta",
+     "porta",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Di solito il quarantadue.",
+   "it_f": "Di solito il trentotto.",
+   "rd": "디 쏠리또 일 꽈란따두에.",
+   "rd_f": "디 쏠리또 일 트렌또또.",
+   "ko": "보통 42요.",
+   "ko_f": "보통 38이요.",
+   "note": "di solito = 보통",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "solito",
+     "solito",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Ecco qua. Provi pure.",
+   "rd": "에꼬 꽈. 프로비 뿌레.",
+   "ko": "여기 있습니다. 편하게 신어 보세요.",
+   "note": "provi pure = 편히 신어 보세요",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "ecco",
+     "ecco",
+     ""
+    ],
+    [
+     "qua",
+     "qua",
+     ""
+    ],
+    [
+     "provi",
+     "provare",
+     ""
+    ],
+    [
+     "pure",
+     "pure",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Mmm... mi fanno male ai piedi.",
+   "rd": "믐... 미 판노 말레 아이 삐에디.",
+   "ko": "음… 발이 아파요.",
+   "note": "mi fanno male = 나를 아프게 해요",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "mmm",
+     "mmm",
+     ""
+    ],
+    [
+     "fanno",
+     "fare",
+     ""
+    ],
+    [
+     "male",
+     "male",
+     ""
+    ],
+    [
+     "piedi",
+     "piede",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Allora provi il quarantatré.",
+   "it_f": "Allora provi il trentanove.",
+   "rd": "알로라 프로비 일 꽈란따트레.",
+   "rd_f": "알로라 프로비 일 트렌따노베.",
+   "ko": "그럼 43 신어 보세요.",
+   "ko_f": "그럼 39 신어 보세요.",
+   "note": "provi = 신어 보세요",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "provi",
+     "provare",
+     ""
+    ],
+    [
+     "quarantatré",
+     "quarantatré",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Ah, queste sì! Sembrano fatte per me.",
+   "rd": "아, 꿰스떼 씨! 쎔브라노 파떼 뻬르 메.",
+   "ko": "아, 이건 딱이에요! 저한테 맞춘 것 같아요.",
+   "note": "fatte per me = 나를 위해 만든",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "sembrano",
+     "sembrare",
+     ""
+    ],
+    [
+     "fatte",
+     "fare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Le stanno benissimo.",
+   "rd": "레 스딴노 베니씨모.",
+   "ko": "정말 잘 어울리세요.",
+   "note": "Le stanno = 당신에게 어울려요",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "stanno",
+     "stare",
+     ""
+    ],
+    [
+     "benissimo",
+     "bene",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Perfetto. Quanto costano?",
+   "rd": "뻬르페또. 꽌또 꼬스따노?",
+   "ko": "좋아요. 얼마예요?",
+   "note": "quanto costano = 얼마예요",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "perfetto",
+     "perfetto",
+     ""
+    ],
+    [
+     "costano",
+     "costare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Centonovanta euro.",
+   "rd": "첸또노반따 에우로.",
+   "ko": "190유로입니다.",
+   "note": "centonovanta = 190",
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "euro",
+     "euro",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Centonovanta?! Ehm... forse erano meglio le altre.",
+   "rd": "첸또노반따?! 엠... 포르쎄 에라노 멜리오 레 알트레.",
+   "ko": "190유로요?! 음… 아까 그게 나았던 것 같네요.",
+   "note": "forse = 아마",
+   "emotion": "flustered",
+   "segs": [
+    [
+     "surprised",
+     "Centonovanta?!"
+    ],
+    [
+     "flustered",
+     " Ehm... forse erano meglio le altre."
+    ]
+   ],
+   "lemmas": [
+    [
+     "ehm",
+     "ehm",
+     ""
+    ],
+    [
+     "forse",
+     "forse",
+     ""
+    ],
+    [
+     "erano",
+     "essere",
+     ""
+    ],
+    [
+     "meglio",
+     "meglio",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

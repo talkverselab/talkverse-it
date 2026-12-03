@@ -1,0 +1,344 @@
+{
+ "id": "l1_p2_03",
+ "free": true,
+ "region": "R1",
+ "island": "love",
+ "kind": "shadow",
+ "level": "L1",
+ "part": 2,
+ "title": "밤 산책",
+ "emoji": "🧥",
+ "scene": "저녁 먹고 강가를 걷는데 바람이 차다. 줄리아가 몸을 움츠린다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Vuoi la mia giacca?",
+  "Tieni.",
+  "Sei sicuro?",
+  "Un po' sì.",
+  "Vieni qua.",
+  "Così va meglio?"
+ ],
+ "key_expressions": [
+  {
+   "it": "Vuoi la mia giacca?",
+   "def_it": "offri la tua giacca a chi ha freddo",
+   "ko": "내 재킷 입을래?",
+   "turn": 1
+  },
+  {
+   "it": "Tieni.",
+   "def_it": "si dice quando dai una cosa in mano a una persona",
+   "ko": "자, 받아.",
+   "turn": 3
+  },
+  {
+   "it": "Sei sicuro?",
+   "def_it": "chiedi se l'altro è certo",
+   "ko": "정말 괜찮아?",
+   "turn": 6
+  },
+  {
+   "it": "Un po' sì.",
+   "def_it": "dici di sì, ma non tanto",
+   "ko": "좀 그렇긴 해.",
+   "turn": 7
+  },
+  {
+   "it": "Vieni qua.",
+   "def_it": "chiedi a una persona di venire vicino a te",
+   "ko": "이리 와.",
+   "turn": 8
+  },
+  {
+   "it": "Così va meglio?",
+   "def_it": "chiedi se adesso la cosa è migliore",
+   "ko": "이러니까 좀 나아?",
+   "turn": 9
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Hai freddo? Vuoi la mia giacca?",
+   "rd": "아이 프레도? 부오이 라 미아 쟈까?",
+   "ko": "추워? 내 재킷 입을래?",
+   "note": "freddo = 추위",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "freddo",
+     "freddo",
+     ""
+    ],
+    [
+     "vuoi",
+     "volere",
+     ""
+    ],
+    [
+     "giacca",
+     "giacca",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "No, sto bene… be', un po'.",
+   "rd": "노, 스또 베네… 베, 운 뽀.",
+   "ko": "아니, 괜찮아… 음, 조금.",
+   "note": "un po' = 조금",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "sto",
+     "stare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "be",
+     "be",
+     ""
+    ],
+    [
+     "po",
+     "poco",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Tieni. Mettila.",
+   "rd": "띠에니. 메띨라.",
+   "ko": "자, 받아. 입어.",
+   "note": "mettere = 입다",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "tieni",
+     "tieni",
+     ""
+    ],
+    [
+     "mettila",
+     "mettila",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "E tu? Non hai freddo?",
+   "rd": "에 뚜? 논 아이 프레도?",
+   "ko": "너는? 안 추워?",
+   "note": "avere freddo = 춥다",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "freddo",
+     "freddo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Io? Mai.",
+   "rd": "이오? 마이.",
+   "ko": "나? 전혀.",
+   "note": "mai = 절대",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "mai",
+     "mai",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Sei sicuro? Hai le mani fredde.",
+   "rd": "쎄이 씨꾸로? 아이 레 마니 프레데.",
+   "ko": "정말 괜찮아? 손이 차가운데.",
+   "note": "mano = 손",
+   "it_f": "Sei sicura? Hai le mani fredde.",
+   "rd_f": "쎄이 씨꾸라? 아이 레 마니 프레데.",
+   "ko_f": "정말 괜찮아? 손이 차가운데.",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "sicuro",
+     "sicuro",
+     ""
+    ],
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "mani",
+     "mano",
+     ""
+    ],
+    [
+     "fredde",
+     "freddo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Va be', un po' sì.",
+   "rd": "바 베, 운 뽀 씨.",
+   "ko": "뭐, 좀 춥긴 해.",
+   "note": "un po' sì = 조금은 그래",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "be",
+     "be",
+     ""
+    ],
+    [
+     "po",
+     "poco",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Dai, vieni qua.",
+   "rd": "다이, 비에니 꽈.",
+   "ko": "에이, 이리 와.",
+   "note": "vieni qua = 이리 와",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "vieni",
+     "venire",
+     ""
+    ],
+    [
+     "qua",
+     "qua",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Così va meglio?",
+   "rd": "꼬지 바 멜리오?",
+   "ko": "이러니까 좀 나아?",
+   "note": "meglio = 더 나은",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "così",
+     "così",
+     ""
+    ],
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "meglio",
+     "meglio",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Molto meglio.",
+   "rd": "몰또 멜리오.",
+   "ko": "훨씬 나아.",
+   "note": "molto meglio = 훨씬 낫다",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "molto",
+     "molto",
+     ""
+    ],
+    [
+     "meglio",
+     "meglio",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

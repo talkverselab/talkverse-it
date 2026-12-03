@@ -1,0 +1,491 @@
+{
+ "id": "l2_p5_05",
+ "region": "R2",
+ "island": "work",
+ "kind": "shadow",
+ "level": "L2",
+ "part": 5,
+ "title": "줄리아의 집들이",
+ "emoji": "🏠",
+ "scene": "줄리아가 이사한 작은 집. 학습자가 선물을 들고 집들이에 왔다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Hai trovato la casa?",
+  "Tieni, questo è per te.",
+  "Ma non dovevi!",
+  "Mi fai vedere la casa?",
+  "Il giro è finito presto.",
+  "Hai ragione."
+ ],
+ "key_expressions": [
+  {
+   "it": "Hai trovato la casa?",
+   "def_it": "chiedi se è stato facile arrivare",
+   "ko": "집 잘 찾았어?",
+   "turn": 1
+  },
+  {
+   "it": "Tieni, questo è per te.",
+   "def_it": "ti do questa cosa, è tua",
+   "ko": "자, 이거 너 주는 거야.",
+   "turn": 4
+  },
+  {
+   "it": "Ma non dovevi!",
+   "def_it": "si dice quando ricevi un regalo e sei contento",
+   "ko": "뭘 이런 걸 다!",
+   "turn": 5
+  },
+  {
+   "it": "Mi fai vedere la casa?",
+   "def_it": "chiedi di guardare tutte le stanze",
+   "ko": "집 구경시켜 줄래?",
+   "turn": 8
+  },
+  {
+   "it": "Il giro è finito presto.",
+   "def_it": "abbiamo visto tutto in un attimo",
+   "ko": "구경 금방 끝났네.",
+   "turn": 10
+  },
+  {
+   "it": "Hai ragione.",
+   "def_it": "quello che dici è giusto",
+   "ko": "맞아.",
+   "turn": 12
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Ciao! Entra, entra! Hai trovato la casa?",
+   "rd": "챠오! 엔트라, 엔트라! 아이 트로바또 라 까자?",
+   "ko": "안녕! 들어와, 들어와! 집 잘 찾았어?",
+   "note": "entra = 들어와",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "ciao",
+     "ciao",
+     ""
+    ],
+    [
+     "entra",
+     "entrare",
+     ""
+    ],
+    [
+     "entra",
+     "entrare",
+     ""
+    ],
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "trovato",
+     "trovare",
+     ""
+    ],
+    [
+     "casa",
+     "casa",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Sì, ma ho fatto tre volte il giro del palazzo.",
+   "rd": "씨, 마 오 파또 트레 볼떼 일 지로 델 빨라쪼.",
+   "ko": "응, 근데 건물을 세 바퀴나 돌았어.",
+   "note": "fare il giro = 한 바퀴 돌다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "fatto",
+     "fare",
+     ""
+    ],
+    [
+     "volte",
+     "volta",
+     ""
+    ],
+    [
+     "giro",
+     "giro",
+     ""
+    ],
+    [
+     "palazzo",
+     "palazzo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Lo so, il numero è nascosto.",
+   "rd": "로 쏘, 일 누메로 에 나스꼬스또.",
+   "ko": "알아, 번지가 숨어 있어.",
+   "note": "nascosto = 숨겨진",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "so",
+     "sapere",
+     ""
+    ],
+    [
+     "numero",
+     "numero",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "nascosto",
+     "nascondere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Tieni, questo è per te. Un piccolo regalo.",
+   "rd": "띠에니, 꿰스또 에 뻬르 떼. 운 삐꼴로 레갈로.",
+   "ko": "자, 이거 너 주는 거야. 작은 선물.",
+   "note": "tieni = 자, 받아",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "tieni",
+     "tieni",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "piccolo",
+     "piccolo",
+     ""
+    ],
+    [
+     "regalo",
+     "regalo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Ma non dovevi! Che cos'è?",
+   "rd": "마 논 도베비! 께 꼬제?",
+   "ko": "뭘 이런 걸 다! 뭐야?",
+   "note": "non dovevi = 안 그래도 됐는데",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "dovevi",
+     "dovevi",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Una luce per la camera. Ti piace?",
+   "rd": "우나 루체 뻬르 라 까메라. 띠 삐아체?",
+   "ko": "방에 둘 조명이야. 마음에 들어?",
+   "note": "ti piace = 마음에 들어",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "luce",
+     "luce",
+     ""
+    ],
+    [
+     "camera",
+     "camera",
+     ""
+    ],
+    [
+     "piace",
+     "piacere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "È bellissima! La metto vicino al letto.",
+   "rd": "에 벨리씨마! 라 메또 비치노 알 레또.",
+   "ko": "너무 예쁘다! 침대 옆에 둘게.",
+   "note": "la metto = 그걸 둘게",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "bellissima",
+     "bello",
+     ""
+    ],
+    [
+     "metto",
+     "mettere",
+     ""
+    ],
+    [
+     "vicino",
+     "vicino",
+     ""
+    ],
+    [
+     "letto",
+     "letto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Allora, mi fai vedere la casa?",
+   "rd": "알로라, 미 파이 베데레 라 까자?",
+   "ko": "그럼, 집 구경시켜 줄래?",
+   "note": "mi fai vedere = 보여 줄래",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "fai",
+     "fare",
+     ""
+    ],
+    [
+     "vedere",
+     "vedere",
+     ""
+    ],
+    [
+     "casa",
+     "casa",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Certo! Cucina, bagno, camera... e basta!",
+   "rd": "체르또! 꾸치나, 바뇨, 까메라... 에 바스따!",
+   "ko": "물론! 부엌, 욕실, 방… 끝!",
+   "note": "e basta = 그게 다야",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "certo",
+     "certo",
+     ""
+    ],
+    [
+     "cucina",
+     "cucina",
+     ""
+    ],
+    [
+     "bagno",
+     "bagno",
+     ""
+    ],
+    [
+     "camera",
+     "camera",
+     ""
+    ],
+    [
+     "basta",
+     "bastare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Ah. Il giro è finito presto.",
+   "rd": "아. 일 지로 에 피니또 프레스또.",
+   "ko": "아. 구경 금방 끝났네.",
+   "note": "è finito = 끝났다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "giro",
+     "giro",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "finito",
+     "finire",
+     ""
+    ],
+    [
+     "presto",
+     "presto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Piccola, ma è mia. E il prezzo è giusto.",
+   "rd": "삐꼴라, 마 에 미아. 에 일 프레쪼 에 주스또.",
+   "ko": "작아도 내 집이야. 값도 괜찮고.",
+   "note": "il prezzo è giusto = 값이 적당하다",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "piccola",
+     "piccolo",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "prezzo",
+     "prezzo",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "giusto",
+     "giusto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Hai ragione. Ed è vicina al bar di Marco!",
+   "rd": "아이 라조네. 에드 에 비치나 알 바르 디 마르꼬!",
+   "ko": "맞아. 게다가 마르코네 바랑 가깝잖아!",
+   "note": "vicina a = ~와 가까운",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "ragione",
+     "ragione",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "vicina",
+     "vicino",
+     ""
+    ],
+    [
+     "bar",
+     "bar",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

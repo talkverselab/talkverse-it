@@ -1,0 +1,556 @@
+{
+ "id": "l3_p5_02",
+ "region": "R3",
+ "island": "work",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 5,
+ "title": "첫 출근",
+ "emoji": "💼",
+ "scene": "회사 첫날, 같은 팀 동료 파올라가 먼저 말을 건다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Paola"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Ti faccio vedere un po' l'ufficio.",
+  "C'è qualche regola che devo sapere?",
+  "Fidati di me.",
+  "Nessuno ti mangerà.",
+  "Mi organizzo per tempo."
+ ],
+ "key_expressions": [
+  {
+   "it": "Ti faccio vedere un po' l'ufficio.",
+   "def_it": "vuol dire che porti l'altro a vedere l'ufficio",
+   "ko": "사무실 좀 구경시켜 줄게.",
+   "turn": 3
+  },
+  {
+   "it": "C'è qualche regola che devo sapere?",
+   "def_it": "chiedi se ci sono cose importanti da rispettare",
+   "ko": "알아야 할 규칙 같은 거 있어?",
+   "turn": 4
+  },
+  {
+   "it": "Fidati di me.",
+   "def_it": "vuol dire: credi a quello che ti dico",
+   "ko": "내 말 믿어.",
+   "turn": 7
+  },
+  {
+   "it": "Nessuno ti mangerà.",
+   "def_it": "vuol dire che non devi avere paura",
+   "ko": "아무도 안 잡아먹어.",
+   "turn": 11
+  },
+  {
+   "it": "Mi organizzo per tempo.",
+   "def_it": "vuol dire che prepari le cose prima, senza fretta",
+   "ko": "미리미리 계획하는 거지.",
+   "turn": 14
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Ciao, tu sei il nuovo del gruppo? Io sono Paola.",
+   "rd": "챠오, 뚜 쎄이 일 누오보 델 그루뽀? 이오 쏘노 빠올라.",
+   "ko": "안녕, 네가 우리 팀 새로 온 사람이야? 난 파올라야.",
+   "note": "gruppo = 그룹, 팀",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "ciao",
+     "ciao",
+     ""
+    ],
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "nuovo",
+     "nuovo",
+     ""
+    ],
+    [
+     "gruppo",
+     "gruppo",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ]
+   ],
+   "it_f": "Ciao, tu sei la nuova del gruppo? Io sono Paola.",
+   "rd_f": "챠오, 뚜 쎄이 라 누오바 델 그루뽀? 이오 쏘노 빠올라.",
+   "ko_f": "안녕, 네가 우리 팀 새로 온 사람이야? 난 파올라야.",
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Sì, sono {name}. Oggi è il mio primo giorno.",
+   "rd": "씨, 쏘노 {name}. 오찌 에 일 미오 프리모 조르노.",
+   "ko": "응, 나 {name}. 오늘 첫날이야.",
+   "note": "primo giorno = 첫날",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "oggi",
+     "oggi",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "primo",
+     "primo",
+     ""
+    ],
+    [
+     "giorno",
+     "giorno",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Benvenuto! Ti faccio vedere un po' l'ufficio.",
+   "rd": "벤베누또! 띠 파쵸 베데레 운 뽀 루피쵸.",
+   "ko": "환영해! 사무실 좀 구경시켜 줄게.",
+   "note": "ti faccio vedere = 보여 줄게",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "benvenuto",
+     "benvenuto",
+     ""
+    ],
+    [
+     "faccio",
+     "fare",
+     ""
+    ],
+    [
+     "vedere",
+     "vedere",
+     ""
+    ],
+    [
+     "po",
+     "poco",
+     ""
+    ],
+    [
+     "ufficio",
+     "ufficio",
+     ""
+    ]
+   ],
+   "it_f": "Benvenuta! Ti faccio vedere un po' l'ufficio.",
+   "rd_f": "벤베누따! 띠 파쵸 베데레 운 뽀 루피쵸.",
+   "ko_f": "환영해! 사무실 좀 구경시켜 줄게.",
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Grazie. C'è qualche regola che devo sapere subito?",
+   "rd": "그라찌에. 체 꽐께 레골라 께 데보 싸뻬레 쑤비또?",
+   "ko": "고마워. 바로 알아야 할 규칙 같은 거 있어?",
+   "note": "regola = 규칙",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "grazie",
+     "grazie",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "regola",
+     "regola",
+     ""
+    ],
+    [
+     "devo",
+     "dovere",
+     ""
+    ],
+    [
+     "sapere",
+     "sapere",
+     ""
+    ],
+    [
+     "subito",
+     "subito",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Una sola: non toccare mai la tazza del capo.",
+   "rd": "우나 쏠라: 논 또까레 마이 라 따짜 델 까뽀.",
+   "ko": "딱 하나. 팀장님 컵은 절대 건드리지 마.",
+   "note": "non toccare mai = 절대 건드리지 마",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "sola",
+     "solo",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "toccare",
+     "toccare",
+     ""
+    ],
+    [
+     "mai",
+     "mai",
+     ""
+    ],
+    [
+     "tazza",
+     "tazza",
+     ""
+    ],
+    [
+     "capo",
+     "capo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Davvero? È così importante per lui?",
+   "rd": "다베로? 에 꼬지 임뽀르딴떼 뻬르 루이?",
+   "ko": "진짜? 그게 그렇게 중요해?",
+   "note": "così = 그렇게",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "davvero",
+     "davvero",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "così",
+     "così",
+     ""
+    ],
+    [
+     "importante",
+     "importante",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Ci tiene più che al progetto. Fidati di me.",
+   "rd": "치 띠에네 삐우 께 알 프로제또. 피다띠 디 메.",
+   "ko": "프로젝트보다 더 아껴. 내 말 믿어.",
+   "note": "ci tiene = 아끼다, 중요하게 여기다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "tiene",
+     "tenere",
+     ""
+    ],
+    [
+     "più",
+     "più",
+     ""
+    ],
+    [
+     "progetto",
+     "progetto",
+     ""
+    ],
+    [
+     "fidati",
+     "fidare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "A proposito, quando mi spiegheranno il progetto?",
+   "rd": "아 프로뽀지또, 꽌도 미 스삐에게란노 일 프로제또?",
+   "ko": "그러고 보니, 프로젝트 설명은 언제 해 줘?",
+   "note": "a proposito = 그러고 보니",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "proposito",
+     "proposito",
+     ""
+    ],
+    [
+     "spiegheranno",
+     "spieghere",
+     ""
+    ],
+    [
+     "progetto",
+     "progetto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Domani alle nove c'è una riunione con tutta la squadra.",
+   "rd": "도마니 알레 노베 체 우나 리우니오네 꼰 뚜따 라 스꽈드라.",
+   "ko": "내일 아홉 시에 팀 전체 회의 있어.",
+   "note": "squadra = 팀",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "domani",
+     "domani",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "riunione",
+     "riunione",
+     ""
+    ],
+    [
+     "squadra",
+     "squadra",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Dovrò presentarmi davanti a tutti? Mamma mia.",
+   "rd": "도브로 프레젠따르미 다반띠 아 뚜띠? 맘마 미아.",
+   "ko": "다들 앞에서 자기소개해야 해? 어떡해.",
+   "note": "dovrò = ~해야 할 거다(미래)",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "dovrò",
+     "dovrò",
+     ""
+    ],
+    [
+     "davanti",
+     "davanti",
+     ""
+    ],
+    [
+     "mamma",
+     "mamma",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Due parole e basta. Nessuno ti mangerà.",
+   "rd": "두에 빠롤레 에 바스따. 네쑤노 띠 만제라.",
+   "ko": "두어 마디면 끝이야. 아무도 안 잡아먹어.",
+   "note": "e basta = 그걸로 끝",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "parole",
+     "parola",
+     ""
+    ],
+    [
+     "basta",
+     "bastare",
+     ""
+    ],
+    [
+     "mangerà",
+     "mangare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Va bene. E per le vacanze come funziona?",
+   "rd": "바 베네. 에 뻬르 레 바깐쩨 꼬메 푼찌오나?",
+   "ko": "알았어. 그리고 휴가는 어떤 식으로 돼?",
+   "note": "come funziona = 어떻게 돌아가",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "vacanze",
+     "vacanza",
+     ""
+    ],
+    [
+     "funziona",
+     "funzionare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Primo giorno e pensi già alle vacanze?",
+   "rd": "프리모 조르노 에 뻰씨 쟈 알레 바깐쩨?",
+   "ko": "첫날부터 벌써 휴가 생각이야?",
+   "note": "pensi già = 벌써 생각해",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "primo",
+     "primo",
+     ""
+    ],
+    [
+     "giorno",
+     "giorno",
+     ""
+    ],
+    [
+     "pensi",
+     "pensare",
+     ""
+    ],
+    [
+     "già",
+     "già",
+     ""
+    ],
+    [
+     "vacanze",
+     "vacanza",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "it": "Mi organizzo per tempo. Sono una persona precisa.",
+   "rd": "미 오르가니쪼 뻬르 뗌뽀. 쏘노 우나 뻬르쏘나 프레치자.",
+   "ko": "미리미리 계획하는 거지. 나 꼼꼼한 사람이거든.",
+   "note": "per tempo = 미리",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "organizzo",
+     "organizzare",
+     ""
+    ],
+    [
+     "tempo",
+     "tempo",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "persona",
+     "persona",
+     ""
+    ],
+    [
+     "precisa",
+     "preciso",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

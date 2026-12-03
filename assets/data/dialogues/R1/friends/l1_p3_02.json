@@ -1,0 +1,361 @@
+{
+ "id": "l1_p3_02",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "shadow",
+ "level": "L1",
+ "part": 3,
+ "title": "어디야?",
+ "emoji": "📞",
+ "scene": "축구 보러 오기로 한 시간, 룸메이트 루카에게서 전화가 온다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Luca"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Ma dove sei?",
+  "Sto arrivando!",
+  "Lo sapevo!",
+  "Lo dici sempre!",
+  "Fai presto!",
+  "Arrivo, arrivo!"
+ ],
+ "key_expressions": [
+  {
+   "it": "Ma dove sei?",
+   "def_it": "chiedi dove si trova una persona",
+   "ko": "대체 어디야?",
+   "turn": 1
+  },
+  {
+   "it": "Sto arrivando!",
+   "def_it": "dici che sei per strada, quasi lì",
+   "ko": "가고 있어!",
+   "turn": 2
+  },
+  {
+   "it": "Lo sapevo!",
+   "def_it": "dici che avevi già capito",
+   "ko": "그럴 줄 알았어!",
+   "turn": 5
+  },
+  {
+   "it": "Lo dici sempre!",
+   "def_it": "dici che l'altro ripete sempre la stessa cosa",
+   "ko": "맨날 그 소리지!",
+   "turn": 5
+  },
+  {
+   "it": "Fai presto!",
+   "def_it": "chiedi di fare veloce",
+   "ko": "빨리 와!",
+   "turn": 9
+  },
+  {
+   "it": "Arrivo, arrivo!",
+   "def_it": "dici che stai per arrivare subito",
+   "ko": "간다, 간다고!",
+   "turn": 10
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Pronto? Ma dove sei?",
+   "rd": "프론또? 마 도베 쎄이?",
+   "ko": "여보세요? 대체 어디야?",
+   "note": "pronto = 여보세요",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "pronto",
+     "pronto",
+     ""
+    ],
+    [
+     "dove",
+     "dove",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Sto arrivando! Sono già sotto casa.",
+   "rd": "스또 아리반도! 쏘노 쟈 쏘또 까자.",
+   "ko": "가고 있어! 벌써 집 앞이야.",
+   "note": "sotto casa = 집 앞",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "sto",
+     "stare",
+     ""
+    ],
+    [
+     "arrivando",
+     "arrivare",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "già",
+     "già",
+     ""
+    ],
+    [
+     "casa",
+     "casa",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Sotto casa? Io sono alla porta. Non ti vedo.",
+   "rd": "쏘또 까자? 이오 쏘노 알라 뽀르따. 논 띠 베도.",
+   "ko": "집 앞? 나 문 앞인데. 안 보이는데.",
+   "note": "porta = 문",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "casa",
+     "casa",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "porta",
+     "porta",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "vedo",
+     "vedere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Ehm… sono quasi sotto casa.",
+   "rd": "엠… 쏘노 꽈지 쏘또 까자.",
+   "ko": "어… 거의 집 앞이야.",
+   "note": "quasi = 거의",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "ehm",
+     "ehm",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "quasi",
+     "quasi",
+     ""
+    ],
+    [
+     "casa",
+     "casa",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Lo sapevo! Lo dici sempre!",
+   "rd": "로 싸뻬보! 로 디치 쎔프레!",
+   "ko": "그럴 줄 알았어! 맨날 그 소리지!",
+   "note": "lo sapevo = 그럴 줄 알았어",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "sapevo",
+     "sapere",
+     ""
+    ],
+    [
+     "dici",
+     "dici",
+     ""
+    ],
+    [
+     "sempre",
+     "sempre",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Dai, dieci minuti e arrivo.",
+   "rd": "다이, 디에치 미누띠 에 아리보.",
+   "ko": "에이, 10분이면 도착해.",
+   "note": "arrivo = 도착해",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "minuti",
+     "minuto",
+     ""
+    ],
+    [
+     "arrivo",
+     "arrivo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Va bene. Ma da bere lo porti tu.",
+   "rd": "바 베네. 마 다 베레 로 뽀르띠 뚜.",
+   "ko": "알았어. 대신 마실 건 네가 가져와.",
+   "note": "portare = 가져오다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "bere",
+     "bere",
+     ""
+    ],
+    [
+     "porti",
+     "portare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Ok, ok. Cosa prendo?",
+   "rd": "오크, 오크. 꼬자 프렌도?",
+   "ko": "알았어, 알았어. 뭐 사 갈까?",
+   "note": "prendere = 사다, 집다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "ok",
+     "ok",
+     ""
+    ],
+    [
+     "ok",
+     "ok",
+     ""
+    ],
+    [
+     "prendo",
+     "prendere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Quello che vuoi. Ma fai presto!",
+   "rd": "꿸로 께 부오이. 마 파이 프레스또!",
+   "ko": "아무거나. 근데 빨리 와!",
+   "note": "fare presto = 서두르다",
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "vuoi",
+     "volere",
+     ""
+    ],
+    [
+     "fai",
+     "fare",
+     ""
+    ],
+    [
+     "presto",
+     "presto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Arrivo, arrivo!",
+   "rd": "아리보, 아리보!",
+   "ko": "간다, 간다고!",
+   "note": "arrivare = 도착하다",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "arrivo",
+     "arrivo",
+     ""
+    ],
+    [
+     "arrivo",
+     "arrivo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

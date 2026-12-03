@@ -1,0 +1,608 @@
+{
+ "id": "l3_p2_08",
+ "region": "R3",
+ "island": "love",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 2,
+ "title": "그 전화, 누구였어?",
+ "emoji": "📱",
+ "scene": "저녁 내내 한숨만 쉬는 줄리아, 알고 보니 전 남자친구의 전화였다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Ti conosco troppo bene.",
+  "Dai, non mentire.",
+  "Va bene, lo ammetto.",
+  "Devo confessare che mi dà un po' fastidio.",
+  "Sono preoccupato, tutto qui.",
+  "È una storia finita."
+ ],
+ "key_expressions": [
+  {
+   "it": "Ti conosco troppo bene.",
+   "def_it": "so sempre che cosa pensi, non puoi nascondermi niente",
+   "ko": "내가 널 너무 잘 알잖아.",
+   "turn": 3
+  },
+  {
+   "it": "Dai, non mentire.",
+   "def_it": "per favore, di' la verità",
+   "ko": "에이, 거짓말하지 마.",
+   "turn": 3
+  },
+  {
+   "it": "Va bene, lo ammetto.",
+   "def_it": "d'accordo, dico che è vero",
+   "ko": "알았어, 인정할게.",
+   "turn": 4
+  },
+  {
+   "it": "Devo confessare che mi dà un po' fastidio.",
+   "def_it": "dico sinceramente che questa cosa non mi piace tanto",
+   "ko": "솔직히 좀 신경 쓰여.",
+   "turn": 7
+  },
+  {
+   "it": "Sono preoccupato, tutto qui.",
+   "def_it": "non sono tranquillo, ma non c'è altro",
+   "ko": "걱정돼서 그래, 그게 다야.",
+   "turn": 9
+  },
+  {
+   "it": "È una storia finita.",
+   "def_it": "quell'amore non esiste più",
+   "ko": "다 끝난 얘기야.",
+   "turn": 10
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Giulia, perché sospiri? È tutta la sera che sei strana.",
+   "rd": "줄리아, 뻬르께 쏘스삐리? 에 뚜따 라 쎄라 께 쎄이 스트라나.",
+   "ko": "줄리아, 왜 한숨 쉬어? 저녁 내내 이상하네.",
+   "note": "sospirare = 한숨 쉬다",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "sospiri",
+     "sospirare",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "sera",
+     "sera",
+     ""
+    ],
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "strana",
+     "strano",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Niente... Era solo una telefonata di lavoro.",
+   "rd": "니엔떼... 에라 쏠로 우나 뗄레포나따 디 라보로.",
+   "ko": "아무것도 아냐... 그냥 일 때문에 온 전화였어.",
+   "note": "telefonata = 전화 한 통",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "era",
+     "essere",
+     ""
+    ],
+    [
+     "solo",
+     "solo",
+     ""
+    ],
+    [
+     "telefonata",
+     "telefonata",
+     ""
+    ],
+    [
+     "lavoro",
+     "lavoro",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Dai, non mentire. Ti conosco troppo bene.",
+   "rd": "다이, 논 멘띠레. 띠 꼬노스꼬 트로뽀 베네.",
+   "ko": "에이, 거짓말하지 마. 내가 널 너무 잘 알잖아.",
+   "note": "mentire = 거짓말하다",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "mentire",
+     "mentire",
+     ""
+    ],
+    [
+     "conosco",
+     "conoscere",
+     ""
+    ],
+    [
+     "troppo",
+     "troppo",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Va bene, lo ammetto. Era il mio ex.",
+   "rd": "바 베네, 로 암메또. 에라 일 미오 에크스.",
+   "ko": "알았어, 인정할게. 전 남자친구였어.",
+   "note": "ex = 전 애인",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "ammetto",
+     "ammettere",
+     ""
+    ],
+    [
+     "era",
+     "essere",
+     ""
+    ],
+    [
+     "ex",
+     "ex",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Il tuo ex? E che cosa voleva da te?",
+   "rd": "일 뚜오 에크스? 에 께 꼬자 볼레바 다 떼?",
+   "ko": "전 남친? 너한테 뭘 원하는데?",
+   "note": "volere da = ~에게 바라다",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "ex",
+     "ex",
+     ""
+    ],
+    [
+     "cosa",
+     "cosa",
+     ""
+    ],
+    [
+     "voleva",
+     "volere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Si è sentito solo e mi ha chiamata. Tutto qui.",
+   "rd": "씨 에 쎈띠또 쏠로 에 미 아 끼아마따. 뚜또 뀌.",
+   "ko": "외로워져서 나한테 전화한 거야. 그게 다야.",
+   "note": "si è sentito solo = 외로움을 느꼈다(재귀 근과거)",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "sentito",
+     "sentire",
+     ""
+    ],
+    [
+     "solo",
+     "solo",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "chiamata",
+     "chiamare",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Capisco. Devo confessare che mi dà un po' fastidio.",
+   "rd": "까삐스꼬. 데보 꼰페싸레 께 미 다 운 뽀 파스띠디오.",
+   "ko": "그렇구나. 솔직히 좀 신경 쓰여.",
+   "note": "dare fastidio = 거슬리다",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "capisco",
+     "capisco",
+     ""
+    ],
+    [
+     "devo",
+     "dovere",
+     ""
+    ],
+    [
+     "confessare",
+     "confessare",
+     ""
+    ],
+    [
+     "dà",
+     "dare",
+     ""
+    ],
+    [
+     "po",
+     "poco",
+     ""
+    ],
+    [
+     "fastidio",
+     "fastidio",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Mi spiace... Però quando fai così sei carino!",
+   "rd": "미 스삐아체... 뻬로 꽌도 파이 꼬지 쎄이 까리노!",
+   "ko": "미안... 근데 너 그럴 때 귀여워!",
+   "note": "mi spiace = 미안해",
+   "it_f": "Mi spiace... Però quando fai così sei carina!",
+   "rd_f": "미 스삐아체... 뻬로 꽌도 파이 꼬지 쎄이 까리나!",
+   "ko_f": "미안... 근데 너 그럴 때 귀여워!",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "spiace",
+     "spiacere",
+     ""
+    ],
+    [
+     "però",
+     "però",
+     ""
+    ],
+    [
+     "fai",
+     "fare",
+     ""
+    ],
+    [
+     "così",
+     "così",
+     ""
+    ],
+    [
+     "sei",
+     "sei",
+     ""
+    ],
+    [
+     "carino",
+     "carino",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Non ridere. Sono preoccupato, tutto qui.",
+   "rd": "논 리데레. 쏘노 프레오꾸빠또, 뚜또 뀌.",
+   "ko": "웃지 마. 걱정돼서 그래, 그게 다야.",
+   "note": "preoccupato = 걱정하는",
+   "it_f": "Non ridere. Sono preoccupata, tutto qui.",
+   "rd_f": "논 리데레. 쏘노 프레오꾸빠따, 뚜또 뀌.",
+   "ko_f": "웃지 마. 걱정돼서 그래, 그게 다야.",
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "ridere",
+     "ridere",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "preoccupato",
+     "preoccupato",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Senti, non siamo più legati. È una storia finita.",
+   "rd": "쎈띠, 논 씨아모 삐우 레가띠. 에 우나 스또리아 피니따.",
+   "ko": "있잖아, 우린 이제 아무 사이 아냐. 다 끝난 얘기야.",
+   "note": "essere legati = 서로 얽혀 있다",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "senti",
+     "sentire",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "siamo",
+     "essere",
+     ""
+    ],
+    [
+     "più",
+     "più",
+     ""
+    ],
+    [
+     "legati",
+     "legato",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "storia",
+     "storia",
+     ""
+    ],
+    [
+     "finita",
+     "finito",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Sicura? Non hai nessun desiderio di rivederlo?",
+   "rd": "씨꾸라? 논 아이 네쑨 데지데리오 디 리베데를로?",
+   "ko": "확실해? 다시 보고 싶은 마음 전혀 없어?",
+   "note": "desiderio = 바람, 욕구",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "sicura",
+     "sicuro",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "desiderio",
+     "desiderio",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Nessuno. Stasera vorrei solo stare con te.",
+   "rd": "네쑤노. 스따제라 보레이 쏠로 스따레 꼰 떼.",
+   "ko": "전혀. 오늘 밤은 너랑만 있고 싶어.",
+   "note": "vorrei = ~하고 싶어(조건법)",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "stasera",
+     "stasera",
+     ""
+    ],
+    [
+     "vorrei",
+     "volere",
+     ""
+    ],
+    [
+     "solo",
+     "solo",
+     ""
+    ],
+    [
+     "stare",
+     "stare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "it": "Allora spegni il telefono. Ti porto a cena fuori.",
+   "rd": "알로라 스뻬니 일 뗄레포노. 띠 뽀르또 아 체나 푸오리.",
+   "ko": "그럼 전화기 꺼. 저녁 먹으러 나가자.",
+   "note": "spegnere = 끄다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "spegni",
+     "spegni",
+     ""
+    ],
+    [
+     "telefono",
+     "telefono",
+     ""
+    ],
+    [
+     "porto",
+     "portare",
+     ""
+    ],
+    [
+     "cena",
+     "cena",
+     ""
+    ],
+    [
+     "fuori",
+     "fuori",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "it": "Volentieri! Ma il dolce lo dividiamo, eh.",
+   "rd": "볼렌띠에리! 마 일 돌체 로 디비디아모, 에.",
+   "ko": "좋아! 근데 디저트는 나눠 먹는 거다.",
+   "note": "dividere = 나누다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "volentieri",
+     "volentieri",
+     ""
+    ],
+    [
+     "dolce",
+     "dolce",
+     ""
+    ],
+    [
+     "dividiamo",
+     "dividere",
+     ""
+    ],
+    [
+     "eh",
+     "eh",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

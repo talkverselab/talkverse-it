@@ -1,0 +1,638 @@
+{
+ "id": "l3_p2_06",
+ "region": "R3",
+ "island": "love",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 2,
+ "title": "이틀 연락 없던 사이",
+ "emoji": "🛒",
+ "scene": "이틀 동안 연락을 못 한 뒤 장 보러 간 가게에서 줄리아와 마주친다 — 줄리아는 관심 없는 척한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Anche tu a fare la spesa?",
+  "Tutto qui.",
+  "Non me ne sono neanche accorta.",
+  "Infatti si vede.",
+  "Dove mi porteresti?",
+  "Anche in capo al mondo."
+ ],
+ "key_expressions": [
+  {
+   "it": "Anche tu a fare la spesa?",
+   "def_it": "si chiede a chi incontri al negozio",
+   "ko": "너도 장 보러 왔어?",
+   "turn": 1
+  },
+  {
+   "it": "Tutto qui.",
+   "def_it": "non c'è altro, è solo questo",
+   "ko": "그게 다야.",
+   "turn": 4
+  },
+  {
+   "it": "Non me ne sono neanche accorta.",
+   "def_it": "non l'ho nemmeno notato (detto spesso per orgoglio)",
+   "ko": "그런 줄도 몰랐어.",
+   "turn": 6
+  },
+  {
+   "it": "Infatti si vede.",
+   "def_it": "è chiaro, si capisce bene (con ironia)",
+   "ko": "그래, 티 난다.",
+   "turn": 9
+  },
+  {
+   "it": "Dove mi porteresti?",
+   "def_it": "si chiede in quale posto l'altro vuole portarti",
+   "ko": "어디 데려가 줄 건데?",
+   "turn": 12
+  },
+  {
+   "it": "Anche in capo al mondo.",
+   "def_it": "ovunque, anche nel posto più lontano",
+   "ko": "세상 끝까지라도.",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Giulia! Anche tu a fare la spesa a quest'ora?",
+   "rd": "줄리아! 안께 뚜 아 파레 라 스뻬자 아 꿰스또라?",
+   "ko": "줄리아! 너도 이 시간에 장 보러 왔어?",
+   "note": "fare la spesa = 장 보다",
+   "emotion": "surprised",
+   "segs": [
+    [
+     "surprised",
+     "Giulia!"
+    ],
+    [
+     "cheerful",
+     "Anche tu a fare la spesa a quest'ora?"
+    ]
+   ],
+   "lemmas": [
+    [
+     "anche",
+     "anche",
+     ""
+    ],
+    [
+     "fare",
+     "fare",
+     ""
+    ],
+    [
+     "spesa",
+     "spesa",
+     ""
+    ],
+    [
+     "ora",
+     "ora",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Ah, ciao. Non ti avevo visto.",
+   "rd": "아, 챠오. 논 띠 아베보 비스또.",
+   "ko": "아, 안녕. 못 봤네.",
+   "note": "non ti avevo visto = 너를 못 봤다",
+   "it_f": "Ah, ciao. Non ti avevo vista.",
+   "rd_f": "아, 챠오. 논 띠 아베보 비스따.",
+   "ko_f": "아, 안녕. 못 봤네.",
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "ciao",
+     "ciao",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "avevo",
+     "avere",
+     ""
+    ],
+    [
+     "visto",
+     "vedere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Davvero? Mi hai guardato e ti sei girata.",
+   "rd": "다베로? 미 아이 구아르다또 에 띠 쎄이 지라따.",
+   "ko": "진짜? 나 보고 고개 돌렸잖아.",
+   "note": "ti sei girata = 돌아섰다(재귀 근과거)",
+   "it_f": "Davvero? Mi hai guardata e ti sei girata.",
+   "rd_f": "다베로? 미 아이 구아르다따 에 띠 쎄이 지라따.",
+   "ko_f": "진짜? 나 보고 고개 돌렸잖아.",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "davvero",
+     "davvero",
+     ""
+    ],
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "guardato",
+     "guardare",
+     ""
+    ],
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "girata",
+     "girare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Mi sono girata per prendere il pane. Tutto qui.",
+   "rd": "미 쏘노 지라따 뻬르 프렌데레 일 빠네. 뚜또 뀌.",
+   "ko": "빵 집으려고 돌아선 거야. 그게 다야.",
+   "note": "tutto qui = 그게 다야",
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "girata",
+     "girare",
+     ""
+    ],
+    [
+     "prendere",
+     "prendere",
+     ""
+    ],
+    [
+     "pane",
+     "pane",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Ok. Sei arrabbiata perché non ti ho scritto?",
+   "rd": "오크. 쎄이 아라비아따 뻬르께 논 띠 오 스크리또?",
+   "ko": "알았어. 내가 연락 안 해서 화났어?",
+   "note": "arrabbiato = 화난",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "ok",
+     "ok",
+     ""
+    ],
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "arrabbiata",
+     "arrabbiare",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "scritto",
+     "scrivere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Arrabbiata? Figurati. Non me ne sono neanche accorta.",
+   "rd": "아라비아따? 피구라띠. 논 메 네 쏘노 네안께 아꼬르따.",
+   "ko": "화나? 무슨. 그런 줄도 몰랐어.",
+   "note": "accorgersene = 알아차리다",
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "arrabbiata",
+     "arrabbiare",
+     ""
+    ],
+    [
+     "figurati",
+     "figurare",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "neanche",
+     "neanche",
+     ""
+    ],
+    [
+     "accorta",
+     "accorto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Avevo un progetto da consegnare. Ero sempre in ufficio.",
+   "rd": "아베보 운 프로제또 다 꼰쎄냐레. 에로 쎔프레 인 우피쵸.",
+   "ko": "마감할 프로젝트가 있었어. 계속 사무실에 있었고.",
+   "note": "consegnare = 제출하다",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "avevo",
+     "avere",
+     ""
+    ],
+    [
+     "progetto",
+     "progetto",
+     ""
+    ],
+    [
+     "consegnare",
+     "consegnare",
+     ""
+    ],
+    [
+     "ero",
+     "ero",
+     ""
+    ],
+    [
+     "sempre",
+     "sempre",
+     ""
+    ],
+    [
+     "ufficio",
+     "ufficio",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Due giorni? Pensavo di più. Non contavo, eh.",
+   "rd": "두에 조르니? 뻰싸보 디 삐우. 논 꼰따보, 에.",
+   "ko": "이틀? 더 된 줄 알았네. 센 건 아니고.",
+   "note": "contare = 세다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "giorni",
+     "giorno",
+     ""
+    ],
+    [
+     "pensavo",
+     "pensare",
+     ""
+    ],
+    [
+     "più",
+     "più",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "contavo",
+     "contavo",
+     ""
+    ],
+    [
+     "eh",
+     "eh",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Infatti si vede. Sapevi anche le ore, scommetto.",
+   "rd": "인파띠 씨 베데. 싸뻬비 안께 레 오레, 스꼼메또.",
+   "ko": "그래, 티 난다. 몇 시간인지도 알겠지, 내기해도 돼.",
+   "note": "scommetto = 장담해",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "infatti",
+     "infatti",
+     ""
+    ],
+    [
+     "vede",
+     "vedere",
+     ""
+    ],
+    [
+     "sapevi",
+     "sapevi",
+     ""
+    ],
+    [
+     "anche",
+     "anche",
+     ""
+    ],
+    [
+     "ore",
+     "ora",
+     ""
+    ],
+    [
+     "scommetto",
+     "scommetto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Quarantanove. Ma non è importante.",
+   "rd": "꽈란따노베. 마 논 에 임뽀르딴떼.",
+   "ko": "마흔아홉 시간. 근데 중요한 건 아니야.",
+   "note": "importante = 중요한",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "importante",
+     "importante",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Allora stasera ti offro la cena. Scegli tu il ristorante.",
+   "rd": "알로라 스따제라 띠 오프로 라 체나. 셸리 뚜 일 리스또란떼.",
+   "ko": "그럼 오늘 저녁 내가 살게. 식당은 네가 골라.",
+   "note": "ti offro = 내가 살게",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "stasera",
+     "stasera",
+     ""
+    ],
+    [
+     "offro",
+     "offrire",
+     ""
+    ],
+    [
+     "cena",
+     "cena",
+     ""
+    ],
+    [
+     "scegli",
+     "scegliere",
+     ""
+    ],
+    [
+     "ristorante",
+     "ristorante",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Dipende. Dove mi porteresti?",
+   "rd": "디뻰데. 도베 미 뽀르떼레스띠?",
+   "ko": "글쎄. 어디 데려가 줄 건데?",
+   "note": "porteresti = 데려갈래(조건법)",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "dipende",
+     "dipendere",
+     ""
+    ],
+    [
+     "dove",
+     "dove",
+     ""
+    ],
+    [
+     "porteresti",
+     "porteresti",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "it": "Dove vuoi tu. Anche in capo al mondo.",
+   "rd": "도베 부오이 뚜. 안께 인 까뽀 알 몬도.",
+   "ko": "네가 원하는 데. 세상 끝까지라도.",
+   "note": "in capo al mondo = 세상 끝까지",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "dove",
+     "dove",
+     ""
+    ],
+    [
+     "vuoi",
+     "volere",
+     ""
+    ],
+    [
+     "anche",
+     "anche",
+     ""
+    ],
+    [
+     "capo",
+     "capo",
+     ""
+    ],
+    [
+     "mondo",
+     "mondo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "it": "In capo al mondo no. Va bene la pizzeria qui sotto.",
+   "rd": "인 까뽀 알 몬도 노. 바 베네 라 삐쩨리아 뀌 쏘또.",
+   "ko": "세상 끝은 됐고. 여기 아래 피자집이면 돼.",
+   "note": "qui sotto = 여기 아래",
+   "emotion": "shy",
+   "segs": [
+    [
+     "shy",
+     "In capo al mondo no."
+    ],
+    [
+     "amused",
+     "Va bene la pizzeria qui sotto."
+    ]
+   ],
+   "lemmas": [
+    [
+     "capo",
+     "capo",
+     ""
+    ],
+    [
+     "mondo",
+     "mondo",
+     ""
+    ],
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "pizzeria",
+     "pizzeria",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "sotto",
+     "sotto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

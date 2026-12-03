@@ -1,0 +1,466 @@
+{
+ "id": "l2_p4_02",
+ "region": "R2",
+ "island": "culture",
+ "kind": "shadow",
+ "level": "L2",
+ "part": 4,
+ "title": "키아라의 피아노",
+ "emoji": "🎹",
+ "scene": "키아라의 집, 저녁. 키아라가 다시 배우기 시작한 피아노를 들려준다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chiara"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Da quando suoni il piano?",
+  "Dai, fammi sentire.",
+  "Ti piace?",
+  "Lo fa ogni sera.",
+  "Che peccato!",
+  "Almeno suona più piano!"
+ ],
+ "key_expressions": [
+  {
+   "it": "Da quando suoni il piano?",
+   "def_it": "chiedi da quanto tempo una persona fa una cosa",
+   "ko": "언제부터 피아노 쳤어?",
+   "turn": 2
+  },
+  {
+   "it": "Dai, fammi sentire.",
+   "def_it": "voglio ascoltare, suona per me",
+   "ko": "얼른, 들려줘 봐.",
+   "turn": 4
+  },
+  {
+   "it": "Ti piace?",
+   "def_it": "chiedi se una cosa è bella per l'altro",
+   "ko": "마음에 들어?",
+   "turn": 5
+  },
+  {
+   "it": "Lo fa ogni sera.",
+   "def_it": "è una cosa che succede sempre, tutte le sere",
+   "ko": "매일 저녁 그래.",
+   "turn": 9
+  },
+  {
+   "it": "Che peccato!",
+   "def_it": "si dice quando una cosa non va come speravi",
+   "ko": "아쉽다!",
+   "turn": 11
+  },
+  {
+   "it": "Almeno suona più piano!",
+   "def_it": "chiedi di fare meno rumore",
+   "ko": "좀 작게라도 쳐!",
+   "turn": 12
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Senti questa! Ho imparato una canzone nuova.",
+   "rd": "쎈띠 꿰스따! 오 임빠라또 우나 깐쪼네 누오바.",
+   "ko": "이거 들어 봐! 새 노래 하나 배웠어.",
+   "note": "Senti = 들어 봐",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "senti",
+     "sentire",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "imparato",
+     "imparare",
+     ""
+    ],
+    [
+     "canzone",
+     "canzone",
+     ""
+    ],
+    [
+     "nuova",
+     "nuovo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Da quando suoni il piano?",
+   "rd": "다 꽌도 쑤오니 일 삐아노?",
+   "ko": "언제부터 피아노 쳤어?",
+   "note": "da quando = 언제부터",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "suoni",
+     "suonare",
+     ""
+    ],
+    [
+     "piano",
+     "piano",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Da una settimana. Prima lo suonavo da bambina.",
+   "rd": "다 우나 쎄띠마나. 프리마 로 쑤오나보 다 밤비나.",
+   "ko": "일주일 됐어. 어릴 때 쳤었거든.",
+   "note": "suonavo = 치곤 했다(반과거)",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "settimana",
+     "settimana",
+     ""
+    ],
+    [
+     "prima",
+     "prima",
+     ""
+    ],
+    [
+     "suonavo",
+     "suonare",
+     ""
+    ],
+    [
+     "bambina",
+     "bambino",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Dai, fammi sentire.",
+   "rd": "다이, 팜미 쎈띠레.",
+   "ko": "얼른, 들려줘 봐.",
+   "note": "fammi sentire = 들려줘",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "fammi",
+     "fammre",
+     ""
+    ],
+    [
+     "sentire",
+     "sentire",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Allora... com'è? Ti piace?",
+   "rd": "알로라... 꼬메? 띠 삐아체?",
+   "ko": "자… 어때? 마음에 들어?",
+   "note": "ti piace = 너 마음에 들어",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "piace",
+     "piacere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Mi piace molto. Però è un po' triste.",
+   "rd": "미 삐아체 몰또. 뻬로 에 운 뽀 트리스떼.",
+   "ko": "정말 좋아. 근데 좀 슬프다.",
+   "note": "un po' triste = 좀 슬픈",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "piace",
+     "piacere",
+     ""
+    ],
+    [
+     "molto",
+     "molto",
+     ""
+    ],
+    [
+     "però",
+     "però",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "po",
+     "poco",
+     ""
+    ],
+    [
+     "triste",
+     "triste",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Triste? Doveva essere una canzone d'amore!",
+   "rd": "트리스떼? 도베바 에쎄레 우나 깐쪼네 다모레!",
+   "ko": "슬프다고? 사랑 노래였는데!",
+   "note": "doveva essere = ~였어야 했다",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "triste",
+     "triste",
+     ""
+    ],
+    [
+     "doveva",
+     "dovere",
+     ""
+    ],
+    [
+     "essere",
+     "essere",
+     ""
+    ],
+    [
+     "canzone",
+     "canzone",
+     ""
+    ],
+    [
+     "amore",
+     "amore",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Aspetta, hai sentito? Qualcuno batte sul muro.",
+   "rd": "아스뻬따, 아이 쎈띠또? 꽐꾸노 바떼 쑬 무로.",
+   "ko": "잠깐, 들었어? 누가 벽을 두드려.",
+   "note": "battere = 두드리다",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "aspetta",
+     "aspettare",
+     ""
+    ],
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "sentito",
+     "sentire",
+     ""
+    ],
+    [
+     "batte",
+     "battere",
+     ""
+    ],
+    [
+     "muro",
+     "muro",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Ah, è il vicino. Lo fa ogni sera.",
+   "rd": "아, 에 일 비치노. 로 파 오니 쎄라.",
+   "ko": "아, 옆집 사람이야. 매일 저녁 그래.",
+   "note": "il vicino = 옆집 사람",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "vicino",
+     "vicino",
+     ""
+    ],
+    [
+     "fa",
+     "fare",
+     ""
+    ],
+    [
+     "sera",
+     "sera",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Forse non gli piace l'amore.",
+   "rd": "포르쎄 논 리 삐아체 라모레.",
+   "ko": "사랑을 안 좋아하시나 보다.",
+   "note": "non gli piace = 그는 ~를 싫어해",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "forse",
+     "forse",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "piace",
+     "piacere",
+     ""
+    ],
+    [
+     "amore",
+     "amore",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "O non gli piace la mia musica. Che peccato!",
+   "rd": "오 논 리 삐아체 라 미아 무지까. 께 뻬까또!",
+   "ko": "아니면 내 음악이 싫으신 거지. 아쉽다!",
+   "note": "Che peccato = 아쉽다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "piace",
+     "piacere",
+     ""
+    ],
+    [
+     "musica",
+     "musica",
+     ""
+    ],
+    [
+     "peccato",
+     "peccato",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Almeno suona più piano!",
+   "rd": "알메노 쑤오나 삐우 삐아노!",
+   "ko": "좀 작게라도 쳐!",
+   "note": "più piano = 더 작게",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "almeno",
+     "almeno",
+     ""
+    ],
+    [
+     "suona",
+     "suonare",
+     ""
+    ],
+    [
+     "più",
+     "più",
+     ""
+    ],
+    [
+     "piano",
+     "piano",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

@@ -1,0 +1,526 @@
+{
+ "id": "l2_p1_08",
+ "region": "R2",
+ "island": "survival",
+ "kind": "shadow",
+ "level": "L2",
+ "part": 1,
+ "title": "넘어진 자전거 아저씨",
+ "emoji": "🚲",
+ "scene": "집 앞 길. 차를 피하다 자전거에서 넘어진 아저씨에게 학습자가 다가간다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Signor Aldo"
+ },
+ "register": "formal",
+ "flags": [],
+ "expressions": [
+  "Ha bisogno di aiuto?",
+  "Stia fermo.",
+  "Sente dolore?",
+  "Non è un incidente grave.",
+  "Me ne sono accorto tardi.",
+  "Ma si figuri."
+ ],
+ "key_expressions": [
+  {
+   "it": "Ha bisogno di aiuto?",
+   "def_it": "chiedi a una persona se puoi fare qualcosa per lei",
+   "ko": "도와드릴까요?",
+   "turn": 1
+  },
+  {
+   "it": "Stia fermo.",
+   "def_it": "dici a una persona di non muoversi",
+   "ko": "가만히 계세요.",
+   "turn": 3
+  },
+  {
+   "it": "Sente dolore?",
+   "def_it": "chiedi se una parte del corpo fa male",
+   "ko": "아프세요?",
+   "turn": 5
+  },
+  {
+   "it": "Non è un incidente grave.",
+   "def_it": "è successo qualcosa di brutto, ma piccolo",
+   "ko": "큰 사고는 아니에요.",
+   "turn": 6
+  },
+  {
+   "it": "Me ne sono accorto tardi.",
+   "def_it": "ho visto e capito la cosa quando era già tardi",
+   "ko": "너무 늦게 알아챘어요.",
+   "turn": 8
+  },
+  {
+   "it": "Ma si figuri.",
+   "def_it": "risposta gentile a chi ti dice grazie",
+   "ko": "별말씀을요.",
+   "turn": 11
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Signore, tutto bene? Ha bisogno di aiuto?",
+   "rd": "씨뇨레, 뚜또 베네? 아 비조뇨 디 아이우또?",
+   "ko": "아저씨, 괜찮으세요? 도와드릴까요?",
+   "note": "aver bisogno di = ~이 필요하다",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "signore",
+     "signore",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "bisogno",
+     "bisogno",
+     ""
+    ],
+    [
+     "aiuto",
+     "aiuto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Grazie. Una macchina mi è quasi venuta addosso.",
+   "rd": "그라찌에. 우나 마끼나 미 에 꽈지 베누따 아도쏘.",
+   "ko": "고마워요. 차가 나를 거의 칠 뻔했어요.",
+   "note": "venire addosso = 덮치다, 들이받다",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "grazie",
+     "grazie",
+     ""
+    ],
+    [
+     "macchina",
+     "macchina",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "quasi",
+     "quasi",
+     ""
+    ],
+    [
+     "venuta",
+     "venire",
+     ""
+    ],
+    [
+     "addosso",
+     "addosso",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Ho visto, guidava troppo veloce. Stia fermo.",
+   "rd": "오 비스또, 구이다바 트로뽀 벨로체. 스띠아 페르모.",
+   "ko": "봤어요, 너무 빨리 몰더라고요. 가만히 계세요.",
+   "note": "guidare = 운전하다",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "visto",
+     "vedere",
+     ""
+    ],
+    [
+     "guidava",
+     "guidare",
+     ""
+    ],
+    [
+     "troppo",
+     "troppo",
+     ""
+    ],
+    [
+     "veloce",
+     "veloce",
+     ""
+    ],
+    [
+     "stia",
+     "stare",
+     ""
+    ],
+    [
+     "fermo",
+     "fermo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Riesco a muovere la gamba, meno male.",
+   "rd": "리에스꼬 아 무오베레 라 감바, 메노 말레.",
+   "ko": "다리는 움직여지네요, 다행이다.",
+   "note": "meno male = 다행이다",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "riesco",
+     "riesco",
+     ""
+    ],
+    [
+     "muovere",
+     "muovere",
+     ""
+    ],
+    [
+     "gamba",
+     "gamba",
+     ""
+    ],
+    [
+     "meno",
+     "meno",
+     ""
+    ],
+    [
+     "male",
+     "male",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Sente dolore? Devo telefonare a un medico?",
+   "rd": "쎈떼 돌로레? 데보 뗄레포나레 아 운 메디꼬?",
+   "ko": "아프세요? 의사한테 전화할까요?",
+   "note": "dolore = 통증",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "sente",
+     "sentire",
+     ""
+    ],
+    [
+     "dolore",
+     "dolore",
+     ""
+    ],
+    [
+     "devo",
+     "dovere",
+     ""
+    ],
+    [
+     "telefonare",
+     "telefonare",
+     ""
+    ],
+    [
+     "medico",
+     "medico",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "No, niente ospedale. Non è un incidente grave.",
+   "rd": "노, 니엔떼 오스뻬달레. 논 에 운 인치덴떼 그라베.",
+   "ko": "아니, 병원은 됐어요. 큰 사고는 아니에요.",
+   "note": "incidente = 사고",
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "ospedale",
+     "ospedale",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "incidente",
+     "incidente",
+     ""
+    ],
+    [
+     "grave",
+     "grave",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Però questa strada è pericolosa, sa?",
+   "rd": "뻬로 꿰스따 스트라다 에 뻬리꼴로자, 싸?",
+   "ko": "그래도 이 길 위험해요, 아시죠?",
+   "note": "pericoloso = 위험한",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "però",
+     "però",
+     ""
+    ],
+    [
+     "strada",
+     "strada",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "pericolosa",
+     "pericoloso",
+     ""
+    ],
+    [
+     "sa",
+     "sapere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Lo so. Me ne sono accorto tardi.",
+   "rd": "로 쏘. 메 네 쏘노 아꼬르또 따르디.",
+   "ko": "알아요. 너무 늦게 알아챘어요.",
+   "note": "accorgersi di = ~을 알아채다",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "so",
+     "sapere",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "accorto",
+     "accorgere",
+     ""
+    ],
+    [
+     "tardi",
+     "tardi",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Venga, si sieda laggiù un momento.",
+   "rd": "벵가, 씨 씨에다 라주 운 모멘또.",
+   "ko": "이리 오세요, 저기 잠깐 앉으세요.",
+   "note": "laggiù = 저기 (아래쪽)",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "venga",
+     "venire",
+     ""
+    ],
+    [
+     "sieda",
+     "siedere",
+     ""
+    ],
+    [
+     "laggiù",
+     "laggiù",
+     ""
+    ],
+    [
+     "momento",
+     "momento",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Grazie. Lei oggi mi ha salvato la giornata.",
+   "rd": "그라찌에. 레이 오찌 미 아 쌀바또 라 조르나따.",
+   "ko": "고마워요. 오늘 덕분에 살았어요.",
+   "note": "salvare = 구하다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "grazie",
+     "grazie",
+     ""
+    ],
+    [
+     "oggi",
+     "oggi",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "salvato",
+     "salvare",
+     ""
+    ],
+    [
+     "giornata",
+     "giornata",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Ma si figuri. Io sono {name}, abito qui vicino.",
+   "rd": "마 씨 피구리. 이오 쏘노 {name}, 아비또 뀌 비치노.",
+   "ko": "별말씀을요. 저는 {name}예요, 이 근처 살아요.",
+   "note": "si figuri = 별말씀을요",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "figuri",
+     "figurare",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "abito",
+     "abitare",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "vicino",
+     "vicino",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Piacere, Aldo. Le offro un caffè, altrimenti non dormo!",
+   "rd": "삐아체레, 알도. 레 오프로 운 까페, 알트리멘띠 논 도르모!",
+   "ko": "반가워요, 알도예요. 커피 한잔 살게요, 안 그러면 잠이 안 와요!",
+   "note": "altrimenti = 안 그러면",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "piacere",
+     "piacere",
+     ""
+    ],
+    [
+     "offro",
+     "offrire",
+     ""
+    ],
+    [
+     "caffè",
+     "caffè",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "dormo",
+     "dormore",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

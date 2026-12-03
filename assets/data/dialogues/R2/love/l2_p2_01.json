@@ -1,0 +1,501 @@
+{
+ "id": "l2_p2_01",
+ "region": "R2",
+ "island": "love",
+ "kind": "shadow",
+ "level": "L2",
+ "part": 2,
+ "title": "오늘 저녁 시간 있어?",
+ "emoji": "🎬",
+ "scene": "바에서 줄리아를 만난 김에, 광장 영화관에서 하는 영화를 같이 보자고 말을 꺼낸다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Sei libera stasera?",
+  "Cosa hai in mente?",
+  "Fa ridere.",
+  "Ho già fame.",
+  "Ci vediamo alle sette davanti al cinema.",
+  "Non vedo l'ora."
+ ],
+ "key_expressions": [
+  {
+   "it": "Sei libera stasera?",
+   "def_it": "chiedi se una ragazza ha tempo questa sera",
+   "ko": "오늘 저녁에 시간 있어?",
+   "turn": 1
+  },
+  {
+   "it": "Cosa hai in mente?",
+   "def_it": "chiedi qual è l'idea o il piano",
+   "ko": "무슨 생각 있어?",
+   "turn": 2
+  },
+  {
+   "it": "Fa ridere.",
+   "def_it": "una cosa è comica, ti fa ridere",
+   "ko": "웃겨.",
+   "turn": 5
+  },
+  {
+   "it": "Ho già fame.",
+   "def_it": "vuoi mangiare già adesso",
+   "ko": "벌써 배고파.",
+   "turn": 6
+  },
+  {
+   "it": "Ci vediamo alle sette davanti al cinema.",
+   "def_it": "decidi ora e posto per incontrarvi",
+   "ko": "일곱 시에 영화관 앞에서 보자.",
+   "turn": 10
+  },
+  {
+   "it": "Non vedo l'ora.",
+   "def_it": "aspetti una cosa con tanta voglia",
+   "ko": "너무 기다려진다.",
+   "turn": 11
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Giulia, senti... sei libera stasera?",
+   "rd": "줄리아, 쎈띠... 쎄이 리베라 스따제라?",
+   "ko": "줄리아, 있잖아… 오늘 저녁에 시간 있어?",
+   "note": "libero = 시간이 비는",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "senti",
+     "sentire",
+     ""
+    ],
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "libera",
+     "liberare",
+     ""
+    ],
+    [
+     "stasera",
+     "stasera",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Forse. Perché, cosa hai in mente?",
+   "rd": "포르쎄. 뻬르께, 꼬자 아이 인 멘떼?",
+   "ko": "글쎄. 왜, 무슨 생각 있어?",
+   "note": "avere in mente = 생각해 두다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "forse",
+     "forse",
+     ""
+    ],
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "mente",
+     "mente",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "C'è un film nuovo al cinema in piazza.",
+   "rd": "체 운 필름 누오보 알 치네마 인 삐아짜.",
+   "ko": "광장 영화관에서 새 영화 하거든.",
+   "note": "cinema = 영화관",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "film",
+     "film",
+     ""
+    ],
+    [
+     "nuovo",
+     "nuovo",
+     ""
+    ],
+    [
+     "cinema",
+     "cinema",
+     ""
+    ],
+    [
+     "piazza",
+     "piazza",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Che genere di film? Se è triste, non vengo.",
+   "rd": "께 제네레 디 필름? 쎄 에 트리스떼, 논 벵고.",
+   "ko": "어떤 영화? 슬픈 거면 안 가.",
+   "note": "genere = 종류, 장르",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "genere",
+     "genere",
+     ""
+    ],
+    [
+     "film",
+     "film",
+     ""
+    ],
+    [
+     "se",
+     "se",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "triste",
+     "triste",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "vengo",
+     "venire",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "No, fa ridere. Almeno, così dicono.",
+   "rd": "노, 파 리데레. 알메노, 꼬지 디꼬노.",
+   "ko": "아니, 웃긴 거야. 적어도 다들 그렇대.",
+   "note": "fare ridere = 웃기다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "fa",
+     "fare",
+     ""
+    ],
+    [
+     "ridere",
+     "ridere",
+     ""
+    ],
+    [
+     "almeno",
+     "almeno",
+     ""
+    ],
+    [
+     "così",
+     "così",
+     ""
+    ],
+    [
+     "dicono",
+     "dire",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "E dopo il film? Io ho già fame.",
+   "rd": "에 도뽀 일 필름? 이오 오 쟈 파메.",
+   "ko": "영화 끝나고는? 난 벌써 배고픈데.",
+   "note": "avere fame = 배고프다",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "film",
+     "film",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "già",
+     "già",
+     ""
+    ],
+    [
+     "fame",
+     "fame",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Dopo ti porto a mangiare la pizza. Promesso.",
+   "rd": "도뽀 띠 뽀르또 아 만쟈레 라 삐짜. 프로메쏘.",
+   "ko": "끝나고 피자 먹으러 데려갈게. 약속해.",
+   "note": "Promesso = 약속해",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "dopo",
+     "dopo",
+     ""
+    ],
+    [
+     "porto",
+     "portare",
+     ""
+    ],
+    [
+     "mangiare",
+     "mangiare",
+     ""
+    ],
+    [
+     "pizza",
+     "pizza",
+     ""
+    ],
+    [
+     "promesso",
+     "promettere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Allora pizza prima e film dopo?",
+   "rd": "알로라 삐짜 프리마 에 필름 도뽀?",
+   "ko": "그럼 피자 먼저, 영화는 나중에?",
+   "note": "prima ... dopo = 먼저… 나중에",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "pizza",
+     "pizza",
+     ""
+    ],
+    [
+     "prima",
+     "prima",
+     ""
+    ],
+    [
+     "film",
+     "film",
+     ""
+    ],
+    [
+     "dopo",
+     "dopo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Ma il film comincia alle otto!",
+   "rd": "마 일 필름 꼬민챠 알레 오또!",
+   "ko": "근데 영화가 여덟 시에 시작해!",
+   "note": "cominciare = 시작하다",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "film",
+     "film",
+     ""
+    ],
+    [
+     "comincia",
+     "cominciare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Allora ci vediamo alle sette davanti al cinema.",
+   "rd": "알로라 치 베디아모 알레 쎄떼 다반띠 알 치네마.",
+   "ko": "그럼 일곱 시에 영화관 앞에서 보자.",
+   "note": "ci vediamo = 만나자",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "vediamo",
+     "vedere",
+     ""
+    ],
+    [
+     "davanti",
+     "davanti",
+     ""
+    ],
+    [
+     "cinema",
+     "cinema",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Perfetto! Non vedo l'ora.",
+   "rd": "뻬르페또! 논 베도 로라.",
+   "ko": "좋아! 너무 기다려진다.",
+   "note": "Non vedo l'ora = 너무 기다려져",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "perfetto",
+     "perfetto",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "vedo",
+     "vedere",
+     ""
+    ],
+    [
+     "ora",
+     "ora",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Anch'io. E stavolta non arrivare in ritardo, eh.",
+   "rd": "안끼오. 에 스따볼따 논 아리바레 인 리따르도, 에.",
+   "ko": "나도. 그리고 이번엔 늦지 마, 알았지?",
+   "note": "stavolta = 이번엔",
+   "emotion": "shy",
+   "segs": [
+    [
+     "shy",
+     "Anch'io."
+    ],
+    [
+     "teasing",
+     "E stavolta non arrivare in ritardo, eh."
+    ]
+   ],
+   "lemmas": [
+    [
+     "anch",
+     "anch",
+     ""
+    ],
+    [
+     "stavolta",
+     "stavolta",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "arrivare",
+     "arrivare",
+     ""
+    ],
+    [
+     "ritardo",
+     "ritardo",
+     ""
+    ],
+    [
+     "eh",
+     "eh",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

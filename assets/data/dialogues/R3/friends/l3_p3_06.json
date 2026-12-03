@@ -1,0 +1,583 @@
+{
+ "id": "l3_p3_06",
+ "region": "R3",
+ "island": "friends",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 3,
+ "title": "키아라의 이삿날",
+ "emoji": "🖼️",
+ "scene": "키아라의 이삿날, 엘리베이터 없는 5층까지 커다란 그림을 들고 계단을 오른다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chiara"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Quel quadro l'ho fatto io!",
+  "Quanti piani mancano?",
+  "Dai, ci siamo quasi!",
+  "Hai detto la stessa cosa al primo piano.",
+  "Dove lo metto?",
+  "Stasera la cena la offro io."
+ ],
+ "key_expressions": [
+  {
+   "it": "Quel quadro l'ho fatto io!",
+   "def_it": "si dice per far capire che una cosa è preziosa perché è nostra",
+   "ko": "그 그림 내가 그린 거야!",
+   "turn": 1
+  },
+  {
+   "it": "Quanti piani mancano?",
+   "def_it": "si chiede quanti piani restano da salire",
+   "ko": "몇 층 남았어?",
+   "turn": 4
+  },
+  {
+   "it": "Dai, ci siamo quasi!",
+   "def_it": "si dice per incoraggiare: manca poco alla fine",
+   "ko": "힘내, 거의 다 왔어!",
+   "turn": 5
+  },
+  {
+   "it": "Hai detto la stessa cosa al primo piano.",
+   "def_it": "mi hai già detto questo prima (e non era vero)",
+   "ko": "2층에서도 똑같이 말했잖아.",
+   "turn": 6
+  },
+  {
+   "it": "Dove lo metto?",
+   "def_it": "si chiede in quale posto lasciare una cosa",
+   "ko": "어디 둘까?",
+   "turn": 10
+  },
+  {
+   "it": "Stasera la cena la offro io.",
+   "def_it": "stasera pago io la cena",
+   "ko": "오늘 저녁은 내가 쏠게.",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Attento, attento! Quel quadro l'ho fatto io!",
+   "rd": "아뗀또, 아뗀또! 꿸 꽈드로 로 파또 이오!",
+   "ko": "조심, 조심! 그 그림 내가 그린 거야!",
+   "note": "quadro = 그림",
+   "it_f": "Attenta, attenta! Quel quadro l'ho fatto io!",
+   "rd_f": "아뗀따, 아뗀따! 꿸 꽈드로 로 파또 이오!",
+   "ko_f": "조심, 조심! 그 그림 내가 그린 거야!",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "attento",
+     "attento",
+     ""
+    ],
+    [
+     "attento",
+     "attento",
+     ""
+    ],
+    [
+     "quadro",
+     "quadro",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "fatto",
+     "fare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "È più grande di me, Chiara! Cosa c'è dentro?",
+   "rd": "에 삐우 그란데 디 메, 끼아라! 꼬자 체 덴트로?",
+   "ko": "나보다 크잖아, 키아라! 안에 뭐가 들었어?",
+   "note": "più grande di = ~보다 큰",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "più",
+     "più",
+     ""
+    ],
+    [
+     "grande",
+     "grande",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "dentro",
+     "dentro",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Solo colori e tanto amore.",
+   "rd": "쏠로 꼴로리 에 딴또 아모레.",
+   "ko": "물감이랑 사랑만 잔뜩.",
+   "note": "colori = 물감",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "solo",
+     "solo",
+     ""
+    ],
+    [
+     "colori",
+     "colore",
+     ""
+    ],
+    [
+     "amore",
+     "amore",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Quanti piani mancano? Non sento più le braccia.",
+   "rd": "꽌띠 삐아니 만까노? 논 쎈또 삐우 레 브라챠.",
+   "ko": "몇 층 남았어? 팔에 감각이 없어.",
+   "note": "non sento più = 더는 못 느껴",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "piani",
+     "piano",
+     ""
+    ],
+    [
+     "mancano",
+     "mancare",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "sento",
+     "sentire",
+     ""
+    ],
+    [
+     "più",
+     "più",
+     ""
+    ],
+    [
+     "braccia",
+     "braccio",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Solo due. Dai, ci siamo quasi!",
+   "rd": "쏠로 두에. 다이, 치 씨아모 꽈지!",
+   "ko": "두 층만. 힘내, 거의 다 왔어!",
+   "note": "ci siamo quasi = 거의 다 왔어",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "solo",
+     "solo",
+     ""
+    ],
+    [
+     "siamo",
+     "essere",
+     ""
+    ],
+    [
+     "quasi",
+     "quasi",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Hai detto la stessa cosa al primo piano.",
+   "rd": "아이 데또 라 스떼싸 꼬자 알 프리모 삐아노.",
+   "ko": "2층에서도 똑같이 말했잖아.",
+   "note": "la stessa cosa = 같은 말",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "detto",
+     "dire",
+     ""
+    ],
+    [
+     "stessa",
+     "stesso",
+     ""
+    ],
+    [
+     "cosa",
+     "cosa",
+     ""
+    ],
+    [
+     "primo",
+     "primo",
+     ""
+    ],
+    [
+     "piano",
+     "piano",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Lo so, ma volevo darti un po' di speranza.",
+   "rd": "로 쏘, 마 볼레보 다르띠 운 뽀 디 스뻬란짜.",
+   "ko": "알아, 근데 희망을 좀 주고 싶었어.",
+   "note": "speranza = 희망",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "so",
+     "sapere",
+     ""
+    ],
+    [
+     "volevo",
+     "volere",
+     ""
+    ],
+    [
+     "po",
+     "poco",
+     ""
+    ],
+    [
+     "speranza",
+     "speranza",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Perché non hai preso un appartamento con l'ascensore?",
+   "rd": "뻬르께 논 아이 프레조 운 아빠르따멘또 꼰 라셴쏘레?",
+   "ko": "왜 엘리베이터 있는 집 안 구했어?",
+   "note": "appartamento = 아파트, 집",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "preso",
+     "prendere",
+     ""
+    ],
+    [
+     "appartamento",
+     "appartamento",
+     ""
+    ],
+    [
+     "ascensore",
+     "ascensore",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Perché questo ha una luce incredibile. Vedrai!",
+   "rd": "뻬르께 꿰스또 아 우나 루체 인크레디빌레. 베드라이!",
+   "ko": "여긴 햇빛이 장난 아니거든. 두고 봐!",
+   "note": "vedrai = 보게 될 거야(미래)",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "luce",
+     "luce",
+     ""
+    ],
+    [
+     "incredibile",
+     "incredibile",
+     ""
+    ],
+    [
+     "vedrai",
+     "vedrai",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Vedrò, se arrivo vivo. Dove lo metto?",
+   "rd": "베드로, 쎄 아리보 비보. 도베 로 메또?",
+   "ko": "볼게, 살아서 도착하면. 어디 둘까?",
+   "note": "dove lo metto = 어디 둘까",
+   "it_f": "Vedrò, se arrivo viva. Dove lo metto?",
+   "rd_f": "베드로, 쎄 아리보 비바. 도베 로 메또?",
+   "ko_f": "볼게, 살아서 도착하면. 어디 둘까?",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "vedrò",
+     "vedrò",
+     ""
+    ],
+    [
+     "arrivo",
+     "arrivo",
+     ""
+    ],
+    [
+     "vivo",
+     "vivo",
+     ""
+    ],
+    [
+     "dove",
+     "dove",
+     ""
+    ],
+    [
+     "metto",
+     "mettere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Lì, accanto alla finestra. No, un po' più a sinistra.",
+   "rd": "리, 아깐또 알라 피네스트라. 노, 운 뽀 삐우 아 씨니스트라.",
+   "ko": "저기, 창문 옆에. 아니, 조금 더 왼쪽.",
+   "note": "accanto a = ~ 옆에",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "lì",
+     "lì",
+     ""
+    ],
+    [
+     "accanto",
+     "accanto",
+     ""
+    ],
+    [
+     "finestra",
+     "finestra",
+     ""
+    ],
+    [
+     "po",
+     "poco",
+     ""
+    ],
+    [
+     "più",
+     "più",
+     ""
+    ],
+    [
+     "sinistra",
+     "sinistra",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Così? Guarda che se lo sposto ancora, lo lascio cadere.",
+   "rd": "꼬지? 구아르다 께 쎄 로 스뽀스또 안꼬라, 로 라쇼 까데레.",
+   "ko": "이렇게? 한 번만 더 옮기면 떨어뜨린다.",
+   "note": "spostare = 옮기다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "così",
+     "così",
+     ""
+    ],
+    [
+     "guarda",
+     "guardare",
+     ""
+    ],
+    [
+     "sposto",
+     "spodere",
+     ""
+    ],
+    [
+     "ancora",
+     "ancora",
+     ""
+    ],
+    [
+     "lascio",
+     "lasciare",
+     ""
+    ],
+    [
+     "cadere",
+     "cadere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Perfetto così! Stasera la cena la offro io.",
+   "rd": "뻬르페또 꼬지! 스따제라 라 체나 라 오프로 이오.",
+   "ko": "딱 좋아! 오늘 저녁은 내가 쏠게.",
+   "note": "la offro io = 내가 살게",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "perfetto",
+     "perfetto",
+     ""
+    ],
+    [
+     "così",
+     "così",
+     ""
+    ],
+    [
+     "stasera",
+     "stasera",
+     ""
+    ],
+    [
+     "cena",
+     "cena",
+     ""
+    ],
+    [
+     "offro",
+     "offrire",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "it": "Ci sto. Ma il resto lo portano gli altri.",
+   "rd": "치 스또. 마 일 레스또 로 뽀르따노 리 알트리.",
+   "ko": "콜. 근데 나머지는 다른 사람들이 날라.",
+   "note": "il resto = 나머지",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "sto",
+     "stare",
+     ""
+    ],
+    [
+     "resto",
+     "resto",
+     ""
+    ],
+    [
+     "portano",
+     "portare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

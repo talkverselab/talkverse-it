@@ -1,0 +1,563 @@
+{
+ "id": "l3_p3_03",
+ "region": "R3",
+ "island": "friends",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 3,
+ "title": "5년 만에 만난 친구",
+ "emoji": "🤗",
+ "scene": "예전 어학 강좌에서 친했던 엘레나와 바에서 5년 만에 다시 만난다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Elena"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Quanto tempo!",
+  "Ma perché ci siamo persi di vista?",
+  "Colpa mia.",
+  "Mi sono sposata!",
+  "Dovremmo vederci più spesso.",
+  "Ci conto!"
+ ],
+ "key_expressions": [
+  {
+   "it": "Quanto tempo!",
+   "def_it": "si dice quando si rivede una persona dopo molto tempo",
+   "ko": "진짜 오랜만이다!",
+   "turn": 1
+  },
+  {
+   "it": "Ma perché ci siamo persi di vista?",
+   "def_it": "perché non ci siamo più sentiti né visti?",
+   "ko": "우리 왜 연락이 끊겼지?",
+   "turn": 4
+  },
+  {
+   "it": "Colpa mia.",
+   "def_it": "si dice per ammettere di aver sbagliato",
+   "ko": "내 탓이야.",
+   "turn": 5
+  },
+  {
+   "it": "Mi sono sposata!",
+   "def_it": "si annuncia di essersi sposati",
+   "ko": "나 결혼했어!",
+   "turn": 7
+  },
+  {
+   "it": "Dovremmo vederci più spesso.",
+   "def_it": "sarebbe bello incontrarci più volte",
+   "ko": "우리 더 자주 봐야겠다.",
+   "turn": 12
+  },
+  {
+   "it": "Ci conto!",
+   "def_it": "si dice per dire che si aspetta davvero quella cosa",
+   "ko": "꼭이야!",
+   "turn": 13
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "{name}! Quanto tempo! Non sei cambiato per niente.",
+   "rd": "{name}! 꽌또 뗌뽀! 논 쎄이 깜비아또 뻬르 니엔떼.",
+   "ko": "{name}! 진짜 오랜만이다! 하나도 안 변했네.",
+   "note": "quanto tempo = 오랜만이다",
+   "it_f": "{name}! Quanto tempo! Non sei cambiata per niente.",
+   "rd_f": "{name}! 꽌또 뗌뽀! 논 쎄이 깜비아따 뻬르 니엔떼.",
+   "ko_f": "{name}! 진짜 오랜만이다! 하나도 안 변했네.",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "tempo",
+     "tempo",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "cambiato",
+     "cambiare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Elena! Ma quanti anni sono passati? Tre? Quattro?",
+   "rd": "엘레나! 마 꽌띠 안니 쏘노 빠싸띠? 트레? 꽈트로?",
+   "ko": "엘레나! 몇 년 지났지? 3년? 4년?",
+   "note": "sono passati = 지났다",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "anni",
+     "anno",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "passati",
+     "passare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Quasi cinque. Che bel ricordo, quel corso.",
+   "rd": "꽈지 친꿰. 께 벨 리꼬르도, 꿸 꼬르쏘.",
+   "ko": "거의 5년. 그 강좌 좋은 추억이야.",
+   "note": "ricordo = 추억",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "quasi",
+     "quasi",
+     ""
+    ],
+    [
+     "bel",
+     "bello",
+     ""
+    ],
+    [
+     "ricordo",
+     "ricordo",
+     ""
+    ],
+    [
+     "corso",
+     "corso",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Mamma mia. Ma perché ci siamo persi di vista?",
+   "rd": "맘마 미아. 마 뻬르께 치 씨아모 뻬르씨 디 비스따?",
+   "ko": "세상에. 근데 우리 왜 연락이 끊겼지?",
+   "note": "perdersi di vista = 연락이 끊기다",
+   "it_f": "Mamma mia. Ma perché ci siamo perse di vista?",
+   "rd_f": "맘마 미아. 마 뻬르께 치 씨아모 뻬르쎄 디 비스따?",
+   "ko_f": "세상에. 근데 우리 왜 연락이 끊겼지?",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "mamma",
+     "mamma",
+     ""
+    ],
+    [
+     "siamo",
+     "essere",
+     ""
+    ],
+    [
+     "persi",
+     "pergere",
+     ""
+    ],
+    [
+     "vista",
+     "vista",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Colpa mia. Ho cambiato tre numeri di telefono.",
+   "rd": "꼴빠 미아. 오 깜비아또 트레 누메리 디 뗄레포노.",
+   "ko": "내 탓이야. 전화번호를 세 번이나 바꿨어.",
+   "note": "colpa mia = 내 탓이야",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "colpa",
+     "colpa",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "cambiato",
+     "cambiare",
+     ""
+    ],
+    [
+     "numeri",
+     "numero",
+     ""
+    ],
+    [
+     "telefono",
+     "telefono",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Tre numeri? Ma cosa sei, una spia?",
+   "rd": "트레 누메리? 마 꼬자 쎄이, 우나 스삐아?",
+   "ko": "세 번? 뭐야, 너 스파이야?",
+   "note": "spia = 스파이",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "numeri",
+     "numero",
+     ""
+    ],
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "spia",
+     "spia",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Quasi. Però adesso ho una notizia: mi sono sposata!",
+   "rd": "꽈지. 뻬로 아데쏘 오 우나 노띠찌아: 미 쏘노 스뽀자따!",
+   "ko": "비슷해. 근데 나 소식 하나 있어. 나 결혼했어!",
+   "note": "mi sono sposata = 결혼했다",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "quasi",
+     "quasi",
+     ""
+    ],
+    [
+     "adesso",
+     "adesso",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "notizia",
+     "notizia",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "sposata",
+     "sposare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Non ci credo! E con chi? Lo conosco?",
+   "rd": "논 치 크레도! 에 꼰 끼? 로 꼬노스꼬?",
+   "ko": "말도 안 돼! 누구랑? 내가 아는 사람이야?",
+   "note": "non ci credo = 믿기지 않아",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "credo",
+     "credere",
+     ""
+    ],
+    [
+     "conosco",
+     "conoscere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Forse sì. Ti ricordi Paolo, l'ingegnere del corso?",
+   "rd": "포르쎄 씨. 띠 리꼬르디 빠올로, 린제녜레 델 꼬르쏘?",
+   "ko": "아마 알걸. 강좌에 있던 엔지니어 파올로 기억나?",
+   "note": "ingegnere = 엔지니어",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "forse",
+     "forse",
+     ""
+    ],
+    [
+     "ricordi",
+     "ricordare",
+     ""
+    ],
+    [
+     "paolo",
+     "paolo",
+     ""
+    ],
+    [
+     "ingegnere",
+     "ingegnere",
+     ""
+    ],
+    [
+     "corso",
+     "corso",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Quello che dormiva a ogni lezione?",
+   "rd": "꿸로 께 도르미바 아 오니 레찌오네?",
+   "ko": "수업마다 자던 그 사람?",
+   "note": "lezione = 수업",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "dormiva",
+     "dormire",
+     ""
+    ],
+    [
+     "lezione",
+     "lezione",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Proprio lui. Adesso dorme solo davanti alla televisione.",
+   "rd": "프로프리오 루이. 아데쏘 도르메 쏠로 다반띠 알라 뗄레비지오네.",
+   "ko": "바로 그 사람. 이제는 텔레비전 앞에서만 자.",
+   "note": "proprio lui = 바로 그 사람",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "proprio",
+     "proprio",
+     ""
+    ],
+    [
+     "adesso",
+     "adesso",
+     ""
+    ],
+    [
+     "dorme",
+     "dormire",
+     ""
+    ],
+    [
+     "solo",
+     "solo",
+     ""
+    ],
+    [
+     "davanti",
+     "davanti",
+     ""
+    ],
+    [
+     "televisione",
+     "televisione",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Che bella notizia, davvero. Dovremmo vederci più spesso.",
+   "rd": "께 벨라 노띠찌아, 다베로. 도브렘모 베데르치 삐우 스뻬쏘.",
+   "ko": "진짜 좋은 소식이다. 우리 더 자주 봐야겠다.",
+   "note": "dovremmo = ~해야겠다(조건법)",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "bella",
+     "bello",
+     ""
+    ],
+    [
+     "notizia",
+     "notizia",
+     ""
+    ],
+    [
+     "davvero",
+     "davvero",
+     ""
+    ],
+    [
+     "dovremmo",
+     "dovere",
+     ""
+    ],
+    [
+     "più",
+     "più",
+     ""
+    ],
+    [
+     "spesso",
+     "spesso",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Allora la settimana prossima vieni a cena da noi. Ci conto!",
+   "rd": "알로라 라 쎄띠마나 프로씨마 비에니 아 체나 다 노이. 치 꼰또!",
+   "ko": "그럼 다음 주에 우리 집에 저녁 먹으러 와. 꼭이야!",
+   "note": "ci conto = 믿을게, 꼭이야",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "settimana",
+     "settimana",
+     ""
+    ],
+    [
+     "prossima",
+     "prossimo",
+     ""
+    ],
+    [
+     "vieni",
+     "venire",
+     ""
+    ],
+    [
+     "cena",
+     "cena",
+     ""
+    ],
+    [
+     "conto",
+     "conto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "it": "Ci sarò. Ma questa volta non cambiare numero!",
+   "rd": "치 싸로. 마 꿰스따 볼따 논 깜비아레 누메로!",
+   "ko": "갈게. 근데 이번엔 번호 바꾸지 마!",
+   "note": "ci sarò = 갈게(미래)",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "sarò",
+     "essere",
+     ""
+    ],
+    [
+     "volta",
+     "volta",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "cambiare",
+     "cambiare",
+     ""
+    ],
+    [
+     "numero",
+     "numero",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

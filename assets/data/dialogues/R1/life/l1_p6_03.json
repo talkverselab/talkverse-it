@@ -1,0 +1,371 @@
+{
+ "id": "l1_p6_03",
+ "free": true,
+ "region": "R1",
+ "island": "life",
+ "kind": "shadow",
+ "level": "L1",
+ "part": 6,
+ "title": "신발 바꾸러 왔어요",
+ "emoji": "👟",
+ "scene": "이틀 전에 신발을 산 가게, 학습자가 상자를 들고 다시 들어온다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Commesso"
+ },
+ "register": "formal",
+ "flags": [],
+ "expressions": [
+  "C'è un problema?",
+  "Sono troppo piccole. Mi fanno male.",
+  "Le vuole cambiare?",
+  "Meno male! Posso provarle?",
+  "Certo. Come vanno?",
+  "Molto meglio."
+ ],
+ "key_expressions": [
+  {
+   "it": "C'è un problema?",
+   "def_it": "chiede cosa non va",
+   "ko": "무슨 문제 있으세요?",
+   "turn": 2
+  },
+  {
+   "it": "Sono troppo piccole. Mi fanno male.",
+   "def_it": "non vanno bene, sento male ai piedi",
+   "ko": "너무 작아요. 발이 아파요.",
+   "turn": 3
+  },
+  {
+   "it": "Le vuole cambiare?",
+   "def_it": "vuole prendere altre al posto di queste?",
+   "ko": "교환하시겠어요?",
+   "turn": 4
+  },
+  {
+   "it": "Meno male! Posso provarle?",
+   "def_it": "chiedi di metterle prima",
+   "ko": "다행이네요! 신어 봐도 돼요?",
+   "turn": 7
+  },
+  {
+   "it": "Certo. Come vanno?",
+   "def_it": "chiede se vanno bene",
+   "ko": "그럼요. 어떠세요?",
+   "turn": 8
+  },
+  {
+   "it": "Molto meglio.",
+   "def_it": "adesso va bene, più di prima",
+   "ko": "훨씬 나아요.",
+   "turn": 9
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Buongiorno. Ho preso queste qui due giorni fa.",
+   "rd": "부온조르노. 오 프레조 꿰스떼 뀌 두에 조르니 파.",
+   "ko": "안녕하세요. 이틀 전에 여기서 이거 샀는데요.",
+   "note": "due giorni fa = 이틀 전",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "buongiorno",
+     "buongiornare",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "preso",
+     "prendere",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "giorni",
+     "giorno",
+     ""
+    ],
+    [
+     "fa",
+     "fa",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Sì, mi ricordo. C'è un problema?",
+   "rd": "씨, 미 리꼬르도. 체 운 프로블레마?",
+   "ko": "네, 기억나요. 무슨 문제 있으세요?",
+   "note": "mi ricordo = 기억나요",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "ricordo",
+     "ricordare",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "problema",
+     "problema",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Sono troppo piccole. Mi fanno male.",
+   "rd": "쏘노 트로뽀 삐꼴레. 미 판노 말레.",
+   "ko": "너무 작아요. 발이 아파요.",
+   "note": "mi fanno male = 아프게 해요",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "troppo",
+     "troppo",
+     ""
+    ],
+    [
+     "piccole",
+     "piccolo",
+     ""
+    ],
+    [
+     "fanno",
+     "fare",
+     ""
+    ],
+    [
+     "male",
+     "male",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Ah, mi dispiace. Le vuole cambiare?",
+   "rd": "아, 미 디스삐아체. 레 부올레 깜비아레?",
+   "ko": "아, 죄송해요. 교환하시겠어요?",
+   "note": "cambiare = 바꾸다",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "dispiace",
+     "dispiacere",
+     ""
+    ],
+    [
+     "vuole",
+     "volere",
+     ""
+    ],
+    [
+     "cambiare",
+     "cambiare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Sì. Avete un numero in più?",
+   "rd": "씨. 아베떼 운 누메로 인 삐우?",
+   "ko": "네. 한 치수 큰 거 있어요?",
+   "note": "un numero in più = 한 치수 위",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "avete",
+     "avere",
+     ""
+    ],
+    [
+     "numero",
+     "numero",
+     ""
+    ],
+    [
+     "più",
+     "più",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Vediamo... ecco, le ultime!",
+   "rd": "베디아모... 에꼬, 레 울띠메!",
+   "ko": "볼게요... 여기, 마지막 거예요!",
+   "note": "le ultime = 마지막 것",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "vediamo",
+     "vedere",
+     ""
+    ],
+    [
+     "ecco",
+     "ecco",
+     ""
+    ],
+    [
+     "ultime",
+     "ultimo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Meno male! Posso provarle?",
+   "rd": "메노 말레! 뽀쏘 프로바를레?",
+   "ko": "다행이네요! 신어 봐도 돼요?",
+   "note": "provarle = 그걸 신어 보다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "meno",
+     "meno",
+     ""
+    ],
+    [
+     "male",
+     "male",
+     ""
+    ],
+    [
+     "posso",
+     "potere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Certo. Come vanno?",
+   "rd": "체르또. 꼬메 반노?",
+   "ko": "그럼요. 어떠세요?",
+   "note": "come vanno = 어때요(잘 맞나요)",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "certo",
+     "certo",
+     ""
+    ],
+    [
+     "vanno",
+     "andare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Molto meglio. Queste sì!",
+   "rd": "몰또 멜리오. 꿰스떼 씨!",
+   "ko": "훨씬 나아요. 이거예요!",
+   "note": "molto meglio = 훨씬 낫다",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "molto",
+     "molto",
+     ""
+    ],
+    [
+     "meglio",
+     "meglio",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Bene, allora facciamo il cambio.",
+   "rd": "베네, 알로라 파챠모 일 깜비오.",
+   "ko": "좋아요, 그럼 바꿔 드릴게요.",
+   "note": "il cambio = 교환",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "facciamo",
+     "fare",
+     ""
+    ],
+    [
+     "cambio",
+     "cambio",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

@@ -1,0 +1,549 @@
+{
+ "id": "l3_p5_08",
+ "region": "R3",
+ "island": "work",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 5,
+ "title": "지역 신문사 인턴 첫날",
+ "emoji": "📰",
+ "scene": "지역 신문사 인턴 첫날, 선배 기자와 시장 기자회견에 갈 준비를 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dottoressa Ferri"
+ },
+ "register": "formal",
+ "flags": [],
+ "expressions": [
+  "È il mio primo giorno.",
+  "Di che cosa parlerà?",
+  "E qual è la posizione ufficiale?",
+  "Posso fare una domanda anch'io?",
+  "E breve, mi raccomando.",
+  "Ottima domanda."
+ ],
+ "key_expressions": [
+  {
+   "it": "È il mio primo giorno.",
+   "def_it": "ho cominciato proprio oggi",
+   "ko": "오늘이 첫날이에요.",
+   "turn": 2
+  },
+  {
+   "it": "Di che cosa parlerà?",
+   "def_it": "domanda per sapere l'argomento di un discorso futuro",
+   "ko": "무슨 이야기를 할까요?",
+   "turn": 4
+  },
+  {
+   "it": "E qual è la posizione ufficiale?",
+   "def_it": "domanda per sapere che cosa dice pubblicamente un gruppo",
+   "ko": "공식 입장은 뭔가요?",
+   "turn": 6
+  },
+  {
+   "it": "Posso fare una domanda anch'io?",
+   "def_it": "modo gentile per chiedere il permesso di parlare",
+   "ko": "저도 질문 하나 해도 될까요?",
+   "turn": 8
+  },
+  {
+   "it": "E breve, mi raccomando.",
+   "def_it": "ti prego di non dimenticarlo: deve essere corta",
+   "ko": "짧게요, 꼭이요.",
+   "turn": 9
+  },
+  {
+   "it": "Ottima domanda.",
+   "def_it": "si dice quando qualcuno chiede una cosa intelligente",
+   "ko": "아주 좋은 질문이에요.",
+   "turn": 11
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "{name}, ha già lavorato con un giornalista vero?",
+   "rd": "{name}, 아 쟈 라보라또 꼰 운 조르날리스따 베로?",
+   "ko": "{name}, 진짜 기자랑 일해 본 적 있어요?",
+   "note": "giornalista = 기자",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "già",
+     "già",
+     ""
+    ],
+    [
+     "lavorato",
+     "lavorare",
+     ""
+    ],
+    [
+     "giornalista",
+     "giornalista",
+     ""
+    ],
+    [
+     "vero",
+     "vero",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "No, mai. È il mio primo giorno in un giornale.",
+   "rd": "노, 마이. 에 일 미오 프리모 조르노 인 운 조르날레.",
+   "ko": "아니요, 한 번도요. 신문사는 오늘이 첫날이에요.",
+   "note": "giornale = 신문(사)",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "mai",
+     "mai",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "primo",
+     "primo",
+     ""
+    ],
+    [
+     "giorno",
+     "giorno",
+     ""
+    ],
+    [
+     "giornale",
+     "giornale",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Bene. Alle undici il sindaco parla in comune.",
+   "rd": "베네. 알레 운디치 일 씬다꼬 빠를라 인 꼬무네.",
+   "ko": "좋아요. 열한 시에 시장이 시청에서 발표해요.",
+   "note": "sindaco = 시장, comune = 시청",
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "sindaco",
+     "sindaco",
+     ""
+    ],
+    [
+     "parla",
+     "parlare",
+     ""
+    ],
+    [
+     "comune",
+     "comune",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Di che cosa parlerà? Della nuova scuola?",
+   "rd": "디 께 꼬자 빠를레라? 델라 누오바 스꾸올라?",
+   "ko": "무슨 이야기를 할까요? 새 학교 얘기요?",
+   "note": "parlerà = 말할 것이다(미래)",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "parlerà",
+     "parlare",
+     ""
+    ],
+    [
+     "nuova",
+     "nuovo",
+     ""
+    ],
+    [
+     "scuola",
+     "scuola",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Sì, ma è un problema politico. Il suo partito è diviso.",
+   "rd": "씨, 마 에 운 프로블레마 뽈리띠꼬. 일 쑤오 빠르띠또 에 디비조.",
+   "ko": "네, 그런데 정치 문제예요. 시장네 당이 갈라졌거든요.",
+   "note": "partito = 정당",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "problema",
+     "problema",
+     ""
+    ],
+    [
+     "politico",
+     "politico",
+     ""
+    ],
+    [
+     "partito",
+     "partito",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "diviso",
+     "dividere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Capisco. E qual è la posizione ufficiale?",
+   "rd": "까삐스꼬. 에 꽐 에 라 뽀지찌오네 우피챨레?",
+   "ko": "그렇군요. 공식 입장은 뭔가요?",
+   "note": "posizione ufficiale = 공식 입장",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "capisco",
+     "capiscare",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "posizione",
+     "posizione",
+     ""
+    ],
+    [
+     "ufficiale",
+     "ufficiale",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Non c'è ancora. Aspettano una telefonata del ministro.",
+   "rd": "논 체 안꼬라. 아스뻬따노 우나 뗄레포나따 델 미니스트로.",
+   "ko": "아직 없어요. 장관 전화를 기다리고 있대요.",
+   "note": "ministro = 장관",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "ancora",
+     "ancora",
+     ""
+    ],
+    [
+     "aspettano",
+     "aspettare",
+     ""
+    ],
+    [
+     "telefonata",
+     "telefonata",
+     ""
+    ],
+    [
+     "ministro",
+     "ministro",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Davvero? Posso fare una domanda anch'io?",
+   "rd": "다베로? 뽀쏘 파레 우나 도만다 안끼오?",
+   "ko": "정말요? 저도 질문 하나 해도 될까요?",
+   "note": "fare una domanda = 질문하다",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "davvero",
+     "davvero",
+     ""
+    ],
+    [
+     "posso",
+     "potere",
+     ""
+    ],
+    [
+     "fare",
+     "fare",
+     ""
+    ],
+    [
+     "domanda",
+     "domanda",
+     ""
+    ],
+    [
+     "anch",
+     "anche",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Certo, ma una sola. E breve, mi raccomando.",
+   "rd": "체르또, 마 우나 쏠라. 에 브레베, 미 라꼬만도.",
+   "ko": "그럼요, 근데 딱 하나만. 짧게요, 꼭이요.",
+   "note": "mi raccomando = 꼭 부탁해요",
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "certo",
+     "certo",
+     ""
+    ],
+    [
+     "sola",
+     "solo",
+     ""
+    ],
+    [
+     "breve",
+     "breve",
+     ""
+    ],
+    [
+     "raccomando",
+     "raccomandere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Chiederei quale società costruirà la scuola.",
+   "rd": "끼에데레이 꽐레 쏘치에따 꼬스트루이라 라 스꾸올라.",
+   "ko": "어느 회사가 학교를 짓는지 물어보고 싶어요.",
+   "note": "società = 회사",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "chiederei",
+     "chiederei",
+     ""
+    ],
+    [
+     "società",
+     "società",
+     ""
+    ],
+    [
+     "costruirà",
+     "costruire",
+     ""
+    ],
+    [
+     "scuola",
+     "scuola",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Ottima domanda. Vede? Ha già la testa giusta.",
+   "rd": "오띠마 도만다. 베데? 아 쟈 라 떼스따 주스따.",
+   "ko": "아주 좋은 질문이에요. 봐요, 벌써 감이 있네요.",
+   "note": "avere la testa giusta = 감이 있다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "ottima",
+     "ottimo",
+     ""
+    ],
+    [
+     "domanda",
+     "domanda",
+     ""
+    ],
+    [
+     "vede",
+     "vedere",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "già",
+     "già",
+     ""
+    ],
+    [
+     "testa",
+     "testa",
+     ""
+    ],
+    [
+     "giusta",
+     "giusto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Grazie! Allora prendo il telefono e ci andiamo?",
+   "rd": "그라찌에! 알로라 프렌도 일 뗄레포노 에 치 안디아모?",
+   "ko": "감사합니다! 그럼 전화기 챙기고 갈까요?",
+   "note": "ci andiamo = 거기에 가다",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "grazie",
+     "grazie",
+     ""
+    ],
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "prendo",
+     "prendere",
+     ""
+    ],
+    [
+     "telefono",
+     "telefono",
+     ""
+    ],
+    [
+     "andiamo",
+     "andare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Andiamo. Al ritorno scriveremo il pezzo insieme.",
+   "rd": "안디아모. 알 리또르노 스크리베레모 일 뻬쪼 인씨에메.",
+   "ko": "갑시다. 돌아와서 기사는 같이 써요.",
+   "note": "pezzo = (신문) 기사",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "andiamo",
+     "andare",
+     ""
+    ],
+    [
+     "ritorno",
+     "ritorno",
+     ""
+    ],
+    [
+     "scriveremo",
+     "scrivere",
+     ""
+    ],
+    [
+     "pezzo",
+     "pezzo",
+     ""
+    ],
+    [
+     "insieme",
+     "insieme",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

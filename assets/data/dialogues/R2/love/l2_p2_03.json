@@ -1,0 +1,508 @@
+{
+ "id": "l2_p2_03",
+ "region": "R2",
+ "island": "love",
+ "kind": "shadow",
+ "level": "L2",
+ "part": 2,
+ "title": "읽고 답 안 한 메시지",
+ "emoji": "💬",
+ "scene": "하루 종일 답장이 없던 줄리아가 저녁에 바에 한 시간 늦게 나타난다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Non li ho visti.",
+  "L'ho controllato.",
+  "Mi hai fatto impazzire tutto il giorno!",
+  "Dai, calmati.",
+  "Come sempre.",
+  "Una persona importante si fa aspettare."
+ ],
+ "key_expressions": [
+  {
+   "it": "Non li ho visti.",
+   "def_it": "dici che non hai visto delle cose",
+   "ko": "못 봤는데.",
+   "turn": 2
+  },
+  {
+   "it": "L'ho controllato.",
+   "def_it": "hai guardato bene per sapere se è vero",
+   "ko": "확인했어.",
+   "turn": 3
+  },
+  {
+   "it": "Mi hai fatto impazzire tutto il giorno!",
+   "def_it": "sei stato molto nervoso per colpa di qualcuno",
+   "ko": "하루 종일 나 미치게 했잖아!",
+   "turn": 7
+  },
+  {
+   "it": "Dai, calmati.",
+   "def_it": "chiedi a qualcuno di stare tranquillo",
+   "ko": "자, 진정해.",
+   "turn": 8
+  },
+  {
+   "it": "Come sempre.",
+   "def_it": "succede tutte le volte",
+   "ko": "늘 그렇듯.",
+   "turn": 9
+  },
+  {
+   "it": "Una persona importante si fa aspettare.",
+   "def_it": "chi è importante arriva tardi apposta",
+   "ko": "중요한 사람은 원래 기다리게 하는 거야.",
+   "turn": 10
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Ciao. Oggi ti ho scritto tre messaggi.",
+   "rd": "챠오. 오찌 띠 오 스크리또 트레 메싸찌.",
+   "ko": "안녕. 오늘 너한테 메시지 세 개 보냈어.",
+   "note": "messaggio = 메시지",
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "ciao",
+     "ciao",
+     ""
+    ],
+    [
+     "oggi",
+     "oggi",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "scritto",
+     "scrivere",
+     ""
+    ],
+    [
+     "messaggi",
+     "messaggio",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Ah sì? Non li ho visti.",
+   "rd": "아 씨? 논 리 오 비스띠.",
+   "ko": "아 그래? 못 봤는데.",
+   "note": "li = 그것들을",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "visti",
+     "vedere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Ma li hai letti! L'ho controllato.",
+   "rd": "마 리 아이 레띠! 로 꼰트롤라또.",
+   "ko": "근데 읽었잖아! 확인했어.",
+   "note": "controllare = 확인하다",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "letti",
+     "letto",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "controllato",
+     "controllare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Ok, li ho letti. Volevo vedere cosa facevi.",
+   "rd": "오크, 리 오 레띠. 볼레보 베데레 꼬자 파체비.",
+   "ko": "그래, 읽었어. 네가 어떻게 하나 보고 싶었어.",
+   "note": "volevo = ~하고 싶었다(반과거)",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "ok",
+     "ok",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "letti",
+     "letto",
+     ""
+    ],
+    [
+     "volevo",
+     "volevo",
+     ""
+    ],
+    [
+     "vedere",
+     "vedere",
+     ""
+    ],
+    [
+     "cosa",
+     "cosa",
+     ""
+    ],
+    [
+     "facevi",
+     "facevere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "E cosa ho fatto? Ho aspettato come uno scemo.",
+   "it_f": "E cosa ho fatto? Ho aspettato come una scema.",
+   "rd": "에 꼬자 오 파또? 오 아스뻬따또 꼬메 우노 셰모.",
+   "rd_f": "에 꼬자 오 파또? 오 아스뻬따또 꼬메 우나 셰마.",
+   "ko": "그래서 내가 뭐 했는데? 바보처럼 기다렸지.",
+   "ko_f": "그래서 내가 뭐 했는데? 바보처럼 기다렸지.",
+   "note": "scemo = 바보",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "fatto",
+     "fare",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "aspettato",
+     "aspettare",
+     ""
+    ],
+    [
+     "scemo",
+     "scemo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Lo so. Però eri carino.",
+   "it_f": "Lo so. Però eri carina.",
+   "rd": "로 쏘. 뻬로 에리 까리노.",
+   "rd_f": "로 쏘. 뻬로 에리 까리나.",
+   "ko": "알아. 근데 귀여웠어.",
+   "ko_f": "알아. 근데 귀여웠어.",
+   "note": "carino = 귀여운",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "so",
+     "sapere",
+     ""
+    ],
+    [
+     "però",
+     "però",
+     ""
+    ],
+    [
+     "eri",
+     "eri",
+     ""
+    ],
+    [
+     "carino",
+     "carino",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Carino? Mi hai fatto impazzire tutto il giorno!",
+   "it_f": "Carina? Mi hai fatto impazzire tutto il giorno!",
+   "rd": "까리노? 미 아이 파또 임빠찌레 뚜또 일 조르노!",
+   "rd_f": "까리나? 미 아이 파또 임빠찌레 뚜또 일 조르노!",
+   "ko": "귀여워? 하루 종일 나 미치게 했잖아!",
+   "ko_f": "귀여워? 하루 종일 나 미치게 했잖아!",
+   "note": "far impazzire = 미치게 하다",
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "carino",
+     "carino",
+     ""
+    ],
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "fatto",
+     "fare",
+     ""
+    ],
+    [
+     "impazzire",
+     "impazzire",
+     ""
+    ],
+    [
+     "giorno",
+     "giorno",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Dai, calmati. Adesso sono qui, no?",
+   "rd": "다이, 깔마띠. 아데쏘 쏘노 뀌, 노?",
+   "ko": "자, 진정해. 지금 여기 왔잖아, 그치?",
+   "note": "calmati = 진정해",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "calmati",
+     "calmato",
+     ""
+    ],
+    [
+     "adesso",
+     "adesso",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Sì, con un'ora di ritardo. Come sempre.",
+   "rd": "씨, 꼰 우노라 디 리따르도. 꼬메 쎔프레.",
+   "ko": "응, 한 시간 늦게. 늘 그렇듯.",
+   "note": "come sempre = 늘 그렇듯",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "ora",
+     "ora",
+     ""
+    ],
+    [
+     "ritardo",
+     "ritardo",
+     ""
+    ],
+    [
+     "sempre",
+     "sempre",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Una persona importante si fa aspettare.",
+   "rd": "우나 뻬르쏘나 임뽀르딴떼 씨 파 아스뻬따레.",
+   "ko": "중요한 사람은 원래 기다리게 하는 거야.",
+   "note": "farsi aspettare = 남을 기다리게 하다",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "persona",
+     "persona",
+     ""
+    ],
+    [
+     "importante",
+     "importante",
+     ""
+    ],
+    [
+     "fa",
+     "fare",
+     ""
+    ],
+    [
+     "aspettare",
+     "aspettare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Ah, quindi io non sono importante?",
+   "rd": "아, 뀐디 이오 논 쏘노 임뽀르딴떼?",
+   "ko": "아, 그럼 난 안 중요하다는 거야?",
+   "note": "quindi = 그러니까",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "quindi",
+     "quindi",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "importante",
+     "importante",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Tu sei l'unico che mi fa ridere così.",
+   "it_f": "Tu sei l'unica che mi fa ridere così.",
+   "rd": "뚜 쎄이 루니꼬 께 미 파 리데레 꼬지.",
+   "rd_f": "뚜 쎄이 루니까 께 미 파 리데레 꼬지.",
+   "ko": "날 이렇게 웃게 하는 건 너뿐이야.",
+   "ko_f": "날 이렇게 웃게 하는 건 너뿐이야.",
+   "note": "unico = 유일한",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "sei",
+     "essere",
+     ""
+    ],
+    [
+     "unico",
+     "unico",
+     ""
+    ],
+    [
+     "fa",
+     "fare",
+     ""
+    ],
+    [
+     "ridere",
+     "ridere",
+     ""
+    ],
+    [
+     "così",
+     "così",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

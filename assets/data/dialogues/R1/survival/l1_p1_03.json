@@ -1,0 +1,351 @@
+{
+ "id": "l1_p1_03",
+ "free": true,
+ "region": "R1",
+ "island": "survival",
+ "kind": "shadow",
+ "level": "L1",
+ "part": 1,
+ "title": "역이 어느 쪽이에요?",
+ "emoji": "🚉",
+ "scene": "기차 시간이 다가오는데 길을 잃어 지나가던 아저씨에게 역을 묻는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Signore"
+ },
+ "register": "formal",
+ "flags": [],
+ "expressions": [
+  "Mi dica.",
+  "Da che parte vado?",
+  "Vada sempre avanti.",
+  "Che ore sono adesso?",
+  "Non c'è tempo.",
+  "Non ce la faccio!"
+ ],
+ "key_expressions": [
+  {
+   "it": "Mi dica.",
+   "def_it": "si dice per invitare una persona a fare la sua domanda",
+   "ko": "네, 말씀하세요.",
+   "turn": 2
+  },
+  {
+   "it": "Da che parte vado?",
+   "def_it": "chiedi la direzione giusta",
+   "ko": "어느 쪽으로 가요?",
+   "turn": 3
+  },
+  {
+   "it": "Vada sempre avanti.",
+   "def_it": "dici di andare dritto senza girare",
+   "ko": "쭉 가세요.",
+   "turn": 4
+  },
+  {
+   "it": "Che ore sono adesso?",
+   "def_it": "chiedi l'ora",
+   "ko": "지금 몇 시예요?",
+   "turn": 6
+  },
+  {
+   "it": "Non c'è tempo.",
+   "def_it": "dici che bisogna fare presto",
+   "ko": "시간 없어요.",
+   "turn": 8
+  },
+  {
+   "it": "Non ce la faccio!",
+   "def_it": "dici che è troppo, che non puoi riuscire",
+   "ko": "못 할 것 같아요!",
+   "turn": 9
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Scusi, posso chiedere una cosa?",
+   "rd": "스꾸지, 뽀쏘 끼에데레 우나 꼬자?",
+   "ko": "저기요, 뭐 좀 여쭤봐도 될까요?",
+   "note": "scusi = 실례합니다(Lei)",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "scusi",
+     "scusare",
+     ""
+    ],
+    [
+     "posso",
+     "potere",
+     ""
+    ],
+    [
+     "chiedere",
+     "chiedere",
+     ""
+    ],
+    [
+     "cosa",
+     "cosa",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Certo, mi dica.",
+   "rd": "체르또, 미 디까.",
+   "ko": "그럼요, 말씀하세요.",
+   "note": "mi dica = 말씀하세요",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "certo",
+     "certo",
+     ""
+    ],
+    [
+     "dica",
+     "dicare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Per la stazione, da che parte vado?",
+   "rd": "뻬르 라 스따찌오네, 다 께 빠르떼 바도?",
+   "ko": "역은 어느 쪽으로 가요?",
+   "note": "stazione = 역",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "stazione",
+     "stazione",
+     ""
+    ],
+    [
+     "parte",
+     "parte",
+     ""
+    ],
+    [
+     "vado",
+     "vado",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Vada sempre avanti. Dieci minuti.",
+   "rd": "바다 쎔프레 아반띠. 디에치 미누띠.",
+   "ko": "쭉 가세요. 10분이에요.",
+   "note": "sempre avanti = 계속 앞으로",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "vada",
+     "andare",
+     ""
+    ],
+    [
+     "sempre",
+     "sempre",
+     ""
+    ],
+    [
+     "avanti",
+     "avanti",
+     ""
+    ],
+    [
+     "minuti",
+     "minuto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Dieci minuti? Ma io parto alle cinque!",
+   "rd": "디에치 미누띠? 마 이오 빠르또 알레 친꿰!",
+   "ko": "10분이요? 저 다섯 시에 출발하는데요!",
+   "note": "partire = 출발하다",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "minuti",
+     "minuto",
+     ""
+    ],
+    [
+     "parto",
+     "partare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "E che ore sono adesso?",
+   "rd": "에 께 오레 쏘노 아데쏘?",
+   "ko": "지금 몇 시죠?",
+   "note": "che ore sono = 몇 시",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "ore",
+     "ora",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "adesso",
+     "adesso",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Le cinque meno dieci!",
+   "rd": "레 친꿰 메노 디에치!",
+   "ko": "다섯 시 10분 전이에요!",
+   "note": "meno dieci = 10분 전",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "meno",
+     "meno",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Allora non c'è tempo. Vada, vada!",
+   "rd": "알로라 논 체 뗌뽀. 바다, 바다!",
+   "ko": "그럼 시간 없어요. 어서 가요!",
+   "note": "vada = 가세요",
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "tempo",
+     "tempo",
+     ""
+    ],
+    [
+     "vada",
+     "andare",
+     ""
+    ],
+    [
+     "vada",
+     "andare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Mamma mia, non ce la faccio!",
+   "rd": "맘마 미아, 논 체 라 파쵸!",
+   "ko": "세상에, 못 갈 것 같아요!",
+   "note": "farcela = 해내다",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "mamma",
+     "mamma",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "faccio",
+     "fare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Ce la fa, ce la fa! Avanti!",
+   "rd": "체 라 파, 체 라 파! 아반띠!",
+   "ko": "할 수 있어요! 어서요!",
+   "note": "ce la fa = 해낼 거예요",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "fa",
+     "fare",
+     ""
+    ],
+    [
+     "fa",
+     "fare",
+     ""
+    ],
+    [
+     "avanti",
+     "avanti",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

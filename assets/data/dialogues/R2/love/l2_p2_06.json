@@ -1,0 +1,489 @@
+{
+ "id": "l2_p2_06",
+ "region": "R2",
+ "island": "love",
+ "kind": "shadow",
+ "level": "L2",
+ "part": 2,
+ "title": "전 남자친구의 편지",
+ "emoji": "💌",
+ "scene": "카페에서 만난 줄리아의 표정이 어둡다. 가방에서 편지 한 통을 꺼낸다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Giulia"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Ho ricevuto una lettera dal mio ex fidanzato.",
+  "Che senso ha?",
+  "Tu meriti di meglio.",
+  "Non vale la pena rispondere.",
+  "Con te mi calmo subito.",
+  "Non scherzare, divento rosso."
+ ],
+ "key_expressions": [
+  {
+   "it": "Ho ricevuto una lettera dal mio ex fidanzato.",
+   "def_it": "dici che il ragazzo di prima ti ha scritto",
+   "ko": "전 남자친구한테서 편지를 받았어.",
+   "turn": 2
+  },
+  {
+   "it": "Che senso ha?",
+   "def_it": "chiedi perché si fa una cosa che ti sembra strana",
+   "ko": "그게 무슨 의미가 있어?",
+   "turn": 3
+  },
+  {
+   "it": "Tu meriti di meglio.",
+   "def_it": "dici a una persona che deve avere qualcuno o qualcosa di più bello",
+   "ko": "넌 더 좋은 사람 만나야 해.",
+   "turn": 7
+  },
+  {
+   "it": "Non vale la pena rispondere.",
+   "def_it": "dici che è inutile scrivere una risposta",
+   "ko": "답장할 가치도 없어.",
+   "turn": 8
+  },
+  {
+   "it": "Con te mi calmo subito.",
+   "def_it": "dici che vicino a questa persona stai tranquillo",
+   "ko": "너랑 있으면 금방 마음이 가라앉아.",
+   "turn": 10
+  },
+  {
+   "it": "Non scherzare, divento rosso.",
+   "def_it": "dici che le parole dell'altro ti fanno diventare timido",
+   "ko": "놀리지 마, 얼굴 빨개져.",
+   "turn": 11
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Giulia, perché quella faccia? Che è successo?",
+   "rd": "줄리아, 뻬르께 꿸라 파챠? 께 에 쑤체쏘?",
+   "ko": "줄리아, 표정이 왜 그래? 무슨 일 있어?",
+   "note": "faccia = 얼굴, 표정",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "faccia",
+     "faccia",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "successo",
+     "successo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Ho ricevuto una lettera dal mio ex fidanzato.",
+   "rd": "오 리체부또 우나 레떼라 달 미오 에크스 피단짜또.",
+   "ko": "전 남자친구한테서 편지를 받았어.",
+   "note": "ricevere = 받다",
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "ricevuto",
+     "ricevere",
+     ""
+    ],
+    [
+     "lettera",
+     "lettera",
+     ""
+    ],
+    [
+     "ex",
+     "ex",
+     ""
+    ],
+    [
+     "fidanzato",
+     "fidanzato",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Una lettera di carta? Oggi? Che senso ha?",
+   "rd": "우나 레떼라 디 까르따? 오찌? 께 쎈쏘 아?",
+   "ko": "종이 편지? 요즘 세상에? 그게 무슨 의미가 있어?",
+   "note": "lettera = 편지",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "lettera",
+     "lettera",
+     ""
+    ],
+    [
+     "carta",
+     "carta",
+     ""
+    ],
+    [
+     "oggi",
+     "oggi",
+     ""
+    ],
+    [
+     "senso",
+     "senso",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Boh. Dice che vuole tornare con me.",
+   "rd": "보. 디체 께 부올레 또르나레 꼰 메.",
+   "ko": "몰라. 나랑 다시 만나고 싶대.",
+   "note": "tornare con = ~와 다시 사귀다",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "boh",
+     "boh",
+     ""
+    ],
+    [
+     "dice",
+     "dire",
+     ""
+    ],
+    [
+     "vuole",
+     "volere",
+     ""
+    ],
+    [
+     "tornare",
+     "tornare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Ah. E tu… hai già una risposta?",
+   "rd": "아. 에 뚜… 아이 쟈 우나 리스뽀스따?",
+   "ko": "아. 그래서 너는… 답은 정했어?",
+   "note": "risposta = 대답",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "già",
+     "già",
+     ""
+    ],
+    [
+     "risposta",
+     "risposta",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Certo: no! Mi ha tradita con una mia amica.",
+   "rd": "체르또: 노! 미 아 트라디따 꼰 우나 미아 아미까.",
+   "ko": "당연하지, 싫어! 걔 내 친구랑 바람났었어.",
+   "note": "tradire = 배신하다, 바람피우다",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "certo",
+     "certo",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "tradita",
+     "tradire",
+     ""
+    ],
+    [
+     "amica",
+     "amico",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Che cretino! Tu meriti di meglio.",
+   "rd": "께 크레띠노! 뚜 메리띠 디 멜리오.",
+   "ko": "진짜 멍청한 놈이네! 넌 더 좋은 사람 만나야 해.",
+   "note": "meritare = ~받을 자격이 있다",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "cretino",
+     "cretare",
+     ""
+    ],
+    [
+     "meriti",
+     "meritare",
+     ""
+    ],
+    [
+     "meglio",
+     "meglio",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Lo so. Infatti non vale la pena rispondere.",
+   "rd": "로 쏘. 인파띠 논 발레 라 뻬나 리스뽄데레.",
+   "ko": "알아. 그러니까 답장할 가치도 없어.",
+   "note": "valere la pena = ~할 가치가 있다",
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "so",
+     "sapere",
+     ""
+    ],
+    [
+     "infatti",
+     "infatti",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "vale",
+     "valere",
+     ""
+    ],
+    [
+     "pena",
+     "pena",
+     ""
+    ],
+    [
+     "rispondere",
+     "rispondere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Brava. Non merita neanche un pensiero.",
+   "rd": "브라바. 논 메리따 네안께 운 뻰씨에로.",
+   "ko": "잘했어. 생각해 줄 가치도 없는 애야.",
+   "note": "pensiero = 생각",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "brava",
+     "bravo",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "merita",
+     "meritare",
+     ""
+    ],
+    [
+     "neanche",
+     "neanche",
+     ""
+    ],
+    [
+     "pensiero",
+     "pensiero",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Sai una cosa? Con te mi calmo subito.",
+   "rd": "싸이 우나 꼬자? 꼰 떼 미 깔모 쑤비또.",
+   "ko": "그거 알아? 너랑 있으면 금방 마음이 가라앉아.",
+   "note": "calmarsi = 진정하다",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "sai",
+     "sai",
+     ""
+    ],
+    [
+     "cosa",
+     "cosa",
+     ""
+    ],
+    [
+     "calmo",
+     "calmare",
+     ""
+    ],
+    [
+     "subito",
+     "subito",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Davvero? Non scherzare, divento rosso.",
+   "it_f": "Davvero? Non scherzare, divento rossa.",
+   "rd": "다베로? 논 스께르짜레, 디벤또 로쏘.",
+   "rd_f": "다베로? 논 스께르짜레, 디벤또 로싸.",
+   "ko": "진짜? 놀리지 마, 얼굴 빨개져.",
+   "ko_f": "진짜? 놀리지 마, 얼굴 빨개져.",
+   "note": "diventare rosso = 얼굴이 빨개지다",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "davvero",
+     "davvero",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "scherzare",
+     "scherzare",
+     ""
+    ],
+    [
+     "divento",
+     "divento",
+     ""
+    ],
+    [
+     "rosso",
+     "rosso",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Non scherzo. Dai, diciamo addio a questa lettera!",
+   "rd": "논 스께르쪼. 다이, 디챠모 아디오 아 꿰스따 레떼라!",
+   "ko": "농담 아니야. 자, 이 편지랑은 이제 안녕 하자!",
+   "note": "dire addio = 작별하다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "scherzo",
+     "scherzare",
+     ""
+    ],
+    [
+     "diciamo",
+     "dire",
+     ""
+    ],
+    [
+     "addio",
+     "addio",
+     ""
+    ],
+    [
+     "lettera",
+     "lettera",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

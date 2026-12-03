@@ -34,15 +34,16 @@ def check(path, rk, fix):
     ep = json.load(open(path, encoding='utf-8'))
     eid, reg, turns = ep.get('id', path), ep.get('region'), ep.get('turns', [])
     err, warn = [], []
-    lo, hi = TURNS[reg]
+    shadow = ep.get('kind') == 'shadow'   # 섀도잉 편(12-03 새 회화): 턴 8~16, 반전 칸 없음, 굴절 반복·단수 우선 규칙 없음
+    lo, hi = (8, 16) if shadow else TURNS[reg]
     if not lo <= len(turns) <= hi:
         err.append(f'턴 수 {len(turns)} (허용 {lo}~{hi})')
     for k in ('island', 'kind', 'title', 'scene', 'speakers', 'register', 'expressions'):
         if not ep.get(k):
             err.append(f'메타 {k} 없음')
-    if not 1 <= ep.get('twist', 0) <= len(turns):
+    if not shadow and not 1 <= ep.get('twist', 0) <= len(turns):
         err.append('twist 범위 밖')
-    if ep.get('twist_type') not in TWIST:
+    if not shadow and ep.get('twist_type') not in TWIST:
         err.append('twist_type 값')
     text = ' '.join(t['it'] for t in turns).lower()
     if sum(e.lower() in text for e in ep.get('expressions', [])) < 2:
@@ -89,7 +90,7 @@ def check(path, rk, fix):
         for x in t.get('lemmas', []):
             forms.setdefault(x[1], set()).add(x[0].lower())
     multi = [b for b, v in forms.items() if len(v) >= 2]
-    if len(multi) < 3:
+    if not shadow and len(multi) < 3:
         warn.append(f'굴절 반복 {len(multi)}개 < 3 (같은 기본형이 두 형태 이상으로 나오는 단어) {multi}')
     if outside:
         warn.append(f'구간 밖 단어 {len(outside)}: {sorted(outside)}')

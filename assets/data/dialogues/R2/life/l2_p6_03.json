@@ -1,0 +1,419 @@
+{
+ "id": "l2_p6_03",
+ "region": "R2",
+ "island": "life",
+ "kind": "shadow",
+ "level": "L2",
+ "part": 6,
+ "title": "살아 있는 생선",
+ "emoji": "🐟",
+ "scene": "아침 시장 생선 가게. 학습자가 값을 깎아 보려 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Venditore"
+ },
+ "register": "formal",
+ "flags": [],
+ "expressions": [
+  "Quanto costa questo?",
+  "È un po' caro, no?",
+  "Appunto, mi fa paura.",
+  "Ultimo prezzo.",
+  "Affare fatto!",
+  "Lei sa fare la spesa."
+ ],
+ "key_expressions": [
+  {
+   "it": "Quanto costa questo?",
+   "def_it": "chiedi il prezzo di una cosa",
+   "ko": "이거 얼마예요?",
+   "turn": 2
+  },
+  {
+   "it": "È un po' caro, no?",
+   "def_it": "il prezzo è alto per me",
+   "ko": "좀 비싸지 않아요?",
+   "turn": 4
+  },
+  {
+   "it": "Appunto, mi fa paura.",
+   "def_it": "proprio per questo ho paura",
+   "ko": "그러니까요, 무서워요.",
+   "turn": 6
+  },
+  {
+   "it": "Ultimo prezzo.",
+   "def_it": "non posso scendere più di così",
+   "ko": "마지막 가격이에요.",
+   "turn": 9
+  },
+  {
+   "it": "Affare fatto!",
+   "def_it": "va bene, siamo d'accordo sul prezzo",
+   "ko": "좋아요, 그걸로 해요!",
+   "turn": 10
+  },
+  {
+   "it": "Lei sa fare la spesa.",
+   "def_it": "lei sa comprare bene le cose da mangiare",
+   "ko": "장 볼 줄 아시네요.",
+   "turn": 11
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Pesce fresco! Venga, guardi qua!",
+   "rd": "뻬셰 프레스꼬! 벵가, 구아르디 꽈!",
+   "ko": "싱싱한 생선이요! 이리 와서 보세요!",
+   "note": "venga = 오세요",
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "pesce",
+     "pesce",
+     ""
+    ],
+    [
+     "fresco",
+     "fresco",
+     ""
+    ],
+    [
+     "venga",
+     "venire",
+     ""
+    ],
+    [
+     "guardi",
+     "guardi",
+     ""
+    ],
+    [
+     "qua",
+     "qua",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Buongiorno. Quanto costa questo?",
+   "rd": "부온조르노. 꽌또 꼬스따 꿰스또?",
+   "ko": "안녕하세요. 이거 얼마예요?",
+   "note": "quanto costa = 얼마예요",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "buongiorno",
+     "buongiornare",
+     ""
+    ],
+    [
+     "costa",
+     "costare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Quello? Venti euro. È arrivato stamattina.",
+   "rd": "꿸로? 벤띠 에우로. 에 아리바또 스따마띠나.",
+   "ko": "그거요? 20유로요. 오늘 아침에 들어왔어요.",
+   "note": "è arrivato = 도착했다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "euro",
+     "euro",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "arrivato",
+     "arrivare",
+     ""
+    ],
+    [
+     "stamattina",
+     "stamattina",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Venti? È un po' caro, no?",
+   "rd": "벤띠? 에 운 뽀 까로, 노?",
+   "ko": "20유로요? 좀 비싸지 않아요?",
+   "note": "un po' caro = 좀 비싼",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "po",
+     "poco",
+     ""
+    ],
+    [
+     "caro",
+     "caro",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Caro? Ma lo guardi! È ancora vivo!",
+   "rd": "까로? 마 로 구아르디! 에 안꼬라 비보!",
+   "ko": "비싸다니요? 좀 보세요! 아직 살아 있다니까요!",
+   "note": "lo guardi = 그걸 보세요",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "caro",
+     "caro",
+     ""
+    ],
+    [
+     "guardi",
+     "guardare",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "ancora",
+     "ancora",
+     ""
+    ],
+    [
+     "vivo",
+     "vivo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Appunto, mi fa paura.",
+   "rd": "아뿐또, 미 파 빠우라.",
+   "ko": "그러니까요, 무서워요.",
+   "note": "mi fa paura = 무섭다",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "appunto",
+     "appunto",
+     ""
+    ],
+    [
+     "fa",
+     "fare",
+     ""
+    ],
+    [
+     "paura",
+     "paura",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Ah ah! Va bene, per lei diciotto.",
+   "rd": "아 아! 바 베네, 뻬르 레이 디쵸또.",
+   "ko": "하하! 좋아요, 손님한테는 18유로.",
+   "note": "per lei = 당신에게는",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Quindici, e domani torno.",
+   "rd": "뀐디치, 에 도마니 또르노.",
+   "ko": "15유로요, 그럼 내일 또 올게요.",
+   "note": "torno = 다시 올게요",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "domani",
+     "domani",
+     ""
+    ],
+    [
+     "torno",
+     "tornare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Sedici. Ultimo prezzo.",
+   "rd": "쎄디치. 울띠모 프레쪼.",
+   "ko": "16유로. 마지막 가격이에요.",
+   "note": "ultimo prezzo = 마지막 가격",
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "ultimo",
+     "ultimo",
+     ""
+    ],
+    [
+     "prezzo",
+     "prezzo",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Affare fatto!",
+   "rd": "아파레 파또!",
+   "ko": "좋아요, 그걸로 해요!",
+   "note": "affare fatto = 거래 성사",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "affare",
+     "affare",
+     ""
+    ],
+    [
+     "fatto",
+     "fatto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Bravo, lei sa fare la spesa.",
+   "it_f": "Brava, lei sa fare la spesa.",
+   "rd": "브라보, 레이 싸 파레 라 스뻬자.",
+   "rd_f": "브라바, 레이 싸 파레 라 스뻬자.",
+   "ko": "잘하시네요, 장 볼 줄 아시네.",
+   "ko_f": "잘하시네요, 장 볼 줄 아시네.",
+   "note": "fare la spesa = 장 보다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "bravo",
+     "bravo",
+     ""
+    ],
+    [
+     "sa",
+     "sapere",
+     ""
+    ],
+    [
+     "fare",
+     "fare",
+     ""
+    ],
+    [
+     "spesa",
+     "spesa",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Grazie. Ma ora... come si prepara?",
+   "rd": "그라찌에. 마 오라... 꼬메 씨 프레빠라?",
+   "ko": "감사해요. 근데 이제… 이거 어떻게 요리해요?",
+   "note": "come si prepara = 어떻게 준비해요",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "grazie",
+     "grazie",
+     ""
+    ],
+    [
+     "ora",
+     "ora",
+     ""
+    ],
+    [
+     "prepara",
+     "preparare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}

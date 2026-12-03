@@ -1,0 +1,592 @@
+{
+ "id": "l3_p4_07",
+ "region": "R3",
+ "island": "culture",
+ "kind": "shadow",
+ "level": "L3",
+ "part": 4,
+ "title": "범죄 드라마 스포 금지",
+ "emoji": "🔍",
+ "scene": "키아라가 어젯밤 본 범죄 드라마 이야기를 참지 못하고 꺼낸다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chiara"
+ },
+ "register": "casual",
+ "flags": [],
+ "expressions": [
+  "Io non ho dormito!",
+  "Non dirmelo!",
+  "Lo sapevo!",
+  "Ma questa non è giustizia!",
+  "Il bello deve ancora venire.",
+  "Basta, non dirmi altro!"
+ ],
+ "key_expressions": [
+  {
+   "it": "Io non ho dormito!",
+   "def_it": "si dice quando una cosa ti ha emozionato tanto la notte",
+   "ko": "나 잠을 못 잤어!",
+   "turn": 1
+  },
+  {
+   "it": "Non dirmelo!",
+   "def_it": "per favore, non voglio sapere come finisce",
+   "ko": "말하지 마!",
+   "turn": 4
+  },
+  {
+   "it": "Lo sapevo!",
+   "def_it": "si dice quando avevi già capito una cosa",
+   "ko": "그럴 줄 알았어!",
+   "turn": 6
+  },
+  {
+   "it": "Ma questa non è giustizia!",
+   "def_it": "si dice quando una decisione non è giusta",
+   "ko": "이건 정의가 아니잖아!",
+   "turn": 10
+  },
+  {
+   "it": "Il bello deve ancora venire.",
+   "def_it": "la parte migliore non è ancora arrivata",
+   "ko": "진짜 재밌는 건 이제부터야.",
+   "turn": 11
+  },
+  {
+   "it": "Basta, non dirmi altro!",
+   "def_it": "smetti di parlare, non voglio sapere di più",
+   "ko": "그만, 더 말하지 마!",
+   "turn": 12
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Hai visto l'ultimo episodio? Io non ho dormito!",
+   "rd": "아이 비스또 룰띠모 에삐조디오? 이오 논 오 도르미또!",
+   "ko": "최신 회 봤어? 나 잠을 못 잤어!",
+   "note": "episodio = (드라마) 회",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "visto",
+     "vedere",
+     ""
+    ],
+    [
+     "ultimo",
+     "ultimo",
+     ""
+    ],
+    [
+     "episodio",
+     "episodio",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "dormito",
+     "dormire",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Non ancora! Sono rimasto al cadavere nel fiume.",
+   "rd": "논 안꼬라! 쏘노 리마스또 알 까다베레 넬 피우메.",
+   "ko": "아직! 강에서 시체 나온 데까지 봤어.",
+   "note": "cadavere = 시체",
+   "it_f": "Non ancora! Sono rimasta al cadavere nel fiume.",
+   "rd_f": "논 안꼬라! 쏘노 리마스따 알 까다베레 넬 피우메.",
+   "ko_f": "아직! 강에서 시체 나온 데까지 봤어.",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "ancora",
+     "ancora",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "rimasto",
+     "rimanere",
+     ""
+    ],
+    [
+     "cadavere",
+     "cadavere",
+     ""
+    ],
+    [
+     "fiume",
+     "fiume",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Ah, allora non sai ancora chi è la vittima!",
+   "rd": "아, 알로라 논 싸이 안꼬라 끼 에 라 비띠마!",
+   "ko": "아, 그럼 피해자가 누군지 아직 모르겠네!",
+   "note": "vittima = 피해자",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "ah",
+     "ah",
+     ""
+    ],
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "sai",
+     "sai",
+     ""
+    ],
+    [
+     "ancora",
+     "ancora",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "vittima",
+     "vittima",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Non dirmelo! So solo che è un omicidio.",
+   "rd": "논 디르멜로! 쏘 쏠로 께 에 운 오미치디오.",
+   "ko": "말하지 마! 살인 사건이라는 것만 알아.",
+   "note": "omicidio = 살인",
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "dirmelo",
+     "dirmelo",
+     ""
+    ],
+    [
+     "so",
+     "sapere",
+     ""
+    ],
+    [
+     "solo",
+     "solo",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "omicidio",
+     "omicidio",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Il tenente accusa il marito, ma lui è innocente.",
+   "rd": "일 떼넨떼 아꾸자 일 마리또, 마 루이 에 인노첸떼.",
+   "ko": "형사가 남편을 범인으로 모는데, 남편은 결백해.",
+   "note": "accusare = 고발하다, innocente = 결백한",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "tenente",
+     "tenente",
+     ""
+    ],
+    [
+     "accusa",
+     "accusare",
+     ""
+    ],
+    [
+     "marito",
+     "marito",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "innocente",
+     "innocente",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Lo sapevo! E il testimone dov'è finito?",
+   "rd": "로 싸뻬보! 에 일 떼스띠모네 도베 피니또?",
+   "ko": "그럴 줄 알았어! 그럼 목격자는 어디 갔어?",
+   "note": "testimone = 증인, 목격자",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "sapevo",
+     "sapere",
+     ""
+    ],
+    [
+     "testimone",
+     "testimone",
+     ""
+    ],
+    [
+     "dov",
+     "dove",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "finito",
+     "finire",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "È fuggito in un altro paese. Aveva paura di parlare.",
+   "rd": "에 푸찌또 인 운 알트로 빠에제. 아베바 빠우라 디 빠를라레.",
+   "ko": "다른 나라로 달아났어. 말하기가 무서웠던 거지.",
+   "note": "fuggire = 달아나다",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "fuggito",
+     "fuggire",
+     ""
+    ],
+    [
+     "altro",
+     "altro",
+     ""
+    ],
+    [
+     "paese",
+     "paese",
+     ""
+    ],
+    [
+     "aveva",
+     "avere",
+     ""
+    ],
+    [
+     "paura",
+     "paura",
+     ""
+    ],
+    [
+     "parlare",
+     "parlare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Quindi il marito finirà in prigione per niente?",
+   "rd": "뀐디 일 마리또 피니라 인 프리조네 뻬르 니엔떼?",
+   "ko": "그럼 남편은 괜히 감옥에 가는 거야?",
+   "note": "prigione = 감옥",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "quindi",
+     "quindi",
+     ""
+    ],
+    [
+     "marito",
+     "marito",
+     ""
+    ],
+    [
+     "finirà",
+     "finire",
+     ""
+    ],
+    [
+     "prigione",
+     "prigione",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "C'è il processo. Se nessuno confessa, va in carcere.",
+   "rd": "체 일 프로체쏘. 쎄 네쑤노 꼰페싸, 바 인 까르체레.",
+   "ko": "재판이 있어. 아무도 자백 안 하면 교도소 가는 거야.",
+   "note": "processo = 재판, carcere = 교도소",
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "processo",
+     "processo",
+     ""
+    ],
+    [
+     "confessa",
+     "confessare",
+     ""
+    ],
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "carcere",
+     "carcere",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Ma questa non è giustizia! Io andrei a denunciare quel tenente.",
+   "rd": "마 꿰스따 논 에 주스띠찌아! 이오 안드레이 아 데눈챠레 꿸 떼넨떼.",
+   "ko": "이건 정의가 아니잖아! 나 같으면 그 형사를 고발하겠다.",
+   "note": "andrei a denunciare = 고발하러 가겠다(조건법)",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "giustizia",
+     "giustizia",
+     ""
+    ],
+    [
+     "andrei",
+     "andrei",
+     ""
+    ],
+    [
+     "denunciare",
+     "denunciare",
+     ""
+    ],
+    [
+     "tenente",
+     "tenente",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Aspetta, il bello deve ancora venire.",
+   "rd": "아스뻬따, 일 벨로 데베 안꼬라 베니레.",
+   "ko": "기다려 봐, 진짜 재밌는 건 이제부터야.",
+   "note": "il bello = 제일 좋은 부분",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "aspetta",
+     "aspettare",
+     ""
+    ],
+    [
+     "bello",
+     "bello",
+     ""
+    ],
+    [
+     "deve",
+     "dovere",
+     ""
+    ],
+    [
+     "ancora",
+     "ancora",
+     ""
+    ],
+    [
+     "venire",
+     "venire",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Basta, non dirmi altro! Stasera ne guardo tre.",
+   "rd": "바스따, 논 디르미 알트로! 스따제라 네 구아르도 트레.",
+   "ko": "그만, 더 말하지 마! 오늘 밤에 세 편 볼 거야.",
+   "note": "ne guardo tre = 그중 세 편을 본다",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "basta",
+     "bastare",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "stasera",
+     "stasera",
+     ""
+    ],
+    [
+     "guardo",
+     "guardare",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Allora vengo da te. Il dolce lo porto io!",
+   "rd": "알로라 벵고 다 떼. 일 돌체 로 뽀르또 이오!",
+   "ko": "그럼 내가 너희 집으로 갈게. 디저트는 내가 사 갈게!",
+   "note": "venire da te = 너희 집에 가다",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "vengo",
+     "venire",
+     ""
+    ],
+    [
+     "dolce",
+     "dolce",
+     ""
+    ],
+    [
+     "porto",
+     "porto",
+     ""
+    ]
+   ],
+   "tags": [],
+   "new": []
+  }
+ ]
+}
