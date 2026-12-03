@@ -1,3 +1,4 @@
+import '../data/entitlement.dart';
 import 'dart:convert';
 import 'dart:io';
 import 'dart:math';
@@ -485,7 +486,8 @@ class CurriculumService {
     final lv = level ?? state.level;
     if (lv == null) return const [];
     final s = stageById(lv.startsWith('R') ? stageOfRegion(lv) : lv);
-    return s == null ? const [] : [for (final id in s.dialogueIds) DialogueService.instance.byId(id)].whereType<Dialogue>().toList();
+    // 잠긴 편은 건너뛴다 — 무료 사용자의 코스 고르기·추천·연습·시험·단계 완료는 열 수 있는 편만으로 센다(이용권을 사면 전편, 12-03)
+    return s == null ? const [] : [for (final id in s.dialogueIds) DialogueService.instance.byId(id)].whereType<Dialogue>().where(Entitlement.dialogueOpen).toList();
   }
 
   /// 단계의 편을 모두 통과했나.

@@ -73,7 +73,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
 
   Future<void> _exam() async {
     final c = _st.course!;
-    final ds = [for (final id in c.dialogueIds) DialogueService.instance.byId(id)].whereType<Dialogue>().toList();
+    final ds = [for (final id in c.dialogueIds) DialogueService.instance.byId(id)].whereType<Dialogue>().where(Entitlement.dialogueOpen).toList();
     final per = examPerDialogue(ds.length);
     final seed = DateTime.now().millisecondsSinceEpoch;
     final qs = [for (final d in ds) ...buildQuestions(d, limit: per, pool: ds, seed: seed)]..shuffle();
@@ -168,7 +168,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
                   Text(tr(stage.title), style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.sumi)),
                   if (stage.desc.isNotEmpty) Text(stage.desc, style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)),
                   Text(
-                    trf('{0}편 · 통과 {1}', [stage.dialogueIds.length, _svc.levelList(lv).where((d) => _st.passedDialogues.contains(d.id)).length]),
+                    trf('{0}편 · 통과 {1}', [_svc.levelList(lv).length, _svc.levelList(lv).where((d) => _st.passedDialogues.contains(d.id)).length]),
                     style: const TextStyle(fontSize: 12, color: AppColors.muted),
                   ),
                 ]),
@@ -296,7 +296,8 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
       ];
     }
     if (_picking || c == null) return _picker();
-    final ds = [for (final id in c.dialogueIds) DialogueService.instance.byId(id)].whereType<Dialogue>().toList();
+    final ds = [for (final id in c.dialogueIds) DialogueService.instance.byId(id)].whereType<Dialogue>().where(Entitlement.dialogueOpen).toList();
+    final ready = ds.isNotEmpty && ds.every((d) => c.practiced.contains(d.id)); // 지금 열 수 있는 편을 모두 연습했을 때
     final lv = _st.level!;
     return [
       Row(children: [
@@ -327,9 +328,9 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
         width: double.infinity,
         child: FilledButton.icon(
           style: FilledButton.styleFrom(backgroundColor: AppColors.sumi, padding: const EdgeInsets.symmetric(vertical: 12)),
-          onPressed: c.allPracticed && ds.isNotEmpty ? _exam : null,
+          onPressed: ready ? _exam : null,
           icon: const Icon(Icons.flag, size: 18),
-          label: Text(c.allPracticed ? trf('코스 시험 보기 ({0}% 이상 통과)', [_svc.passFor()]) : tr('모든 편을 연습하면 시험이 열려요')),
+          label: Text(ready ? trf('코스 시험 보기 ({0}% 이상 통과)', [_svc.passFor()]) : tr('모든 편을 연습하면 시험이 열려요')),
         ),
       ),
       if (_svc.levelDone(lv) && _svc.nextLevel(lv) != null) ...[
