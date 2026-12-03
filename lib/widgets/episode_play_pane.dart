@@ -74,7 +74,7 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
     if (mounted) setState(() {});
   }
 
-  bool get _showRd => KoReadingPrefs.show.value;
+  bool get _showRd => KoReadingPrefs.on;
 
   /// 캡션의 동사를 누르면 활용 표를 펼친다(같은 동사를 다시 누르면 닫힘). 폰·좁은 칸은 아래 시트.
   void _onWord(String w, {required bool sheet}) {

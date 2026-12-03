@@ -11,6 +11,10 @@ class KoReadingPrefs {
   static const _key = 'show_ko_reading_v2'; // 옛 키는 기본이 표시였다 — 새 기본을 모두에게 적용
   static final ValueNotifier<bool> show = ValueNotifier<bool>(false);
 
+  /// 한글 독음은 화면 언어가 한국어일 때만 뜻이 있다 — 번역 언어에서는 설정과 상관없이 숨긴다.
+  static bool get usable => UiLang.code == 'ko';
+  static bool get on => usable && show.value;
+
   static Future<void> load() async {
     final p = await Prefs.getInstance();
     show.value = p.getBool(_key) ?? false;
@@ -43,6 +47,7 @@ class KoReadingToggleAction extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    if (!KoReadingPrefs.usable) return const SizedBox.shrink();
     final base = IconTheme.of(context).color ??
         Theme.of(context).colorScheme.onSurface;
     return ValueListenableBuilder<bool>(
@@ -92,7 +97,7 @@ class KoReadingText extends StatelessWidget {
     return ValueListenableBuilder<bool>(
       valueListenable: KoReadingPrefs.show,
       builder: (context, on, _) {
-        if (!on) return const SizedBox.shrink();
+        if (!on || !KoReadingPrefs.usable) return const SizedBox.shrink();
         return Text(reading, textAlign: textAlign, style: style);
       },
     );

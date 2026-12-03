@@ -1,3 +1,5 @@
+import 'package:flutter/material.dart';
+import 'package:italian_universe/services/ko_reading.dart';
 import 'dart:convert';
 import 'dart:io';
 
@@ -36,5 +38,17 @@ void main() {
         expect(RegExp('[가-힣]').hasMatch(e.value), isFalse, reason: '${f.path} ${e.key}');
       }
     }
+  });
+
+  testWidgets('한글 독음은 번역 언어에서 숨긴다', (t) async {
+    KoReadingPrefs.show.value = true;
+    UiLang.setForTest('en', const {});
+    await t.pumpWidget(const MaterialApp(home: Scaffold(body: KoReadingText('차오'))));
+    expect(find.text('차오'), findsNothing);
+    expect(KoReadingPrefs.on, isFalse);
+    UiLang.setForTest('ko', const {});
+    await t.pumpWidget(const MaterialApp(home: Scaffold(body: KoReadingText('차오', key: ValueKey('k')))));
+    expect(find.text('차오'), findsOneWidget);
+    KoReadingPrefs.show.value = false;
   });
 }

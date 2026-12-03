@@ -102,7 +102,8 @@ class UiLang {
       _s = parse(await ScriptSync.instance.load('i18n/$code.json'));
     } catch (_) {/* 묶음이 없으면 한국어 그대로 */}
     try {
-      final f = await _contentFile(code);
+      var f = await _contentFile(code);
+      if (!f.existsSync()) f = await _contentFile('en'); // 전에 대신 받아 둔 영어
       if (f.existsSync()) _c = Map<String, String>.from(json.decode(await f.readAsString()) as Map);
     } catch (_) {}
     if (fetch) _fetchContent(code).ignore();
@@ -120,7 +121,19 @@ class UiLang {
         Uri.parse('${ScriptSync.root}/i18n_content/$c.json'),
         headers: {if (f.existsSync() && p.getString(tagKey) != null) 'If-None-Match': p.getString(tagKey)!},
       ).timeout(const Duration(seconds: 40));
-      if (r.statusCode != 200) return;
+      if (r.statusCode != 200) {
+        // 이 언어 뜻풀이가 아직 없으면 영어 묶음을 대신 쓴다(없는 것보다 낫다 — 그 언어 것이 올라오면 바뀐다)
+        if (c == code && c != 'en' && _c.isEmpty) {
+          await _fetchContent('en');
+          final en = await _contentFile('en');
+          if (c == code && en.existsSync()) {
+            _c = Map<String, String>.from(json.decode(await en.readAsString()) as Map);
+            _contentRev++;
+            notifier.value++;
+          }
+        }
+        return;
+      }
       json.decode(utf8.decode(r.bodyBytes)); // 깨진 것은 쓰지 않는다
       await f.parent.create(recursive: true);
       await f.writeAsBytes(r.bodyBytes, flush: true);
