@@ -23,7 +23,8 @@ def ask(ep):
     with urllib.request.urlopen(req, timeout=1800) as r:
         txt = json.load(r)['message']['content']
     m = re.search(r'\{.*\}', txt, re.S)
-    got = {int(x['num']): [s.strip() for s in x['para']][:2] for x in json.loads(m.group(0))['turns']}
+    txt_of = lambda s: (s if isinstance(s, str) else next((v for v in s.values() if isinstance(v, str)), '')).strip()   # 젬마가 문장을 {"text":…} 로 줄 때가 있다
+    got = {int(x['num']): [t for t in map(txt_of, x['para']) if t][:2] for x in json.loads(m.group(0))['turns']}
     return [{'num': t['num'], 'it': t['it'], 'para': got.get(t['num'], [])} for t in ep['turns']]
 
 
