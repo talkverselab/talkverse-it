@@ -17,7 +17,8 @@ import '../services/usage.dart';
 import '../services/ko_reading.dart';
 
 /// 화면 이름: 언어감각 급은 S1~S10(세션, 사용자 2026-11-29). 내부 id·영상 주소는 `L<n>` 그대로.
-String senseLabel(String id) => id.replaceFirst(RegExp(r'^L'), 'S');
+// 급 이름은 「N단계」 한 가지로(12-09 uk — 목록의 S1·이용권의 「2급」이 섞여 있었다). 내부 id(L1~L10)는 그대로.
+String senseLabel(String id) => trf('{0}단계', [id.replaceFirst(RegExp(r'^L'), '')]);
 
 /// 언어감각 익히기 — 정규과정. 일본어앱(빌드 96~112)의 화면을 옮김(2026-11-18). L1~L10, 급마다 외울 대화 1회 + 참고.
 /// 칸 = it(이탈리아어)·rd(한글 독음)·ko. 서버 원고 판이 있으면 그것([ScriptSync]).
@@ -396,6 +397,12 @@ class _Memorize extends StatelessWidget {
       // 영상 자리 = 원고의 video(서버 파일 이름 「sense_L3」 또는 전체 주소)가 먼저, 없으면 회차 id 에서(sense_L<급>.mp4).
       // 서버에 올리기만 하면 새 빌드 없이 보이고, 없으면 칸째 숨긴다(베트남어앱 방식, 12-03).
       ServerLessonVideo(key: ValueKey('sense-video-${lesson['id']}-$video'), lessonId: (lesson['id'] as String?) ?? '', video: video),
+      // 영상은 한국어판뿐 — 다른 화면 언어에서는 그 사실을 한 줄로 알린다(영상이 없으면 이 줄도 없다)
+      if (UiLang.code != 'ko' && ServerLessonVideo.urlFor((lesson['id'] as String?) ?? '', video) != null)
+        Padding(
+          padding: const EdgeInsets.only(bottom: 8),
+          child: Text(tr('영상은 한국어로 나옵니다'), style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight)),
+        ),
       Container(
         padding: const EdgeInsets.all(12),
         decoration: BoxDecoration(color: AppColors.washiDeep, borderRadius: BorderRadius.circular(10)),

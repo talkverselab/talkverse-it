@@ -7,6 +7,8 @@ import 'package:italian_universe/core/l10n.dart';
 import 'package:italian_universe/data/db/app_database.dart';
 import 'package:italian_universe/data/db/seed_loader.dart';
 import 'package:italian_universe/data/entitlement.dart';
+import 'package:italian_universe/data/purchase.dart';
+import 'package:italian_universe/services/curriculum_service.dart';
 import 'package:italian_universe/main.dart';
 import 'package:italian_universe/screens/about_screen.dart';
 import 'package:italian_universe/screens/alphabet_screen.dart';
@@ -91,6 +93,16 @@ void main() {
     await LearnerPrefs.setName('Alex');
     await AchievementService.instance.load();
     Entitlement.premiumOverride = false;
+    // 앱 시작 때와 같이 상품 목록을 건다 — 시뮬레이터에서는 스토어가 없어 실패 안내로 넘어간다
+    await Purchase.configure('it', const [
+      Plan('lang_it_1m', 1),
+      Plan('lang_it_3m', 3),
+      Plan('lang_it_1y', 12),
+      Plan('lang_it_life', 0),
+      Plan('all_1y', 12, bundle: true),
+      Plan('all_life', 0, bundle: true),
+    ]);
+    await CurriculumService.instance.ensureLoaded();
     final svc = DialogueService.instance;
 
     Future<void> run(String lang, {required bool full}) async {
@@ -124,8 +136,13 @@ void main() {
       PaywallScreen.show(nav(t).context);
       await wait(t, 4000);
       await shot(t, n('13', 'paywall_top'));
+      // 시뮬레이터에는 상품이 없다 → 「스토어에 연결하지 못했어요 · 다시 시도 / 닫기」가 뜬 상태
       try {
-        await t.drag(find.byType(PaywallScreen).first, const Offset(0, -420));
+        await t.drag(find.byType(PaywallScreen).first, const Offset(0, -330));
+      } catch (_) {}
+      await shot(t, n('13a', 'paywall_load_failed'));
+      try {
+        await t.drag(find.byType(PaywallScreen).first, const Offset(0, -600));
       } catch (_) {}
       await shot(t, n('13b', 'paywall_bottom'));
       nav(t).pop();

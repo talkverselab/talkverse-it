@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../core/l10n.dart';
+import '../services/curriculum_service.dart';
 import '../services/usage.dart';
 import '../core/embed_env.dart';
 import '../core/platform.dart';
@@ -78,9 +79,17 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     // 혜택 = PAYWALL_SPEC §2 유료 목록(맞춤 회화는 켜졌을 때만)
                     _row(Icons.check_circle, tr('토크버스 커리큘럼 2단계 이상')),
                     _row(Icons.check_circle, tr('회화 2단계 이상 모든 편')),
-                    _row(Icons.check_circle, tr('문법 3스텝부터 · 언어감각 2급부터')),
+                    _row(Icons.check_circle, trf('문법 {0}스텝부터 · 언어감각 {1}단계부터', [CurriculumService.instance.freeSteps + 1, CurriculumService.instance.freeSenseLevels + 1])),
                     if (kCustomScriptLive) _row(Icons.check_circle, tr('맞춤 회화 만들기')),
                     _row(Icons.check_circle, isIOS ? tr('로그인하면 아이폰·아이패드 어디서나') : tr('로그인하면 다른 기기에서도')),
+                    // 이용권 없이도 남는 범위(PAYWALL_SPEC §2) — 무엇이 잠기는지 한눈에
+                    Padding(
+                      padding: const EdgeInsets.only(top: 2, bottom: 2),
+                      child: Text(
+                        trf('이용권 없이도 쓸 수 있는 것: 커리큘럼 1단계 · 회화 일부 편 · 문법 {0}스텝까지 · 언어감각 {1}단계까지 · L0 자주 쓰는 문장 · 알파벳과 발음', [CurriculumService.instance.freeSteps, CurriculumService.instance.freeSenseLevels]),
+                        style: const TextStyle(fontSize: 12, height: 1.4, color: AppColors.tintaLight),
+                      ),
+                    ),
                     const SizedBox(height: 10),
                     Text(_appName, style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.tintaLight)),
                     const SizedBox(height: 6),

@@ -5,7 +5,7 @@
  "kind": "chat",
  "title": "갤러리 절반",
  "emoji": "📸",
- "scene": "밤 아홉 시, 줄리아가 학습자의 스토리를 보고 먼저 DM 을 보낸다",
+ "scene": "밤 아홉 시, 줄리아가 내 스토리를 보고 먼저 DM 을 보낸다",
  "speakers": {
   "A": "{name}",
   "B": "Giulia"

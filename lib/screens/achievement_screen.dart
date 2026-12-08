@@ -9,6 +9,9 @@ import '../services/achievements.dart';
 const _gold = Color(0xFFF5B800);
 
 /// 기록이 바뀌면 다시 읽어 그리는 틀.
+// 「1 days」가 되지 않게 하루는 따로
+String _days(int n) => n == 1 ? tr('1일') : trf('{0}일', [n]);
+
 class AchBuilder extends StatelessWidget {
   final Widget Function(BuildContext, AchSnapshot?) builder;
   const AchBuilder({super.key, required this.builder});
@@ -90,8 +93,8 @@ class AchievementTab extends StatelessWidget {
                     Text(tr('전체 달성률'), style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: AppColors.muted)),
                     const SizedBox(height: 6),
                     _stat('🏅', tr('배지'), '${s.earned} / ${s.badges.length}'),
-                    _stat('🔥', tr('연속'), trf('{0}일', [s.streak])),
-                    _stat('📅', tr('공부한 날'), trf('{0}일', [s.studyDays])),
+                    _stat('🔥', tr('연속'), _days(s.streak)),
+                    _stat('📅', tr('공부한 날'), _days(s.studyDays)),
                   ]),
                 ),
               ]),
