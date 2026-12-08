@@ -21,6 +21,9 @@ class ContentReady {
   /// 주제별 표현 → 「표현」.
   static final ValueNotifier<bool> topicExpr = ValueNotifier(false);
 
+  /// 핵심 동사 DB 에 동사가 있음 → 「동사 활용」(없으면 화면이 빈 채 돌기만 해서 숨김, 12-08 심사 점검).
+  static final ValueNotifier<bool> verbs = ValueNotifier(false);
+
   static Future<void>? _checking;
   static Future<void> check() => _checking ??= _check();
 
@@ -29,6 +32,7 @@ class ContentReady {
     topicExpr.value = await _hasThemes(exprAsset);
     try {
       cliffWords.value = (await (appDb.select(appDb.words)..limit(1)).get()).isNotEmpty;
+      verbs.value = (await (appDb.select(appDb.verbs)..limit(1)).get()).isNotEmpty;
     } catch (_) {}
   }
 

@@ -197,12 +197,16 @@ class HomeScreen extends StatelessWidget {
                   // 「성·수」 타일은 내용이 생길 때까지 뺌(11-23 심사 점검 — 「준비 중」 화면은 미완성 앱으로 거절)
                 ]),
                 _section(tr('문법')),
-                _MenuGrid(items: [
-                  _MenuItem(label: tr('문법'), sub: 'Grammatica', badge: 'G', color: AppColors.rojoDeep,
-                      builder: (_) => const GrammarHubScreen()),
-                  _MenuItem(label: tr('동사 활용'), sub: 'Coniugazione', badge: 'V', color: AppColors.irregular,
-                      builder: (_) => const VerbScreen()),
-                ]),
+                ValueListenableBuilder<bool>(
+                  valueListenable: ContentReady.verbs,
+                  builder: (context, hasVerbs, _) => _MenuGrid(items: [
+                    _MenuItem(label: tr('문법'), sub: 'Grammatica', badge: 'G', color: AppColors.rojoDeep,
+                        builder: (_) => const GrammarHubScreen()),
+                    if (hasVerbs)
+                      _MenuItem(label: tr('동사 활용'), sub: 'Coniugazione', badge: 'V', color: AppColors.irregular,
+                          builder: (_) => const VerbScreen()),
+                  ]),
+                ),
                 _section(tr('회화')),
                 _MenuGrid(items: [
                   _MenuItem(label: tr('회화'), sub: 'Conversazione', badge: 'Ch', color: AppColors.beni,
@@ -689,12 +693,17 @@ class ExploreTab extends StatelessWidget {
               onTap: () => openPane(context, (_) => const SenseCourseScreen()),
             ),
             _section(tr('문법')),
-            _NavRow(
-              badge: 'V',
-              color: AppColors.irregular,
-              title: tr('동사 활용'),
-              subtitle: 'Coniugazione',
-              onTap: () => openPane(context, (_) => const VerbScreen()),
+            ValueListenableBuilder<bool>(
+              valueListenable: ContentReady.verbs,
+              builder: (context, hasVerbs, _) => hasVerbs
+                  ? _NavRow(
+                      badge: 'V',
+                      color: AppColors.irregular,
+                      title: tr('동사 활용'),
+                      subtitle: 'Coniugazione',
+                      onTap: () => openPane(context, (_) => const VerbScreen()),
+                    )
+                  : const SizedBox.shrink(),
             ),
             _NavRow(
               badge: 'G',
