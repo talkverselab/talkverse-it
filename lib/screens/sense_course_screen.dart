@@ -182,10 +182,15 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
               child: Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 12),
                 child: Row(children: [
+                  // 영어 등에서는 「Session 1」「Reference」가 길다 — 좁은 칸에서 꺾이지 않게 글자를 줄여 한 줄로
                   SizedBox(
-                    width: 44,
-                    child: Text(isRef(ls) ? tr('참고') : trf('{0}회', [n]),
-                        style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.ai)),
+                    width: UiLang.code == 'ko' ? 44 : 72,
+                    child: FittedBox(
+                      fit: BoxFit.scaleDown,
+                      alignment: Alignment.centerLeft,
+                      child: Text(isRef(ls) ? tr('참고') : trf('{0}회', [n]),
+                          maxLines: 1, style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.ai)),
+                    ),
                   ),
                   Expanded(
                     child: Text(ls['title'] as String,

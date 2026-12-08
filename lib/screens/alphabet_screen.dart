@@ -43,7 +43,9 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
           ],
         ),
         actions: [
-          IconButton(
+          // 한글 표기는 한국어 화면에서만(다른 화면 언어에서는 독음을 숨긴다)
+          if (UiLang.code == 'ko')
+            IconButton(
             tooltip: tr('한글 표기'),
             icon: Text('가', style: TextStyle(fontWeight: FontWeight.w900, color: _showRd ? AppColors.beni : AppColors.sumiLight)),
             onPressed: () => setState(() => _showRd = !_showRd),
@@ -116,7 +118,7 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
               fit: BoxFit.scaleDown,
               child: Text(s.label, style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w900, color: AppColors.sumi, height: 1.1)),
             ),
-            if (_showRd)
+            if (_showRd && UiLang.code == 'ko')
               FittedBox(
                 fit: BoxFit.scaleDown,
                 child: Text(s.rd, style: TextStyle(fontSize: 11, color: color, fontWeight: FontWeight.w700)),

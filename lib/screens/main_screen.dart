@@ -559,7 +559,7 @@ class _TodayMissionState extends State<_TodayMission> {
             ),
             const SizedBox(height: 6),
             Text(
-              '${meta.emoji} ${meta.level} · ${meta.title}',
+              '${meta.emoji} ${meta.level} · ${tr(meta.title)}',
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
               style: const TextStyle(color: AppColors.cal, fontSize: 18, fontWeight: FontWeight.w900),

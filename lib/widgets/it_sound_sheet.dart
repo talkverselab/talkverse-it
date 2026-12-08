@@ -94,7 +94,7 @@ class _ItSoundSheetState extends State<ItSoundSheet> {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(s.rd, style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800, color: color)),
+                      if (UiLang.code == 'ko') Text(s.rd, style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800, color: color)),
                       const SizedBox(height: 4),
                       Text('IPA [${s.ipa}]', style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.sumi)),
                     ],
