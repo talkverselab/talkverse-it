@@ -146,7 +146,7 @@ class Achieve {
       AchArea('sense', '🧠', tr('언어감각 익히기'), senseDone, senseIds.length, tr('회')),
       AchArea('l0', '🗣️', tr('L0 자주 쓰는 문장'), l0Done, l0Days, tr('묶음')),
       for (final lv in DialogueService.levels)
-        if (tt(lv) > 0) AchArea('dlg_$lv', '💬', trf('회화 {0}', [(DialogueService.levelKo[lv] ?? lv).split(' · ').first]), dn(lv), tt(lv), tr('편')),
+        if (tt(lv) > 0) AchArea('dlg_$lv', '💬', trf('회화 {0}', [tr(DialogueService.levelKo[lv] ?? lv).split(' · ').first]), dn(lv), tt(lv), tr('편')),
       if (speakAll > 0) AchArea('speak', '🎤', tr('문장 말하기'), spoken.clamp(0, speakAll).toInt(), speakAll, tr('문장')),
       if (cliffAll > 0) AchArea('cliff', '⛰️', tr('절벽 단어'), cliffSeen, cliffAll, tr('낱말')),
     ];

@@ -108,7 +108,6 @@
 "곧 녹음합니다…": "A gravação já vai começar…",
 "공부중": "Estudando",
 "공부한 날": "Dias de estudo",
-"구간 — 빈도순으로 누적해 60%·70%·80%에 처음 닿는 순위가 L0·L1·L2 의 끝. 80% 밖은 L3. 이 비율은 Talkverse 19개 언어 공통 기준입니다.": "Níveis — somando por ordem de frequência, a posição em que a cobertura chega primeiro a 60%, 70% e 80% marca o fim de L0, L1 e L2. Acima de 80% é L3. Essas proporções são o critério comum dos 19 idiomas do Talkverse.",
 "구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → {0} → 해지": "Cancelar assinatura: Google Play → Perfil → Pagamentos e assinaturas → Assinaturas → {0} → Cancelar assinatura",
 "구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Cancelar assinatura: Ajustes do iPhone → seu nome (Apple ID) → Assinaturas → {0} → Cancelar assinatura",
 "구매": "Comprar",
@@ -572,6 +571,13 @@
 "🇰🇷 한국어와 비교": "🇰🇷 Comparação de sons",
 "👄 소리 나는 곳 · 입 모양": "👄 Onde o som é produzido · formato da boca",
 "🔤 예시 낱말": "🔤 Palavras de exemplo",
-"🔥 {0}일 연속": "🔥 {0} dias seguidos"
+"🔥 {0}일 연속": "🔥 {0} dias seguidos",
+"레벨 0 · 첫걸음": "Nível 0 · Primeiros passos",
+"레벨 1 · 뼈대": "Nível 1 · Base",
+"레벨 2 · 채팅": "Nível 2 · Conversa",
+"레벨 3 · 복수·존댓말": "Nível 3 · Plural e formal",
+"레벨 4 · 어려운 문법": "Nível 4 · Gramática avançada",
+"레벨 5 · 어휘 완성": "Nível 5 · Vocabulário",
+"구간 — 빈도순으로 누적해 60%·70%·80%에 처음 닿는 순위가 L0·L1·L2 의 끝. 80% 밖은 L3. 이 비율은 Talkverse 모든 언어 공통 기준입니다.": "Níveis — somando por ordem de frequência, a posição em que a cobertura chega primeiro a 60%, 70% e 80% marca o fim de L0, L1 e L2. Acima de 80% é L3. Essas proporções são o critério comum de todos os idiomas do Talkverse."
 }
 }

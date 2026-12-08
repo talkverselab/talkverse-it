@@ -168,7 +168,8 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
                   Text(tr(stage.title), style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.sumi)),
                   if (stage.desc.isNotEmpty) Text(stage.desc, style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)),
                   Text(
-                    trf('{0}편 · 통과 {1}', [_svc.levelList(lv).length, _svc.levelList(lv).where((d) => _st.passedDialogues.contains(d.id)).length]),
+                    // 편 수는 단계 전체(잠긴 편 포함) — 열 수 있는 편만 세면 잠긴 단계가 「0편」으로 보였다(12-08 uk 리뷰)
+                    trf('{0}편 · 통과 {1}', [stage.dialogueIds.length, stage.dialogueIds.where(_st.passedDialogues.contains).length]),
                     style: const TextStyle(fontSize: 12, color: AppColors.muted),
                   ),
                 ]),

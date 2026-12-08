@@ -108,7 +108,6 @@
 "곧 녹음합니다…": "De opname begint zo…",
 "공부중": "Bezig",
 "공부한 날": "Leerdagen",
-"구간 — 빈도순으로 누적해 60%·70%·80%에 처음 닿는 순위가 L0·L1·L2 의 끝. 80% 밖은 L3. 이 비율은 Talkverse 19개 언어 공통 기준입니다.": "Niveaus — tel op in volgorde van frequentie: de rang waarop voor het eerst 60%, 70% en 80% wordt bereikt, is het einde van L0, L1 en L2. Buiten de 80% is L3. Deze percentages gelden voor alle 19 talen van Talkverse.",
 "구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → {0} → 해지": "Abonnement opzeggen: Google Play → Profiel → Betalingen en abonnementen → Abonnementen → {0} → Abonnement opzeggen",
 "구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Abonnement opzeggen: Instellingen op iPhone → Mijn naam (Apple ID) → Abonnementen → {0} → Zeg abonnement op",
 "구매": "Kopen",
@@ -572,6 +571,13 @@
 "🇰🇷 한국어와 비교": "🇰🇷 Vergelijken met Koreaans",
 "👄 소리 나는 곳 · 입 모양": "👄 Waar de klank ontstaat · Mondstand",
 "🔤 예시 낱말": "🔤 Voorbeeldwoorden",
-"🔥 {0}일 연속": "🔥 {0} dagen op rij"
+"🔥 {0}일 연속": "🔥 {0} dagen op rij",
+"레벨 0 · 첫걸음": "Niveau 0 · Eerste stappen",
+"레벨 1 · 뼈대": "Niveau 1 · Basis",
+"레벨 2 · 채팅": "Niveau 2 · Kletsen",
+"레벨 3 · 복수·존댓말": "Niveau 3 · Meervoud & u",
+"레벨 4 · 어려운 문법": "Niveau 4 · Moeilijke grammatica",
+"레벨 5 · 어휘 완성": "Niveau 5 · Woordenschat",
+"구간 — 빈도순으로 누적해 60%·70%·80%에 처음 닿는 순위가 L0·L1·L2 의 끝. 80% 밖은 L3. 이 비율은 Talkverse 모든 언어 공통 기준입니다.": "Niveaus — tel op in volgorde van frequentie: de rang waarop voor het eerst 60%, 70% en 80% wordt bereikt, is het einde van L0, L1 en L2. Buiten de 80% is L3. Deze percentages gelden voor alle talen van Talkverse."
 }
 }

@@ -92,7 +92,12 @@ class ChunkIndexService {
 
   /// 자주 나오는 단어 (검색 전 추천 칩).
   List<String> topWords(int n) {
-    final singles = _index.entries.where((e) => !e.key.contains(' ') && e.key.length > 1).toList()
+    // 소문자로 한 번도 안 나온 낱말(Minjun·Giulia 같은 사람 이름)은 칩에서 뺀다(12-08 uk 리뷰)
+    bool proper(String key) {
+      final sf = _surface[key];
+      return sf != null && sf.isNotEmpty && sf.keys.every((w) => w.isNotEmpty && w[0] != w[0].toLowerCase());
+    }
+    final singles = _index.entries.where((e) => !e.key.contains(' ') && e.key.length > 1 && !proper(e.key)).toList()
       ..sort((a, b) => b.value.length.compareTo(a.value.length));
     return [for (final e in singles.take(n)) _display(e.key)];
   }

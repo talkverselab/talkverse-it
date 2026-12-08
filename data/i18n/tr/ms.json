@@ -108,7 +108,6 @@
 "곧 녹음합니다…": "Rakaman akan bermula…",
 "공부중": "Sedang dipelajari",
 "공부한 날": "Hari belajar",
-"구간 — 빈도순으로 누적해 60%·70%·80%에 처음 닿는 순위가 L0·L1·L2 의 끝. 80% 밖은 L3. 이 비율은 Talkverse 19개 언어 공통 기준입니다.": "Tahap — dikumpul mengikut kekerapan, kedudukan yang mula-mula mencapai 60%·70%·80% ialah penghujung L0·L1·L2. Di luar 80% ialah L3. Nisbah ini ialah piawaian bersama 19 bahasa Talkverse.",
 "구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → {0} → 해지": "Batalkan langganan: Google Play → Profil → Pembayaran & langganan → Langganan → {0} → Batalkan",
 "구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Batalkan langganan: Tetapan iPhone → nama saya (Apple ID) → Langganan → {0} → Batalkan Langganan",
 "구매": "Beli",
@@ -572,6 +571,13 @@
 "🇰🇷 한국어와 비교": "🇰🇷 Perbandingan bunyi",
 "👄 소리 나는 곳 · 입 모양": "👄 Tempat bunyi dihasilkan · bentuk mulut",
 "🔤 예시 낱말": "🔤 Perkataan contoh",
-"🔥 {0}일 연속": "🔥 {0} hari berturut-turut"
+"🔥 {0}일 연속": "🔥 {0} hari berturut-turut",
+"레벨 0 · 첫걸음": "Tahap 0 · Langkah pertama",
+"레벨 1 · 뼈대": "Tahap 1 · Asas",
+"레벨 2 · 채팅": "Tahap 2 · Bersembang",
+"레벨 3 · 복수·존댓말": "Tahap 3 · Jamak & formal",
+"레벨 4 · 어려운 문법": "Tahap 4 · Tatabahasa sukar",
+"레벨 5 · 어휘 완성": "Tahap 5 · Kosa kata",
+"구간 — 빈도순으로 누적해 60%·70%·80%에 처음 닿는 순위가 L0·L1·L2 의 끝. 80% 밖은 L3. 이 비율은 Talkverse 모든 언어 공통 기준입니다.": "Tahap — dikumpul mengikut kekerapan, kedudukan yang mula-mula mencapai 60%·70%·80% ialah penghujung L0·L1·L2. Di luar 80% ialah L3. Nisbah ini ialah piawaian bersama semua bahasa Talkverse."
 }
 }

@@ -108,7 +108,6 @@
 "곧 녹음합니다…": "Sắp ghi âm…",
 "공부중": "Đang học",
 "공부한 날": "Ngày đã học",
-"구간 — 빈도순으로 누적해 60%·70%·80%에 처음 닿는 순위가 L0·L1·L2 의 끝. 80% 밖은 L3. 이 비율은 Talkverse 19개 언어 공통 기준입니다.": "Chặng — cộng dồn theo thứ tự tần suất, thứ hạng đầu tiên chạm mốc 60%·70%·80% là điểm kết thúc của L0·L1·L2. Ngoài 80% là L3. Tỷ lệ này là tiêu chí chung cho 19 ngôn ngữ của Talkverse.",
 "구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → {0} → 해지": "Hủy gói thuê bao: Google Play → Hồ sơ → Thanh toán và gói thuê bao → Gói thuê bao → {0} → Hủy gói thuê bao",
 "구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Hủy đăng ký: Cài đặt iPhone → Tên của tôi (ID Apple) → Đăng ký → {0} → Hủy đăng ký",
 "구매": "Mua",
@@ -572,6 +571,13 @@
 "🇰🇷 한국어와 비교": "🇰🇷 So sánh với tiếng Hàn",
 "👄 소리 나는 곳 · 입 모양": "👄 Nơi phát ra âm · Khẩu hình",
 "🔤 예시 낱말": "🔤 Từ ví dụ",
-"🔥 {0}일 연속": "🔥 {0} ngày liên tiếp"
+"🔥 {0}일 연속": "🔥 {0} ngày liên tiếp",
+"레벨 0 · 첫걸음": "Cấp 0 · Bước đầu",
+"레벨 1 · 뼈대": "Cấp 1 · Khung cơ bản",
+"레벨 2 · 채팅": "Cấp 2 · Trò chuyện",
+"레벨 3 · 복수·존댓말": "Cấp 3 · Số nhiều & lịch sự",
+"레벨 4 · 어려운 문법": "Cấp 4 · Ngữ pháp khó",
+"레벨 5 · 어휘 완성": "Cấp 5 · Từ vựng",
+"구간 — 빈도순으로 누적해 60%·70%·80%에 처음 닿는 순위가 L0·L1·L2 의 끝. 80% 밖은 L3. 이 비율은 Talkverse 모든 언어 공통 기준입니다.": "Chặng — cộng dồn theo thứ tự tần suất, thứ hạng đầu tiên chạm mốc 60%·70%·80% là điểm kết thúc của L0·L1·L2. Ngoài 80% là L3. Tỷ lệ này là tiêu chí chung cho mọi ngôn ngữ của Talkverse."
 }
 }

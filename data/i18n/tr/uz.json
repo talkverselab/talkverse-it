@@ -108,7 +108,6 @@
 "곧 녹음합니다…": "Yozib olish hozir boshlanadi…",
 "공부중": "O‘rganilmoqda",
 "공부한 날": "O‘qilgan kunlar",
-"구간 — 빈도순으로 누적해 60%·70%·80%에 처음 닿는 순위가 L0·L1·L2 의 끝. 80% 밖은 L3. 이 비율은 Talkverse 19개 언어 공통 기준입니다.": "Daraja — chastota tartibida jamlab borilganda 60%·70%·80% ga ilk bor yetadigan o‘rin L0·L1·L2 ning oxiri hisoblanadi. 80% dan tashqarisi — L3. Bu nisbat Talkverse’dagi 19 til uchun umumiy mezon.",
 "구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → {0} → 해지": "Obunani bekor qilish: Google Play → Profil → To‘lovlar va obunalar → Obunalar → {0} → Bekor qilish",
 "구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Obunani bekor qilish: iPhone sozlamalari → Ismim (Apple ID) → Obunalar → {0} → Obunani bekor qilish",
 "구매": "Sotib olish",
@@ -572,6 +571,13 @@
 "🇰🇷 한국어와 비교": "🇰🇷 Tovushlarni solishtirish",
 "👄 소리 나는 곳 · 입 모양": "👄 Tovush hosil bo‘ladigan joy · og‘iz shakli",
 "🔤 예시 낱말": "🔤 Misol so‘zlar",
-"🔥 {0}일 연속": "🔥 Ketma-ket {0} kun"
+"🔥 {0}일 연속": "🔥 Ketma-ket {0} kun",
+"레벨 0 · 첫걸음": "0-daraja · Ilk qadam",
+"레벨 1 · 뼈대": "1-daraja · Asos",
+"레벨 2 · 채팅": "2-daraja · Suhbat",
+"레벨 3 · 복수·존댓말": "3-daraja · Ko‘plik va hurmat shakli",
+"레벨 4 · 어려운 문법": "4-daraja · Qiyin grammatika",
+"레벨 5 · 어휘 완성": "5-daraja · Lug‘at",
+"구간 — 빈도순으로 누적해 60%·70%·80%에 처음 닿는 순위가 L0·L1·L2 의 끝. 80% 밖은 L3. 이 비율은 Talkverse 모든 언어 공통 기준입니다.": "Daraja — chastota tartibida jamlab borilganda 60%·70%·80% ga ilk bor yetadigan o‘rin L0·L1·L2 ning oxiri hisoblanadi. 80% dan tashqarisi — L3. Bu nisbat Talkverse’dagi barcha tillar uchun umumiy mezon."
 }
 }
