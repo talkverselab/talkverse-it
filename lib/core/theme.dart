@@ -203,10 +203,13 @@ class AppTheme {
 Color conjColor(String? group) {
   switch (group) {
     case 'ar':
+    case 'are':
       return AppColors.ar;
     case 'er':
+    case 'ere':
       return AppColors.er;
     case 'ir':
+    case 'ire':
       return AppColors.ir;
     case 'irregular':
       return AppColors.irregular;

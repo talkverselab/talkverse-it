@@ -76,7 +76,7 @@ class _VerbScreenState extends State<VerbScreen> {
             padding: const EdgeInsets.fromLTRB(12, 10, 12, 4),
             child: Row(
               children: [
-                for (final g in ['all', 'ar', 'er', 'ir', 'irregular']) ...[
+                for (final g in ['all', 'are', 'ere', 'ire', 'irregular']) ...[ // 이탈리아어 묶음(-are·-ere·-ire) — 스페인어 틀의 -ar·-er·-ir 이 남아 있었다(12-08)
                   ChoiceChip(
                     label: Text(g == 'all' ? tr('전체') : (g == 'irregular' ? tr('불규칙') : '-$g')),
                     selected: _filter == g,
