@@ -138,8 +138,11 @@ class _ItSoundSheetState extends State<ItSoundSheet> {
                 ),
               ],
             ],
-            const SizedBox(height: 12),
-            _section(tr('🇰🇷 한국어와 비교'), trf('비슷한 소리: {0}\n\n{1}', [tr(s.korSim), tr(s.korDiff)]), color),
+            // 한글 소리와 견주는 칸은 한국어 화자용 — 다른 화면 언어에서는 숨긴다(12-08 uk)
+            if (UiLang.code == 'ko') ...[
+              const SizedBox(height: 12),
+              _section(tr('🇰🇷 한국어와 비교'), trf('비슷한 소리: {0}\n\n{1}', [s.korSim, s.korDiff]), color),
+            ],
           ],
         ),
       ),

@@ -24,7 +24,9 @@ import 'package:italian_universe/screens/ui_lang_select_screen.dart';
 import 'package:italian_universe/services/achievement_service.dart';
 import 'package:italian_universe/services/dialogue_service.dart';
 import 'package:italian_universe/services/ko_reading.dart';
+import 'package:italian_universe/services/it_phonetics.dart';
 import 'package:italian_universe/services/learner_prefs.dart';
+import 'package:italian_universe/widgets/it_sound_sheet.dart';
 
 void main() {
   final binding = IntegrationTestWidgetsFlutterBinding.ensureInitialized();
@@ -130,6 +132,16 @@ void main() {
       await wait(t, 1200);
       if (full) {
         await open(t, n('14', 'alphabet'), const AlphabetScreen());
+        // 알파벳 소리 상세 — 「한국어와 비교」 칸은 한국어 화면에서만
+        showItSoundSheet(nav(t).context, sound: kItSoundGroups[2].sounds.first, color: const Color(0xFF5B8C2A));
+        await wait(t, 2500);
+        await shot(t, n('14b', 'alphabet_sound_detail'));
+        try {
+          await t.drag(find.byType(ItSoundSheet).first, const Offset(0, -420));
+        } catch (_) {}
+        await shot(t, n('14c', 'alphabet_sound_detail_bottom'));
+        nav(t).pop();
+        await wait(t, 1200);
         await open(t, n('15', 'sense_course'), const SenseCourseScreen(), ms: 3500);
         await open(t, n('16', 'sense_lesson1'), const SenseLessonScreen(index: 0), ms: 4000);
         await open(t, n('17', 'grammar_hub'), const GrammarHubScreen());
