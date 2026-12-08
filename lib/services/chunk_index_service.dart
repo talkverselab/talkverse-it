@@ -99,7 +99,13 @@ class ChunkIndexService {
     }
     final singles = _index.entries.where((e) => !e.key.contains(' ') && e.key.length > 1 && !proper(e.key)).toList()
       ..sort((a, b) => b.value.length.compareTo(a.value.length));
-    return [for (final e in singles.take(n)) _display(e.key)];
+    // 칩에는 소문자 꼴을 보인다 — 문장 첫머리라 대문자로 가장 많이 나온 낱말(Sono·Dove)도 소문자로
+    String chip(String key) {
+      final lower = (_surface[key]?.entries.where((x) => x.key.isNotEmpty && x.key[0] == x.key[0].toLowerCase()).toList() ?? [])
+        ..sort((a, b) => b.value.compareTo(a.value));
+      return lower.isEmpty ? _display(key) : lower.first.key;
+    }
+    return [for (final e in singles.take(n)) chip(e.key)];
   }
 
   List<ChunkHit> search(String query) {

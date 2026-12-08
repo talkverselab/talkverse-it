@@ -130,7 +130,7 @@ class _SpeakingPracticeScreenState extends State<SpeakingPracticeScreen> {
                     margin: const EdgeInsets.only(bottom: 8),
                     child: ListTile(
                       leading: Text(e.meta.emoji, style: const TextStyle(fontSize: 26)),
-                      title: Text(e.meta.title,
+                      title: Text(tr(e.meta.title),
                           style: const TextStyle(fontWeight: FontWeight.w700)),
                       subtitle: Text(
                           trf('{0} · {1}문장 · 3단계 통과 {2}', [e.meta.level, e.total, e.passed3]),
@@ -388,7 +388,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
     return Scaffold(
       backgroundColor: AppColors.cal,
       appBar: AppBar(
-        title: Text(trf('{0} · {1}단계', [widget.meta.title, widget.stage])),
+        title: Text(trf('{0} · {1}단계', [tr(widget.meta.title), widget.stage])),
         actions: [
           const KoReadingToggleAction(),
           IconButton(

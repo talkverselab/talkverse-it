@@ -110,9 +110,9 @@ class _ItSoundSheetState extends State<ItSoundSheet> {
               ],
             ),
             const SizedBox(height: 16),
-            _section(tr('🔤 예시 낱말'), '${s.example} — ${s.exampleKo}', color),
+            _section(tr('🔤 예시 낱말'), '${s.example} — ${tr(s.exampleKo)}', color),
             const SizedBox(height: 12),
-            _section(tr('👄 소리 나는 곳 · 입 모양'), s.place, color),
+            _section(tr('👄 소리 나는 곳 · 입 모양'), tr(s.place), color),
             if (s.consonant) ...[
               const SizedBox(height: 6),
               InkWell(
@@ -139,7 +139,7 @@ class _ItSoundSheetState extends State<ItSoundSheet> {
               ],
             ],
             const SizedBox(height: 12),
-            _section(tr('🇰🇷 한국어와 비교'), trf('비슷한 소리: {0}\n\n{1}', [s.korSim, s.korDiff]), color),
+            _section(tr('🇰🇷 한국어와 비교'), trf('비슷한 소리: {0}\n\n{1}', [tr(s.korSim), tr(s.korDiff)]), color),
           ],
         ),
       ),

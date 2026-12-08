@@ -91,7 +91,7 @@ class Achieve {
 
   /// 같은 기록 상태에서는 한 번만 계산한다.
   static Future<AchSnapshot> cached() {
-    final k = '${tick.value}:${AchievementService.instance.changes.value}';
+    final k = '${tick.value}:${AchievementService.instance.changes.value}:${UiLang.stamp}';
     if (_cache?.$1 == k) return _cache!.$2;
     final f = snapshot();
     _cache = (k, f);

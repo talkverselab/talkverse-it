@@ -35,7 +35,10 @@ void main() {
       for (final e in s.entries) {
         expect(src, contains(e.key), reason: '${f.path} ${e.key}');
         expect(ph.allMatches(e.value).map((m) => m[0]).toList()..sort(), ph.allMatches(e.key).map((m) => m[0]).toList()..sort(), reason: '${f.path} ${e.key}');
-        expect(RegExp('[가-힣]').hasMatch(e.value), isFalse, reason: '${f.path} ${e.key}');
+        // 남아도 되는 한글은 발음 설명의 소리 예시(원문에 있던 짧은 글자)뿐 — tools/i18n/pack_ui.py sound_only 와 같은 규칙
+        final runs = RegExp('[가-힣]+').allMatches(e.value).map((m) => m[0]!).toList();
+        expect(runs.every((r) => r.length <= 5 && e.key.contains(r)), isTrue, reason: '${f.path} ${e.key}');
+        expect(runs.fold<int>(0, (a, r) => a + r.length) * 2 < e.value.length || runs.isEmpty, isTrue, reason: '${f.path} ${e.key}');
       }
     }
   });

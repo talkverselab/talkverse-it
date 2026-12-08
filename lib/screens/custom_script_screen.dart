@@ -195,7 +195,7 @@ class _Form extends StatelessWidget {
         maxLines: 2,
         style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: AppColors.sumi),
         decoration: InputDecoration(
-          hintText: tr('예: 온천 여관에 늦게 도착해서 체크인'),
+          hintText: tr('예: 시골 민박에 늦게 도착해서 체크인'),
           hintStyle: const TextStyle(color: AppColors.muted, fontWeight: FontWeight.w500),
           filled: true,
           fillColor: Colors.white,

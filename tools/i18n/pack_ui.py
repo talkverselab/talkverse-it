@@ -18,6 +18,13 @@ PH = re.compile(r'\{\d+\}')
 CODES = 'en ja zh-Hant th id ms fil my km lo hi uz kk mn es pt de fr vi nl'.split()
 
 
+def sound_only(k, v):
+    """번역에 남은 한글이 소리 예시(「아」·께·끼처럼 원문에 있던 짧은 글자)뿐인가 — 발음 설명은 한글 소리를 그대로 둔다."""
+    runs = re.findall('[가-힣]+', v)
+    han = sum(len(r) for r in runs)
+    return all(len(r) <= 5 and r in k for r in runs) and han * 2 < len(v)
+
+
 def main():
     S = set(json.loads((ROOT / 'data/i18n/ui_src.json').read_text(encoding='utf-8'))['s'])
     out_dir = ROOT / 'assets/data/i18n'
@@ -35,7 +42,7 @@ def main():
             if sorted(PH.findall(k)) != sorted(PH.findall(v)):
                 bad += 1
                 continue
-            if HAN.search(v):
+            if HAN.search(v) and not sound_only(k, v):
                 han += 1
                 continue
             s[k] = v

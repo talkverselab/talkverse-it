@@ -86,14 +86,14 @@ class UiLang {
     code = c;
     chosen = true;
     await (await Prefs.getInstance()).setString(_key, c);
-    await _load();
+    await _load(wait: true);
     notifier.value++;
   }
 
   /// 서버 원고가 바뀐 뒤 묶음을 다시 읽는다.
   static Future<void> reload() => _load();
 
-  static Future<void> _load({bool fetch = true}) async {
+  static Future<void> _load({bool fetch = true, bool wait = false}) async {
     _s = const {};
     _c = const {};
     _contentRev++;
@@ -106,7 +106,13 @@ class UiLang {
       if (!f.existsSync()) f = await _contentFile('en'); // 전에 대신 받아 둔 영어
       if (f.existsSync()) _c = Map<String, String>.from(json.decode(await f.readAsString()) as Map);
     } catch (_) {}
-    if (fetch) _fetchContent(code).ignore();
+    if (!fetch) return;
+    // 방금 고른 언어의 뜻풀이가 기기에 아직 없으면 받고 나서 넘어간다(안 그러면 첫 화면이 한국어로 남는다)
+    if (wait && _c.isEmpty) {
+      await _fetchContent(code);
+    } else {
+      _fetchContent(code).ignore();
+    }
   }
 
   /// 뜻풀이 묶음 자리 = 서버 `script/it/i18n_content/<코드>.json` {한국어: 번역}. 서버 파일이 바뀌면(ETag) 다시 받아 다음 화면부터 쓴다.
@@ -139,7 +145,10 @@ class UiLang {
       await f.writeAsBytes(r.bodyBytes, flush: true);
       final tag = r.headers['etag'];
       if (tag != null) await p.setString(tagKey, tag);
-      if (c == code) await _load(fetch: false);
+      if (c == code) {
+        await _load(fetch: false);
+        notifier.value++;
+      }
     } catch (_) {/* 없거나 끊기면 다음에 */}
   }
 
