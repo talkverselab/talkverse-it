@@ -55,6 +55,19 @@ void main() {
     await wait(t, 1200);
   }
 
+  // 열고 → 찍고 → 위로 밀어 아래쪽을 한 장 더 → 닫기
+  Future<void> open2(WidgetTester t, String name, String name2, Widget w, Type scrollIn, {int ms = 2500}) async {
+    nav(t).push(MaterialPageRoute(builder: (_) => w));
+    await wait(t, ms);
+    await shot(t, name);
+    try {
+      await t.drag(find.byType(scrollIn).first, const Offset(0, -520));
+    } catch (_) {}
+    await shot(t, name2);
+    nav(t).pop();
+    await wait(t, 1200);
+  }
+
   Future<void> tab(WidgetTester t, String name, String label) async {
     final f = find.descendant(of: find.byType(NavigationBar), matching: find.text(label));
     if (f.evaluate().isEmpty) {
@@ -102,13 +115,17 @@ void main() {
       }
       await open(t, n('08', 'dialogue_home'), const DialogueHomeScreen());
       await open(t, n('09', 'dialogue_list_R1_life'), const DialogueListScreen(region: 'R1', island: 'life'));
-      await open(t, n('10', 'dialogue_old_with_art'), DialogueScreen(dialogue: oldEp), ms: 5000);
-      await open(t, n('11', 'dialogue_new_shadow'), DialogueScreen(dialogue: newEp), ms: 4000);
+      await open2(t, n('10', 'dialogue_old_with_art'), n('10b', 'dialogue_old_lines'), DialogueScreen(dialogue: oldEp), DialogueScreen, ms: 5000);
+      await open2(t, n('11', 'dialogue_new_shadow'), n('11b', 'dialogue_new_lines'), DialogueScreen(dialogue: newEp), DialogueScreen, ms: 4000);
       await open(t, n('12', 'locked_dialogue'), LockedDialogue(dialogue: locked));
       // 이용권 화면은 앱에서처럼 아래에서 올라오는 시트로 연다
       PaywallScreen.show(nav(t).context);
       await wait(t, 4000);
-      await shot(t, n('13', 'paywall'));
+      await shot(t, n('13', 'paywall_top'));
+      try {
+        await t.drag(find.byType(PaywallScreen).first, const Offset(0, -420));
+      } catch (_) {}
+      await shot(t, n('13b', 'paywall_bottom'));
       nav(t).pop();
       await wait(t, 1200);
       if (full) {
@@ -126,9 +143,16 @@ void main() {
       }
     }
 
+    // 첫 실행 — 화면 언어를 아직 안 골랐을 때
+    UiLang.chosen = false;
+    await t.pumpWidget(const ItalianUniverseApp(syncFirst: false));
+    await wait(t, 3000);
+    await shot(t, '00_first_run_ko');
+    UiLang.chosen = true;
+
     await run('ko', full: true);
     await UiLang.set('en');
-    await run('en', full: false);
+    await run('en', full: true);
     await UiLang.set('ko');
   });
 }
