@@ -196,7 +196,7 @@
 "dialogues/R4/friends/r4_friends_b1.json": "9da762d88ab1",
 "dialogues/R4/friends/r4_friends_b2.json": "063e23676b0f",
 "dialogues/R4/life/r4_life_b1.json": "89c2f09d4649",
-"dialogues/R4/love/r4_love_b1.json": "60d60a905f84",
+"dialogues/R4/love/r4_love_b1.json": "9751b60bfc40",
 "dialogues/R4/study/r4_study_b1.json": "b2d058993642",
 "dialogues/R4/travel/r4_travel_b1.json": "40ae63800093",
 "dialogues/R4/work/r4_work_b1.json": "070679e313e8",
@@ -205,7 +205,7 @@
 "dialogues/R5/life/r5_life_b1.json": "621b99b41802",
 "dialogues/R5/love/r5_love_b1.json": "297f57a060ac",
 "dialogues/R5/study/r5_study_b1.json": "a44a0547e92e",
-"dialogues/R5/travel/r5_travel_b1.json": "aff3f4dfb23a",
+"dialogues/R5/travel/r5_travel_b1.json": "da4a77424904",
 "dialogues/R5/work/r5_work_b1.json": "be80f1099d90",
 "grammar/lesson1.json": "043289c539f3",
 "grammar/sense_course.json": "bec472aa7a1c",
@@ -234,5 +234,5 @@
 "vocab/travel_expressions.json": "c734d2006a91",
 "vocab/travel_words.json": "a6f8b93f8615"
 },
-"rev": 15
+"rev": 16
 }
