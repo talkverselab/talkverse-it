@@ -146,7 +146,7 @@ class UiLang {
   /// 읽은 학습 자료(JSON)의 한국어 뜻풀이를 화면 언어로 바꾼 사본 — 표에 있는 문장만 바뀐다(이탈리아어·독음·낱말 칩은 한글 문장이 아니라 그대로).
   static dynamic deep(dynamic o) {
     if (code == 'ko' || (_c.isEmpty && _s.isEmpty)) return o;
-    if (o is String) return _hangul.hasMatch(o) ? (_c[o] ?? _s[o] ?? o) : o;
+    if (o is String) return _hangul.hasMatch(o) ? (_c[o] ?? _s[o] ?? _led(o, _c, _s)) : o;
     if (o is List) return [for (final v in o) deep(v)];
     if (o is Map) return <String, dynamic>{for (final e in o.entries) '${e.key}': _keep.contains(e.key) ? e.value : deep(e.value)};
     return o;
@@ -169,5 +169,14 @@ class UiLang {
   }
 
   /// 한국어 문구를 고른 화면 언어로. 표에 없으면 그대로.
-  static String tr(String ko) => code == 'ko' ? ko : (_s[ko] ?? _c[ko] ?? ko);
+  static String tr(String ko) => code == 'ko' ? ko : (_s[ko] ?? _c[ko] ?? _led(ko, _s, _c));
+
+  // 「💡 메모」「☕ 제목」처럼 앞에 그림 글자·기호가 붙은 문구 — 앞을 떼고 뒤만 찾아 옮긴다. 없으면 그대로.
+  static final _lead = RegExp(r'^([^\p{L}\p{N}]+)(\p{L}[\s\S]*)$', unicode: true);
+  static String _led(String ko, Map<String, String> a, Map<String, String> b) {
+    final m = _lead.firstMatch(ko);
+    if (m == null) return ko;
+    final rest = a[m[2]!] ?? b[m[2]!];
+    return rest == null ? ko : '${m[1]}$rest';
+  }
 }
