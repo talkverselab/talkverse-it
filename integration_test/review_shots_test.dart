@@ -21,7 +21,6 @@ import 'package:italian_universe/screens/paywall_screen.dart';
 import 'package:italian_universe/screens/sense_course_screen.dart';
 import 'package:italian_universe/screens/speaking_practice_screen.dart';
 import 'package:italian_universe/screens/ui_lang_select_screen.dart';
-import 'package:italian_universe/screens/verb_screen.dart';
 import 'package:italian_universe/services/achievement_service.dart';
 import 'package:italian_universe/services/dialogue_service.dart';
 import 'package:italian_universe/services/ko_reading.dart';
@@ -124,8 +123,6 @@ void main() {
         await open(t, n('22', 'about'), const AboutScreen());
         await open(t, n('23', 'ui_lang_select'), const UiLangSelectScreen());
         await open(t, n('24', 'login'), const LoginScreen());
-        // 「동사 활용」은 동사 자료가 없어 앱 메뉴에서 숨겨져 있다 — 화면만 직접 열어 확인용으로 찍는다
-        await open(t, n('25', 'verb_hidden_in_menu'), const VerbScreen(), ms: 3000);
       }
     }
 
