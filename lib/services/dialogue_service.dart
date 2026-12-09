@@ -152,10 +152,32 @@ class Dialogue {
   String speakerName(String sp) {
     final raw = speakers[sp] ?? sp;
     if (sp == learner || raw.contains('{name}')) {
-      return LearnerPrefs.name.value.isNotEmpty ? LearnerPrefs.name.value : LearnerPrefs.defaultName;
+      // 이름을 안 적었으면 기본 이름(한국어 화면은 한글로)
+      if (LearnerPrefs.name.value.isNotEmpty) return LearnerPrefs.name.value;
+      final dn = LearnerPrefs.defaultName;
+      return UiLang.code == 'ko' ? (_nameKo[dn] ?? dn) : dn;
     }
-    return raw.replaceAll(RegExp(r'[{}]'), '');
+    final n = raw.replaceAll(RegExp(r'[{}]'), '');
+    final role = _roleKo[n];
+    if (role != null) return UiLang.tr(role); // 점원·웨이터 같은 역할은 화면 언어로
+    return UiLang.code == 'ko' ? (_nameKo[n] ?? n) : n; // 사람 이름은 한국어 화면에서만 한글로
   }
+
+  // 역할 이름(한국어 → 화면 언어 번역 묶음).
+  static const _roleKo = {
+    'Commessa': '점원', 'Commesso': '점원', 'Cameriere': '웨이터', 'La cameriera': '웨이트리스', 'Venditore': '상인',
+    'Tassista': '택시 기사', 'Signore': '아저씨', 'Signora della lavanderia': '세탁소 아주머니', 'Il signore del banco': '가게 아저씨',
+  };
+  // 사람 이름의 한글 표기(한국어 화면용 — 장면 설명의 한글 이름과 같게).
+  static const _nameKo = {
+    'Giulia': '줄리아', 'Chiara': '키아라', 'Luca': '루카', 'Marco': '마르코', 'Sara': '사라', 'Elena': '엘레나', 'Davide': '다비데',
+    'Paola': '파올라', 'Paolo': '파올로', 'Anna': '안나', 'Sandro': '산드로', 'Matteo': '마테오', 'Alex': '알렉스', 'Stella': '스텔라',
+    'Signor Aldo': '알도 씨', 'Signor Bruno': '브루노 씨', 'Signor Franco': '프랑코 씨', 'Signor Bassi': '바씨 씨', 'Signor Ferri': '페리 씨',
+    'Signor Piero': '피에로 씨', 'Signora Moretti': '모레티 부인', 'Signora Neri': '네리 부인', 'Signora Galli': '갈리 부인',
+    'Signora Conti': '콘티 부인', 'Signora Rinaldi': '리날디 부인', 'Signora Rita': '리타 아주머니', 'Signora Bruna': '브루나 아주머니',
+    'Nonna Rosa': '로사 할머니', 'Nonno Bruno': '브루노 할아버지', 'Dottor Bruni': '브루니 선생님', 'Dottor Ferri': '페리 선생님',
+    'Dottoressa Ferri': '페리 선생님', 'Direttore Bassi': '바씨 부장님', 'Professoressa Conti': '콘티 교수님',
+  };
 
   /// 화면에 보일 장면 설명 — 원고의 「A」(학습자)를 이름(없으면 「나」)으로(일본어앱 빌드 111).
   String get sceneShown => scene.replaceAllMapped(RegExp(r'(?<![A-Za-z])A(?![A-Za-z]) ?(?=[가-힣])'), (_) => speakerName('A'));

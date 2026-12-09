@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:sign_in_with_apple/sign_in_with_apple.dart';
 
 import '../core/l10n.dart';
+import '../widgets/legal_links.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
 import '../data/account.dart';
@@ -97,8 +98,11 @@ class _LoginScreenState extends State<LoginScreen> {
                     const SizedBox(height: 8),
                     Text(error!, textAlign: TextAlign.center, style: const TextStyle(color: Colors.redAccent, fontSize: 13)),
                   ],
+                  // 로그인하면 약관·방침에 동의하는 것 — 링크를 함께 보인다(12-10 uk)
+                  const SizedBox(height: 14),
+                  LegalLinks(lead: tr('로그인하면 이용약관과 개인정보처리방침에 동의하는 것으로 봅니다.')),
                   // 이메일 로그인 — 서버가 허용한 데모 계정(App Store 심사자용)만. 항상 작게 둔다.
-                  const SizedBox(height: 18),
+                  const SizedBox(height: 6),
                   Center(
                     child: TextButton(
                       onPressed: () => setState(() => emailOpen = !emailOpen),

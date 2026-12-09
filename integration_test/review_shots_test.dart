@@ -90,7 +90,7 @@ void main() {
     await KoReadingPrefs.load();
     await UiLang.set('ko');
     await LearnerPrefs.load();
-    await LearnerPrefs.setName('Alex');
+    await LearnerPrefs.setName('');
     await AchievementService.instance.load();
     Entitlement.premiumOverride = false;
     // 앱 시작 때와 같이 상품 목록을 건다 — 시뮬레이터에서는 스토어가 없어 실패 안내로 넘어간다

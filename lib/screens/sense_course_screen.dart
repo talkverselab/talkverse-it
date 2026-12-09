@@ -17,8 +17,8 @@ import '../services/usage.dart';
 import '../services/ko_reading.dart';
 
 /// 화면 이름: 언어감각 급은 S1~S10(세션, 사용자 2026-11-29). 내부 id·영상 주소는 `L<n>` 그대로.
-// 급 이름은 「N단계」 한 가지로(12-09 uk — 목록의 S1·이용권의 「2급」이 섞여 있었다). 내부 id(L1~L10)는 그대로.
-String senseLabel(String id) => trf('{0}단계', [id.replaceFirst(RegExp(r'^L'), '')]);
+// 언어감각 이름은 S1~S10(S = Session, VI_STANDARD §2 · NOTICES 12-09 06:00). 이용권 문구도 같은 이름. 내부 id 는 L1~L10.
+String senseLabel(String id) => id.replaceFirst(RegExp(r'^L'), 'S');
 
 /// 언어감각 익히기 — 정규과정. 일본어앱(빌드 96~112)의 화면을 옮김(2026-11-18). L1~L10, 급마다 외울 대화 1회 + 참고.
 /// 칸 = it(이탈리아어)·rd(한글 독음)·ko. 서버 원고 판이 있으면 그것([ScriptSync]).

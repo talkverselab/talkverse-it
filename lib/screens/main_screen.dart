@@ -689,7 +689,7 @@ class ExploreTab extends StatelessWidget {
               badge: 'S',
               color: AppColors.ai,
               title: tr('언어감각 익히기'),
-              subtitle: tr('1단계부터 10단계까지 · 영상 → 대화 통째로 외우기'),
+              subtitle: tr('S1부터 S10까지 · 영상 → 대화 통째로 외우기'),
               onTap: () => openPane(context, (_) => const SenseCourseScreen()),
             ),
             _section(tr('문법')),

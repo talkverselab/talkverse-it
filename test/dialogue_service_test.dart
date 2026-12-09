@@ -1,4 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:italian_universe/core/ui_lang.dart';
 import 'package:italian_universe/data/db/seed_loader.dart';
 import 'package:italian_universe/services/art_service.dart';
 import 'package:italian_universe/services/dialogue_service.dart';
@@ -22,8 +23,13 @@ void main() {
     expect(d.turns.first.tl, isNotEmpty);
     expect(d.turns.first.rd, isNotEmpty);
     // A = 학습자: 이름은 프로필(없으면 「나」), 목소리는 프로필 성별. B = 인물 성별.
-    expect(d.speakerName('A'), 'Alex'); // 이름이 비면 기본 이름(남 Alex · 여 Stella)
+    // 이름이 비면 기본 이름(남 Alex · 여 Stella) — 한국어 화면은 한글 표기, 다른 화면 언어는 원래 이름
+    expect(d.speakerName('A'), '알렉스');
+    expect(d.speakerName('B'), '키아라');
+    UiLang.setForTest('en', const {});
+    expect(d.speakerName('A'), 'Alex');
     expect(d.speakerName('B'), 'Chiara');
+    UiLang.setForTest('ko', const {});
     await LearnerPrefs.setGender('female');
     expect(d.voiceGender('A'), 'female');
     expect(d.voiceGender('B'), 'female');

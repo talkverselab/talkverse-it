@@ -777,6 +777,17 @@
 "소리 내어 따라 말하기": "Répéter à voix haute",
 "영상은 한국어로 나옵니다": "La vidéo est en coréen",
 "오늘도 시작해요": "C'est reparti pour aujourd'hui",
-"이용권 없이도 쓸 수 있는 것: 커리큘럼 1단계 · 회화 일부 편 · 문법 {0}스텝까지 · 언어감각 {1}단계까지 · L0 자주 쓰는 문장 · 알파벳과 발음": "Gratuit sans pass : Programme étape 1 · quelques dialogues · grammaire jusqu'au module {0} · Sens de la langue jusqu'à l'étape {1} · L0 Phrases courantes · Alphabet et prononciation"
+"이용권 없이도 쓸 수 있는 것: 커리큘럼 1단계 · 회화 일부 편 · 문법 {0}스텝까지 · 언어감각 {1}단계까지 · L0 자주 쓰는 문장 · 알파벳과 발음": "Gratuit sans pass : Programme étape 1 · quelques dialogues · grammaire jusqu'au module {0} · Sens de la langue jusqu'à l'étape {1} · L0 Phrases courantes · Alphabet et prononciation",
+"가게 아저씨": "Monsieur du comptoir",
+"로그인하면 이용약관과 개인정보처리방침에 동의하는 것으로 봅니다.": "En vous connectant, vous acceptez les Conditions d'utilisation et la Politique de confidentialité.",
+"상인": "Marchand",
+"세탁소 아주머니": "Dame du pressing",
+"아저씨": "Monsieur",
+"언어감각 S{0}부터": "Sens de la langue à partir de S{0}",
+"웨이터": "Serveur",
+"웨이트리스": "Serveuse",
+"이용권 없이도 쓸 수 있는 것: 커리큘럼 1단계 · 회화 일부 편 · 문법 · 언어감각 S1~S{0} · L0 자주 쓰는 문장 · 알파벳과 발음": "Gratuit sans pass : Programme étape 1 · quelques dialogues · grammaire · Sens de la langue S1~S{0} · L0 Phrases courantes · Alphabet et prononciation",
+"점원": "Vendeur",
+"택시 기사": "Chauffeur de taxi"
 }
 }
