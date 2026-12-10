@@ -1,1 +1,88 @@
-{"ep": "sense_L8-talk", "cast": {"B": "giulia"}, "turns": {"1": {"segs": [["neutral", "Non lo trovo, il telefono."]]}, "2": {"segs": [["neutral", "L'ho visto sul tavolo."]]}, "3": {"segs": [["neutral", "Gli hai detto di portare i cornetti?"]]}, "4": {"segs": [["neutral", "Sì, ne ha presi due."]]}, "5": {"segs": [["neutral", "Ci andiamo adesso?"]]}, "6": {"segs": [["neutral", "Boh, lo chiamo subito."]]}, "7": {"segs": [["neutral", "Le piace il gelato, a Giulia?"]]}, "8": {"segs": [["neutral", "Sì, ne compro uno."]]}, "9": {"segs": [["neutral", "Ci vediamo al bar."]]}, "10": {"segs": [["neutral", "Ok, lo pago io... ma è caro!"]]}}}
+{
+ "ep": "sense_L8-talk",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Non lo trovo, il telefono."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "L'ho visto sul tavolo."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Gli hai detto di portare i cornetti?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Sì, ne ha presi due."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Ci andiamo adesso?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Boh, lo chiamo subito."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Le piace il gelato, a Giulia?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Sì, ne compro uno."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Ci vediamo al bar."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Ok, lo pago io... ma è caro!"
+    ]
+   ]
+  }
+ }
+}

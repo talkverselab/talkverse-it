@@ -1,1 +1,120 @@
-{"ep": "sense_L8-ref", "cast": {"B": "giulia"}, "turns": {"1": {"segs": [["neutral", "Il libro? Lo leggo stasera."]]}, "2": {"segs": [["neutral", "La pizza la prendo io."]]}, "3": {"segs": [["neutral", "Gli telefono domani."]]}, "4": {"segs": [["neutral", "Le ho detto di sì."]]}, "5": {"segs": [["neutral", "Mi chiami stasera?"]]}, "6": {"segs": [["neutral", "Ti aspetto qui."]]}, "7": {"segs": [["neutral", "Quante pizze? Ne voglio due."]]}, "8": {"segs": [["neutral", "Ne parliamo dopo."]]}, "9": {"segs": [["neutral", "Vai a Roma? Sì, ci vado domani."]]}, "10": {"segs": [["neutral", "Ci sei?"]]}, "11": {"segs": [["neutral", "Hai le chiavi? Sì, ce l'ho."]]}, "12": {"segs": [["neutral", "Non ce l'ho."]]}, "13": {"segs": [["neutral", "Giulia? L'ho vista ieri."]]}, "14": {"segs": [["neutral", "Le foto? Le ho mandate."]]}}}
+{
+ "ep": "sense_L8-ref",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Il libro? Lo leggo stasera."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "La pizza la prendo io."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Gli telefono domani."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Le ho detto di sì."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Mi chiami stasera?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Ti aspetto qui."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Quante pizze? Ne voglio due."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Ne parliamo dopo."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Vai a Roma? Sì, ci vado domani."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Ci sei?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Hai le chiavi? Sì, ce l'ho."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Non ce l'ho."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Giulia? L'ho vista ieri."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "neutral",
+     "Le foto? Le ho mandate."
+    ]
+   ]
+  }
+ }
+}

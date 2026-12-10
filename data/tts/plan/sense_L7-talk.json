@@ -1,1 +1,88 @@
-{"ep": "sense_L7-talk", "cast": {"B": "giulia"}, "turns": {"1": {"segs": [["neutral", "Ti piace questo gelato?"]]}, "2": {"segs": [["neutral", "Sì, mi piace tanto."]]}, "3": {"segs": [["neutral", "A me piacciono le fragole."]]}, "4": {"segs": [["neutral", "A Luca manca Roma?"]]}, "5": {"segs": [["neutral", "Boh, mi manca lui."]]}, "6": {"segs": [["neutral", "Ti piace il bar di Marco?"]]}, "7": {"segs": [["neutral", "Sì, e a Marco piaci tu."]]}, "8": {"segs": [["neutral", "Figurati, mi piace solo il caffè."]]}, "9": {"segs": [["neutral", "Dai, ti manca il gelato?"]]}, "10": {"segs": [["neutral", "No, a me piace questo... ma è finito!"]]}}}
+{
+ "ep": "sense_L7-talk",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Ti piace questo gelato?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Sì, mi piace tanto."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "A me piacciono le fragole."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "A Luca manca Roma?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Boh, mi manca lui."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Ti piace il bar di Marco?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Sì, e a Marco piaci tu."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Figurati, mi piace solo il caffè."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Dai, ti manca il gelato?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "No, a me piace questo... ma è finito!"
+    ]
+   ]
+  }
+ }
+}
