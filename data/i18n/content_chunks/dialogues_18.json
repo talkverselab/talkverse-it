@@ -1,5 +1,9 @@
 [
 {
+"ko": "te l'avrei detto = 말했을 거야(조건법 과거)",
+"it": "Te l'avrei detto stasera. Volevo fartela conoscere."
+},
+{
 "ko": "아. 그러니까 거짓말 아니었구나. 진짜 사촌이었네.",
 "it": "Ah. Quindi non mentivi. Era davvero tua cugina."
 },
@@ -976,10 +980,6 @@
 },
 {
 "ko": "두고 봐요, 여기 다들 조용해요. 5층 아저씨만 빼고요.",
-"it": "Vedrà, qui siamo tutti tranquilli. A parte il signore del quarto."
-},
-{
-"ko": "a parte = ~만 빼고",
 "it": "Vedrà, qui siamo tutti tranquilli. A parte il signore del quarto."
 }
 ]

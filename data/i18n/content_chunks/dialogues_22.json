@@ -1,5 +1,9 @@
 [
 {
+"ko": "il biglietto = 표",
+"it": "Buonasera, il biglietto per favore."
+},
+{
 "ko": "안녕하세요, 표 좀 보여 주세요.",
 "it": "Buonasera, il biglietto per favore."
 },
@@ -828,10 +832,6 @@
 {
 "ko": "괜찮아? 잠깐 앉을래?",
 "it": "Stai bene? Vuoi sederti un attimo?"
-},
-{
-"ko": "stanco / a = 피곤한",
-"it": "Sì, ma mi sento stanco oggi."
 },
 {
 "ko": "응, 근데 오늘 피곤해.",

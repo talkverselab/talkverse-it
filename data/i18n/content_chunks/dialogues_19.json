@@ -1,5 +1,9 @@
 [
 {
+"ko": "a parte = ~만 빼고",
+"it": "Vedrà, qui siamo tutti tranquilli. A parte il signore del quarto."
+},
+{
 "ko": "왜요? 5층 아저씨가 뭘 하시는데요?",
 "it": "Perché? Che cosa fa il signore del quarto?"
 },
@@ -978,9 +982,5 @@
 {
 "ko": "nobile = 귀족의",
 "it": "Davvero? Allora la Sua è una famiglia nobile!"
-},
-{
-"ko": "귀족? 아이고, 아니에요! 어릴 땐 찢어지게 가난했어요.",
-"it": "Nobile? Ma no! Da bambini vivevamo in miseria."
 }
 ]

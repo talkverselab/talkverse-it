@@ -1,5 +1,9 @@
 [
 {
+"ko": "기차를 느긋하게 놓치는 법이요.",
+"it": "A perdere il treno con calma."
+},
+{
 "ko": "con calma = 느긋하게",
 "it": "A perdere il treno con calma."
 },
@@ -975,10 +979,6 @@
 },
 {
 "ko": "너는? 어떻게 됐어?",
-"it": "E tu? Com'è andata?"
-},
-{
-"ko": "com'è andata = 어떻게 됐어",
 "it": "E tu? Com'è andata?"
 }
 ]

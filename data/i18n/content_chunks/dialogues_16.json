@@ -1,5 +1,9 @@
 [
 {
+"ko": "열이 삼십팔 도야. 목도 엄청 말라.",
+"it": "Ho trentotto gradi di febbre. E una sete terribile."
+},
+{
 "ko": "febbre = 열, sete = 목마름",
 "it": "Ho trentotto gradi di febbre. E una sete terribile."
 },
@@ -973,10 +977,6 @@
 },
 {
 "ko": "마르코, 일요일에 친구들 와. 저녁 어디 데려가지?",
-"it": "Marco, domenica vengono degli amici. Dove li porto a cena?"
-},
-{
-"ko": "li porto = 그들을 데려가다",
 "it": "Marco, domenica vengono degli amici. Dove li porto a cena?"
 }
 ]

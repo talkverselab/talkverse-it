@@ -1,5 +1,9 @@
 [
 {
+"ko": "li porto = 그들을 데려가다",
+"it": "Marco, domenica vengono degli amici. Dove li porto a cena?"
+},
+{
 "ko": "글쎄. 유명한 데 갈래, 맛있는 데 갈래?",
 "it": "Dipende. Volete un posto famoso o un posto buono?"
 },
@@ -977,10 +981,6 @@
 },
 {
 "ko": "오늘 저녁에 말하려고 했지. 너한테 소개해 주고 싶었어.",
-"it": "Te l'avrei detto stasera. Volevo fartela conoscere."
-},
-{
-"ko": "te l'avrei detto = 말했을 거야(조건법 과거)",
 "it": "Te l'avrei detto stasera. Volevo fartela conoscere."
 }
 ]

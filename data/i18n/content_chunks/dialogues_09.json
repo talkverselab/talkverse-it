@@ -231,6 +231,10 @@
 "it": "Mamma mia. Ma dai, è solo gelato 🙄"
 },
 {
+"ko": "era = 였어",
+"it": "Ahah, ma era il mio preferito 😂"
+},
+{
 "ko": "아하, 근데 내가 제일 좋아하는 거였어 😂",
 "it": "Ahah, ma era il mio preferito 😂"
 },
@@ -972,10 +976,6 @@
 },
 {
 "ko": "오래된 램프예요. 아직 불이 들어와요, 보세요!",
-"it": "È una vecchia lampada. Si accende ancora, guardi!"
-},
-{
-"ko": "lampada = 램프",
 "it": "È una vecchia lampada. Si accende ancora, guardi!"
 }
 ]

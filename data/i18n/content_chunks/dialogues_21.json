@@ -1,5 +1,9 @@
 [
 {
+"ko": "알았어. 그러니까, 우리 동네가 바뀌고 있어, 그것도 빠르게.",
+"it": "Ok. Allora, la nostra zona sta cambiando, e in fretta."
+},
+{
 "ko": "in fretta = 빠르게",
 "it": "Ok. Allora, la nostra zona sta cambiando, e in fretta."
 },
@@ -976,9 +980,5 @@
 },
 {
 "ko": "밤 기차. 내가 깜빡 잠든 사이 내릴 역을 지나쳤고, 차장이 표를 검사하러 온다. 옆자리 마르코는 태연하다"
-},
-{
-"ko": "il biglietto = 표",
-"it": "Buonasera, il biglietto per favore."
 }
 ]

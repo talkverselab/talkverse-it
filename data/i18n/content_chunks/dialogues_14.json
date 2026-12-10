@@ -1,5 +1,9 @@
 [
 {
+"ko": "il problema sei tu = 문제는 너야",
+"it": "La chitarra va bene, il problema sei tu."
+},
+{
 "ko": "알아. 손가락이 아직도 아파.",
 "it": "Lo so. Le dita mi fanno ancora male."
 },
@@ -980,8 +984,5 @@
 {
 "ko": "intanto = 그동안",
 "it": "Sì, certo. Io intanto preparo la cena. Sarà lunga."
-},
-{
-"ko": "젤라토 가게에서 키아라를 소개받다"
 }
 ]

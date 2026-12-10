@@ -1,5 +1,9 @@
 [
 {
+"ko": "그래서 이거 가져왔어. 네가 제일 좋아하는 디저트.",
+"it": "Per questo ti ho portato questi. I tuoi dolci preferiti."
+},
+{
 "ko": "preferito = 제일 좋아하는",
 "it": "Per questo ti ho portato questi. I tuoi dolci preferiti."
 },
@@ -974,9 +978,5 @@
 {
 "ko": "le = 그 아이에게",
 "it": "E Lei cosa le ha insegnato?"
-},
-{
-"ko": "기차를 느긋하게 놓치는 법이요.",
-"it": "A perdere il treno con calma."
 }
 ]

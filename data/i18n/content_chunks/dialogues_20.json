@@ -1,5 +1,9 @@
 [
 {
+"ko": "귀족? 아이고, 아니에요! 어릴 땐 찢어지게 가난했어요.",
+"it": "Nobile? Ma no! Da bambini vivevamo in miseria."
+},
+{
 "ko": "miseria = 가난, 비참함",
 "it": "Nobile? Ma no! Da bambini vivevamo in miseria."
 },
@@ -978,9 +982,5 @@
 {
 "ko": "immagina di = ~한다고 상상해",
 "it": "Respira. Immagina di raccontarlo a me, al bar."
-},
-{
-"ko": "알았어. 그러니까, 우리 동네가 바뀌고 있어, 그것도 빠르게.",
-"it": "Ok. Allora, la nostra zona sta cambiando, e in fretta."
 }
 ]

@@ -1,5 +1,9 @@
 [
 {
+"ko": "lampada = 램프",
+"it": "È una vecchia lampada. Si accende ancora, guardi!"
+},
+{
 "ko": "예쁘네요! 그럼 이 시계는 진짜 금이에요?",
 "it": "Bella! E questo orologio è d'oro vero?"
 },
@@ -977,9 +981,5 @@
 {
 "ko": "far piangere = 울게 하다",
 "it": "Mi hai fatto piangere, sai?"
-},
-{
-"ko": "그래서 이거 가져왔어. 네가 제일 좋아하는 디저트.",
-"it": "Per questo ti ho portato questi. I tuoi dolci preferiti."
 }
 ]

@@ -1,5 +1,9 @@
 [
 {
+"ko": "com'è andata = 어떻게 됐어",
+"it": "E tu? Com'è andata?"
+},
+{
 "ko": "나? 18점. 딱 통과할 만큼.",
 "it": "Io? Diciotto. Basta per passare."
 },
@@ -976,10 +980,6 @@
 },
 {
 "ko": "기타는 문제없어, 문제는 너야.",
-"it": "La chitarra va bene, il problema sei tu."
-},
-{
-"ko": "il problema sei tu = 문제는 너야",
 "it": "La chitarra va bene, il problema sei tu."
 }
 ]
