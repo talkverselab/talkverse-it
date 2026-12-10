@@ -1,0 +1,142 @@
+{
+ "ep": "l3_p3_06",
+ "cast": {
+  "B": "chiara"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Attento, attento! Quel quadro l'ho fatto io!"
+    ]
+   ],
+   "f": {
+    "text": "Attenta, attenta! Quel quadro l'ho fatto io!",
+    "rd": "아뗀따, 아뗀따! 꿸 꽈드로 로 파또 이오!",
+    "ko": "조심, 조심! 그 그림 내가 그린 거야!",
+    "segs": [
+     [
+      "worried",
+      "Attenta, attenta! Quel quadro l'ho fatto io!"
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "È più grande di me, Chiara! Cosa c'è dentro?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Solo colori e tanto amore."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Quanti piani mancano? Non sento più le braccia."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Solo due. Dai, ci siamo quasi!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Hai detto la stessa cosa al primo piano."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Lo so, ma volevo darti un po' di speranza."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "Perché non hai preso un appartamento con l'ascensore?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Perché questo ha una luce incredibile. Vedrai!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Vedrò, se arrivo vivo. Dove lo metto?"
+    ]
+   ],
+   "f": {
+    "text": "Vedrò, se arrivo viva. Dove lo metto?",
+    "rd": "베드로, 쎄 아리보 비바. 도베 로 메또?",
+    "ko": "볼게, 살아서 도착하면. 어디 둘까?",
+    "segs": [
+     [
+      "amused",
+      "Vedrò, se arrivo viva. Dove lo metto?"
+     ]
+    ]
+   }
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Lì, accanto alla finestra. No, un po' più a sinistra."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Così? Guarda che se lo sposto ancora, lo lascio cadere."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "excited",
+     "Perfetto così! Stasera la cena la offro io."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Ci sto. Ma il resto lo portano gli altri."
+    ]
+   ]
+  }
+ }
+}

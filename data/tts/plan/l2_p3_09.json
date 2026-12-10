@@ -1,0 +1,126 @@
+{
+ "ep": "l2_p3_09",
+ "cast": {
+  "B": "luca"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "{name}, stasera vuoi giocare con noi a calcetto?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Io? In campo sono assolutamente inutile."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Ma va'! Ci manca uno, dai."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Va bene. Ma chi è il capitano?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "Io, chiaro. Tu pensi a difendere, io ad attaccare."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Ho paura di colpire la palla con la faccia."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Meglio! Così fai paura ai nemici."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Sono grossi, gli altri?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Un po'. Ma è solo un gioco, tranquillo."
+    ]
+   ],
+   "f": {
+    "text": "Un po'. Ma è solo un gioco, tranquilla.",
+    "rd": "운 뽀. 마 에 쏠로 운 조꼬, 트란뀔라.",
+    "ko": "좀. 근데 그냥 게임이잖아, 걱정 마.",
+    "segs": [
+     [
+      "gentle",
+      "Un po'. Ma è solo un gioco, tranquilla."
+     ]
+    ]
+   }
+  },
+  "10": {
+   "segs": [
+    [
+     "sad",
+     "L'ultima volta sono tornato a casa a pezzi."
+    ]
+   ],
+   "f": {
+    "text": "L'ultima volta sono tornata a casa a pezzi.",
+    "rd": "룰띠마 볼따 쏘노 또르나따 아 까자 아 뻬찌.",
+    "ko": "지난번엔 완전 녹초가 돼서 집에 왔단 말이야.",
+    "segs": [
+     [
+      "sad",
+      "L'ultima volta sono tornata a casa a pezzi."
+     ]
+    ]
+   }
+  },
+  "11": {
+   "segs": [
+    [
+     "shout",
+     "Non ti buttare giù prima di cominciare!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Ok. Il tempo di togliermi le scarpe buone."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "ep": "l1_p4_03",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "{name}, ti va un film questa sera?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Sì, dai! Che film?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Una storia d'amore. Molto bella."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Ancora una storia d'amore?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Dai, ti piacerà, vedrai."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Va bene. A che ora?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Alle nove. Ci vediamo lì?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Ok. Prendo io i posti."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Bravo! E io porto qualcosa da mangiare."
+    ]
+   ],
+   "f": {
+    "text": "Brava! E io porto qualcosa da mangiare.",
+    "rd": "브라바! 에 이오 뽀르또 꽐꼬자 다 만쟈레.",
+    "ko": "좋아! 난 먹을 거 가져갈게.",
+    "segs": [
+     [
+      "excited",
+      "Brava! E io porto qualcosa da mangiare."
+     ]
+    ]
+   }
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Però se piangi, non ti conosco."
+    ]
+   ]
+  }
+ }
+}

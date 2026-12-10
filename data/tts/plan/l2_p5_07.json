@@ -1,0 +1,137 @@
+{
+ "ep": "l2_p5_07",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Buongiorno a tutti. {name}? È presente?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Presente! Scusi, sono arrivato adesso."
+    ]
+   ],
+   "f": {
+    "text": "Presente! Scusi, sono arrivata adesso.",
+    "rd": "프레젠떼! 스꾸지, 쏘노 아리바따 아데쏘.",
+    "ko": "네, 왔어요! 죄송해요, 방금 도착했어요.",
+    "segs": [
+     [
+      "flustered",
+      "Presente! Scusi, sono arrivata adesso."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Si sieda. Oggi dobbiamo ripetere il passato."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Scusi, su questo ho ancora un dubbio."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Dica pure. La maggior parte sbaglia qui."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Si dice «ho salito» o «sono salito»?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "polite",
+     "Tutti e due. Mi fa un esempio?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "stiff",
+     "«Ieri sono salito al terzo piano.»"
+    ]
+   ],
+   "f": {
+    "text": "«Ieri sono salita al terzo piano.»",
+    "rd": "\"이에리 쏘노 쌀리따 알 떼르쪼 삐아노.\"",
+    "ko": "「어제 3층에 올라갔어요.」",
+    "segs": [
+     [
+      "stiff",
+      "«Ieri sono salita al terzo piano.»"
+     ]
+    ]
+   }
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Giusto! Vede che è capace?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Un miracolo. Di solito faccio solo errori."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Gli errori servono. Continui così, senza paura."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Grazie. Domani però arrivo per primo!"
+    ]
+   ],
+   "f": {
+    "text": "Grazie. Domani però arrivo per prima!",
+    "rd": "그라찌에. 도마니 뻬로 아리보 뻬르 프리마!",
+    "ko": "감사합니다. 근데 내일은 제가 일등으로 올게요!",
+    "segs": [
+     [
+      "cheerful",
+      "Grazie. Domani però arrivo per prima!"
+     ]
+    ]
+   }
+  }
+ }
+}

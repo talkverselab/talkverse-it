@@ -1,0 +1,113 @@
+{
+ "ep": "l1_p1_07",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "{name}! Ma sei tu?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Giulia! Quanto tempo!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Sei sparito! Dove sei stato?"
+    ]
+   ],
+   "f": {
+    "text": "Sei sparita! Dove sei stata?",
+    "rd": "쎄이 스빠리따! 도베 쎄이 스따따?",
+    "ko": "너 사라졌었잖아! 어디 있었어?",
+    "segs": [
+     [
+      "teasing",
+      "Sei sparita! Dove sei stata?"
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "A casa. Lavoro, lavoro e lavoro."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Si vede. Sei un po' stanco."
+    ]
+   ],
+   "f": {
+    "text": "Si vede. Sei un po' stanca.",
+    "rd": "씨 베데. 쎄이 운 뽀 스딴까.",
+    "ko": "티 나. 좀 피곤해 보여.",
+    "segs": [
+     [
+      "teasing",
+      "Si vede. Sei un po' stanca."
+     ]
+    ]
+   }
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Grazie, eh! Tu invece stai bene."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Lo so. Allora, beviamo qualcosa?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Adesso? Va bene, ma pago io."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Ah, sei cambiato davvero!"
+    ]
+   ],
+   "f": {
+    "text": "Ah, sei cambiata davvero!",
+    "rd": "아, 쎄이 깜비아따 다베로!",
+    "ko": "와, 너 진짜 변했다!",
+    "segs": [
+     [
+      "teasing",
+      "Ah, sei cambiata davvero!"
+     ]
+    ]
+   }
+  }
+ }
+}

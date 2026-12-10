@@ -1,0 +1,142 @@
+{
+ "ep": "l3_p6_05",
+ "cast": {
+  "B": "marco"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Marco, domenica vengono degli amici. Dove li porto a cena?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Dipende. Volete un posto famoso o un posto buono?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Perché, non è la stessa cosa?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Quasi mai. I posti famosi sono pieni di stranieri."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Ehm, Marco, anch'io sono straniero."
+    ]
+   ],
+   "f": {
+    "text": "Ehm, Marco, anch'io sono straniera.",
+    "rd": "엠, 마르꼬, 안끼오 쏘노 스트라니에라.",
+    "ko": "저기, 마르코, 나도 외국인이거든.",
+    "segs": [
+     [
+      "amused",
+      "Ehm, Marco, anch'io sono straniera."
+     ]
+    ]
+   }
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Tu no, tu ormai sei di qui. Bevi il caffè in piedi."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Grazie! Allora, dove andrei io, da italiano?"
+    ]
+   ],
+   "f": {
+    "text": "Grazie! Allora, dove andrei io, da italiana?",
+    "rd": "그라찌에! 알로라, 도베 안드레이 이오, 다 이딸리아나?",
+    "ko": "고마워! 그럼 이탈리아 사람이라면 어디 갈까?",
+    "segs": [
+     [
+      "cheerful",
+      "Grazie! Allora, dove andrei io, da italiana?"
+     ]
+    ]
+   }
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "C'è una trattoria dietro la stazione. Piccola, ma straordinaria."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Dietro la stazione? Non è una zona un po' brutta?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Di sera è tranquilla. E la carne è la migliore della città."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Devo prenotare? Saremo in sei."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Ci telefono io. È di mio cugino."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Ah, ecco perché è la migliore della città!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Anche. Ma digli che ti mando io, eh."
+    ]
+   ]
+  }
+ }
+}

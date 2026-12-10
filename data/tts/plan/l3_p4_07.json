@@ -1,0 +1,123 @@
+{
+ "ep": "l3_p4_07",
+ "cast": {
+  "B": "chiara"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Hai visto l'ultimo episodio? Io non ho dormito!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Non ancora! Sono rimasto al cadavere nel fiume."
+    ]
+   ],
+   "f": {
+    "text": "Non ancora! Sono rimasta al cadavere nel fiume.",
+    "rd": "논 안꼬라! 쏘노 리마스따 알 까다베레 넬 피우메.",
+    "ko": "아직! 강에서 시체 나온 데까지 봤어.",
+    "segs": [
+     [
+      "flustered",
+      "Non ancora! Sono rimasta al cadavere nel fiume."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Ah, allora non sai ancora chi è la vittima!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shout",
+     "Non dirmelo! So solo che è un omicidio."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Il tenente accusa il marito, ma lui è innocente."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Lo sapevo! E il testimone dov'è finito?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "È fuggito in un altro paese. Aveva paura di parlare."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Quindi il marito finirà in prigione per niente?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "C'è il processo. Se nessuno confessa, va in carcere."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "annoyed",
+     "Ma questa non è giustizia! Io andrei a denunciare quel tenente."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Aspetta, il bello deve ancora venire."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Basta, non dirmi altro! Stasera ne guardo tre."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Allora vengo da te. Il dolce lo porto io!"
+    ]
+   ]
+  }
+ }
+}

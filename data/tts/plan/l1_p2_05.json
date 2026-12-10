@@ -1,0 +1,121 @@
+{
+ "ep": "l1_p2_05",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Dove sei stato ieri sera?"
+    ]
+   ],
+   "f": {
+    "text": "Dove sei stata ieri sera?",
+    "rd": "도베 쎄이 스따따 이에리 쎄라?",
+    "ko": "어젯밤에 어디 있었어?",
+    "segs": [
+     [
+      "annoyed",
+      "Dove sei stata ieri sera?"
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "A casa. Sono andato a letto presto."
+    ]
+   ],
+   "f": {
+    "text": "A casa. Sono andata a letto presto.",
+    "rd": "아 까자. 쏘노 안다따 아 레또 프레스또.",
+    "ko": "집에. 일찍 잤어.",
+    "segs": [
+     [
+      "flustered",
+      "A casa. Sono andata a letto presto."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "E non mi scrivi niente?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Ero troppo stanco, davvero."
+    ]
+   ],
+   "f": {
+    "text": "Ero troppo stanca, davvero.",
+    "rd": "에로 트로뽀 스딴까, 다베로.",
+    "ko": "너무 피곤했어, 진짜로.",
+    "segs": [
+     [
+      "sad",
+      "Ero troppo stanca, davvero."
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Io ti ho aspettato tutta la sera!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Lo so, mi dispiace tanto."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "Non è la prima volta, eh."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Hai ragione. Non succede più."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "Va be'. Vediamo."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Domani ti porto a mangiare fuori?"
+    ]
+   ]
+  }
+ }
+}

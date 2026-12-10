@@ -1,0 +1,142 @@
+{
+ "ep": "l3_p2_02",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "teasing",
+     "Pronto? Ti ho svegliato? Sono già le dieci, eh."
+    ]
+   ],
+   "f": {
+    "text": "Pronto? Ti ho svegliata? Sono già le dieci, eh.",
+    "rd": "프론또? 띠 오 스벨리아따? 쏘노 쟈 레 디에치, 에.",
+    "ko": "여보세요? 내가 깨웠어? 벌써 열 시거든.",
+    "segs": [
+     [
+      "teasing",
+      "Pronto? Ti ho svegliata? Sono già le dieci, eh."
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "No, no... cioè, sì. Mi sono appena svegliato."
+    ]
+   ],
+   "f": {
+    "text": "No, no... cioè, sì. Mi sono appena svegliata.",
+    "rd": "노, 노... 쵸에, 씨. 미 쏘노 아뻬나 스벨리아따.",
+    "ko": "아니, 아니... 아니 사실, 응. 방금 일어났어.",
+    "segs": [
+     [
+      "flustered",
+      "No, no... cioè, sì. Mi sono appena svegliata."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "È stata una serata bellissima. Mi sono divertita un sacco."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Anch'io. Però il ballo in piazza... mi vergogno ancora."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Perché? Ballavi benissimo. Più o meno."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Ti ho pestato i piedi tre volte."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Quattro. Ma chi le conta?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Senti, ti andrebbe di rivederci questa settimana?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Dipende. Che cosa hai in mente?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Un pomeriggio in campagna. Porto io da mangiare."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Porti tu da mangiare? Devo fidarmi?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Comprerò tutto al negozio sotto casa. Più sicuro."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Ecco, così mi piaci. Allora ci sentiamo stasera?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Va bene. E stavolta niente ballo, promesso."
+    ]
+   ]
+  }
+ }
+}

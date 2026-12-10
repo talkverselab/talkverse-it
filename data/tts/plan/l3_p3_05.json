@@ -1,0 +1,131 @@
+{
+ "ep": "l3_p3_05",
+ "cast": {
+  "B": "luca"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "{name}, ti devo parlare. È una cosa seria."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "Oh no. Cos'hai rotto stavolta?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Niente. Mi servirebbero cento euro. Fino alla fine del mese."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Cento euro? Il mese scorso me ne hai chiesti cinquanta."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "E te li ho ridati! Quasi tutti."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Quasi. Me ne devi ancora venti, Luca."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Va bene, allora il mio debito diventa centoventi. Facile."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Ma a cosa ti servono, scusa?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "C'è un motore usato per la mia moto. Un'occasione!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Un altro motore? E quello vecchio?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "sad",
+     "Quello vecchio è morto. Riposi in pace."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Va bene, te li do. Ma stavolta scrivo tutto."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "excited",
+     "Sei un amico vero. Ti porterò a fare un giro."
+    ]
+   ],
+   "f": {
+    "text": "Sei un'amica vera. Ti porterò a fare un giro.",
+    "rd": "쎄이 우나미까 베라. 띠 뽀르떼로 아 파레 운 지로.",
+    "ko": "넌 진짜 친구야. 한 바퀴 태워 줄게.",
+    "segs": [
+     [
+      "excited",
+      "Sei un'amica vera. Ti porterò a fare un giro."
+     ]
+    ]
+   }
+  },
+  "14": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Sulla moto con il motore usato? No, grazie."
+    ]
+   ]
+  }
+ }
+}

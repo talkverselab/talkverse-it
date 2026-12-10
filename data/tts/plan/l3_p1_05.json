@@ -1,0 +1,143 @@
+{
+ "ep": "l3_p1_05",
+ "cast": {
+  "B": "chiara",
+  "C": "marco"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "{name}! Sei venuto! Entra, entra, siamo tutti di là."
+    ]
+   ],
+   "f": {
+    "text": "{name}! Sei venuta! Entra, entra, siamo tutti di là.",
+    "rd": "{name}! 쎄이 베누따! 엔트라, 엔트라, 씨아모 뚜띠 디 라.",
+    "ko": "{name}! 왔구나! 들어와, 들어와, 다들 저쪽에 있어.",
+    "segs": [
+     [
+      "excited",
+      "{name}! Sei venuta! Entra, entra, siamo tutti di là."
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Tanti auguri, Chiara! Questo è per te."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Ma non dovevi! Che cos'è? Lo apro subito."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Niente di speciale. Sono colori per la tua arte."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Che carini! Ah, ti presento mio cugino Paolo."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Piacere. Tu sei l'amico di Giulia, vero?"
+    ]
+   ],
+   "f": {
+    "text": "Piacere. Tu sei l'amica di Giulia, vero?",
+    "rd": "삐아체레. 뚜 쎄이 라미까 디 줄리아, 베로?",
+    "ko": "반가워. 네가 줄리아 친구구나, 맞지?",
+    "segs": [
+     [
+      "cheerful",
+      "Piacere. Tu sei l'amica di Giulia, vero?"
+     ]
+    ]
+   }
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Sì, esatto. Ma come fai a saperlo?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Chiara parla solo di te e di gelato."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Non è vero! Ogni tanto parlo anche d'arte."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "E tu cosa fai, Paolo? Studi anche tu?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "No, faccio l'ingegnere. Costruisco case, niente di speciale."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Ma è interessante! Dev'essere un mestiere difficile."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Più facile che capire mia cugina, credimi."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Ehi, vi ho sentito! Andate a prendere da bere, va'."
+    ]
+   ]
+  }
+ }
+}

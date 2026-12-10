@@ -1,0 +1,120 @@
+{
+ "ep": "l3_p4_05",
+ "cast": {
+  "B": "marco"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Domenica chiudo il bar. Me ne vado in montagna."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "In montagna? Che bello! Posso venire anch'io?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Dipende. Ce la fai a camminare sei ore?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Sei ore? Ehm, certamente, se ci fermiamo spesso."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Ci fermiamo una volta sola, a metà strada."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Una volta sola? Non respirerò più, te lo dico."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Su, l'aria fresca ti farà bene. Ti abituerai."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Va bene. Cosa devo portare? Ho solo scarpe da città."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Allora ti do le mie. Che numero porti?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "Quarantadue. Ma le tue saranno troppo grandi."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Metterai due paia di calze. Problema risolto."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Va bene. A che ora ci vediamo, allora?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Alle sei, alla stazione. E non arrivare in ritardo."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Alle sei di domenica? Ci penserò stanotte."
+    ]
+   ]
+  }
+ }
+}

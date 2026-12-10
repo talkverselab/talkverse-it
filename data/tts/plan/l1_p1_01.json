@@ -1,0 +1,113 @@
+{
+ "ep": "l1_p1_01",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Buongiorno! Lei è nuovo qui?"
+    ]
+   ],
+   "f": {
+    "text": "Buongiorno! Lei è nuova qui?",
+    "rd": "부온조르노! 레이 에 누오바 뀌?",
+    "ko": "안녕하세요! 여기 새로 오셨어요?",
+    "segs": [
+     [
+      "cheerful",
+      "Buongiorno! Lei è nuova qui?"
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Sì, sono arrivato due giorni fa."
+    ]
+   ],
+   "f": {
+    "text": "Sì, sono arrivata due giorni fa.",
+    "rd": "씨, 쏘노 아리바따 두에 조르니 파.",
+    "ko": "네, 이틀 전에 왔어요.",
+    "segs": [
+     [
+      "polite",
+      "Sì, sono arrivata due giorni fa."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Che piacere! Io sto qui sotto."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Piacere, sono {name}. E Lei?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Bruni. Ma mi chiami pure Anna."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "polite",
+     "Senta, dove si mangia bene qui?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Da Franco, qui sotto. Si mangia da Dio!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Davvero? Allora ci vado stasera."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Bravo! Gli dica che La mando io!"
+    ]
+   ],
+   "f": {
+    "text": "Brava! Gli dica che La mando io!",
+    "rd": "브라바! 리 디까 께 라 만도 이오!",
+    "ko": "좋아요! 제가 보냈다고 하세요!",
+    "segs": [
+     [
+      "teasing",
+      "Brava! Gli dica che La mando io!"
+     ]
+    ]
+   }
+  }
+ }
+}

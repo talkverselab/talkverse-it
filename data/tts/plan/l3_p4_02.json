@@ -1,0 +1,116 @@
+{
+ "ep": "l3_p4_02",
+ "cast": {
+  "B": "luca"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shout",
+     "Ma dai! Era fallo! L'hai visto anche tu, no?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Ho visto solo te che urlavi alla televisione."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Perché l'arbitro non vede niente! È incredibile."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Calmati, Luca. È solo il primo tempo."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Lo so, ma se perdiamo stasera, la squadra è finita."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Non esagerare, mancano ancora dieci partite."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Guarda, guarda! Corre da solo verso la porta!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Vai! Tira!"
+    ],
+    [
+     "sad",
+     "Ma no, l'ha tirata in cielo!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "sad",
+     "Non ci posso credere. Me lo sentivo."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Scommettiamo? Finirà uno a zero per loro."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "annoyed",
+     "Ma da che parte stai, scusa?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Dalla parte della pizza. È arrivata, apro io."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Almeno lei non mi farà soffrire. Prendi due bicchieri."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "ep": "l2_p6_01",
+ "cast": {
+  "B": "chiara"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Buongiorno! Posso aiutarla?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Sì, grazie. Ha queste scarpe in nero?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Certo. Che numero porta?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Di solito il quarantadue."
+    ]
+   ],
+   "f": {
+    "text": "Di solito il trentotto.",
+    "rd": "디 쏠리또 일 트렌또또.",
+    "ko": "보통 38이요.",
+    "segs": [
+     [
+      "neutral",
+      "Di solito il trentotto."
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Ecco qua. Provi pure."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Mmm... mi fanno male ai piedi."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "polite",
+     "Allora provi il quarantatré."
+    ]
+   ],
+   "f": {
+    "text": "Allora provi il trentanove.",
+    "rd": "알로라 프로비 일 트렌따노베.",
+    "ko": "그럼 39 신어 보세요.",
+    "segs": [
+     [
+      "polite",
+      "Allora provi il trentanove."
+     ]
+    ]
+   }
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Ah, queste sì! Sembrano fatte per me."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Le stanno benissimo."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Perfetto. Quanto costano?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "stiff",
+     "Centonovanta euro."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "Centonovanta?!"
+    ],
+    [
+     "flustered",
+     " Ehm... forse erano meglio le altre."
+    ]
+   ]
+  }
+ }
+}

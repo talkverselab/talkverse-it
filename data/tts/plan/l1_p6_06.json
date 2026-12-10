@@ -1,0 +1,91 @@
+{
+ "ep": "l1_p6_06",
+ "cast": {
+  "B": "marco"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Buonasera! Cosa le porto?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "shy",
+     "Non lo so. Cosa mi consiglia?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Oggi la pasta della casa. È buona davvero."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Va bene, prendo quella."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "E da bere?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "polite",
+     "Solo acqua, per favore."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Solo acqua? È sicuro?"
+    ]
+   ],
+   "f": {
+    "text": "Solo acqua? È sicura?",
+    "rd": "쏠로 아꽈? 에 씨꾸라?",
+    "ko": "물만요? 정말요?",
+    "segs": [
+     [
+      "surprised",
+      "Solo acqua? È sicura?"
+     ]
+    ]
+   }
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Sì, sì. Domani lavoro presto."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Come vuole. Allora arriva subito."
+    ]
+   ]
+  }
+ }
+}

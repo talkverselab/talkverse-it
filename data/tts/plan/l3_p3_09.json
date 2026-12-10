@@ -1,0 +1,112 @@
+{
+ "ep": "l3_p3_09",
+ "cast": {
+  "B": "marco"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "teasing",
+     "Allora, {name}, vuoi scommettere? Stasera vinciamo noi."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Ci sto. Chi perde paga da bere a tutti."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Guarda il nostro numero dieci: gioca come un leone!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Sì, ma l'altro è una bestia. Guarda che corsa!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shout",
+     "No! Brutto fallo! Quell'arbitro è un idiota!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Calma! Mi sa che si è fatto male, il vostro dieci."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Maledetto fallo! Senza di lui sarà un inferno."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Al contrario: adesso tenteranno il tutto per tutto."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Dici? Aspetta... Gol! Te l'avevo detto!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Non ci credo. Avete ottenuto la vittoria all'ultimo minuto."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Ognuno ha il suo destino. Il tuo è pagare."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Va bene, va bene. Ma il conto lo dividiamo?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Neanche per sogno. Hai perso, paghi tu."
+    ]
+   ]
+  }
+ }
+}

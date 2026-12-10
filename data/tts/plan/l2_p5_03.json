@@ -1,0 +1,126 @@
+{
+ "ep": "l2_p5_03",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Finalmente! Che giornata! Sei stanco?"
+    ]
+   ],
+   "f": {
+    "text": "Finalmente! Che giornata! Sei stanca?",
+    "rd": "피날멘떼! 께 조르나따! 쎄이 스딴까?",
+    "ko": "드디어! 무슨 하루가 이래! 피곤해?",
+    "segs": [
+     [
+      "cheerful",
+      "Finalmente! Che giornata! Sei stanca?"
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Tantissimo. Non ne posso più."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Cos'è successo? Il solito capo?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Sì. Mi ha dato tre lavori in un'ora."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Mamma mia. E tu cosa gli hai detto?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Niente. Ho detto: \"Certo, capo!\""
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Bravo! Il re del coraggio!"
+    ]
+   ],
+   "f": {
+    "text": "Brava! La regina del coraggio!",
+    "rd": "브라바! 라 레지나 델 꼬라조!",
+    "ko": "잘했다! 용기의 여왕이네!",
+    "segs": [
+     [
+      "teasing",
+      "Brava! La regina del coraggio!"
+     ]
+    ]
+   }
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Dai, non prendermi in giro."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Scherzo. Questo giro lo pago io."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Davvero? Allora prendo la cosa più cara."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Ehi! Ho detto un giro, non una cena!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Va bene, va bene. Un'acqua e basta."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,131 @@
+{
+ "ep": "l3_p3_08",
+ "cast": {
+  "B": "luca"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Luca, ti disturbo? Ti ho portato qualcosa di caldo."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Entra pure. Sono malato, non mi alzo da ieri."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Si vede! Hai il naso rosso e la faccia bianca."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Ho trentotto gradi di febbre. E una sete terribile."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Bevi, allora. Hai chiamato il dottore?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Sì. Dice che non è una malattia grave."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Meno male. E quel dente che ti faceva male?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Me lo sono tolto tre giorni fa. Che settimana, eh?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Povero te! Almeno adesso smetterai di fumare."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Adesso non ne ho nemmeno voglia. Giuro."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Bravo. Senti, apro la finestra e pulisco un po'."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "worried",
+     "No, stai lontano! C'è il rischio di prenderla."
+    ]
+   ],
+   "f": {
+    "text": "No, stai lontana! C'è il rischio di prenderla.",
+    "rd": "노, 스따이 론따나! 체 일 리스끼오 디 프렌데를라.",
+    "ko": "아냐, 멀리 있어! 옮을 위험이 있어.",
+    "segs": [
+     [
+      "worried",
+      "No, stai lontana! C'è il rischio di prenderla."
+     ]
+    ]
+   }
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "Non importa. Vedrai che ti rimetterai presto."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Domenica sarò in forma: la pizza la offro io."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "ep": "l2_p1_02",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Scusi, è libero questo posto?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Sì, prego, si accomodi."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Grazie. Ha sentito? Il treno è in ritardo di trenta minuti."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Davvero? Mamma mia, ho un appuntamento alle cinque!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Tranquillo, questo treno arriva sempre tardi. Ormai è normale."
+    ]
+   ],
+   "f": {
+    "text": "Tranquilla, questo treno arriva sempre tardi. Ormai è normale.",
+    "rd": "트란뀔라, 꿰스또 트레노 아리바 쎔프레 따르디. 오르마이 에 노르말레.",
+    "ko": "걱정 마요, 이 기차는 늘 늦어요. 이젠 당연해요.",
+    "segs": [
+     [
+      "gentle",
+      "Tranquilla, questo treno arriva sempre tardi. Ormai è normale."
+     ]
+    ]
+   }
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Ah, quindi Lei lo prende spesso?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Ogni domenica, da dieci anni. Vado a trovare mia nipote."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Che bello! Quanti anni ha?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Sette. Mi ha insegnato a usare il cellulare."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "E Lei cosa le ha insegnato?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "A perdere il treno con calma."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Ottimo consiglio. Oggi lo seguo anch'io."
+    ]
+   ]
+  }
+ }
+}

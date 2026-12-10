@@ -1,0 +1,104 @@
+{
+ "ep": "l2_p4_07",
+ "cast": {
+  "B": "chiara"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Hai visto l'ultima puntata? Hanno scoperto l'assassino!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "shout",
+     "Ferma! Non l'ho ancora vista. Non dirmi nulla!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Va bene, va bene. Secondo te chi è stato?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Per me il ladro. Però è troppo facile."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Infatti. E la guardia della banca?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "No, lei era l'amante del direttore. Lo amava!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "E se il direttore l'ha tradita?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Giusto! E quel documento falso… non capisco più nulla!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Pensa al poliziotto. Non arresta mai nessuno… brutto segno!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Non ci credo! L'assassino è il poliziotto?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Io non ho detto nulla!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Brava, acqua in bocca! Stasera la guardo."
+    ]
+   ]
+  }
+ }
+}

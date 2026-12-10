@@ -1,0 +1,115 @@
+{
+ "ep": "l2_p2_09",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shout",
+     "Dai, ci dobbiamo sbrigare! I miei genitori aspettano."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Un attimo, non so come mi devo vestire."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Così va benissimo. Sei una bellezza!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Ho paura di fare qualche errore con i tuoi."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Evita solo il discorso sul calcio con papà."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Perché? È un tipo duro?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "No, ma su quello non ha pazienza."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Capito, niente calcio. E con tua madre?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Con lei non hai niente da temere."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Le dico che cucina meglio di qualsiasi ristorante?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Bravo. E quando beviamo, dici «Alla salute!»"
+    ]
+   ],
+   "f": {
+    "text": "Brava. E quando beviamo, dici «Alla salute!»",
+    "rd": "브라바. 에 꽌도 베비아모, 디치 \"알라 쌀루떼!\"",
+    "ko": "그렇지. 그리고 건배할 땐 「알라 살루테!」 하는 거야.",
+    "segs": [
+     [
+      "cheerful",
+      "Brava. E quando beviamo, dici «Alla salute!»"
+     ]
+    ]
+   }
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Per me è un onore. Ma che paura!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "ep": "l2_p6_07",
+ "cast": {
+  "B": "chiara"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Buonasera! Dentro oppure all'aperto?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "All'aperto, grazie. Posso sedermi lì in fondo?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Prego! Può sedere lì, si sta più comodi."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Grazie. Scusi, qui posso accendere una sigaretta?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "Mi dispiace, qui non è permesso."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Meglio così, voglio smettere! Cosa mi può raccomandare?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Tutto della nostra terra. Stasera c'è la carne di cavallo."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Cavallo?! No, grazie… povero animale!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Capisco. Allora desidera il pesce?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "polite",
+     "Né carne né pesce, stasera. Soltanto una pasta."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Benissimo. Una pasta semplice, senza alcun animale!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Perfetto. E al cavallo dica buonanotte da parte mia!"
+    ]
+   ]
+  }
+ }
+}

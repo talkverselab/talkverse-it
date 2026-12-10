@@ -1,0 +1,99 @@
+{
+ "ep": "l1_p5_01",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Allora, domani c'è l'esame?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Sì. E non so ancora niente!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Ma dai! Hai avuto un mese!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Lo so, lo so. Non dirmelo."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Vuoi una mano?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Davvero? Ti voglio bene!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Però niente telefono, eh!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Ok, ok. Lo metto via."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Bravo. Dai, al lavoro!"
+    ]
+   ],
+   "f": {
+    "text": "Brava. Dai, al lavoro!",
+    "rd": "브라바. 다이, 알 라보로!",
+    "ko": "잘했어. 자, 시작하자!",
+    "segs": [
+     [
+      "cheerful",
+      "Brava. Dai, al lavoro!"
+     ]
+    ]
+   }
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Già? Ancora un momento?"
+    ]
+   ]
+  }
+ }
+}

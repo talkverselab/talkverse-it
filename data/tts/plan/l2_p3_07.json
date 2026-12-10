@@ -1,0 +1,104 @@
+{
+ "ep": "l2_p3_07",
+ "cast": {
+  "B": "chiara"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "{name}, ho deciso: divento ricca!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Ah sì? Che intendi, scusa?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Vendo i miei disegni. Un milione l'uno!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Un milione? Di euro oppure di dollari?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Di dollari! Così posso guadagnare di più. Credo."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "E poi? Metti tutto in banca?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "No! Compro una villa e un cavallo bianco."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Un cavallo bianco? Ti manca solo il principe!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Giusto! Oppure un conte, va bene lo stesso."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "tsukkomi",
+     "In realtà quanti ne hai venduti?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Uno. A mia nonna. Per dieci euro."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Però mi piace il tuo spirito. Offri tu il gelato!"
+    ]
+   ]
+  }
+ }
+}

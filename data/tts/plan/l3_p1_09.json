@@ -1,0 +1,123 @@
+{
+ "ep": "l3_p1_09",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Venga, figliolo! È il mercatino di beneficenza della chiesa."
+    ]
+   ],
+   "f": {
+    "text": "Venga, figliola! È il mercatino di beneficenza della chiesa.",
+    "rd": "벵가, 필리올라! 에 일 메르까띠노 디 베네피첸짜 델라 끼에자.",
+    "ko": "이리 와요, 아가씨! 성당 자선 장터예요.",
+    "segs": [
+     [
+      "cheerful",
+      "Venga, figliola! È il mercatino di beneficenza della chiesa."
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Buongiorno! Che bella piazza. Lei è di qui?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Da sempre. Il mio babbo ha costruito mezza piazza."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Davvero? Allora la Sua è una famiglia nobile!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Nobile? Ma no! Da bambini vivevamo in miseria."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Però qui tutti La chiamano \"commendatore\"!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "È solo uno scherzo. Facevo il maestro: avevo in classe tutto il paese."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "E si ricorda ancora di tutti? Che memoria!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Per grazia di Dio, sì. Ci vuole fede, e un buon caffè."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "polite",
+     "Questi dolci li vende Lei? Ne prendo due."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Grazie! I soldi vanno sia alla chiesa sia al comune."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Allora ne prendo quattro. Tornerò anche l'anno prossimo!"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Ci conto! Chi viene qui una volta, torna: è destino."
+    ]
+   ]
+  }
+ }
+}

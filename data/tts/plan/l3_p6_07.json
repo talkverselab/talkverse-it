@@ -1,0 +1,120 @@
+{
+ "ep": "l3_p6_07",
+ "cast": {
+  "B": "chiara"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Ci siamo! Qui fanno il gelato più buono della città."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "Lo dici di ogni posto dove andiamo."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Non è vero! Questa volta è vero davvero."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Va bene, ti credo. Tu cosa prendi?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "Quattro gusti, naturalmente. Uno per ogni colore."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Quattro? Non stai esagerando un po'?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Esagerare con il gelato è impossibile. È una regola."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Io ne prendo due. Tu quale prenderesti?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Quello lì, accanto al bianco. Fidati, è straordinario."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Dio mio, è buonissimo! Che cos'è?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Non lo so. Non ho mai avuto il coraggio di chiederlo."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Ci vieni ogni giorno e non lo sai?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "È più bello così. Ne prendiamo un altro?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Facciamo a metà, se no domani mi sento male."
+    ]
+   ]
+  }
+ }
+}

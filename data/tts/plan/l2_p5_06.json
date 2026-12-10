@@ -1,0 +1,104 @@
+{
+ "ep": "l2_p5_06",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Permesso? Direttore, ha un minuto per me?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Certo, entri pure. Di che cosa si tratta?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "È una questione personale. Mi serve un giorno libero."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Capisco. È accaduto qualcosa di grave?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "No, nulla di grave. Ho una visita per la spalla."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Ah, bene. In generale la salute viene prima. Quando?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "polite",
+     "Venerdì mattina. È necessario un documento?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Basta firmare qui. È un Suo diritto."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "La ringrazio. Mi dispiace per l'incontro di venerdì."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Non importa. Si prenda cura della spalla!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "polite",
+     "Certo. In ogni caso lunedì posso riprendere il lavoro."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Bene. E mi raccomando: venerdì niente lavoro da casa!"
+    ]
+   ]
+  }
+ }
+}

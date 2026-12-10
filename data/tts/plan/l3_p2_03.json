@@ -1,0 +1,135 @@
+{
+ "ep": "l3_p2_03",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "Ieri ti ho visto in centro. Eri in buona compagnia."
+    ]
+   ],
+   "f": {
+    "text": "Ieri ti ho vista in centro. Eri in buona compagnia.",
+    "rd": "이에리 띠 오 비스따 인 첸트로. 에리 인 부오나 꼼빠냐.",
+    "ko": "어제 시내에서 너 봤어. 좋은 사람이랑 있더라.",
+    "segs": [
+     [
+      "stiff",
+      "Ieri ti ho vista in centro. Eri in buona compagnia."
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "In centro? Ah, sì! Ero con mia cugina."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Tua cugina. Certamente. E ti tiene sempre per mano?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Aspetta... Giulia, ma sei gelosa?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Io? Per niente. Ho piena fiducia in te."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Si chiama Sofia, è venuta da Milano per due giorni."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "sad",
+     "E perché non me l'hai detto?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Te l'avrei detto stasera. Volevo fartela conoscere."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Ah. Quindi non mentivi. Era davvero tua cugina."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Sì. E ti dirò di più: ha due figli e un marito."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Va bene, ho esagerato. Scusa, che figura."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Però mi piace quando sei gelosa. Sei carina."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Smettila."
+    ],
+    [
+     "cheerful",
+     "E comunque stasera la conosco, tua cugina."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "gentle",
+     "Ti piacerà. È simpatica, ma non quanto te."
+    ]
+   ]
+  }
+ }
+}

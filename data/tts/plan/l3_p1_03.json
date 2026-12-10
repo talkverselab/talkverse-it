@@ -1,0 +1,131 @@
+{
+ "ep": "l3_p1_03",
+ "cast": {
+  "B": "chiara"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Scusa, questo posto è libero? La nave è pienissima."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Sì, siediti pure. Vai anche tu sull'isola?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Sì, per tre giorni. È la mia prima volta."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Allora sei fortunato. È il posto più bello del mondo."
+    ]
+   ],
+   "f": {
+    "text": "Allora sei fortunata. È il posto più bello del mondo.",
+    "rd": "알로라 쎄이 포르뚜나따. 에 일 뽀스또 삐우 벨로 델 몬도.",
+    "ko": "그럼 운 좋은 거야. 세상에서 제일 예쁜 곳이거든.",
+    "segs": [
+     [
+      "cheerful",
+      "Allora sei fortunata. È il posto più bello del mondo."
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Lo dici perché ci sei nata?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Ma come hai fatto a capirlo? Mia nonna abita lì."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Parli dell'isola come di una persona."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Hai ragione. Ogni estate ci torno da lei."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Cosa mi consiglieresti di vedere in tre giorni?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "La zona del porto vecchio. E la sera, il teatro sul mare."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Un teatro sul mare? Sembra un sogno."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "C'è uno spettacolo domani. Se vuoi, ti ci porto."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Con piacere! Ma tua nonna non sarà gelosa?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Gelosa? Verrà con noi, figurati. Non se ne perde uno."
+    ]
+   ]
+  }
+ }
+}

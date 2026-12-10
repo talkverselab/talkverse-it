@@ -1,0 +1,142 @@
+{
+ "ep": "l3_p2_08",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Giulia, perché sospiri? È tutta la sera che sei strana."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Niente... Era solo una telefonata di lavoro."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Dai, non mentire. Ti conosco troppo bene."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Va bene, lo ammetto. Era il mio ex."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Il tuo ex? E che cosa voleva da te?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Si è sentito solo e mi ha chiamata. Tutto qui."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Capisco. Devo confessare che mi dà un po' fastidio."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Mi spiace... Però quando fai così sei carino!"
+    ]
+   ],
+   "f": {
+    "text": "Mi spiace... Però quando fai così sei carina!",
+    "rd": "미 스삐아체... 뻬로 꽌도 파이 꼬지 쎄이 까리나!",
+    "ko": "미안... 근데 너 그럴 때 귀여워!",
+    "segs": [
+     [
+      "teasing",
+      "Mi spiace... Però quando fai così sei carina!"
+     ]
+    ]
+   }
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "Non ridere. Sono preoccupato, tutto qui."
+    ]
+   ],
+   "f": {
+    "text": "Non ridere. Sono preoccupata, tutto qui.",
+    "rd": "논 리데레. 쏘노 프레오꾸빠따, 뚜또 뀌.",
+    "ko": "웃지 마. 걱정돼서 그래, 그게 다야.",
+    "segs": [
+     [
+      "stiff",
+      "Non ridere. Sono preoccupata, tutto qui."
+     ]
+    ]
+   }
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Senti, non siamo più legati. È una storia finita."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Sicura? Non hai nessun desiderio di rivederlo?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Nessuno. Stasera vorrei solo stare con te."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Allora spegni il telefono. Ti porto a cena fuori."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Volentieri! Ma il dolce lo dividiamo, eh."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "ep": "l1_p1_02",
+ "cast": {
+  "B": "marco"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "Ehi, {name}! Che ci fai qui?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Marco! Non ti ho riconosciuto!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Eh, fuori dal lavoro sono un altro uomo."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "È vero! E oggi non lavori?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "No, oggi non faccio niente."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Che bello! Io invece devo lavorare."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Dai, prendiamo qualcosa insieme?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Ok, ma oggi mi servi tu?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Neanche morto! Oggi paghi tu."
+    ]
+   ]
+  }
+ }
+}

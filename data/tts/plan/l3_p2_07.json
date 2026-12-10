@@ -1,0 +1,146 @@
+{
+ "ep": "l3_p2_07",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Domenica mia nonna fa il pranzo. Vuole conoscerti."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Tua nonna? Di già? Stiamo insieme da un mese!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Appunto. Per lei un mese è quasi un matrimonio."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Mamma mia. E cosa le porto? Fiori? Un dolce?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Niente dolci. Si offenderebbe, li fa sempre lei."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Allora dei fiori. E di cosa parleremo?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Di mangiare, soprattutto. E ti farà mille domande."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Così mi fai diventare nervoso."
+    ]
+   ],
+   "f": {
+    "text": "Così mi fai diventare nervosa.",
+    "rd": "꼬지 미 파이 디벤따레 네르보자.",
+    "ko": "그러니까 나 긴장되잖아.",
+    "segs": [
+     [
+      "worried",
+      "Così mi fai diventare nervosa."
+     ]
+    ]
+   }
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Tranquillo. Mangia due piatti e sei a posto."
+    ]
+   ],
+   "f": {
+    "text": "Tranquilla. Mangia due piatti e sei a posto.",
+    "rd": "트란뀔라. 만쟈 두에 삐아띠 에 쎄이 아 뽀스또.",
+    "ko": "걱정 마. 두 접시 먹으면 끝이야.",
+    "segs": [
+     [
+      "gentle",
+      "Tranquilla. Mangia due piatti e sei a posto."
+     ]
+    ]
+   }
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Due piatti? Ce la farò. Per te, questo e altro."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Che dolce."
+    ],
+    [
+     "teasing",
+     "Però ti avverto: ci saranno anche i miei cugini."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "worried",
+     "Quanti ne hai, di cugini?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Nove. E tutti vorranno sapere le tue intenzioni."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "flustered",
+     "Le mie intenzioni? Ma sono serie, naturalmente!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "ep": "l2_p2_02",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "flustered",
+     "Giulia! Scusa, scusa! Sono in ritardo, lo so."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "annoyed",
+     "Venti minuti, {name}. Ti ho aspettato qui da sola."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Lo so. Ho perso il treno e poi ho corso."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Infatti sei tutto rosso in faccia."
+    ]
+   ],
+   "f": {
+    "text": "Infatti sei tutta rossa in faccia.",
+    "rd": "인파띠 쎄이 뚜따 로싸 인 파챠.",
+    "ko": "그러게, 얼굴이 완전 빨개.",
+    "segs": [
+     [
+      "amused",
+      "Infatti sei tutta rossa in faccia."
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Non ridere! Guarda, ti ho portato un fiore."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Un fiore? E dove l'hai preso?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "L'ho comprato mentre correvo."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Correvi e compravi fiori? Sei matto."
+    ]
+   ],
+   "f": {
+    "text": "Correvi e compravi fiori? Sei matta.",
+    "rd": "꼬레비 에 꼼프라비 피오리? 쎄이 마따.",
+    "ko": "뛰면서 꽃을 샀다고? 너 미쳤구나.",
+    "segs": [
+     [
+      "teasing",
+      "Correvi e compravi fiori? Sei matta."
+     ]
+    ]
+   }
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Matto per te, forse."
+    ]
+   ],
+   "f": {
+    "text": "Matta per te, forse.",
+    "rd": "마따 뻬르 떼, 포르쎄.",
+    "ko": "너 때문에 미친 거겠지.",
+    "segs": [
+     [
+      "shy",
+      "Matta per te, forse."
+     ]
+    ]
+   }
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Mamma mia, che frase!"
+    ],
+    [
+     "gentle",
+     "Va bene, ti perdono."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Allora andiamo? Il tavolo ci aspetta."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Sì, ma stavolta camminiamo piano."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "ep": "l3_p4_03",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Allora, oggi ti insegno il sugo di mia nonna."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Finalmente! Che devo fare per prima cosa?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Lavati le mani e taglia la carne. Piccola, eh."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Quanto piccola? Non vorrei sbagliare proprio il primo giorno."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Tranquillo, al massimo ordiniamo qualcosa."
+    ]
+   ],
+   "f": {
+    "text": "Tranquilla, al massimo ordiniamo qualcosa.",
+    "rd": "트란뀔라, 알 마씨모 오르디니아모 꽐꼬자.",
+    "ko": "걱정 마, 망하면 뭐 시켜 먹으면 돼.",
+    "segs": [
+     [
+      "teasing",
+      "Tranquilla, al massimo ordiniamo qualcosa."
+     ]
+    ]
+   }
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Grazie per la fiducia!"
+    ],
+    [
+     "polite",
+     "Ecco, va bene così?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Perfetto! Ma chi ti ha insegnato? Sei bravissimo."
+    ]
+   ],
+   "f": {
+    "text": "Perfetto! Ma chi ti ha insegnato? Sei bravissima.",
+    "rd": "뻬르페또! 마 끼 띠 아 인쎄냐또? 쎄이 브라비씨마.",
+    "ko": "완벽해! 근데 누가 가르쳐 줬어? 엄청 잘하네.",
+    "segs": [
+     [
+      "surprised",
+      "Perfetto! Ma chi ti ha insegnato? Sei bravissima."
+     ]
+    ]
+   }
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Ho guardato dei video. Ne ho visti almeno dieci."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Si vede. Adesso lo mettiamo sul fuoco per tre ore."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Tre ore? Pensavo di mangiare entro le due!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Il sugo vero non ha fretta. Come mia nonna."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "tsukkomi",
+     "E noi intanto che facciamo? Moriamo di fame?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Laviamo i piatti e ci riposiamo un po'. Fidati."
+    ]
+   ]
+  }
+ }
+}

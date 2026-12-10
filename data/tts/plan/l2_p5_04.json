@@ -1,0 +1,115 @@
+{
+ "ep": "l2_p5_04",
+ "cast": {
+  "B": "marco"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "Eccoti. Sei in ritardo di cinque minuti."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Scusa! Ho perso il treno."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Tranquillo. Il primo giorno si perdona."
+    ]
+   ],
+   "f": {
+    "text": "Tranquilla. Il primo giorno si perdona.",
+    "rd": "트란뀔라. 일 프리모 조르노 씨 뻬르도나.",
+    "ko": "괜찮아. 첫날이니까 봐준다.",
+    "segs": [
+     [
+      "gentle",
+      "Tranquilla. Il primo giorno si perdona."
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Allora, cosa devo fare prima?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Il caffè. Guarda bene come lo faccio."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Sembra facile. Fammi provare!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Piano, piano. Non toccare quello, è caldo."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Ecco fatto! Com'è?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Mmm... è acqua nera."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "annoyed",
+     "Dai, non è così male!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Per un cliente che non beve caffè, no."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Ho capito, ho capito. Lo faccio di nuovo."
+    ]
+   ]
+  }
+ }
+}

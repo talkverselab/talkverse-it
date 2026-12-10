@@ -1,0 +1,131 @@
+{
+ "ep": "l3_p3_04",
+ "cast": {
+  "B": "marco"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shy",
+     "Marco, scusa se ti disturbo. Posso chiederti un favore?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Peggio dei miei clienti? Impossibile. Dimmi."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "La settimana prossima vado in vacanza al mare."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Beato te. E io qui a fare caffè."
+    ]
+   ],
+   "f": {
+    "text": "Beata te. E io qui a fare caffè.",
+    "rd": "베아따 떼. 에 이오 뀌 아 파레 까페.",
+    "ko": "좋겠다. 난 여기서 커피나 내리고.",
+    "segs": [
+     [
+      "teasing",
+      "Beata te. E io qui a fare caffè."
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Ecco... potresti dare da mangiare al mio gatto?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Io? Ma i gatti mi odiano. Tutti quanti."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Il mio no. È tranquillo, riposa tutto il giorno."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Come me, allora. Quante volte al giorno ci devo andare?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Una volta basta. Le chiavi te le lascio domani."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "E cosa ci guadagno io?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Ti porterò qualcosa dal mare. Qualunque cosa vuoi."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Un vino buono. E niente regali stupidi, eh."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Affare fatto. Ah, si chiama Barone. Il gatto."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Barone? Allora dovrò anche chiamarlo signore?"
+    ]
+   ]
+  }
+ }
+}

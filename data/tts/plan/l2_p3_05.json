@@ -1,0 +1,115 @@
+{
+ "ep": "l2_p3_05",
+ "cast": {
+  "B": "luca"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shy",
+     "{name}, posso chiederti una cosa un po' strana?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Quando inizi così, ho paura. Dimmi."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Mi presti cinquanta euro? Te li rendo la prossima settimana."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Come i venti euro di due settimane fa?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Ah, quelli! Li ho dimenticati, scusa."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "E stavolta a cosa ti servono?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "È il compleanno di mia sorella. Voglio comprarle un regalo."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Ah, allora è una cosa seria. Cosa le prendi?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Un vestito rosso. L'ha visto in centro e le piace tanto."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Va bene, ecco i soldi. Ma scrivo tutto, eh."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "excited",
+     "Sei il migliore! Anzi, ti presento mia sorella."
+    ]
+   ],
+   "f": {
+    "text": "Sei la migliore! Anzi, ti presento mia sorella.",
+    "rd": "쎄이 라 밀리오레! 안찌, 띠 프레젠또 미아 쏘렐라.",
+    "ko": "네가 최고야! 아니 그보다, 우리 누나 소개해 줄게.",
+    "segs": [
+     [
+      "excited",
+      "Sei la migliore! Anzi, ti presento mia sorella."
+     ]
+    ]
+   }
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "No, grazie. Poi chiede soldi anche lei!"
+    ]
+   ]
+  }
+ }
+}

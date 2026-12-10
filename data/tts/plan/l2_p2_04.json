@@ -1,0 +1,115 @@
+{
+ "ep": "l2_p2_04",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Quindi stasera non vieni a cena da mia nonna?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Scusa, Luca ha due biglietti per la partita."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shout",
+     "Una partita? Mia nonna è in cucina da stamattina!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Lo so, ma è un'occasione unica."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Anche mia nonna è unica. E ha novant'anni."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Hai ragione. Non volevo farti arrabbiare."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "sad",
+     "Non sono arrabbiata. Sono solo un po' triste."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Senti, chiamo Luca e gli dico di no."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Davvero? Lasci la partita per me?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Sì. Però durante la cena controllo il cellulare."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Tranquillo, il nonno ha la radio in cucina."
+    ]
+   ],
+   "f": {
+    "text": "Tranquilla, il nonno ha la radio in cucina.",
+    "rd": "트란뀔라, 일 논노 아 라 라디오 인 꾸치나.",
+    "ko": "걱정 마, 할아버지가 부엌에 라디오 갖고 계셔.",
+    "segs": [
+     [
+      "amused",
+      "Tranquilla, il nonno ha la radio in cucina."
+     ]
+    ]
+   }
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Allora la partita la sentiamo con il nonno!"
+    ]
+   ]
+  }
+ }
+}

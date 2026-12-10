@@ -1,0 +1,112 @@
+{
+ "ep": "l3_p6_02",
+ "cast": {
+  "B": "chiara"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Buongiorno. Ho comprato questa borsa la settimana scorsa."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Sì, mi ricordo di Lei. C'è qualche problema?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Guardi qui, sotto. C'è già un buco."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Ah, ha ragione. Mi dispiace tantissimo."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "Vorrei fare un cambio, se è possibile."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Certamente. Però di questo colore non ne abbiamo più."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "sad",
+     "Che peccato. Era proprio il colore che cercavo."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Gliela posso ordinare. Arriverà tra una settimana."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Una settimana? Tra tre giorni parto per le vacanze."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "polite",
+     "Allora potrebbe prendere quella blu, qui accanto. È simile."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Mmh, è un po' più piccola. Ci entra un libro grande?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Ci entra anche un gatto, guardi."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Il mio gatto non sarebbe d'accordo. Va bene, prendo questa."
+    ]
+   ]
+  }
+ }
+}

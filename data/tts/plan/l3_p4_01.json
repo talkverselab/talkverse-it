@@ -1,0 +1,134 @@
+{
+ "ep": "l3_p4_01",
+ "cast": {
+  "B": "luca"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "{name}, ma sono le undici! Stai ancora suonando?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Scusa, domani ho la prima lezione di chitarra."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Una lezione? Ma non mi avevi detto niente!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Volevo farti una sorpresa. Ci provo da un mese."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Beh, ci sei riuscito. Il gatto di sotto è scappato."
+    ]
+   ],
+   "f": {
+    "text": "Beh, ci sei riuscita. Il gatto di sotto è scappato.",
+    "rd": "베, 치 쎄이 리우시따. 일 가또 디 쏘또 에 스까빠또.",
+    "ko": "음, 성공했네. 아래층 고양이가 도망갔어.",
+    "segs": [
+     [
+      "teasing",
+      "Beh, ci sei riuscita. Il gatto di sotto è scappato."
+     ]
+    ]
+   }
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Dai, non esagerare! Il suono non è così brutto."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "La chitarra va bene, il problema sei tu."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "sad",
+     "Lo so. Le dita mi fanno ancora male."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "È normale, all'inizio. Ti abituerai in una settimana."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Davvero? Allora domani potrei suonarti qualcosa di bello."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Va bene. Ma di pomeriggio, e con la finestra chiusa."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Va bene, va bene. Ho capito, me ne vado a letto."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Bravo. E domani mi racconti com'è andata la lezione."
+    ]
+   ],
+   "f": {
+    "text": "Brava. E domani mi racconti com'è andata la lezione.",
+    "rd": "브라바. 에 도마니 미 라꼰띠 꼬메 안다따 라 레찌오네.",
+    "ko": "잘했어. 내일 수업 어땠는지 얘기해 줘.",
+    "segs": [
+     [
+      "cheerful",
+      "Brava. E domani mi racconti com'è andata la lezione."
+     ]
+    ]
+   }
+  }
+ }
+}

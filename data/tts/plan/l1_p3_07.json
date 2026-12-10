@@ -1,0 +1,99 @@
+{
+ "ep": "l1_p3_07",
+ "cast": {
+  "B": "luca"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Luca, tieni. Questi sono tuoi."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Cosa sono? Soldi? Per cosa?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Ti ricordi? Ieri sera hai pagato tu."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Ah, è vero! Non ci pensavo più."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Io invece ci penso sempre."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Sei proprio bravo. Troppo bravo!"
+    ]
+   ],
+   "f": {
+    "text": "Sei proprio brava. Troppo brava!",
+    "rd": "쎄이 프로프리오 브라바. 트로뽀 브라바!",
+    "ko": "너 진짜 바르다. 너무 바르다!",
+    "segs": [
+     [
+      "teasing",
+      "Sei proprio brava. Troppo brava!"
+     ]
+    ]
+   }
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Eh, mia madre mi ha fatto così."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Allora la prossima volta pago io."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Va bene, ma niente cose care, eh!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Ah no? Allora acqua e basta!"
+    ]
+   ]
+  }
+ }
+}

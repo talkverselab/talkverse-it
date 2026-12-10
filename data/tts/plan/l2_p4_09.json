@@ -1,0 +1,104 @@
+{
+ "ep": "l2_p4_09",
+ "cast": {
+  "B": "chiara"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Guarda quest'opera! Per me è un miracolo."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Bella. Ma perché sono tutti nudi?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "tsukkomi",
+     "È arte! Il corpo mostra l'anima."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Ah, ecco. E di che cosa tratta?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Di un uomo povero che sale in cielo."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "polite",
+     "Mi posso avvicinare? Voglio vedere meglio."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Sì, ma piano. Per esempio, guarda le mani."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Sembrano vere. Piuttosto, dov'è il bar?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "annoyed",
+     "{name}! Siamo qui da dieci minuti!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "sad",
+     "Dunque niente caffè fino alla fine?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Esatto. Ancora tre sale, poi te lo offro io."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Tre sale... Va bene, allora corriamo!"
+    ]
+   ]
+  }
+ }
+}

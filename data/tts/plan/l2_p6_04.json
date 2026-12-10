@@ -1,0 +1,104 @@
+{
+ "ep": "l2_p6_04",
+ "cast": {
+  "B": "chiara"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Chiara, aiutami. Devo comprare regali per tutti."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Per tutti? Quante persone?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Mia madre, mio padre, mia sorella... e mio zio."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Facile. A tua madre piace il caffè?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Sì, tantissimo. Lo beve tutto il giorno."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Allora prendi questa caffettiera. È perfetta!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Va bene. E per mio zio? È difficile."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Che cosa gli piace?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Mangiare, dormire e guardare le partite."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Allora questa maglietta: \"Non svegliatemi!\""
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Ah ah! È proprio lui! La prendo."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "tsukkomi",
+     "E tua sorella? L'hai dimenticata di nuovo!"
+    ]
+   ]
+  }
+ }
+}

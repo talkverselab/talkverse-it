@@ -1,0 +1,137 @@
+{
+ "ep": "l2_p1_01",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Buongiorno! Lei è il nuovo ragazzo del terzo piano?"
+    ]
+   ],
+   "f": {
+    "text": "Buongiorno! Lei è la nuova ragazza del terzo piano?",
+    "rd": "부온조르노! 레이 에 라 누오바 라가짜 델 떼르쪼 삐아노?",
+    "ko": "안녕하세요! 3층에 새로 온 아가씨죠?",
+    "segs": [
+     [
+      "cheerful",
+      "Buongiorno! Lei è la nuova ragazza del terzo piano?"
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Sì, buongiorno! Sono arrivato appena ieri sera."
+    ]
+   ],
+   "f": {
+    "text": "Sì, buongiorno! Sono arrivata appena ieri sera.",
+    "rd": "씨, 부온조르노! 쏘노 아리바따 아뻬나 이에리 쎄라.",
+    "ko": "네, 안녕하세요! 어제 저녁에 막 왔어요.",
+    "segs": [
+     [
+      "polite",
+      "Sì, buongiorno! Sono arrivata appena ieri sera."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Benvenuto! Io abito proprio sopra di Lei."
+    ]
+   ],
+   "f": {
+    "text": "Benvenuta! Io abito proprio sopra di Lei.",
+    "rd": "벤베누따! 이오 아비또 프로프리오 쏘프라 디 레이.",
+    "ko": "환영해요! 내가 바로 위층에 살아요.",
+    "segs": [
+     [
+      "gentle",
+      "Benvenuta! Io abito proprio sopra di Lei."
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Ah, piacere! Allora stanotte ho sentito il Suo cane?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Mamma mia, mi dispiace! Ha fatto tanto rumore?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Un po'. Ha cantato fino alle tre."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Si chiama Tenore. Canta quando gli manco io."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Ah, ecco. E stasera Lei esce di nuovo?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Purtroppo sì, ho una cena da mia sorella."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Nessun problema. Se vuole, posso tenerlo io."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "excited",
+     "Davvero? Lei è troppo gentile! Le porto un dolce."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Perfetto. Così almeno stasera canta con me."
+    ]
+   ]
+  }
+ }
+}

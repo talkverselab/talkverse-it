@@ -1,0 +1,110 @@
+{
+ "ep": "l1_p5_05",
+ "cast": {
+  "B": "marco"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Allora, sei pronto per il primo giorno?"
+    ]
+   ],
+   "f": {
+    "text": "Allora, sei pronta per il primo giorno?",
+    "rd": "알로라, 쎄이 프론따 뻬르 일 프리모 조르노?",
+    "ko": "그래서, 첫날 준비됐어?",
+    "segs": [
+     [
+      "cheerful",
+      "Allora, sei pronta per il primo giorno?"
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Più o meno. Ho un po' di paura."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Niente paura. Guarda me."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Ok. Il signore là vuole un caffè."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "E allora? Fallo tu!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Io? Adesso? Subito?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Certo. Piano piano, così."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Ecco... com'è?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Mmm... il signore è ancora vivo. Bravo!"
+    ]
+   ],
+   "f": {
+    "text": "Mmm... il signore è ancora vivo. Brava!",
+    "rd": "믐... 일 씨뇨레 에 안꼬라 비보. 브라바!",
+    "ko": "음... 손님 아직 살아 계시네. 잘했어!",
+    "segs": [
+     [
+      "amused",
+      "Mmm... il signore è ancora vivo. Brava!"
+     ]
+    ]
+   }
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Allora ne faccio un altro!"
+    ]
+   ]
+  }
+ }
+}

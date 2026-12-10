@@ -1,0 +1,99 @@
+{
+ "ep": "l1_p5_03",
+ "cast": {
+  "B": "luca"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Finito per oggi? Andiamo a bere qualcosa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Sì, ti prego. Sono morto."
+    ]
+   ],
+   "f": {
+    "text": "Sì, ti prego. Sono morta.",
+    "rd": "씨, 띠 프레고. 쏘노 모르따.",
+    "ko": "응, 제발. 나 죽겠어.",
+    "segs": [
+     [
+      "sad",
+      "Sì, ti prego. Sono morta."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Pure io. Che giornata, oggi!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Dove andiamo? Quel posto qui sotto?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Sì, quello piccolo. Si mangia anche bene."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Meno male, non ho mangiato niente."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Ma solo uno, eh. Domani si lavora."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Sì, sì. Uno solo."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Come l'ultima volta?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Lascia stare quella sera!"
+    ]
+   ]
+  }
+ }
+}

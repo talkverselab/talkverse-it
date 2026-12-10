@@ -1,0 +1,99 @@
+{
+ "ep": "l1_p6_07",
+ "cast": {
+  "B": "chiara"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Allora, tu che gelato prendi?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Non lo so. Sono troppi!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Io prendo sempre gli stessi tre."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Solo tre? Pensavo dieci."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Ah, ah. Bravo, bravo."
+    ]
+   ],
+   "f": {
+    "text": "Ah, ah. Brava, brava.",
+    "rd": "아, 아. 브라바, 브라바.",
+    "ko": "하, 하. 잘났다 잘났어.",
+    "segs": [
+     [
+      "annoyed",
+      "Ah, ah. Brava, brava."
+     ]
+    ]
+   }
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Dai, aiutami. Cosa è buono qui?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Prova questo. È il più buono del mondo."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Mmm... hai ragione!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Visto? Di queste cose ne so qualcosa."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Allora oggi paghi tu, che sai tutto!"
+    ]
+   ]
+  }
+ }
+}

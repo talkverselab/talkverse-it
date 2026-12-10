@@ -1,0 +1,126 @@
+{
+ "ep": "l2_p5_08",
+ "cast": {
+  "B": "luca"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Ciao, sei tu il nuovo collega? Sono Davide."
+    ]
+   ],
+   "f": {
+    "text": "Ciao, sei tu la nuova collega? Sono Davide.",
+    "rd": "챠오, 쎄이 뚜 라 누오바 꼴레가? 쏘노 다비데.",
+    "ko": "안녕, 네가 새로 온 동료야? 난 다비데.",
+    "segs": [
+     [
+      "cheerful",
+      "Ciao, sei tu la nuova collega? Sono Davide."
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "shy",
+     "Sì, piacere! È il mio primo giorno."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Tranquillo. Cominciamo dalla stanza dodici."
+    ]
+   ],
+   "f": {
+    "text": "Tranquilla. Cominciamo dalla stanza dodici.",
+    "rd": "트란뀔라. 꼬민챠모 달라 스딴짜 도디치.",
+    "ko": "걱정 마. 12호실부터 시작하자.",
+    "segs": [
+     [
+      "gentle",
+      "Tranquilla. Cominciamo dalla stanza dodici."
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Cosa devo fare, di preciso?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Devi levare tutto dal letto e sistemare la stanza."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "E se l'ospite è ancora dentro?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Dici forte «Servizio!» e aspetti un attimo."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Capito. E il capo com'è? Duro?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "No, tratta tutti con rispetto. Salvo il lunedì."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Perché? Il lunedì che succede?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "stiff",
+     "Arriva suo fratello maggiore, il vero padrone."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Perfetto. Il lunedì mi chiudo in una stanza."
+    ]
+   ]
+  }
+ }
+}

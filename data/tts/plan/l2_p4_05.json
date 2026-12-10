@@ -1,0 +1,126 @@
+{
+ "ep": "l2_p4_05",
+ "cast": {
+  "B": "chiara"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Chiara, hai mandato la mia foto a tutti?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Quale foto? Ah, quella della festa!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Sì, quella con la faccia strana."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Ma no, eri carino! Un po' rosso, ma carino."
+    ]
+   ],
+   "f": {
+    "text": "Ma no, eri carina! Un po' rossa, ma carina.",
+    "rd": "마 노, 에리 까리나! 운 뽀 로싸, 마 까리나.",
+    "ko": "아냐, 귀여웠어! 좀 빨갰지만 귀여웠어.",
+    "segs": [
+     [
+      "teasing",
+      "Ma no, eri carina! Un po' rossa, ma carina."
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Rosso? Faceva caldo, tutto qui!"
+    ]
+   ],
+   "f": {
+    "text": "Rossa? Faceva caldo, tutto qui!",
+    "rd": "로싸? 파체바 깔도, 뚜또 뀌!",
+    "ko": "빨갰다고? 더워서 그런 거야, 그게 다야!",
+    "segs": [
+     [
+      "flustered",
+      "Rossa? Faceva caldo, tutto qui!"
+     ]
+    ]
+   }
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Certo, certo. Comunque è piaciuta a tutti."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "A tutti? Quante persone l'hanno vista?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Boh, quasi cento. Anche il professore."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shout",
+     "Il professore?! Toglila subito, ti prego!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Calma! Ecco, l'ho tolta."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "sad",
+     "Meno male. Che vergogna..."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Però il professore ha già messo \"mi piace\"."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "ep": "l3_p1_07",
+ "cast": {
+  "B": "marco"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Buongiorno! Non ti ho mai visto qui. Sei nuovo?"
+    ]
+   ],
+   "f": {
+    "text": "Buongiorno! Non ti ho mai vista qui. Sei nuova?",
+    "rd": "부온조르노! 논 띠 오 마이 비스따 뀌. 쎄이 누오바?",
+    "ko": "어서 와! 여기서 처음 보는데. 새로 왔어?",
+    "segs": [
+     [
+      "neutral",
+      "Buongiorno! Non ti ho mai vista qui. Sei nuova?"
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Sì, abito qui accanto da una settimana."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Allora benvenuto in zona. Cosa ti preparo?"
+    ]
+   ],
+   "f": {
+    "text": "Allora benvenuta in zona. Cosa ti preparo?",
+    "rd": "알로라 벤베누따 인 쪼나. 꼬자 띠 프레빠로?",
+    "ko": "그럼 이 동네에 온 걸 환영해. 뭐 만들어 줄까?",
+    "segs": [
+     [
+      "cheerful",
+      "Allora benvenuta in zona. Cosa ti preparo?"
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Un caffè, per favore. Anzi, no, un cappuccino."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Alle undici? Qui il cappuccino si beve la mattina."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Davvero? Esiste una regola precisa?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Una regola no. Però guarda la signora là."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Va bene, va bene."
+    ],
+    [
+     "amused",
+     "Allora un caffè, come gli italiani."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Bravo. Fra un mese lo berrai esattamente come noi."
+    ]
+   ],
+   "f": {
+    "text": "Brava. Fra un mese lo berrai esattamente come noi.",
+    "rd": "브라바. 프라 운 메제 로 베라이 에자따멘떼 꼬메 노이.",
+    "ko": "잘했어. 한 달 뒤엔 딱 우리처럼 마시고 있을걸.",
+    "segs": [
+     [
+      "teasing",
+      "Brava. Fra un mese lo berrai esattamente come noi."
+     ]
+    ]
+   }
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Ne dubito. Io il caffè lo prendo dolce."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Lo dicono tutti. Poi si abituano e tornano ogni mattina."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Allora ci vediamo domani. Io sono {name}."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "Marco. Il tuo caffè di domani me lo ricorderò."
+    ]
+   ]
+  }
+ }
+}

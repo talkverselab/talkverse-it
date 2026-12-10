@@ -1,0 +1,99 @@
+{
+ "ep": "l1_p1_05",
+ "cast": {
+  "B": "chiara"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Ciao! Tu sei l'amico di Giulia?"
+    ]
+   ],
+   "f": {
+    "text": "Ciao! Tu sei l'amica di Giulia?",
+    "rd": "챠오! 뚜 쎄이 라미까 디 줄리아?",
+    "ko": "안녕! 네가 줄리아 친구야?",
+    "segs": [
+     [
+      "cheerful",
+      "Ciao! Tu sei l'amica di Giulia?"
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Sì! Ciao, io sono {name}."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Io sono Chiara. Entra, entra!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Ho portato qualcosa da bere."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Ma dai, non dovevi!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Ma no, è una cosa piccola."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Allora, conosci già qualcuno?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Solo Giulia. Ma dov'è?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Era qui un momento fa!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Come sempre! Allora sto con te."
+    ]
+   ]
+  }
+ }
+}

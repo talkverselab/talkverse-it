@@ -1,0 +1,112 @@
+{
+ "ep": "l3_p5_04",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Salve. Lei è qui per il lavoro di pomeriggio?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Sì, esatto. Ho visto il cartello sulla porta."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Bene. Ha già lavorato in un negozio?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "In un bar, l'estate scorsa. Per tre mesi."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "Qui è simile, ma con il gelato. Le piace?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Moltissimo. Forse anche troppo, a dire la verità."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Allora attenzione: se ne mangia uno, lo paga."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Ah, allora a fine estate le dovrò dei soldi io."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Le condizioni sono queste: quattro ore, cinque giorni su sette."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "Va benissimo. La sera ci sarà tanta gente?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Tantissima. Ma si abituerà presto, non si preoccupi."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Quindi avrei la possibilità di provare?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Venga domani alle tre. Vediamo come va."
+    ]
+   ]
+  }
+ }
+}

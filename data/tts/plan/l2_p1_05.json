@@ -1,0 +1,116 @@
+{
+ "ep": "l2_p1_05",
+ "cast": {
+  "B": "chiara",
+  "C": "marco"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "{name}! Sei venuto! Entra, c'è un sacco di gente."
+    ]
+   ],
+   "f": {
+    "text": "{name}! Sei venuta! Entra, c'è un sacco di gente.",
+    "rd": "{name}! 쎄이 베누따! 엔트라, 체 운 싸꼬 디 젠떼.",
+    "ko": "{name}! 왔구나! 들어와, 사람 엄청 많아.",
+    "segs": [
+     [
+      "excited",
+      "{name}! Sei venuta! Entra, c'è un sacco di gente."
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Auguri, Chiara! Questo è per te. Un piccolo regalo."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Ma dai, non dovevi! Vieni, ti presento qualcuno."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Ciao! Ci siamo già visti, mi sembra."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Davvero? Scusa, non ti riconosco."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Ma come? Ogni mattina ti preparo il caffè."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Marco?! Fuori dal bar non sembri tu!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Infatti anche qui tutti mi chiedono un caffè."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Marco, stasera sei libero. Niente caffè!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Allora cosa bevi di solito, quando non lavori?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Il tè. Ma non dirlo a nessuno."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Troppo tardi! L'ho sentito. Lo racconto a tutti."
+    ]
+   ]
+  }
+ }
+}

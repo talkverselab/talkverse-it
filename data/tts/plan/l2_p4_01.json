@@ -1,0 +1,104 @@
+{
+ "ep": "l2_p4_01",
+ "cast": {
+  "B": "luca"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "flustered",
+     "Non ci credo! Ho dormito tutta la partita."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "Davvero? Ma eri tu che volevi vederla!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Lo so. Ero stanco morto dopo il lavoro."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Ti ho chiamato due volte, sai?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shout",
+     "Aspetta, non dirmi niente! La guardo dopo."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Va bene. Non dico una parola."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Ok, no, dimmi tutto. Abbiamo vinto?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Tre a due, all'ultimo minuto!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "sad",
+     "Mamma mia! E io dormivo come un bambino!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Infatti. Ti ho sentito anche dalla mia camera."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Dai! La prossima volta mi svegli, ok?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Promesso. Con l'acqua fredda."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,131 @@
+{
+ "ep": "l3_p1_06",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Scusa, è qui il corso di cucina? Sono in ritardo?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Sì, è qui. Tranquilla, il maestro non è ancora arrivato."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Meno male! Mi sono persa due volte. Questa zona è impossibile."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Anch'io. Sono arrivato venti minuti prima, per paura."
+    ]
+   ],
+   "f": {
+    "text": "Anch'io. Sono arrivata venti minuti prima, per paura.",
+    "rd": "안끼오. 쏘노 아리바따 벤띠 미누띠 프리마, 뻬르 빠우라.",
+    "ko": "나도. 늦을까 봐 20분 일찍 왔어.",
+    "segs": [
+     [
+      "amused",
+      "Anch'io. Sono arrivata venti minuti prima, per paura."
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Io mi chiamo Elena. È la tua prima lezione?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Sì. Io in cucina so fare solo il caffè."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Io peggio. L'ultima volta ho bruciato l'acqua."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Ma come si fa a bruciare l'acqua?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Non lo so, ma ci sono riuscita. Chiedi a mia madre."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Allora oggi faremo una bella squadra."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Dicono che oggi c'è la carne. Io non la mangio."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Davvero? Allora la tua parte la mangio io."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Ci sto. Però i piatti li lavi tu."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "flustered",
+     "Ecco il maestro! Zitti, comincia."
+    ]
+   ]
+  }
+ }
+}

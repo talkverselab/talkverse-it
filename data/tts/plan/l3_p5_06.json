@@ -1,0 +1,134 @@
+{
+ "ep": "l3_p5_06",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "teasing",
+     "Che fai, parli da solo in camera?"
+    ]
+   ],
+   "f": {
+    "text": "Che fai, parli da sola in camera?",
+    "rd": "께 파이, 빠를리 다 쏠라 인 까메라?",
+    "ko": "뭐 해, 방에서 혼잣말해?",
+    "segs": [
+     [
+      "teasing",
+      "Che fai, parli da sola in camera?"
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Domani devo presentare il progetto. Sto provando."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Dai, fammi sentire. Faccio finta di essere il capo."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "stiff",
+     "Buongiorno a tutti. Oggi vi parlerò della nostra zona."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Aspetta. Perché parli come un ispettore?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Sono nervoso. Quando sono nervoso, parlo così."
+    ]
+   ],
+   "f": {
+    "text": "Sono nervosa. Quando sono nervosa, parlo così.",
+    "rd": "쏘노 네르보자. 꽌도 쏘노 네르보자, 빠를로 꼬지.",
+    "ko": "긴장돼서. 긴장하면 이렇게 말해.",
+    "segs": [
+     [
+      "sad",
+      "Sono nervosa. Quando sono nervosa, parlo così."
+     ]
+    ]
+   }
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Respira. Immagina di raccontarlo a me, al bar."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Ok. Allora, la nostra zona sta cambiando, e in fretta."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Ecco! Così ti ascoltano tutti. Hai delle immagini?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Sì, venti. Forse sono un po' troppe?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Venti in dieci minuti? Sembrerà un film d'azione."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Va bene, ne tolgo la metà. Contenta?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Contentissima. Domani andrà benissimo, vedrai."
+    ]
+   ]
+  }
+ }
+}

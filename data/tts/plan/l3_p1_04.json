@@ -1,0 +1,131 @@
+{
+ "ep": "l3_p1_04",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Mi scusi, sa dov'è il teatro? Mi sono perso."
+    ]
+   ],
+   "f": {
+    "text": "Mi scusi, sa dov'è il teatro? Mi sono persa.",
+    "rd": "미 스꾸지, 싸 도베 일 떼아트로? 미 쏘노 뻬르싸.",
+    "ko": "실례합니다, 극장이 어디 있는지 아세요? 길을 잃었어요.",
+    "segs": [
+     [
+      "worried",
+      "Mi scusi, sa dov'è il teatro? Mi sono persa."
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Il teatro comunale? È qui vicino, ma la strada è un po' strana."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Ho guardato il telefono tre volte, ma niente."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Il telefono qui non serve. Le strade sono troppo antiche."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Allora come ci arrivo? Lo spettacolo comincia alle otto."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Venga, l'accompagno io. Tanto devo passare di lì."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "polite",
+     "Davvero? Non vorrei disturbarla."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Ma quale disturbo! Faccio due passi, mi fa bene."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "polite",
+     "È gentilissimo. Lei abita in questa zona?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Da sempre. Conosco ogni muro, ogni gatto."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "E sa anche cosa danno stasera al teatro?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Mia moglie ci va stasera. Dice che è divertente."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "surprised",
+     "E lei non ci va con sua moglie?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Io? Ci sono andato l'anno scorso. Ho dormito tutto il tempo."
+    ]
+   ]
+  }
+ }
+}

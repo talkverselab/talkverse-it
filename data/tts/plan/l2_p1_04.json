@@ -1,0 +1,104 @@
+{
+ "ep": "l2_p1_04",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Mi scusi, sto cercando l'albergo Stella. È lontano?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "L'albergo Stella? Ah, è vicino alla chiesa."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Ho seguito il cellulare, ma mi ha portato qui."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Eh, qui il cellulare sbaglia sempre. Le strade sono strane."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Allora come ci arrivo?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Vada avanti fino alla piazza, poi a destra."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "Fino alla piazza, poi a destra. Ho capito."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Ma con quella valigia... cosa c'è dentro?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Libri, soprattutto. La mamma dice che studio poco."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Allora la valigia studia più di Lei! Venga, La accompagno io."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Davvero? Non voglio farLe perdere tempo."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Ma no! Tanto il mio bar è proprio davanti."
+    ]
+   ]
+  }
+ }
+}

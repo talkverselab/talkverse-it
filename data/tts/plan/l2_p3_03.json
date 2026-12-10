@@ -1,0 +1,126 @@
+{
+ "ep": "l2_p3_03",
+ "cast": {
+  "B": "chiara"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "{name}?! Non ci credo! Sei proprio tu?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Sara! Quanto tempo! Dalla scuola di lingue!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Esatto! Più di un anno. Dove sei sparito?"
+    ]
+   ],
+   "f": {
+    "text": "Esatto! Più di un anno. Dove sei sparita?",
+    "rd": "에자또! 삐우 디 운 안노. 도베 쎄이 스빠리따?",
+    "ko": "맞아! 일 년도 넘었어. 어디 사라졌던 거야?",
+    "segs": [
+     [
+      "teasing",
+      "Esatto! Più di un anno. Dove sei sparita?"
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Ho cambiato città e telefono. Ho perso il tuo numero."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Ah, ecco. E io pensavo che eri arrabbiato con me."
+    ]
+   ],
+   "f": {
+    "text": "Ah, ecco. E io pensavo che eri arrabbiata con me.",
+    "rd": "아, 에꼬. 에 이오 뻰싸보 께 에리 아라비아따 꼰 메.",
+    "ko": "아, 그랬구나. 난 네가 나한테 화난 줄 알았지.",
+    "segs": [
+     [
+      "gentle",
+      "Ah, ecco. E io pensavo che eri arrabbiata con me."
+     ]
+    ]
+   }
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Ma no! E tu cosa fai adesso? Studi ancora?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "No, lavoro in un albergo vicino al porto."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Che bello! E il tuo cane? Quello che mangiava le scarpe?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Sì, Pippo! Adesso è cresciuto. Mangia i libri."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Bene, almeno adesso legge qualcosa!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Senti, dammi il tuo numero. Stavolta non scappi."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Promesso. E domenica ci prendiamo un caffè?"
+    ]
+   ]
+  }
+ }
+}

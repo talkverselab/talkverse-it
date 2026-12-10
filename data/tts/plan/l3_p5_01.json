@@ -1,0 +1,123 @@
+{
+ "ep": "l3_p5_01",
+ "cast": {
+  "B": "chiara"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "{name}! Che ci fai qui a quest'ora?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Domani ho l'esame del corso di italiano."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Ah, ecco perché hai quella faccia. Sei nervoso?"
+    ]
+   ],
+   "f": {
+    "text": "Ah, ecco perché hai quella faccia. Sei nervosa?",
+    "rd": "아, 에꼬 뻬르께 아이 꿸라 파챠. 쎄이 네르보자?",
+    "ko": "아, 그래서 그런 얼굴이구나. 긴장돼?",
+    "segs": [
+     [
+      "gentle",
+      "Ah, ecco perché hai quella faccia. Sei nervosa?"
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Un po'. Il futuro non mi entra in testa."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Facile! Ti faccio una domanda: domani cosa farai?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Domani studierò tutto il giorno e piangerò."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Vedi? Perfetto. Hai usato il futuro due volte!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Sì, ma all'esame non mi chiederanno della mia vita."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Beh, dipende dal professore. Chi avete quest'anno?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "Una dottoressa molto precisa. Conta ogni sbaglio."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Allora facciamo così: un'ora di studio, poi un caffè."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Affare fatto. Ma il caffè lo offro io."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Va bene. Se sbagli un futuro, ne paghi due."
+    ]
+   ]
+  }
+ }
+}

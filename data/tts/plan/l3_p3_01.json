@@ -1,0 +1,176 @@
+{
+ "ep": "l3_p3_01",
+ "cast": {
+  "B": "chiara",
+  "C": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Chiara, finalmente! Questo è {name}, te ne ho parlato."
+    ]
+   ],
+   "f": {
+    "text": "Chiara, finalmente! Questa è {name}, te ne ho parlato.",
+    "rd": "끼아라, 피날멘떼! 꿰스따 에 {name}, 떼 네 오 빠를라또.",
+    "ko": "키아라, 드디어! 얘가 {name}이야, 내가 얘기했지.",
+    "segs": [
+     [
+      "cheerful",
+      "Chiara, finalmente! Questa è {name}, te ne ho parlato."
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Ah, eccolo! Finalmente ti conosco. Giulia parla sempre di te."
+    ]
+   ],
+   "f": {
+    "text": "Ah, eccola! Finalmente ti conosco. Giulia parla sempre di te.",
+    "rd": "아, 에꼴라! 피날멘떼 띠 꼬노스꼬. 줄리아 빠를라 쎔프레 디 떼.",
+    "ko": "아, 너구나! 드디어 만났네. 줄리아가 맨날 네 얘기 해.",
+    "segs": [
+     [
+      "excited",
+      "Ah, eccola! Finalmente ti conosco. Giulia parla sempre di te."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Spero bene! Piacere, Chiara."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Solo cose belle, tranquillo. Però dicono che non ti piace il gelato."
+    ]
+   ],
+   "f": {
+    "text": "Solo cose belle, tranquilla. Però dicono che non ti piace il gelato.",
+    "rd": "쏠로 꼬제 벨레, 트란뀔라. 뻬로 디꼬노 께 논 띠 삐아체 일 젤라또.",
+    "ko": "좋은 얘기만, 걱정 마. 근데 너 젤라토 안 좋아한다며.",
+    "segs": [
+     [
+      "surprised",
+      "Solo cose belle, tranquilla. Però dicono che non ti piace il gelato."
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Non è che non mi piace. Non ci sono abituato."
+    ]
+   ],
+   "f": {
+    "text": "Non è che non mi piace. Non ci sono abituata.",
+    "rd": "논 에 께 논 미 삐아체. 논 치 쏘노 아비뚜아따.",
+    "ko": "싫은 게 아니라. 익숙하지 않을 뿐이야.",
+    "segs": [
+     [
+      "flustered",
+      "Non è che non mi piace. Non ci sono abituata."
+     ]
+    ]
+   }
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Abituato? Io ne mangio tre al giorno, anche quando fa freddo."
+    ]
+   ],
+   "f": {
+    "text": "Abituata? Io ne mangio tre al giorno, anche quando fa freddo.",
+    "rd": "아비뚜아따? 이오 네 만조 트레 알 조르노, 안께 꽌도 파 프레도.",
+    "ko": "익숙? 난 하루에 세 개 먹어, 추운 날에도.",
+    "segs": [
+     [
+      "excited",
+      "Abituata? Io ne mangio tre al giorno, anche quando fa freddo."
+     ]
+    ]
+   }
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "È vero. Per lei un giorno senza gelato è un giorno perso."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Allora oggi mi consiglierai tu qualcosa di particolare."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Con piacere! Prima regola: mai meno di due gusti."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "E se due gusti non vanno d'accordo?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Impossibile. Tutti i gusti stanno bene insieme. Esattamente come i colori."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Non crederle. L'ho vista mangiare il gelato col pane."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "tsukkomi",
+     "È una cosa siciliana! Lo sanno tutti!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Va bene, mi fido di te. Due gusti, scegli tu."
+    ]
+   ]
+  }
+ }
+}

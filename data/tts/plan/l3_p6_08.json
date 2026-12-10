@@ -1,0 +1,142 @@
+{
+ "ep": "l3_p6_08",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Buongiorno. Si può pulire questa giacca di pelle?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Vediamo. Qui è molto sporca. Che cos'è, vino?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Vino rosso. Mi è caduto un bicchiere a una festa."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Mi spiace, ma con questa specie di pelle c'è un rischio."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Che rischio? Può perdere il colore?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "stiff",
+     "Il colore no. Ma può cambiare un po' forma."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Capisco. E quanto durerà il lavoro?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Una settimana. La puliamo a mano, piano piano."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Va bene, tentiamo. Ci tengo molto, è un regalo."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Stia tranquillo. Tornerà come nuova, vedrà."
+    ]
+   ],
+   "f": {
+    "text": "Stia tranquilla. Tornerà come nuova, vedrà.",
+    "rd": "스띠아 트란뀔라. 또르네라 꼬메 누오바, 베드라.",
+    "ko": "걱정 마세요. 새것처럼 돌아올 거예요, 두고 보세요.",
+    "segs": [
+     [
+      "cheerful",
+      "Stia tranquilla. Tornerà come nuova, vedrà."
+     ]
+    ]
+   }
+  },
+  "11": {
+   "segs": [
+    [
+     "polite",
+     "Speriamo! La vorrei rimettere per una cena importante."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Quando è la cena? Se è presto, facciamo prima."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Domenica prossima. Lo ammetto, ho aspettato troppo!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Al contrario, è venuto in tempo. A venerdì!"
+    ]
+   ],
+   "f": {
+    "text": "Al contrario, è venuta in tempo. A venerdì!",
+    "rd": "알 꼰트라리오, 에 베누따 인 뗌뽀. 아 베네르디!",
+    "ko": "아니에요, 딱 맞춰 오셨어요. 금요일에 봬요!",
+    "segs": [
+     [
+      "cheerful",
+      "Al contrario, è venuta in tempo. A venerdì!"
+     ]
+    ]
+   }
+  }
+ }
+}

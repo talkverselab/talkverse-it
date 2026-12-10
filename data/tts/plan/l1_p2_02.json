@@ -1,0 +1,99 @@
+{
+ "ep": "l1_p2_02",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Eccoti! Ti aspetto da venti minuti!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Scusa, scusa! C'era un problema."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Che problema? Sentiamo."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Non trovavo la strada."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "E chiamarmi, no?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Hai ragione. Non lo faccio più."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "Va bene, per questa volta."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Sei molto bella, sai?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Ah, adesso fai il bravo?"
+    ]
+   ],
+   "f": {
+    "text": "Ah, adesso fai la brava?",
+    "rd": "아, 아데쏘 파이 라 브라바?",
+    "ko": "아, 이제 와서 착한 척이야?",
+    "segs": [
+     [
+      "teasing",
+      "Ah, adesso fai la brava?"
+     ]
+    ]
+   }
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Sempre! Andiamo?"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "ep": "l2_p3_02",
+ "cast": {
+  "B": "luca"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Pronto, {name}? Sei a casa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "No, sono al bar con Chiara. Perché?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Ho dimenticato le chiavi. Sono chiuso fuori."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Di nuovo? È la terza volta questo mese!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Lo so, lo so. E qui fuori fa un freddo incredibile."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Va bene, arrivo tra venti minuti."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Venti? Non puoi correre un po'?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "Senti, ho appena ordinato da mangiare."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Allora portami qualcosa. Sto morendo di fame."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Resti fuori di casa e vuoi anche la cena?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Dai, ti offro il caffè domani. Promesso."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Il caffè, e domani fai le chiavi nuove."
+    ]
+   ]
+  }
+ }
+}

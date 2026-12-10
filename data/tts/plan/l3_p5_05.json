@@ -1,0 +1,131 @@
+{
+ "ep": "l3_p5_05",
+ "cast": {
+  "B": "luca"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "Luca, quanti ne hai invitati alla festa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Ehm, trenta. Forse anche trentacinque."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shout",
+     "Trentacinque? Ma l'appartamento è piccolissimo!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Tranquillo, metà non verrà. Sono sempre così."
+    ]
+   ],
+   "f": {
+    "text": "Tranquilla, metà non verrà. Sono sempre così.",
+    "rd": "트란뀔라, 메따 논 베라. 쏘노 쎔프레 꼬지.",
+    "ko": "걱정 마, 반은 안 올 거야. 늘 그래.",
+    "segs": [
+     [
+      "teasing",
+      "Tranquilla, metà non verrà. Sono sempre così."
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "E se vengono tutti? Dove li mettiamo?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "In cucina, sulle scale. Ci staranno, vedrai."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "E i vicini? La signora di sotto chiamerà la polizia."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "L'ho già invitata. Porta il suo famoso dolce."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Sul serio? Allora hai pensato a tutto."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Lo so. Tu pensa ai bicchieri e ai piatti."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Ne abbiamo solo dieci. Li compro domani pomeriggio."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Di carta, eh. Non voglio lavare niente dopo."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Certo, perché di solito lavi tutto tu."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Appunto. Perciò stavolta non lava nessuno."
+    ]
+   ]
+  }
+ }
+}

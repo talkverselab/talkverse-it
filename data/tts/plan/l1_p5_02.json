@@ -1,0 +1,99 @@
+{
+ "ep": "l1_p5_02",
+ "cast": {
+  "B": "chiara"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Ciao! Sei quello nuovo?"
+    ]
+   ],
+   "f": {
+    "text": "Ciao! Sei quella nuova?",
+    "rd": "챠오! 쎄이 꿸라 누오바?",
+    "ko": "안녕! 새로 온 사람이야?",
+    "segs": [
+     [
+      "cheerful",
+      "Ciao! Sei quella nuova?"
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "shy",
+     "Sì, sono {name}. Oggi è il primo giorno."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Io sono Sara. Piacere!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Piacere. Dove metto le mie cose?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Lì. Quello è il tuo posto."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Bello! E per il caffè?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Ah, ecco! Hai capito tutto."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "È sempre la prima cosa che chiedo."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Allora vieni con me. Ti faccio vedere."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Arrivo subito!"
+    ]
+   ]
+  }
+ }
+}

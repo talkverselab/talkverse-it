@@ -1,0 +1,112 @@
+{
+ "ep": "l3_p4_04",
+ "cast": {
+  "B": "chiara"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Senti, ho due biglietti per uno spettacolo domenica!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Ma dai! Che tipo di spettacolo? Teatro?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Sì, teatro, ma molto particolare. Gli attori non parlano."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Non parlano? E allora cosa fanno per due ore?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "Ballano, creano immagini col corpo, con i colori. È arte!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Mmh. Secondo me mi addormenterò dopo dieci minuti."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Impossibile, c'è troppo rumore. Ogni tanto urlano."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Ah, ottimo. Allora non dormirò di sicuro."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Dai, fidati. Un mio amico artista ne parla benissimo."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Va bene, ci vengo. A che ora comincia?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Alle nove. Prima potremmo mangiare qualcosa qui intorno."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Questo sì che mi interessa. Offro io la cena."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Lo sapevo. Per te l'arte vera è la cena!"
+    ]
+   ]
+  }
+ }
+}

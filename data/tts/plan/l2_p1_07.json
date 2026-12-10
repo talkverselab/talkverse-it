@@ -1,0 +1,126 @@
+{
+ "ep": "l2_p1_07",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Ciao! Sei un amico dello sposo?"
+    ]
+   ],
+   "f": {
+    "text": "Ciao! Sei un'amica dello sposo?",
+    "rd": "챠오! 쎄이 우나미까 델로 스뽀조?",
+    "ko": "안녕! 신랑 친구야?",
+    "segs": [
+     [
+      "cheerful",
+      "Ciao! Sei un'amica dello sposo?"
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Sì, lavoriamo insieme. E tu?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Io sono la sorella della sposa. Piacere, Elena!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Piacere! Questa villa è meravigliosa, vero?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Sì! Una volta era di un conte, pensa."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Ma quel prete parla troppo. Mi sono annoiato a morte!"
+    ]
+   ],
+   "f": {
+    "text": "Ma quel prete parla troppo. Mi sono annoiata a morte!",
+    "rd": "마 꿸 프레떼 빠를라 트로뽀. 미 쏘노 안노이아따 아 모르떼!",
+    "ko": "근데 그 신부님 말씀이 너무 길어. 지루해 죽는 줄 알았어!",
+    "segs": [
+     [
+      "annoyed",
+      "Ma quel prete parla troppo. Mi sono annoiata a morte!"
+     ]
+    ]
+   }
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Sottovoce, ti prego! Quel prete è mio zio."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Oddio, scusa! Che brutta figura!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Scherzo! Non lo conosco nemmeno."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Meno male! Mi hai fatto paura."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "excited",
+     "Guarda gli sposi, che gioia! Dai, raggiungiamo gli altri."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Andiamo! Però con il prete non parlo più."
+    ]
+   ]
+  }
+ }
+}

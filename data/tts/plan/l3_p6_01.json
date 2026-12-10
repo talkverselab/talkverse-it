@@ -1,0 +1,123 @@
+{
+ "ep": "l3_p6_01",
+ "cast": {
+  "B": "marco"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Buongiorno! Oggi è tutto fresco, guardi che colori!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Buongiorno. Faccio la spesa per una cena stasera."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Queste sono arrivate stamattina dalla campagna. Ne vuole?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Sì, ma solo mezzo chilo. Siamo in due."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "In due? Allora gliene metto qualcuna in più."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "No, no, grazie! Non riusciremo a mangiarle tutte."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Le mangerete, le mangerete. Sono dolcissime, vedrà."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "polite",
+     "Va bene, mi ha convinto. Quanto le devo?"
+    ]
+   ],
+   "f": {
+    "text": "Va bene, mi ha convinta. Quanto le devo?",
+    "rd": "바 베네, 미 아 꼰빈따. 꽌또 레 데보?",
+    "ko": "알았어요, 넘어갔네요. 얼마 드리면 돼요?",
+    "segs": [
+     [
+      "polite",
+      "Va bene, mi ha convinta. Quanto le devo?"
+     ]
+    ]
+   }
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Tre euro. Ma per Lei, due e cinquanta."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Davvero? E perché proprio per me?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Perché domani ritorna e ne compra di più."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Lei sa proprio fare il suo mestiere."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Sono quarant'anni che sto qui, sa?"
+    ]
+   ]
+  }
+ }
+}

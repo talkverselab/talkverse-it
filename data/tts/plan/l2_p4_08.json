@@ -1,0 +1,115 @@
+{
+ "ep": "l2_p4_08",
+ "cast": {
+  "B": "marco"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Hai visto la fine della serie ieri?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Non ancora! Sono fermo al commissario con la pistola."
+    ]
+   ],
+   "f": {
+    "text": "Non ancora! Sono ferma al commissario con la pistola.",
+    "rd": "논 안꼬라! 쏘노 페르마 알 꼼미싸리오 꼰 라 삐스똘라.",
+    "ko": "아직 안 봤어! 서장이 권총 든 데서 멈췄어.",
+    "segs": [
+     [
+      "flustered",
+      "Non ancora! Sono ferma al commissario con la pistola."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Ah. Quindi non sai chi ha ammazzato il giudice?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Per me l'avvocato, per denaro. Ho ragione?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Boh. Tu guarda bene il maresciallo."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Ma che diavolo dici? Lui è buono!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Un agente buono con un'arma in casa?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "No! Allora finisce in galera?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "Lo costringono a parlare davanti al presidente."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "E poi? Torna in libertà?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Il presidente lo caccia. Poi... non te lo dico."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shout",
+     "Marco, sei un pericolo pubblico!"
+    ]
+   ]
+  }
+ }
+}

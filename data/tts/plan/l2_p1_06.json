@@ -1,0 +1,104 @@
+{
+ "ep": "l2_p1_06",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Permesso, posso sedermi qui?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Prego, si sieda! Prendo subito il mio giornale."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Grazie mille. Anche Lei scende a Firenze?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "No, torno al mio paese. È la mia terra."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Che bello! Ha sempre vissuto lì?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "No, da giovane ho lavorato tanti anni all'estero."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Veramente? E parla ancora altre lingue?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Un po' di tedesco. Alla mia età si dimentica tutto!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Ma dai, Lei è ancora giovane!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Magari! Ai miei tempi il caffè costava cento lire."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Cento lire? Oggi non bastano due euro!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Eh sì. Ecco, io scendo qui. Arrivederci e buon viaggio!"
+    ]
+   ]
+  }
+ }
+}

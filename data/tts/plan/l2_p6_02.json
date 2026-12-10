@@ -1,0 +1,115 @@
+{
+ "ep": "l2_p6_02",
+ "cast": {
+  "B": "luca"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Buongiorno. Posso cambiare questo vestito?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Certo. Quando l'ha comprato?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Non l'ho comprato io. È un regalo."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Capisco. C'è qualche problema?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "È troppo grande. E poi è rosa."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Ma il rosa va tanto quest'anno!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Lo so, ma a me non piace per niente."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "polite",
+     "Va bene. Ce l'abbiamo anche in nero."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Il nero, per favore. Una taglia più piccola."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Ecco qua. Era un regalo di sua madre?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "No, di un amico. Ma non lo deve sapere, è un segreto!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Stia tranquillo. Metà dei clienti fa lo stesso."
+    ]
+   ],
+   "f": {
+    "text": "Stia tranquilla. Metà dei clienti fa lo stesso.",
+    "rd": "스띠아 트란뀔라. 메따 데이 클리엔띠 파 로 스떼쏘.",
+    "ko": "안심하세요. 손님들 절반이 다 그러세요.",
+    "segs": [
+     [
+      "amused",
+      "Stia tranquilla. Metà dei clienti fa lo stesso."
+     ]
+    ]
+   }
+  }
+ }
+}

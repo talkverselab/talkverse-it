@@ -1,0 +1,115 @@
+{
+ "ep": "l2_p2_06",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Giulia, perché quella faccia? Che è successo?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "stiff",
+     "Ho ricevuto una lettera dal mio ex fidanzato."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Una lettera di carta? Oggi? Che senso ha?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Boh. Dice che vuole tornare con me."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Ah. E tu… hai già una risposta?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Certo: no! Mi ha tradita con una mia amica."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Che cretino! Tu meriti di meglio."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "stiff",
+     "Lo so. Infatti non vale la pena rispondere."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Brava. Non merita neanche un pensiero."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Sai una cosa? Con te mi calmo subito."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Davvero? Non scherzare, divento rosso."
+    ]
+   ],
+   "f": {
+    "text": "Davvero? Non scherzare, divento rossa.",
+    "rd": "다베로? 논 스께르짜레, 디벤또 로싸.",
+    "ko": "진짜? 놀리지 마, 얼굴 빨개져.",
+    "segs": [
+     [
+      "shy",
+      "Davvero? Non scherzare, divento rossa."
+     ]
+    ]
+   }
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Non scherzo. Dai, diciamo addio a questa lettera!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "ep": "l3_p1_01",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "Scusi, quel gatto è suo? Sta salendo da me!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Mi scusi! Si è spaventato ed è scappato dalla porta."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Non si preoccupi, lo prendo io. Ecco qua, bello!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Grazie mille. Sono arrivato ieri, abito al terzo piano."
+    ]
+   ],
+   "f": {
+    "text": "Grazie mille. Sono arrivata ieri, abito al terzo piano.",
+    "rd": "그라찌에 밀레. 쏘노 아리바따 이에리, 아비또 알 떼르쪼 삐아노.",
+    "ko": "정말 감사합니다. 어제 이사 왔어요, 4층에 살아요.",
+    "segs": [
+     [
+      "cheerful",
+      "Grazie mille. Sono arrivata ieri, abito al terzo piano."
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Ah, è lei il nuovo vicino! Benvenuto nel palazzo."
+    ]
+   ],
+   "f": {
+    "text": "Ah, è lei la nuova vicina! Benvenuta nel palazzo.",
+    "rd": "아, 에 레이 라 누오바 비치나! 벤베누따 넬 빨라쪼.",
+    "ko": "아, 새로 온 이웃이 그쪽이구나! 우리 건물에 온 걸 환영해요.",
+    "segs": [
+     [
+      "cheerful",
+      "Ah, è lei la nuova vicina! Benvenuta nel palazzo."
+     ]
+    ]
+   }
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Grazie! Ci vorrà un po' per abituarmi."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Vedrà, qui siamo tutti tranquilli. A parte il signore del quarto."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Perché? Che cosa fa il signore del quarto?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Suona la tromba ogni domenica mattina. Alle sette."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Ma dai! Allora la domenica dormirò poco."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Ci si abitua, glielo giuro. Ormai quasi mi piace."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "polite",
+     "Mi scusi ancora per il disturbo. Sono qui sopra."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Si figuri. E tenga chiusa quella porta, eh!"
+    ]
+   ]
+  }
+ }
+}

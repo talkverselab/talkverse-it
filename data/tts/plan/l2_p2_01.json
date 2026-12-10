@@ -1,0 +1,108 @@
+{
+ "ep": "l2_p2_01",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shy",
+     "Giulia, senti... sei libera stasera?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "Forse. Perché, cosa hai in mente?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "C'è un film nuovo al cinema in piazza."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Che genere di film? Se è triste, non vengo."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "No, fa ridere. Almeno, così dicono."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "E dopo il film? Io ho già fame."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Dopo ti porto a mangiare la pizza. Promesso."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Allora pizza prima e film dopo?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Ma il film comincia alle otto!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Allora ci vediamo alle sette davanti al cinema."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "excited",
+     "Perfetto! Non vedo l'ora."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Anch'io."
+    ],
+    [
+     "teasing",
+     "E stavolta non arrivare in ritardo, eh."
+    ]
+   ]
+  }
+ }
+}

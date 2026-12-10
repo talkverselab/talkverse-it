@@ -1,0 +1,104 @@
+{
+ "ep": "l2_p3_06",
+ "cast": {
+  "B": "luca"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "{name}, sono nei guai. Guai seri."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Oddio, Luca. Che hai combinato questa volta?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Ho preso l'auto di mio padre senza chiedere."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "E allora? Dov'è il problema?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Mi ha fermato un poliziotto. Non avevo i documenti!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Calmati. Non ti arrestano mica per questo."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "No, ma la situazione è grave. Devo pagare duecento euro!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Duecento euro? E tuo padre lo sa?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Ancora no. Bisogna riportare l'auto prima di cena."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Sbagliare è umano, ma tu sei un cretino!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Lo so. Senti… per caso hai duecento euro?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "annoyed",
+     "Lo sapevo! Va bene, ma li voglio indietro presto."
+    ]
+   ]
+  }
+ }
+}

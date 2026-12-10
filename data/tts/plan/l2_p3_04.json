@@ -1,0 +1,115 @@
+{
+ "ep": "l2_p3_04",
+ "cast": {
+  "B": "chiara"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shy",
+     "Chiara, ti posso chiedere un favore?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "Certo, se non devo portare valigie!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "No, tranquilla. Parto una settimana per lavoro."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Ah. E chi si occupa del tuo pesce?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Ecco, appunto. Puoi passare ogni due giorni?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Va bene. Cosa gli devo dare da mangiare?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Pochissimo. Se mangia troppo, sta male."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Mamma mia, è un lavoro serio!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Ah, e gli piace la musica. Lascia la radio accesa."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Un pesce che ascolta la radio? Sei pazzo."
+    ]
+   ],
+   "f": {
+    "text": "Un pesce che ascolta la radio? Sei pazza.",
+    "rd": "운 뻬셰 께 아스꼴따 라 라디오? 쎄이 빠짜.",
+    "ko": "라디오 듣는 물고기? 너 미쳤구나.",
+    "segs": [
+     [
+      "tsukkomi",
+      "Un pesce che ascolta la radio? Sei pazza."
+     ]
+    ]
+   }
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Giuro! Senza musica non mangia niente."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Va bene. Ma quando torni, mi porti un regalo."
+    ]
+   ]
+  }
+ }
+}

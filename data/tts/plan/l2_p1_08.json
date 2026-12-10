@@ -1,0 +1,104 @@
+{
+ "ep": "l2_p1_08",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Signore, tutto bene? Ha bisogno di aiuto?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Grazie. Una macchina mi è quasi venuta addosso."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Ho visto, guidava troppo veloce. Stia fermo."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Riesco a muovere la gamba, meno male."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Sente dolore? Devo telefonare a un medico?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "stiff",
+     "No, niente ospedale. Non è un incidente grave."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "polite",
+     "Però questa strada è pericolosa, sa?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "sad",
+     "Lo so. Me ne sono accorto tardi."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Venga, si sieda laggiù un momento."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Grazie. Lei oggi mi ha salvato la giornata."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "polite",
+     "Ma si figuri. Io sono {name}, abito qui vicino."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Piacere, Aldo. Le offro un caffè, altrimenti non dormo!"
+    ]
+   ]
+  }
+ }
+}

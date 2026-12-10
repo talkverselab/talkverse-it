@@ -12,6 +12,8 @@ sys.argv = [a for a in sys.argv if a != '--redo']
 work, eps = sys.argv[1], sys.argv[2:]
 job = f'{work}/job'; wav = f'{work}/wav'; os.makedirs(job, exist_ok=True); os.makedirs(f'{wav}/retake', exist_ok=True)
 log = lambda *a: print(time.strftime('%H:%M:%S'), *a, flush=True)
+# PC 작업 스케줄러·폴더 — 기본은 공용 'TTS job 2060'(D:/tts_test/job). 3090 전용으로 돌릴 때(12-10 uk) TTS_TASK='TTS it 3090' TTS_PCDIR=D:/tts_test/job_it3090
+TASK = os.environ.get('TTS_TASK', 'TTS job 2060'); PJ = os.environ.get('TTS_PCDIR', 'D:/tts_test/job')
 
 
 def sh(*a, check=True, **k):
@@ -19,7 +21,7 @@ def sh(*a, check=True, **k):
 
 
 def state():
-    return sh('ssh', PC, "(Get-ScheduledTask -TaskName 'TTS job 2060').State", check=False).stdout
+    return sh('ssh', PC, f"(Get-ScheduledTask -TaskName '{TASK}').State", check=False).stdout
 
 
 def pc_run():
@@ -27,10 +29,10 @@ def pc_run():
         time.sleep(30)
     for n in ('vox_jobs.json', 'moss_jobs.json'):
         if os.path.exists(f'{job}/{n}'):
-            sh('scp', '-q', f'{job}/{n}', f'{PC}:D:/tts_test/job/')
+            sh('scp', '-q', f'{job}/{n}', f'{PC}:{PJ}/')
         else:
-            sh('ssh', PC, f'Remove-Item D:\\tts_test\\job\\{n} -ErrorAction SilentlyContinue', check=False)
-    sh('ssh', PC, "Start-ScheduledTask -TaskName 'TTS job 2060'")
+            sh('ssh', PC, f"Remove-Item {PJ}/{n} -ErrorAction SilentlyContinue", check=False)
+    sh('ssh', PC, f"Start-ScheduledTask -TaskName '{TASK}'")
     time.sleep(20)
     while 'Ready' not in state():
         time.sleep(30)
@@ -38,11 +40,11 @@ def pc_run():
 
 def fetch(path, dst):
     os.makedirs(dst, exist_ok=True)
-    sh('scp', '-q', '-r', f'{PC}:D:/tts_test/job/out/it/{path}', dst + '/', check=False)
+    sh('scp', '-q', '-r', f'{PC}:{PJ}/out/it/{path}', dst + '/', check=False)
 
 
 def fetch_ref():
-    sh('scp', '-q', '-r', f'{PC}:D:/tts_test/job/out/ref_it', f'{work}/ref', check=False)
+    sh('scp', '-q', '-r', f'{PC}:{PJ}/out/ref_it', f'{work}/ref', check=False)
 
 
 def spectrum(f):
@@ -79,7 +81,7 @@ if not REDO:
         if not bad:
             break
         for n in bad:
-            sh('ssh', PC, f'Remove-Item D:\\tts_test\\job\\out\\ref_it\\{n} -ErrorAction SilentlyContinue', check=False)
+            sh('ssh', PC, f"Remove-Item {PJ}/out/ref_it/{n} -ErrorAction SilentlyContinue", check=False)
         json.dump([{**j, 'seed': 42 + 97 * rnd} for j in refs if os.path.basename(j['out']) in bad], open(f'{job}/vox_jobs.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
         pc_run()
     os.remove(f'{job}/vox_jobs.json')

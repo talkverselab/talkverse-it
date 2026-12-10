@@ -1,0 +1,115 @@
+{
+ "ep": "l2_p2_08",
+ "cast": {
+  "B": "chiara"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "{name}, hai una faccia strana. Che succede?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "shy",
+     "Credo di essermi innamorato di Giulia."
+    ]
+   ],
+   "f": {
+    "text": "Credo di essermi innamorata di Giulia.",
+    "rd": "크레도 디 에쎄르미 인나모라따 디 줄리아.",
+    "ko": "나 줄리아한테 반한 것 같아.",
+    "segs": [
+     [
+      "shy",
+      "Credo di essermi innamorata di Giulia."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Non ci credo! E lei lo sa?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "No. Stanotte ho sognato un bacio."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Solo sognato? La devi baciare davvero, tesoro!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Ho mille dubbi. E se rovino il nostro rapporto?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Ma dai, è la tua anima gemella!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Come fai a dirlo? Litighiamo sempre!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Appunto! Chi litiga così si vuole bene."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "stiff",
+     "Così non mi puoi convincere, sai."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "La scelta è tua. Vuoi continuare a sognare?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "No. Stasera le dico tutto. Che paura!"
+    ]
+   ]
+  }
+ }
+}

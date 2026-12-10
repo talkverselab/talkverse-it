@@ -1,0 +1,112 @@
+{
+ "ep": "l3_p5_08",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "{name}, ha già lavorato con un giornalista vero?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "shy",
+     "No, mai. È il mio primo giorno in un giornale."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Bene. Alle undici il sindaco parla in comune."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Di che cosa parlerà? Della nuova scuola?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Sì, ma è un problema politico. Il suo partito è diviso."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "polite",
+     "Capisco. E qual è la posizione ufficiale?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Non c'è ancora. Aspettano una telefonata del ministro."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Davvero? Posso fare una domanda anch'io?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "Certo, ma una sola. E breve, mi raccomando."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "polite",
+     "Chiederei quale società costruirà la scuola."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Ottima domanda. Vede? Ha già la testa giusta."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Grazie! Allora prendo il telefono e ci andiamo?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "Andiamo. Al ritorno scriveremo il pezzo insieme."
+    ]
+   ]
+  }
+ }
+}

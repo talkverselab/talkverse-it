@@ -1,0 +1,150 @@
+{
+ "ep": "l3_p2_06",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "Giulia!"
+    ],
+    [
+     "cheerful",
+     "Anche tu a fare la spesa a quest'ora?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "stiff",
+     "Ah, ciao. Non ti avevo visto."
+    ]
+   ],
+   "f": {
+    "text": "Ah, ciao. Non ti avevo vista.",
+    "rd": "아, 챠오. 논 띠 아베보 비스따.",
+    "ko": "아, 안녕. 못 봤네.",
+    "segs": [
+     [
+      "stiff",
+      "Ah, ciao. Non ti avevo vista."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Davvero? Mi hai guardato e ti sei girata."
+    ]
+   ],
+   "f": {
+    "text": "Davvero? Mi hai guardata e ti sei girata.",
+    "rd": "다베로? 미 아이 구아르다따 에 띠 쎄이 지라따.",
+    "ko": "진짜? 나 보고 고개 돌렸잖아.",
+    "segs": [
+     [
+      "teasing",
+      "Davvero? Mi hai guardata e ti sei girata."
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "stiff",
+     "Mi sono girata per prendere il pane. Tutto qui."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Ok. Sei arrabbiata perché non ti ho scritto?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "stiff",
+     "Arrabbiata? Figurati. Non me ne sono neanche accorta."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Avevo un progetto da consegnare. Ero sempre in ufficio."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Due giorni? Pensavo di più. Non contavo, eh."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Infatti si vede. Sapevi anche le ore, scommetto."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Quarantanove. Ma non è importante."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Allora stasera ti offro la cena. Scegli tu il ristorante."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Dipende. Dove mi porteresti?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "Dove vuoi tu. Anche in capo al mondo."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "shy",
+     "In capo al mondo no."
+    ],
+    [
+     "amused",
+     "Va bene la pizzeria qui sotto."
+    ]
+   ]
+  }
+ }
+}

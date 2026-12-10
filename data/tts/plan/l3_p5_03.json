@@ -1,0 +1,120 @@
+{
+ "ep": "l3_p5_03",
+ "cast": {
+  "B": "marco"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Che faccia. Brutta giornata in ufficio?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Lunghissima. Il capo ha rifiutato tutto il mio lavoro."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Siediti. Ti preparo qualcosa di fresco."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Sì, grazie. E anche qualcosa da mangiare, per favore."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Ecco qua. Ma perché l'ha rifiutato?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Secondo lui i colori erano sbagliati. Erano i suoi colori!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Classico. Il capo cambia idea e la colpa è tua."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "Esattamente! E domani dovrò ricominciare da capo."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Allora stasera non pensarci. Un altro bicchiere?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Solo uno, se no domani non mi alzo."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Ti capisco. Anch'io domani apro alle sei."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "Alle sei? Come fai a essere sempre così calmo?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Segreto del mestiere. Tanto caffè e poche parole."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Infatti stasera hai già parlato troppo."
+    ]
+   ]
+  }
+ }
+}

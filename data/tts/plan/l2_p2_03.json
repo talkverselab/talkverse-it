@@ -1,0 +1,148 @@
+{
+ "ep": "l2_p2_03",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "Ciao. Oggi ti ho scritto tre messaggi."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "Ah sì? Non li ho visti."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Ma li hai letti! L'ho controllato."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Ok, li ho letti. Volevo vedere cosa facevi."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "E cosa ho fatto? Ho aspettato come uno scemo."
+    ]
+   ],
+   "f": {
+    "text": "E cosa ho fatto? Ho aspettato come una scema.",
+    "rd": "에 꼬자 오 파또? 오 아스뻬따또 꼬메 우나 셰마.",
+    "ko": "그래서 내가 뭐 했는데? 바보처럼 기다렸지.",
+    "segs": [
+     [
+      "sad",
+      "E cosa ho fatto? Ho aspettato come una scema."
+     ]
+    ]
+   }
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Lo so. Però eri carino."
+    ]
+   ],
+   "f": {
+    "text": "Lo so. Però eri carina.",
+    "rd": "로 쏘. 뻬로 에리 까리나.",
+    "ko": "알아. 근데 귀여웠어.",
+    "segs": [
+     [
+      "gentle",
+      "Lo so. Però eri carina."
+     ]
+    ]
+   }
+  },
+  "7": {
+   "segs": [
+    [
+     "shout",
+     "Carino? Mi hai fatto impazzire tutto il giorno!"
+    ]
+   ],
+   "f": {
+    "text": "Carina? Mi hai fatto impazzire tutto il giorno!",
+    "rd": "까리나? 미 아이 파또 임빠찌레 뚜또 일 조르노!",
+    "ko": "귀여워? 하루 종일 나 미치게 했잖아!",
+    "segs": [
+     [
+      "shout",
+      "Carina? Mi hai fatto impazzire tutto il giorno!"
+     ]
+    ]
+   }
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Dai, calmati. Adesso sono qui, no?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Sì, con un'ora di ritardo. Come sempre."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Una persona importante si fa aspettare."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Ah, quindi io non sono importante?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Tu sei l'unico che mi fa ridere così."
+    ]
+   ],
+   "f": {
+    "text": "Tu sei l'unica che mi fa ridere così.",
+    "rd": "뚜 쎄이 루니까 께 미 파 리데레 꼬지.",
+    "ko": "날 이렇게 웃게 하는 건 너뿐이야.",
+    "segs": [
+     [
+      "shy",
+      "Tu sei l'unica che mi fa ridere così."
+     ]
+    ]
+   }
+  }
+ }
+}

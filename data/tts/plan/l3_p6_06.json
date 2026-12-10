@@ -1,0 +1,112 @@
+{
+ "ep": "l3_p6_06",
+ "cast": {
+  "B": "marco"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Buonasera. Ha già deciso, o le serve ancora un attimo?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Quasi. Cosa mi consiglia per primo?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Quello con la carne. Lo facciamo noi, ogni mattina."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Sembra buono. È un piatto molto grande?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Abbastanza. Di solito i clienti ne lasciano metà."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Io no. Ho saltato il pranzo per questo."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Allora è nel posto giusto. E da bere?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Un bicchiere di vino rosso. Quale mi consiglia?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Quello della casa. È della zona e costa poco."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "polite",
+     "Perfetto. E potrei avere anche un po' d'acqua?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Naturalmente. Gliela porto bella fresca?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "polite",
+     "Sì, grazie. Ah, il primo me lo porta subito?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Subito. Si vede che ha fame davvero."
+    ]
+   ]
+  }
+ }
+}

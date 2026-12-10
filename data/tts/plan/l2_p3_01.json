@@ -1,0 +1,116 @@
+{
+ "ep": "l2_p3_01",
+ "cast": {
+  "B": "luca",
+  "C": "marco"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "{name}, ti presento Matteo. Siamo cresciuti insieme."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Ciao! Finalmente ti conosco. Luca parla sempre di te."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Davvero? Cose belle, spero."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Insomma... dice che mangi tutta la sua roba."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Non è vero! L'ho fatto una volta sola."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Una volta? Ieri è sparito anche il mio pane."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Va bene, va bene. Colpa mia."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Tranquillo, a scuola io gli rubavo sempre il pranzo."
+    ]
+   ],
+   "f": {
+    "text": "Tranquilla, a scuola io gli rubavo sempre il pranzo.",
+    "rd": "트란뀔라, 아 스꾸올라 이오 리 루바보 쎔프레 일 프란쪼.",
+    "ko": "괜찮아, 나도 학교에서 맨날 걔 점심 뺏어 먹었어.",
+    "segs": [
+     [
+      "amused",
+      "Tranquilla, a scuola io gli rubavo sempre il pranzo."
+     ]
+    ]
+   }
+  },
+  "9": {
+   "segs": [
+    [
+     "sad",
+     "È vero! E io piangevo tutti i giorni."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Allora Matteo, com'era Luca da ragazzino?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Uguale. Correva dietro a una palla tutto il giorno."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "E lo faccio ancora! Dai, comincia la partita."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "ep": "l2_p6_08",
+ "cast": {
+  "B": "marco"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Buonasera! Preferisce un tavolo dentro o fuori?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Io preferisco fuori, grazie. Che cosa c'è di buono?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Oggi abbiamo un pesce che è una bellezza."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Ah. C'è anche un'altra scelta?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Certo. Può avere tutto ciò che vuole."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "polite",
+     "No, va bene il pesce. Può levare la testa?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "polite",
+     "Nessun problema. Un pezzo di pane, intanto?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Sì, grazie. Il servizio è compreso nel prezzo?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Sì, tutto compreso. Salvo il vino."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Allora un bicchiere solo, per evitare sorprese."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Ottima scelta. Lei è un cliente facile!"
+    ]
+   ],
+   "f": {
+    "text": "Ottima scelta. Lei è una cliente facile!",
+    "rd": "오띠마 셸따. 레이 에 우나 클리엔떼 파칠레!",
+    "ko": "탁월한 선택이세요. 손님은 참 편한 분이네요!",
+    "segs": [
+     [
+      "cheerful",
+      "Ottima scelta. Lei è una cliente facile!"
+     ]
+    ]
+   }
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Aspetti il dolce, prima di dirlo."
+    ]
+   ]
+  }
+ }
+}

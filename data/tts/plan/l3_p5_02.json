@@ -1,0 +1,142 @@
+{
+ "ep": "l3_p5_02",
+ "cast": {
+  "B": "chiara"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Ciao, tu sei il nuovo del gruppo? Io sono Paola."
+    ]
+   ],
+   "f": {
+    "text": "Ciao, tu sei la nuova del gruppo? Io sono Paola.",
+    "rd": "챠오, 뚜 쎄이 라 누오바 델 그루뽀? 이오 쏘노 빠올라.",
+    "ko": "안녕, 네가 우리 팀 새로 온 사람이야? 난 파올라야.",
+    "segs": [
+     [
+      "cheerful",
+      "Ciao, tu sei la nuova del gruppo? Io sono Paola."
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "shy",
+     "Sì, sono {name}. Oggi è il mio primo giorno."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Benvenuto! Ti faccio vedere un po' l'ufficio."
+    ]
+   ],
+   "f": {
+    "text": "Benvenuta! Ti faccio vedere un po' l'ufficio.",
+    "rd": "벤베누따! 띠 파쵸 베데레 운 뽀 루피쵸.",
+    "ko": "환영해! 사무실 좀 구경시켜 줄게.",
+    "segs": [
+     [
+      "gentle",
+      "Benvenuta! Ti faccio vedere un po' l'ufficio."
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Grazie. C'è qualche regola che devo sapere subito?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Una sola: non toccare mai la tazza del capo."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Davvero? È così importante per lui?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Ci tiene più che al progetto. Fidati di me."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "A proposito, quando mi spiegheranno il progetto?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Domani alle nove c'è una riunione con tutta la squadra."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "Dovrò presentarmi davanti a tutti? Mamma mia."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Due parole e basta. Nessuno ti mangerà."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Va bene. E per le vacanze come funziona?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Primo giorno e pensi già alle vacanze?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Mi organizzo per tempo. Sono una persona precisa."
+    ]
+   ]
+  }
+ }
+}

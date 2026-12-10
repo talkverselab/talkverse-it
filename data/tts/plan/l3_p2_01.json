@@ -1,0 +1,153 @@
+{
+ "ep": "l3_p2_01",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shy",
+     "Giulia, posso chiederti una cosa? Ma non ridere."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "Così mi fai paura. Sei nervoso?"
+    ]
+   ],
+   "f": {
+    "text": "Così mi fai paura. Sei nervosa?",
+    "rd": "꼬지 미 파이 빠우라. 쎄이 네르보자?",
+    "ko": "그렇게 말하니까 무섭다. 너 긴장했어?",
+    "segs": [
+     [
+      "teasing",
+      "Così mi fai paura. Sei nervosa?"
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Domenica sera c'è uno spettacolo in piazza. Musica e teatro."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Lo so, ne parlano tutti. Sarà una bella serata."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "E allora... ci verresti con me?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Aspetta. Mi stai chiedendo di uscire?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Diciamo di sì. Se dici di no, faccio finta di niente."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "E se invece dico di sì?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Allora sarò l'uomo più felice della piazza."
+    ]
+   ],
+   "f": {
+    "text": "Allora sarò la donna più felice della piazza.",
+    "rd": "알로라 싸로 라 돈나 삐우 펠리체 델라 삐아짜.",
+    "ko": "그럼 이 광장에서 제일 행복한 여자가 되겠지.",
+    "segs": [
+     [
+      "excited",
+      "Allora sarò la donna più felice della piazza."
+     ]
+    ]
+   }
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Solo della piazza? Esagerato, ma poco."
+    ]
+   ],
+   "f": {
+    "text": "Solo della piazza? Esagerata, ma poco.",
+    "rd": "쏠로 델라 삐아짜? 에자제라따, 마 뽀꼬.",
+    "ko": "광장에서만? 과장인데, 좀 약하다.",
+    "segs": [
+     [
+      "amused",
+      "Solo della piazza? Esagerata, ma poco."
+     ]
+    ]
+   }
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Della città intera, va bene? Allora?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Va bene, ci sto. Anzi, ci speravo da un po'."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "excited",
+     "Davvero? Allora passo a prenderti alle otto?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Alle otto e mezza. Mi faccio sempre aspettare, lo sai."
+    ]
+   ]
+  }
+ }
+}

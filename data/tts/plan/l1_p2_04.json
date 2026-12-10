@@ -1,0 +1,99 @@
+{
+ "ep": "l1_p2_04",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shy",
+     "Senti, posso avere il tuo numero?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "Il mio numero? E perché?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Per… chiederti dove mangiare!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Ah, solo per questo?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Be', non solo."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Allora… ci devo pensare."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Ok, aspetto. Ho tempo."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Ecco, scrivi: tre, tre, otto…"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Aspetta, aspetta! Più piano!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Che lento! Poi però mi scrivi, eh?"
+    ]
+   ],
+   "f": {
+    "text": "Che lenta! Poi però mi scrivi, eh?",
+    "rd": "께 렌따! 뽀이 뻬로 미 스크리비, 에?",
+    "ko": "느리긴! 대신 나중에 연락해, 알았지?",
+    "segs": [
+     [
+      "teasing",
+      "Che lenta! Poi però mi scrivi, eh?"
+     ]
+    ]
+   }
+  }
+ }
+}

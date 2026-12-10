@@ -1,0 +1,131 @@
+{
+ "ep": "l3_p5_07",
+ "cast": {
+  "B": "chiara"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Benvenuto! Questa è la tua classe: dodici bambini."
+    ]
+   ],
+   "f": {
+    "text": "Benvenuta! Questa è la tua classe: dodici bambini.",
+    "rd": "벤베누따! 꿰스따 에 라 뚜아 클라쎄: 도디치 밤비니.",
+    "ko": "어서 와! 여기가 네 반이야, 아이들 열두 명.",
+    "segs": [
+     [
+      "cheerful",
+      "Benvenuta! Questa è la tua classe: dodici bambini."
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Dodici! Quanti maschi e quante femmine?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Sette maschi e cinque femmine. Non si fermano mai!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Immagino. E come si comportano di solito?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Ieri si sono comportati benissimo. Oggi chissà."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "C'è qualcosa che devo sapere su qualcuno?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Sì, Tommaso. È intelligente, ma disturba gli altri."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Capito. Gli darò subito qualcosa da costruire."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Poi c'è Anna: ha interesse per tutto e fa mille domande."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Meglio così! Lo possiamo considerare un buon segno."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Vero. Ah, ti devo informare: alle quattro arrivano i genitori."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "polite",
+     "E per quanto riguarda i compiti, che faccio?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "stiff",
+     "Aiutali, ma ognuno deve fare da solo."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "flustered",
+     "Va bene. Vedremo se ne sono in grado!"
+    ]
+   ]
+  }
+ }
+}

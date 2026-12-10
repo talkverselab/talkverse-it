@@ -1,0 +1,123 @@
+{
+ "ep": "l3_p1_08",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Buonasera! Dove La porto?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Buonasera. A questo hotel, ecco l'indirizzo."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Ah, lo conosco bene. Lei è spagnolo, vero?"
+    ]
+   ],
+   "f": {
+    "text": "Ah, lo conosco bene. Lei è spagnola, vero?",
+    "rd": "아, 로 꼬노스꼬 베네. 레이 에 스빠뇰라, 베로?",
+    "ko": "아, 잘 알죠. 스페인 분이시죠?",
+    "segs": [
+     [
+      "cheerful",
+      "Ah, lo conosco bene. Lei è spagnola, vero?"
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "No, ma me lo domandano tutti!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Mi scusi! Sarà per come parla italiano."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Si figuri. Senta, quanto durerà la corsa?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Mezz'ora, se non c'è traffico. Ma a quest'ora..."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "Volevo prendere il treno, ma la linea si è fermata all'improvviso."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Succede spesso. Per fortuna ha trovato un taxi libero!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "polite",
+     "Posso chiederLe un'informazione? Conosce un buon locale lì vicino?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Ce n'è uno ottimo dietro l'hotel. Ci vado anch'io."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "polite",
+     "Perfetto. E domani, al ritorno, potrei chiamare Lei?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Volentieri, Le lascio il mio numero. Le do un passaggio io!"
+    ]
+   ]
+  }
+ }
+}

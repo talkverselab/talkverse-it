@@ -1,0 +1,120 @@
+{
+ "ep": "l3_p6_04",
+ "cast": {
+  "B": "chiara"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Allora, per chi devi comprare i regali?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Per tutti i parenti. Sono almeno quindici."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Quindici? Allora ci vorrà tutto il pomeriggio."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Per mia zia, qualcosa di romano. Ma non troppo caro."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "Guarda questi piatti fatti a mano! Che colori!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Belli, ma come li porto in aereo? Si romperanno."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Hai ragione. Allora per tuo cugino questo cappello?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Con «Roma» scritto davanti? Non se lo metterà mai."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Eh, ma è un regalo. Deve fare un po' schifo."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Ma che dici! Va bene, lo prendo. Quanto costa?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Nove euro. E a tua madre cosa regali?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Lei adora il caffè. Le porterò un caffè romano."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "excited",
+     "Ottima idea! Lo compriamo da Marco, è più buono."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "E magari lui ti offre anche un gelato, vero?"
+    ]
+   ]
+  }
+ }
+}

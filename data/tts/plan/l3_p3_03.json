@@ -1,0 +1,142 @@
+{
+ "ep": "l3_p3_03",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "{name}! Quanto tempo! Non sei cambiato per niente."
+    ]
+   ],
+   "f": {
+    "text": "{name}! Quanto tempo! Non sei cambiata per niente.",
+    "rd": "{name}! 꽌또 뗌뽀! 논 쎄이 깜비아따 뻬르 니엔떼.",
+    "ko": "{name}! 진짜 오랜만이다! 하나도 안 변했네.",
+    "segs": [
+     [
+      "excited",
+      "{name}! Quanto tempo! Non sei cambiata per niente."
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Elena! Ma quanti anni sono passati? Tre? Quattro?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Quasi cinque. Che bel ricordo, quel corso."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Mamma mia. Ma perché ci siamo persi di vista?"
+    ]
+   ],
+   "f": {
+    "text": "Mamma mia. Ma perché ci siamo perse di vista?",
+    "rd": "맘마 미아. 마 뻬르께 치 씨아모 뻬르쎄 디 비스따?",
+    "ko": "세상에. 근데 우리 왜 연락이 끊겼지?",
+    "segs": [
+     [
+      "sad",
+      "Mamma mia. Ma perché ci siamo perse di vista?"
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Colpa mia. Ho cambiato tre numeri di telefono."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Tre numeri? Ma cosa sei, una spia?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Quasi. Però adesso ho una notizia: mi sono sposata!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Non ci credo! E con chi? Lo conosco?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Forse sì. Ti ricordi Paolo, l'ingegnere del corso?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Quello che dormiva a ogni lezione?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Proprio lui. Adesso dorme solo davanti alla televisione."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Che bella notizia, davvero. Dovremmo vederci più spesso."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Allora la settimana prossima vieni a cena da noi. Ci conto!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Ci sarò. Ma questa volta non cambiare numero!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "ep": "l3_p1_02",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "{name}? Non ci credo! Che ci fai in stazione?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Giulia!"
+    ],
+    [
+     "annoyed",
+     "Aspetto il treno per Firenze, ma è in ritardo."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Quanto ritardo? Io sono appena tornata dalla montagna."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Quaranta minuti, dicono. Si vede che ti sei riposata!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Una settimana senza telefono. È stata la vacanza perfetta."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Senza telefono? Io non ce la farei mai."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Lo pensavo anch'io. Il primo giorno l'ho cercato cento volte."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "E poi? Dopo ti sei abituata?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Dopo due giorni, sì. Guardavo gli alberi, respiravo..."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Che bello. Senti, hai tempo per un caffè?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Per te sempre. Tanto il tuo treno non arriva, no?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Esatto. Offro io, così mi racconti tutto."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Affare fatto. Ma ti avverto: ho trecento foto di alberi."
+    ]
+   ]
+  }
+ }
+}

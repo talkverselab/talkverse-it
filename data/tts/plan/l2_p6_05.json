@@ -1,0 +1,105 @@
+{
+ "ep": "l2_p6_05",
+ "cast": {
+  "B": "giulia",
+  "C": "marco"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "Allora, è questo il posto di Marco?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Sì. Ha detto che qui si mangia benissimo."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Speriamo. È vuoto, però."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Salve! Avete già deciso?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "Non ancora. Che cosa ci consiglia?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Il pesce di oggi. L'ha preso mio padre stamattina."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "polite",
+     "Allora due, per favore. E un po' di pane."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Giulia, guarda chi c'è in cucina!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Ma è Marco! Cosa ci fa lì?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "È mio fratello. È un posto di famiglia."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Ecco perché ha detto \"si mangia benissimo\"!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Vabbè, se il pesce è buono, lo perdoniamo."
+    ]
+   ]
+  }
+ }
+}

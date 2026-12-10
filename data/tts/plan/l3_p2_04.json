@@ -1,0 +1,135 @@
+{
+ "ep": "l3_p2_04",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Quaranta minuti, {name}. Il cameriere mi guarda con pietà."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Scusa, scusa! La metro si è fermata per mezz'ora."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "È la terza volta questo mese. Ogni volta c'è un motivo."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Ma stavolta è vero! Guarda, ti faccio vedere il messaggio."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "Non è questo il punto. Devi rispettare il mio tempo."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Hai ragione. Non succederà più, te lo giuro."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "L'hai detto anche la volta scorsa."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "sad",
+     "Lo so. La prossima volta uscirò di casa mezz'ora prima."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "Un'ora prima. E mi scriverai quando parti."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Agli ordini. Posso almeno sedermi, adesso?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "stiff",
+     "Siediti."
+    ],
+    [
+     "teasing",
+     "Ma la cena la paghi tu."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Naturalmente. Anche il dolce, se vuoi."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Due dolci. E comunque... mi sei mancato, scemo."
+    ]
+   ],
+   "f": {
+    "text": "Due dolci. E comunque... mi sei mancata, scema.",
+    "rd": "두에 돌치. 에 꼬문꿰... 미 쎄이 만까따, 셰마.",
+    "ko": "디저트 두 개. 그리고... 보고 싶었어, 바보야.",
+    "segs": [
+     [
+      "shy",
+      "Due dolci. E comunque... mi sei mancata, scema."
+     ]
+    ]
+   }
+  },
+  "14": {
+   "segs": [
+    [
+     "gentle",
+     "Anche tu. La prossima volta arriverò prima io, vedrai."
+    ]
+   ]
+  }
+ }
+}

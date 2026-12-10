@@ -1,0 +1,115 @@
+{
+ "ep": "l2_p6_03",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shout",
+     "Pesce fresco! Venga, guardi qua!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Buongiorno. Quanto costa questo?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Quello? Venti euro. È arrivato stamattina."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Venti? È un po' caro, no?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "Caro? Ma lo guardi! È ancora vivo!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Appunto, mi fa paura."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Ah ah! Va bene, per lei diciotto."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Quindici, e domani torno."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "Sedici. Ultimo prezzo."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Affare fatto!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Bravo, lei sa fare la spesa."
+    ]
+   ],
+   "f": {
+    "text": "Brava, lei sa fare la spesa.",
+    "rd": "브라바, 레이 싸 파레 라 스뻬자.",
+    "ko": "잘하시네요, 장 볼 줄 아시네.",
+    "segs": [
+     [
+      "cheerful",
+      "Brava, lei sa fare la spesa."
+     ]
+    ]
+   }
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Grazie. Ma ora... come si prepara?"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "ep": "l2_p3_08",
+ "cast": {
+  "B": "luca"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Luca, finalmente! Perché non rispondi mai?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Scusa, avevo perso il telefono in treno."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Per tre giorni? Mi potevi avvertire!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Aspetta, ti spiego. L'ho ritrovato solo stamattina."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "E la cena di ieri? Ti ho aspettato un'ora!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Lo so. Non ho mantenuto la parola."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "Sai cosa significa per me un amico?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Rispetto, lo so. Ti chiedo scusa davvero."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Allora me lo devi dimostrare. Sai fare da mangiare?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Sono capace! Stasera penso io a sistemare la cucina."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Tutto questo a causa di un telefono!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Oltre alla cena, pago anche il vino."
+    ]
+   ]
+  }
+ }
+}

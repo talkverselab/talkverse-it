@@ -1,0 +1,99 @@
+{
+ "ep": "l1_p1_04",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shy",
+     "Scusa, è libero qui?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Sì, prego! Vai a Roma?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Sì! È la prima volta."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Davvero? Io sono di Roma."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "Che fortuna! Cosa devo vedere?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Tutto! Ma prima devi mangiare bene."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Ah, questo lo so fare."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Bravo! Ti scrivo qualche posto buono."
+    ]
+   ],
+   "f": {
+    "text": "Brava! Ti scrivo qualche posto buono.",
+    "rd": "브라바! 띠 스크리보 꽐께 뽀스또 부오노.",
+    "ko": "좋아! 맛있는 데 몇 군데 적어 줄게.",
+    "segs": [
+     [
+      "cheerful",
+      "Brava! Ti scrivo qualche posto buono."
+     ]
+    ]
+   }
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Davvero? Sei troppo buona."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Ma va! Poi però mi dici com'è!"
+    ]
+   ]
+  }
+ }
+}

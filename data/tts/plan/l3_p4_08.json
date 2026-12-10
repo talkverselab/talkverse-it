@@ -1,0 +1,145 @@
+{
+ "ep": "l3_p4_08",
+ "cast": {
+  "B": "luca"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Vieni a vedere! Ho comprato un gioco nuovo. È una bomba."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Di che parla? Sembra una specie di storia antica."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Sei un cavaliere e devi salvare la principessa."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Che idea nuova! E chi l'ha presa, un mostro?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Sì, un mostro che vola e cambia forma al buio."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Ah, però! E il cavaliere è da solo?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Magari! C'è un esercito intero che gli dà la caccia."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Fammi provare. Come si fa a correre?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shout",
+     "Con questo. Attento, ti hanno legato le mani!"
+    ]
+   ],
+   "f": {
+    "text": "Con questo. Attenta, ti hanno legato le mani!",
+    "rd": "꼰 꿰스또. 아뗀따, 띠 안노 레가또 레 마니!",
+    "ko": "이걸로. 조심해, 네 손을 묶어 놨어!",
+    "segs": [
+     [
+      "shout",
+      "Con questo. Attenta, ti hanno legato le mani!"
+     ]
+    ]
+   }
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Ma no! Sono morto dopo dieci secondi!"
+    ]
+   ],
+   "f": {
+    "text": "Ma no! Sono morta dopo dieci secondi!",
+    "rd": "마 노! 쏘노 모르따 도뽀 디에치 쎄꼰디!",
+    "ko": "아 뭐야! 십 초 만에 죽었어!",
+    "segs": [
+     [
+      "flustered",
+      "Ma no! Sono morta dopo dieci secondi!"
+     ]
+    ]
+   }
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Tranquillo, ci sono caduti tutti la prima volta."
+    ]
+   ],
+   "f": {
+    "text": "Tranquilla, ci sono caduti tutti la prima volta.",
+    "rd": "트란뀔라, 치 쏘노 까두띠 뚜띠 라 프리마 볼따.",
+    "ko": "괜찮아, 처음엔 다들 거기서 당해.",
+    "segs": [
+     [
+      "gentle",
+      "Tranquilla, ci sono caduti tutti la prima volta."
+     ]
+    ]
+   }
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Voglio tentare ancora. Questa principessa la salverò io!"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Sì, certo. Io intanto preparo la cena. Sarà lunga."
+    ]
+   ]
+  }
+ }
+}

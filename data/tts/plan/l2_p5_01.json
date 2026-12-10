@@ -1,0 +1,108 @@
+{
+ "ep": "l2_p5_01",
+ "cast": {
+  "B": "chiara"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Hai visto? Sono usciti i voti della prova!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Non ho il coraggio di guardare."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Dai, lo guardo io. Sei il numero sette?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shout",
+     "Sì, sette. Allora? Parla!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "Mi dispiace tanto..."
+    ],
+    [
+     "teasing",
+     " hai preso trenta!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Trenta? Stai scherzando!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "No, è vero! È il più alto di tutti."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "E tu? Com'è andata?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "sad",
+     "Io? Diciotto. Basta per passare."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Ma come? Hai studiato più di me!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Sì, ma ho studiato il libro sbagliato."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Non ci posso credere. Dai, ti offro un caffè."
+    ]
+   ]
+  }
+ }
+}

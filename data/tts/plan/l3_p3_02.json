@@ -1,0 +1,146 @@
+{
+ "ep": "l3_p3_02",
+ "cast": {
+  "B": "luca"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shout",
+     "Pronto? {name}? Non ti sento, c'è un casino qui!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Luca! Sono chiuso fuori casa! Hai le chiavi?"
+    ]
+   ],
+   "f": {
+    "text": "Luca! Sono chiusa fuori casa! Hai le chiavi?",
+    "rd": "루까! 쏘노 끼우자 푸오리 까자! 아이 레 끼아비?",
+    "ko": "루카! 나 집 밖에 갇혔어! 열쇠 있어?",
+    "segs": [
+     [
+      "worried",
+      "Luca! Sono chiusa fuori casa! Hai le chiavi?"
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "shout",
+     "Cosa? Sei chiuso dove? Parla più forte!"
+    ]
+   ],
+   "f": {
+    "text": "Cosa? Sei chiusa dove? Parla più forte!",
+    "rd": "꼬자? 쎄이 끼우자 도베? 빠를라 삐우 포르떼!",
+    "ko": "뭐? 어디 갇혔다고? 크게 말해!",
+    "segs": [
+     [
+      "shout",
+      "Cosa? Sei chiusa dove? Parla più forte!"
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "shout",
+     "Fuori casa! Le chiavi sono rimaste dentro!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Mamma mia. Io sono alla partita, è appena iniziata."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "E quanto ci vorrà? Qui fuori fa un freddo..."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Dipende. Se vinciamo, novanta minuti. Se perdiamo, torno prima."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Allora forza l'altra squadra!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Non ci provare nemmeno! Senti, chiama la signora Rita."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "La vicina? Perché, ha le nostre chiavi?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Sì, gliele ho lasciate l'estate scorsa. Per il gatto."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "Quale gatto? Noi non abbiamo un gatto!"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Lunga storia. Te la racconterò stasera."
+    ],
+    [
+     "shout",
+     "Ora fammi guardare!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Ok, ci provo subito. Buona partita!"
+    ]
+   ]
+  }
+ }
+}

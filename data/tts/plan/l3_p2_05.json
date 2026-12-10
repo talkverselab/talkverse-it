@@ -1,0 +1,146 @@
+{
+ "ep": "l3_p2_05",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Ciao. Pensavo che non saresti venuta."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "stiff",
+     "In effetti ci ho pensato tutto il giorno."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Ieri ho detto delle cose stupide. Mi dispiace davvero."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Anch'io ho urlato troppo. Non era da me."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Allora ricominciamo da capo?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Da capo no. Da dove eravamo prima di ieri sera."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Va bene. Ti ho portato una cosa, per farmi perdonare."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Un gelato? E pure doppio?"
+    ],
+    [
+     "amused",
+     "Allora sai come comprarmi."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Doppio, sì. Ma fa caldo, quindi sbrigati."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Sei proprio un disgraziato, lo sai?"
+    ]
+   ],
+   "f": {
+    "text": "Sei proprio una disgraziata, lo sai?",
+    "rd": "쎄이 프로프리오 우나 디스그라찌아따, 로 싸이?",
+    "ko": "너 진짜 못 말린다, 알아?",
+    "segs": [
+     [
+      "teasing",
+      "Sei proprio una disgraziata, lo sai?"
+     ]
+    ]
+   }
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Lo so. Un disgraziato che non sa stare senza di te."
+    ]
+   ],
+   "f": {
+    "text": "Lo so. Una disgraziata che non sa stare senza di te.",
+    "rd": "로 쏘. 우나 디스그라찌아따 께 논 싸 스따레 쎈짜 디 떼.",
+    "ko": "알아. 너 없인 못 사는 못된 녀석.",
+    "segs": [
+     [
+      "gentle",
+      "Lo so. Una disgraziata che non sa stare senza di te."
+     ]
+    ]
+   }
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Guarda il fiume. Che colori, stasera."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "Sembra un quadro. Restiamo qui ancora un po'?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Finché non finisce il gelato. Poi vediamo."
+    ]
+   ]
+  }
+ }
+}

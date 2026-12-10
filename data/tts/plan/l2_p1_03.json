@@ -1,0 +1,119 @@
+{
+ "ep": "l2_p1_03",
+ "cast": {
+  "B": "chiara"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shy",
+     "Scusa, mi fai una foto? Col mare dietro."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Certo! Il sole è troppo forte. Vai un po' a sinistra."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Così va bene?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Perfetto. Uno, due, tre..."
+    ],
+    [
+     "surprised",
+     "Ah no, è passato un cane!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Fammi vedere. Ma guarda, il cane sembra felice!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Infatti è venuto meglio di te. Scherzo!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Grazie, sei gentile. Sei qui in viaggio anche tu?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "No, io abito qui vicino. Vengo al mare ogni mattina."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Che fortuna! Io sono arrivato solo ieri."
+    ]
+   ],
+   "f": {
+    "text": "Che fortuna! Io sono arrivata solo ieri.",
+    "rd": "께 포르뚜나! 이오 쏘노 아리바따 쏠로 이에리.",
+    "ko": "좋겠다! 나는 어제 막 왔어.",
+    "segs": [
+     [
+      "excited",
+      "Che fortuna! Io sono arrivata solo ieri."
+     ]
+    ]
+   }
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Allora non conosci niente qui. Io sono Chiara!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "polite",
+     "Piacere, {name}. Mi consigli un bar per stasera?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Ti accompagno io. Però il primo caffè lo offri tu!"
+    ]
+   ]
+  }
+ }
+}

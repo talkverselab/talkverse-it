@@ -1,0 +1,104 @@
+{
+ "ep": "l2_p4_06",
+ "cast": {
+  "B": "luca"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Accendi la tv, comincia il film!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "annoyed",
+     "Ancora un film di guerra? Luca, basta!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Questo è bello! Parla di un giovane soldato russo."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "E contro chi combatte? Contro i tedeschi?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Esatto. Lui vuole solo proteggere il suo paese."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Mamma mia, quel colonnello grida sempre!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Aspetta. Adesso arriva la scena più terribile."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shout",
+     "Oddio, sparano! Hanno distrutto tutta la città!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "sad",
+     "Eh sì. In guerra paga sempre il popolo."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "E lui? Non abbandona i compagni al fronte, vero?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Mai! Ma non ti dico come finisce."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Va bene. Ma domani scelgo io: un film da ridere!"
+    ]
+   ]
+  }
+ }
+}

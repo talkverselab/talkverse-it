@@ -1,0 +1,115 @@
+{
+ "ep": "l2_p2_05",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "{name}? Cosa ci fai qui sotto casa mia?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "shy",
+     "Ti aspettavo. Volevo parlarti di ieri."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Non c'è niente da dire. Hai detto abbastanza."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Lo so. Ho sbagliato e mi dispiace davvero."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "Mi hai fatto piangere, sai?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Per questo ti ho portato questi. I tuoi dolci preferiti."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Dolci? Pensi di risolvere tutto così?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "No. Ma almeno ti fanno stare meglio."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Va bene, ne mangio uno. Solo uno."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Guarda che quello è già il terzo!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Stai zitto e vieni qui."
+    ]
+   ],
+   "f": {
+    "text": "Stai zitta e vieni qui.",
+    "rd": "스따이 찌따 에 비에니 뀌.",
+    "ko": "조용히 하고 이리 와.",
+    "segs": [
+     [
+      "gentle",
+      "Stai zitta e vieni qui."
+     ]
+    ]
+   }
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Allora... facciamo pace?"
+    ]
+   ]
+  }
+ }
+}

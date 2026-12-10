@@ -1,0 +1,115 @@
+{
+ "ep": "l2_p4_04",
+ "cast": {
+  "B": "luca"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "Che succede? Brucia qualcosa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Niente, niente! È solo la cena."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Questa è la cena? È tutta nera!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Volevo cucinare come la nonna di Giulia."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "E lei la brucia così?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Che simpatico. Ero al telefono con mia madre."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Vabbè, apri la finestra. Io ho una fame..."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "sad",
+     "Mi dispiace. Volevo farti una sorpresa."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "E ci sei riuscito, guarda!"
+    ]
+   ],
+   "f": {
+    "text": "E ci sei riuscita, guarda!",
+    "rd": "에 치 쎄이 리우시따, 구아르다!",
+    "ko": "그건 성공했네, 봐!",
+    "segs": [
+     [
+      "teasing",
+      "E ci sei riuscita, guarda!"
+     ]
+    ]
+   }
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Dai, smettila. Cosa mangiamo adesso?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Lascia stare. Stasera offro io, andiamo fuori."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Davvero? Allora brucio la cena più spesso."
+    ]
+   ]
+  }
+ }
+}

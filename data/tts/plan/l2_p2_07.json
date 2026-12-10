@@ -1,0 +1,137 @@
+{
+ "ep": "l2_p2_07",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Guarda che luna stasera! Sembra vicina."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Bellissima. E in barca siamo soli… che silenzio!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Sei comodo? Hai una faccia strana."
+    ]
+   ],
+   "f": {
+    "text": "Sei comoda? Hai una faccia strana.",
+    "rd": "쎄이 꼬모다? 아이 우나 파챠 스트라나.",
+    "ko": "자리 편해? 표정이 이상한데.",
+    "segs": [
+     [
+      "teasing",
+      "Sei comoda? Hai una faccia strana."
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Insomma. Io non so nuotare, te l'ho detto?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Davvero? Tranquillo, qui si tocca il fondo."
+    ]
+   ],
+   "f": {
+    "text": "Davvero? Tranquilla, qui si tocca il fondo.",
+    "rd": "다베로? 트란뀔라, 뀌 씨 또까 일 폰도.",
+    "ko": "진짜? 걱정 마, 여긴 발이 바닥에 닿아.",
+    "segs": [
+     [
+      "amused",
+      "Davvero? Tranquilla, qui si tocca il fondo."
+     ]
+    ]
+   }
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Allora non ti alzare, ti prego!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Va bene, non voglio rischiare. Resto qui vicino a te."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Meglio. Con te non ho paura di nulla."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Che dolce. Aspetta, hai qualcosa nei capelli."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Dove? Non spingere, la barca si muove!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Fermo! Ecco fatto. Torniamo indietro?"
+    ]
+   ],
+   "f": {
+    "text": "Ferma! Ecco fatto. Torniamo indietro?",
+    "rd": "페르마! 에꼬 파또. 또르니아모 인디에트로?",
+    "ko": "가만있어! 됐다. 이제 돌아갈까?",
+    "segs": [
+     [
+      "amused",
+      "Ferma! Ecco fatto. Torniamo indietro?"
+     ]
+    ]
+   }
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Ancora cinque minuti. Chissà quando torna una luna così."
+    ]
+   ]
+  }
+ }
+}

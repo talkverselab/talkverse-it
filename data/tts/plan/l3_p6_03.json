@@ -1,0 +1,116 @@
+{
+ "ep": "l3_p6_03",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Scusi, quanto costa quel quadro piccolo in basso?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Quello? È antico, sa. Cento euro."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Cento? Ma è grande come un libro!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "L'arte non si compra a metri, sa."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Giusto. Ma il mio portafoglio sì."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Ah, questa è buona! Va bene, per Lei ottanta."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Ne avrei cinquanta. Di più non posso."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "Cinquanta? Mi vuole rovinare? Settanta, ultimo prezzo."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Sessanta, e prendo anche quel cappello vecchio."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Il cappello? Era di mio nonno,"
+    ],
+    [
+     "sad",
+     "però va bene."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Se è un ricordo di famiglia, non lo prendo."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Non si preoccupi, mio nonno ne aveva trenta."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Allora siamo d'accordo. Sessanta per tutti e due."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "ep": "l1_p2_07",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "Giulia, chi era quel ragazzo?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Quale ragazzo?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Quello di prima, con la macchina."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Ah! E allora?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Niente… così, per sapere."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Sei geloso?"
+    ]
+   ],
+   "f": {
+    "text": "Sei gelosa?",
+    "rd": "쎄이 젤로자?",
+    "ko": "너 질투해?",
+    "segs": [
+     [
+      "teasing",
+      "Sei gelosa?"
+     ]
+    ]
+   }
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Io? Ma che dici!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "È mio fratello! Si chiama Paolo."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Ah… tuo fratello. Bene, bene."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Guarda che faccia!"
+    ],
+    [
+     "shy",
+     "Mi piaci così."
+    ]
+   ]
+  }
+ }
+}

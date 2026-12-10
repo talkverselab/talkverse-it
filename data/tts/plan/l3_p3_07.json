@@ -1,0 +1,136 @@
+{
+ "ep": "l3_p3_07",
+ "cast": {
+  "B": "chiara",
+  "C": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Allora, abbiamo organizzato tutto? Il dolce l'hai ordinato?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Sì, passo a prenderlo domani alle sei."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Perfetto. Gli altri arriveranno alle otto. Lei alle otto e mezza."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "E come la portiamo qui senza farle capire niente?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Ci penso io. Le dirò che mi sono rotta un dito."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Un dito rotto? Non potevi inventare qualcosa di meglio?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Fidati. Sono un'artista, so recitare."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Aspetta, mi sta chiamando Giulia! Cosa faccio?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Rispondi, ma stai calmo!"
+    ]
+   ],
+   "f": {
+    "text": "Rispondi, ma stai calma!",
+    "rd": "리스뽄디, 마 스따이 깔마!",
+    "ko": "받아, 근데 침착해!",
+    "segs": [
+     [
+      "worried",
+      "Rispondi, ma stai calma!"
+     ]
+    ]
+   }
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Pronto, Giulia? Ciao! Tutto bene?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Ciao! Ma perché hai quella voce strana? Sei con qualcuno?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "No, no! Sono in un negozio. Sto facendo la spesa."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Ah sì? Ma io sento la voce di Chiara."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "flustered",
+     "Ah, sì! È qui con me."
+    ],
+    [
+     "sad",
+     "Si è rotta un dito, poverina."
+    ]
+   ]
+  }
+ }
+}

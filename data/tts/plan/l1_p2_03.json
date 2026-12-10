@@ -1,0 +1,99 @@
+{
+ "ep": "l1_p2_03",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Hai freddo? Vuoi la mia giacca?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "shy",
+     "No, sto bene… be', un po'."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Tieni. Mettila."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "E tu? Non hai freddo?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Io? Mai."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Sei sicuro? Hai le mani fredde."
+    ]
+   ],
+   "f": {
+    "text": "Sei sicura? Hai le mani fredde.",
+    "rd": "쎄이 씨꾸라? 아이 레 마니 프레데.",
+    "ko": "정말 괜찮아? 손이 차가운데.",
+    "segs": [
+     [
+      "worried",
+      "Sei sicura? Hai le mani fredde."
+     ]
+    ]
+   }
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Va be', un po' sì."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Dai, vieni qua."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Così va meglio?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Molto meglio."
+    ]
+   ]
+  }
+ }
+}

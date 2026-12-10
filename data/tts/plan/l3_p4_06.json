@@ -1,0 +1,135 @@
+{
+ "ep": "l3_p4_06",
+ "cast": {
+  "B": "chiara"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Che bello questo appartamento! Ma è tutto bianco."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Lo so. Ci vivo da due settimane, non ho avuto tempo."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Ci penso io! Sono un'artista, ricordi?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Ecco, è proprio questo che mi preoccupa."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Che simpatico."
+    ],
+    [
+     "cheerful",
+     "Allora, che colore ti piacerebbe qui?"
+    ]
+   ],
+   "f": {
+    "text": "Che simpatica. Allora, che colore ti piacerebbe qui?",
+    "rd": "께 씸빠띠까. 알로라, 께 꼴로레 띠 삐아체레베 뀌?",
+    "ko": "참 재밌다. 자, 여기 무슨 색이 좋을 것 같아?",
+    "segs": [
+     [
+      "annoyed",
+      "Che simpatica. Allora, che colore ti piacerebbe qui?"
+     ]
+    ]
+   }
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Boh, qualcosa di semplice. Un verde chiaro, forse?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Perfetto! E qui accanto alla finestra mettiamo delle piante."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Piante? Le dimentico sempre. Moriranno in una settimana."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Allora te ne regalo una che non muore mai."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Esiste davvero? Sarebbe perfetta per me."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "E quel quadro lo spostiamo su quel muro."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Quello? L'ha fatto mio cugino, è un po' strano."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Un po'? Sembra un gatto con nove zampe!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "tsukkomi",
+     "È un albero! Non dirglielo mai, si offende."
+    ]
+   ]
+  }
+ }
+}

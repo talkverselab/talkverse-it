@@ -1,0 +1,104 @@
+{
+ "ep": "l2_p6_06",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Buongiorno! Guardi pure, oggi vendo tutto a poco."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Buongiorno. Scusi, cos'è questo coso?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "È una vecchia lampada. Si accende ancora, guardi!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Bella! E questo orologio è d'oro vero?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Certo! Io non vendo roba falsa."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "polite",
+     "Mi scusi. E quanto costa?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Una volta, un milione di lire. Oggi soltanto cinquanta euro."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Cinquanta? Non mi faccia ridere! Facciamo trenta."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shout",
+     "Trenta? Non posso accettare, così non guadagno nulla!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Quaranta, con la lampada. Ma non mi frega, vero?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "polite",
+     "Mai! Se non va, Le do i soldi indietro."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Affare fatto. Arrivederci! Torno con un paio di amici."
+    ]
+   ]
+  }
+ }
+}
