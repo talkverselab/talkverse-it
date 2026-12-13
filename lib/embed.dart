@@ -115,7 +115,11 @@ class ItalianUniverseApp extends StatelessWidget {
           if (onOrientation != null) WidgetsBinding.instance.addPostFrameCallback((_) => onOrientation!(mq.size.shortestSide));
           return MediaQuery(
             data: mq.copyWith(textScaler: mq.textScaler.clamp(maxScaleFactor: 1.2)),
-            child: Builder(builder: (c) => avoidDisplayFeatures(c, child ?? const SizedBox.shrink())), // 듀오 좌우 시스템 여백·경첩 비키기(core/platform.dart, 외부 리뷰 12-13)
+            // 아랍어·페르시아어 화면은 오른쪽에서 왼쪽으로(12-13) — 대화상자·메뉴도 이 아래라 함께 바뀐다
+            child: Directionality(
+              textDirection: UiLang.rtl ? TextDirection.rtl : TextDirection.ltr,
+              child: Builder(builder: (c) => avoidDisplayFeatures(c, child ?? const SizedBox.shrink())), // 듀오 좌우 시스템 여백·경첩 비키기(core/platform.dart, 외부 리뷰 12-13)
+            ),
           );
         },
         // 처음 켰으면 화면 언어부터 고른다(고르면 앱이 그 언어로 다시 그려져 본 화면으로 간다)

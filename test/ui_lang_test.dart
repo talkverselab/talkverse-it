@@ -9,12 +9,16 @@ import 'package:italian_universe/core/l10n.dart';
 void main() {
   tearDown(() => UiLang.setForTest('ko', const {}));
 
-  test('화면 언어 21개 — 한국어 + 번역 20개, 가르치는 이탈리아어는 없고 베트남어가 있다', () {
+  test('화면 언어 29개 — 한국어 + 번역 28개, 가르치는 이탈리아어는 없고 베트남어가 있다', () {
     final codes = [for (final l in UiLang.langs) l.$1];
-    expect(codes.length, 21);
+    expect(codes.length, 29);
     expect(codes.first, 'ko');
     expect(codes, isNot(contains('it')));
     expect(codes, containsAll(['en', 'ja', 'zh-Hant', 'vi', 'nl']));
+    // 12-13 추가 8개는 끝에, 아랍어·페르시아어만 RTL
+    expect(codes.skip(21).toList(), ['zh-Hans', 'ru', 'tr', 'pl', 'hu', 'el', 'ar', 'fa']);
+    expect(codes.where(UiLang.isRtl).toList(), ['ar', 'fa']);
+    expect(arrowFwd, '→');
   });
 
   test('묶음에 있으면 번역, 없으면 한국어 그대로 — 자리표도 채운다', () {
