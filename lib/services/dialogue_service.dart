@@ -100,6 +100,10 @@ class Dialogue {
   final List<DialogueTurn> turns;
   final String? art;
 
+  /// 묶음 태그(편 파일의 `series`, 예 「토크버스 필수 회화」) — 있으면 회화 목록 맨 위 묶음 줄에 모이고 「★ 필수」 뱃지가 붙는다.
+  /// 서버 원고의 태그만 보고 붙으므로 새 빌드 없이 편을 더하거나 뺄 수 있다(편 id 를 코드에 두지 않음, 12-14 uk).
+  final String? series;
+
   /// 이용권 없이 열리는 편(편 자료 `free` — 서버 원고로 바꿀 수 있다. 무료 = L1 절반·L2~L4 다섯 편씩, 12-03).
   final bool free;
   const Dialogue({
@@ -116,6 +120,7 @@ class Dialogue {
     required this.turns,
     this.art,
     this.free = false,
+    this.series,
   });
 
   /// 남자 인물(목소리 성별) — 고정 인물 `CHARACTERS.md`. 그 밖은 여자.
@@ -142,6 +147,7 @@ class Dialogue {
       expressions: (j['expressions'] as List?)?.cast<String>() ?? const [],
       turns: ((j['turns'] as List?) ?? const []).map((t) => DialogueTurn.fromJson(t as Map<String, dynamic>)).toList(),
       art: j['art'] as String?,
+      series: (j['series'] as String?)?.trim().isNotEmpty == true ? (j['series'] as String).trim() : null,
     );
   }
 
@@ -292,15 +298,21 @@ class DialogueService {
   List<String> get regions => levels.where((r) => _byId.values.any((d) => d.region == r)).toList();
 
   List<Dialogue> list({String? region, String? island}) {
-    final out = _byId.values.where((d) => (region == null || d.region == region) && (island == null || d.island == island)).toList();
+    final out = _byId.values.where((d) => (region == null || d.region == region) && (island == null || (d.series == null && d.island == island))).toList();
     out.sort((a, b) => a.orderKey.compareTo(b.orderKey));
     return out;
   }
 
+  /// 묶음 태그 목록(나온 차례, 레벨 상관없이) — 회화 목록 맨 위에 줄 하나씩.
+  List<String> get seriesNames => {for (final d in list()) ?d.series}.toList();
+
+  /// 그 묶음 태그가 붙은 편(레벨·편 순서대로). 이 편들은 주제 줄에서는 빠진다.
+  List<Dialogue> seriesList(String series) => [for (final d in list()) if (d.series == series) d];
+
   List<String> islandsOf(String region) {
-    final has = _byId.values.where((d) => d.region == region).map((d) => d.island).toSet();
+    final has = _byId.values.where((d) => d.region == region && d.series == null).map((d) => d.island).toSet();
     return islands.where(has.contains).toList();
   }
 
-  int count(String region) => _byId.values.where((d) => d.region == region).length;
+  int count(String region) => _byId.values.where((d) => d.region == region && d.series == null).length;
 }

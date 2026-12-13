@@ -1,0 +1,490 @@
+{
+ "id": "tv_05",
+ "free": true,
+ "series": "토크버스 필수 회화",
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "level": "L1",
+ "title": "큰 숫자 필수 다이얼로그 · 밀라노 월세",
+ "emoji": "🏠",
+ "scene": "밀라노 시내 아파트. 부동산 중개인 바시 씨가 집을 보여 준다.",
+ "goal": "Must-know big numbers: cento, mille, duemila, centomila, un milione",
+ "speakers": {
+  "A": "{name}",
+  "B": "Signor Bassi"
+ },
+ "register": "polite",
+ "flags": [],
+ "twist": 17,
+ "expressions": [
+  "Quanto costa l'affitto?",
+  "al mese",
+  "È tanto!"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Ecco l'appartamento. Centro di Milano, vicino alla metro.",
+   "ko": "여기가 그 집이에요. 밀라노 중심, 지하철 근처예요.",
+   "emotion": "cheerful",
+   "tags": [],
+   "new": [],
+   "rd": "에꼬 라빠르따멘또. 첸트로 디 밀라노, 비치노 알라 메트로.",
+   "lemmas": [
+    [
+     "ecco",
+     "ecco",
+     ""
+    ],
+    [
+     "appartamento",
+     "appartamento",
+     ""
+    ],
+    [
+     "centro",
+     "centro",
+     ""
+    ],
+    [
+     "milano",
+     "milano",
+     ""
+    ],
+    [
+     "metro",
+     "metro",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Bello! Quanto costa l'affitto?",
+   "ko": "좋네요! 월세가 얼마예요?",
+   "emotion": "excited",
+   "tags": [],
+   "new": [],
+   "note": "l'affitto = 월세.",
+   "rd": "벨로! 꽌또 꼬스따 라피또?",
+   "lemmas": [
+    [
+     "bello",
+     "bello",
+     ""
+    ],
+    [
+     "costa",
+     "costare",
+     ""
+    ],
+    [
+     "affitto",
+     "affitto",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Milleottocento euro al mese.",
+   "ko": "한 달에 1,800유로요.",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "note": "mille = 1000, milleottocento = 1800.",
+   "rd": "밀레오또첸또 에우로 알 메제.",
+   "lemmas": [
+    [
+     "euro",
+     "euro",
+     ""
+    ],
+    [
+     "mese",
+     "mese",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Milleottocento? È tanto!",
+   "ko": "1,800유로요? 비싸네요!",
+   "emotion": "flustered",
+   "tags": [],
+   "new": [],
+   "rd": "밀레오또첸또? 에 딴또!",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "tanto",
+     "tanto",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Più le spese: duecento euro al mese.",
+   "ko": "관리비 추가요. 한 달에 200유로.",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "note": "le spese = 관리비.",
+   "rd": "삐우 레 스뻬제: 두에첸또 에우로 알 메제.",
+   "lemmas": [
+    [
+     "più",
+     "più",
+     ""
+    ],
+    [
+     "spese",
+     "spesa",
+     ""
+    ],
+    [
+     "euro",
+     "euro",
+     ""
+    ],
+    [
+     "mese",
+     "mese",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Quindi duemila euro al mese.",
+   "ko": "그럼 한 달에 2,000유로네요.",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "note": "duemila = 2000.",
+   "rd": "뀐디 두에밀라 에우로 알 메제.",
+   "lemmas": [
+    [
+     "quindi",
+     "quindi",
+     ""
+    ],
+    [
+     "euro",
+     "euro",
+     ""
+    ],
+    [
+     "mese",
+     "mese",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "E tre mesi di caparra: seimila euro.",
+   "ko": "그리고 보증금 석 달 치, 6,000유로요.",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "note": "la caparra = 보증금.",
+   "rd": "에 트레 메지 디 까빠라: 쎄이밀라 에우로.",
+   "lemmas": [
+    [
+     "mesi",
+     "mese",
+     ""
+    ],
+    [
+     "caparra",
+     "caparra",
+     ""
+    ],
+    [
+     "euro",
+     "euro",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Seimila... E se lo compro?",
+   "ko": "6,000유로… 그럼 사면요?",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "rd": "쎄이밀라... 에 쎄 로 꼼프로?",
+   "lemmas": [
+    [
+     "compro",
+     "comprare",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Questo costa seicentomila euro.",
+   "ko": "이건 60만 유로예요.",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "note": "seicentomila = 600,000.",
+   "rd": "꿰스또 꼬스따 쎄이첸또밀라 에우로.",
+   "lemmas": [
+    [
+     "costa",
+     "costare",
+     ""
+    ],
+    [
+     "euro",
+     "euro",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Seicentomila! E quello grande, al piano di sopra?",
+   "ko": "60만 유로요! 그럼 위층 큰 집은요?",
+   "emotion": "flustered",
+   "tags": [],
+   "new": [],
+   "rd": "쎄이첸또밀라! 에 꿸로 그란데, 알 삐아노 디 쏘프라?",
+   "lemmas": [
+    [
+     "grande",
+     "grande",
+     ""
+    ],
+    [
+     "piano",
+     "piano",
+     ""
+    ],
+    [
+     "sopra",
+     "sopra",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Un milione e duecentomila.",
+   "ko": "120만 유로요.",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "note": "un milione = 1,000,000.",
+   "rd": "운 밀리오네 에 두에첸또밀라.",
+   "lemmas": [
+    [
+     "milione",
+     "milione",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "it": "Un milione... Avete qualcosa a cinquecento euro al mese?",
+   "ko": "백만… 한 달에 500유로짜리 있어요?",
+   "emotion": "flustered",
+   "tags": [],
+   "new": [],
+   "rd": "운 밀리오네... 아베떼 꽐꼬자 아 친꿰첸또 에우로 알 메제?",
+   "lemmas": [
+    [
+     "milione",
+     "milione",
+     ""
+    ],
+    [
+     "avete",
+     "avere",
+     ""
+    ],
+    [
+     "euro",
+     "euro",
+     ""
+    ],
+    [
+     "mese",
+     "mese",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Sì! Una stanza piccola, ma con tutto: letto, armadio, cucina.",
+   "ko": "있어요! 작은 방인데 다 있어요. 침대, 옷장, 부엌.",
+   "emotion": "cheerful",
+   "tags": [],
+   "new": [],
+   "rd": "씨! 우나 스딴짜 삐꼴라, 마 꼰 뚜또: 레또, 아르마디오, 꾸치나.",
+   "lemmas": [
+    [
+     "stanza",
+     "stanza",
+     ""
+    ],
+    [
+     "piccola",
+     "piccolo",
+     ""
+    ],
+    [
+     "letto",
+     "letto",
+     ""
+    ],
+    [
+     "armadio",
+     "armadio",
+     ""
+    ],
+    [
+     "cucina",
+     "cucina",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "it": "Perfetto! Dov'è?",
+   "ko": "딱이네요! 어디예요?",
+   "emotion": "excited",
+   "tags": [],
+   "new": [],
+   "rd": "뻬르페또! 도베?",
+   "lemmas": [
+    [
+     "perfetto",
+     "perfetto",
+     ""
+    ],
+    [
+     "dov",
+     "dove",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "it": "Proprio qui. Apra quella porta.",
+   "ko": "바로 여기요. 저 문 열어 보세요.",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "rd": "프로프리오 뀌. 아프라 꿸라 뽀르따.",
+   "lemmas": [
+    [
+     "proprio",
+     "proprio",
+     ""
+    ],
+    [
+     "qui",
+     "qui",
+     ""
+    ],
+    [
+     "apra",
+     "aprire",
+     ""
+    ],
+    [
+     "porta",
+     "porta",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "it": "Ma questo è un armadio!",
+   "ko": "이건 옷장이잖아요!",
+   "emotion": "flustered",
+   "tags": [],
+   "new": [],
+   "rd": "마 꿰스또 에 운 아르마디오!",
+   "lemmas": [
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "armadio",
+     "armadio",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 17,
+   "speaker": "B",
+   "it": "Per Milano, è un affare.",
+   "ko": "밀라노에선 이게 횡재예요.",
+   "emotion": "amused",
+   "tags": [],
+   "new": [],
+   "note": "반전: 500유로짜리 방은 옷장. un affare = 싸게 잘 산 것.",
+   "rd": "뻬르 밀라노, 에 운 아파레.",
+   "lemmas": [
+    [
+     "milano",
+     "milano",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "affare",
+     "affare",
+     ""
+    ]
+   ]
+  }
+ ],
+ "twist_type": "reveal"
+}

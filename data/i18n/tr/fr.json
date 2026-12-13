@@ -833,6 +833,8 @@
 "그림 {0}장을 받지 못했습니다. 다음에 앱을 켤 때 다시 받습니다.": "{0} images n’ont pas pu être téléchargées. Nouvel essai au prochain lancement.",
 "나중에 — 그림은 볼 때마다 받기": "Plus tard — télécharger les images au fil de l’usage",
 "음성 인식을 쓸 수 없습니다. 설정에서 이 앱의 마이크를 허용하고, 기기에 Google 음성 인식이 있는지 확인해 주세요.": "Reconnaissance vocale indisponible. Autorisez le micro de cette app dans les réglages et vérifiez que la reconnaissance vocale Google est installée.",
-"자주 쓰는 문장 절반": "Moitié des phrases courantes"
+"자주 쓰는 문장 절반": "Moitié des phrases courantes",
+"필수": "Indispensable",
+"토크버스 필수 회화": "Dialogues essentiels Talkverse"
 }
 }

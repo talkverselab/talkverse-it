@@ -1,0 +1,519 @@
+{
+ "id": "tv_03",
+ "free": true,
+ "series": "토크버스 필수 회화",
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "level": "L1",
+ "title": "요일 외우기 필수 다이얼로그 · 이발 예약",
+ "emoji": "📅",
+ "scene": "동네 이발소. 이발사 프랑코 아저씨에게 머리 자를 날을 잡는다.",
+ "goal": "Must-know days: lunedì ~ domenica, oggi, che giorno è",
+ "speakers": {
+  "A": "{name}",
+  "B": "Signor Franco",
+  "C": "Signor Piero"
+ },
+ "register": "polite",
+ "flags": [],
+ "twist": 17,
+ "expressions": [
+  "Vorrei prenotare.",
+  "Che giorno è oggi?",
+  "Siamo chiusi."
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Buongiorno. Vorrei prenotare un taglio.",
+   "ko": "안녕하세요. 커트 예약하고 싶어요.",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "note": "un taglio = 커트.",
+   "rd": "부온조르노. 보레이 프레노따레 운 딸리오.",
+   "lemmas": [
+    [
+     "buongiorno",
+     "buongiorno",
+     ""
+    ],
+    [
+     "vorrei",
+     "volere",
+     ""
+    ],
+    [
+     "prenotare",
+     "prenotare",
+     ""
+    ],
+    [
+     "taglio",
+     "taglio",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Volentieri. Quando?",
+   "ko": "좋아요. 언제요?",
+   "emotion": "cheerful",
+   "tags": [],
+   "new": [],
+   "rd": "볼렌띠에리. 꽌도?",
+   "lemmas": [
+    [
+     "volentieri",
+     "volentieri",
+     ""
+    ],
+    [
+     "quando",
+     "quando",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "Lunedì?",
+   "ko": "월요일이요?",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "rd": "루네디?",
+   "lemmas": [
+    [
+     "lunedì",
+     "lunedì",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Il lunedì siamo chiusi. Tutti i barbieri sono chiusi il lunedì.",
+   "ko": "월요일은 쉬어요. 이발소는 다 월요일에 쉬어요.",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "note": "il lunedì = 월요일마다.",
+   "rd": "일 루네디 씨아모 끼우지. 뚜띠 이 바르비에리 쏘노 끼우지 일 루네디.",
+   "lemmas": [
+    [
+     "lunedì",
+     "lunedì",
+     ""
+    ],
+    [
+     "siamo",
+     "essere",
+     ""
+    ],
+    [
+     "chiusi",
+     "chiudere",
+     ""
+    ],
+    [
+     "barbieri",
+     "barbiere",
+     ""
+    ],
+    [
+     "sono",
+     "essere",
+     ""
+    ],
+    [
+     "chiusi",
+     "chiudere",
+     ""
+    ],
+    [
+     "lunedì",
+     "lunedì",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Allora martedì.",
+   "ko": "그럼 화요일이요.",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "rd": "알로라 마르떼디.",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "martedì",
+     "martedì",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Martedì e mercoledì è tutto pieno.",
+   "ko": "화요일하고 수요일은 꽉 찼어요.",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "rd": "마르떼디 에 메르꼴레디 에 뚜또 삐에노.",
+   "lemmas": [
+    [
+     "martedì",
+     "martedì",
+     ""
+    ],
+    [
+     "mercoledì",
+     "mercoledì",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "pieno",
+     "pieno",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "Giovedì?",
+   "ko": "목요일은요?",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "rd": "조베디?",
+   "lemmas": [
+    [
+     "giovedì",
+     "giovedì",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Giovedì pomeriggio vado da mia madre.",
+   "ko": "목요일 오후엔 어머니 댁에 가요.",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "rd": "조베디 뽀메리조 바도 다 미아 마드레.",
+   "lemmas": [
+    [
+     "giovedì",
+     "giovedì",
+     ""
+    ],
+    [
+     "pomeriggio",
+     "pomeriggio",
+     ""
+    ],
+    [
+     "vado",
+     "andare",
+     ""
+    ],
+    [
+     "madre",
+     "madre",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Venerdì?",
+   "ko": "금요일은요?",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "rd": "베네르디?",
+   "lemmas": [
+    [
+     "venerdì",
+     "venerdì",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Venerdì... è il diciassette. Non lavoro.",
+   "ko": "금요일은… 17일이네요. 일 안 해요.",
+   "emotion": "flustered",
+   "tags": [],
+   "new": [],
+   "note": "이탈리아에서는 13일의 금요일이 아니라 17일의 금요일이 불길한 날.",
+   "rd": "베네르디... 에 일 디챠쎄떼. 논 라보로.",
+   "lemmas": [
+    [
+     "venerdì",
+     "venerdì",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "non",
+     "non",
+     ""
+    ],
+    [
+     "lavoro",
+     "lavoro",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Perché? Venerdì diciassette va benissimo.",
+   "ko": "왜요? 17일 금요일 아주 좋은데요.",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "rd": "뻬르께? 베네르디 디챠쎄떼 바 베니씨모.",
+   "lemmas": [
+    [
+     "perché",
+     "perché",
+     ""
+    ],
+    [
+     "venerdì",
+     "venerdì",
+     ""
+    ],
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "benissimo",
+     "bene",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Per lei, forse. Per me porta sfortuna. Taglio storto!",
+   "ko": "손님한테나 그렇죠. 저한텐 재수 없어요. 머리가 삐뚤어져요!",
+   "emotion": "annoyed",
+   "tags": [],
+   "new": [],
+   "note": "porta sfortuna = 재수가 없다.",
+   "rd": "뻬르 레이, 포르쎄. 뻬르 메 뽀르따 스포르뚜나. 딸리오 스또르또!",
+   "lemmas": [
+    [
+     "forse",
+     "forse",
+     ""
+    ],
+    [
+     "porta",
+     "portare",
+     ""
+    ],
+    [
+     "sfortuna",
+     "sfortuna",
+     ""
+    ],
+    [
+     "taglio",
+     "taglio",
+     ""
+    ],
+    [
+     "storto",
+     "storto",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "it": "Sabato? Domenica?",
+   "ko": "토요일은요? 일요일은요?",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "rd": "싸바또? 도메니까?",
+   "lemmas": [
+    [
+     "sabato",
+     "sabato",
+     ""
+    ],
+    [
+     "domenica",
+     "domenica",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "it": "Il sabato c'è la fila, la domenica dormo.",
+   "ko": "토요일은 줄이 길고, 일요일엔 자요.",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "rd": "일 싸바또 체 라 필라, 라 도메니까 도르모.",
+   "lemmas": [
+    [
+     "sabato",
+     "sabato",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "fila",
+     "fila",
+     ""
+    ],
+    [
+     "domenica",
+     "domenica",
+     ""
+    ],
+    [
+     "dormo",
+     "dormire",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "it": "Ma scusi, oggi che giorno è?",
+   "ko": "근데 저기요, 오늘 무슨 요일이에요?",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "note": "che giorno è? = 무슨 요일이에요?",
+   "rd": "마 스꾸지, 오찌 께 조르노 에?",
+   "lemmas": [
+    [
+     "scusi",
+     "scusare",
+     ""
+    ],
+    [
+     "oggi",
+     "oggi",
+     ""
+    ],
+    [
+     "giorno",
+     "giorno",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "it": "Oggi? Oggi è venerdì... diciassette.",
+   "ko": "오늘이요? 오늘은 금요일… 17일.",
+   "emotion": "flustered",
+   "tags": [],
+   "new": [],
+   "rd": "오찌? 오찌 에 베네르디... 디챠쎄떼.",
+   "lemmas": [
+    [
+     "oggi",
+     "oggi",
+     ""
+    ],
+    [
+     "oggi",
+     "oggi",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "venerdì",
+     "venerdì",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 17,
+   "speaker": "C",
+   "it": "Franco... e il mio taglio, com'è?",
+   "ko": "프랑코… 그럼 내 머리는 어때?",
+   "emotion": "annoyed",
+   "tags": [],
+   "new": [],
+   "note": "반전: 의자에 앉은 손님이 바로 오늘, 17일 금요일에 머리를 자르는 중.",
+   "rd": "프란꼬... 에 일 미오 딸리오, 꼬메?",
+   "lemmas": [
+    [
+     "taglio",
+     "taglio",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ]
+   ]
+  }
+ ],
+ "twist_type": "reveal"
+}

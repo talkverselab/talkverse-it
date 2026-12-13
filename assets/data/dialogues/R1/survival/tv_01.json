@@ -1,0 +1,440 @@
+{
+ "id": "tv_01",
+ "free": true,
+ "series": "토크버스 필수 회화",
+ "region": "R1",
+ "island": "survival",
+ "kind": "short",
+ "level": "L1",
+ "title": "숫자 외우기 필수 다이얼로그 · 번호표 47번",
+ "emoji": "🔢",
+ "scene": "동네 식료품점 햄 코너. 번호표를 뽑고 차례를 기다린다.",
+ "goal": "Must-know numbers: uno~dieci, 40s, reading a phone number digit by digit",
+ "speakers": {
+  "A": "{name}",
+  "B": "Signor Bruno",
+  "C": "Signora Rina"
+ },
+ "register": "polite",
+ "flags": [],
+ "twist": 15,
+ "expressions": [
+  "A che numero siamo?",
+  "Che numero ha?",
+  "Piano, piano!"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Quarantuno! Chi ha il quarantuno?",
+   "ko": "41번! 41번 누구세요?",
+   "emotion": "excited",
+   "tags": [],
+   "new": [],
+   "note": "quarantuno = 41. 가게 번호표는 「numerino」.",
+   "rd": "꽈란뚜노! 끼 아 일 꽈란뚜노?",
+   "lemmas": [
+    [
+     "ha",
+     "avere",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "C",
+   "it": "Io! Due etti di prosciutto, per favore.",
+   "ko": "저요! 햄 200그램 주세요.",
+   "emotion": "cheerful",
+   "tags": [],
+   "new": [],
+   "note": "un etto = 100그램. 이탈리아 가게에서는 그램 대신 etto로 산다.",
+   "rd": "이오! 두에 에띠 디 프로슈또, 뻬르 파보레.",
+   "lemmas": [
+    [
+     "etti",
+     "etto",
+     ""
+    ],
+    [
+     "prosciutto",
+     "prosciutto",
+     ""
+    ],
+    [
+     "favore",
+     "favore",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Ecco a lei. Quarantadue!",
+   "ko": "여기 있습니다. 42번!",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "rd": "에꼬 아 레이. 꽈란따두에!",
+   "lemmas": [
+    [
+     "ecco",
+     "ecco",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Scusi, a che numero siamo?",
+   "ko": "저기요, 지금 몇 번이에요?",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "note": "a che numero siamo? = 지금 몇 번 차례예요?",
+   "rd": "스꾸지, 아 께 누메로 씨아모?",
+   "lemmas": [
+    [
+     "scusi",
+     "scusare",
+     ""
+    ],
+    [
+     "numero",
+     "numero",
+     ""
+    ],
+    [
+     "siamo",
+     "essere",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Al quarantadue. Lei che numero ha?",
+   "ko": "42번이요. 손님은 몇 번이세요?",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "rd": "알 꽈란따두에. 레이 께 누메로 아?",
+   "lemmas": [
+    [
+     "numero",
+     "numero",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Il quarantasette.",
+   "ko": "47번이요.",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "note": "quaranta + sette = 47.",
+   "rd": "일 꽈란따제떼.",
+   "lemmas": [
+    [
+     "quarantasette",
+     "quarantasette",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "it": "Cinque numeri! Almeno dieci minuti.",
+   "ko": "다섯 번이나! 최소 10분이네.",
+   "emotion": "annoyed",
+   "tags": [],
+   "new": [],
+   "rd": "친꿰 누메리! 알메노 디에치 미누띠.",
+   "lemmas": [
+    [
+     "numeri",
+     "numero",
+     ""
+    ],
+    [
+     "almeno",
+     "almeno",
+     ""
+    ],
+    [
+     "minuti",
+     "minuto",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "it": "Allora aspetto. Avete un numero di telefono? Così la prossima volta chiamo prima.",
+   "ko": "그럼 기다릴게요. 가게 전화번호 있어요? 다음엔 미리 전화하게요.",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "rd": "알로라 아스뻬또. 아베떼 운 누메로 디 뗄레포노? 꼬지 라 프로씨마 볼따 끼아모 프리마.",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "aspetto",
+     "aspetto",
+     ""
+    ],
+    [
+     "avete",
+     "avere",
+     ""
+    ],
+    [
+     "numero",
+     "numero",
+     ""
+    ],
+    [
+     "telefono",
+     "telefono",
+     ""
+    ],
+    [
+     "così",
+     "così",
+     ""
+    ],
+    [
+     "prossima",
+     "prossimo",
+     ""
+    ],
+    [
+     "volta",
+     "volta",
+     ""
+    ],
+    [
+     "chiamo",
+     "chiamare",
+     ""
+    ],
+    [
+     "prima",
+     "prima",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "it": "Certo. Tre, tre, otto... uno, due, tre... quattro, cinque, sei, sette.",
+   "ko": "그럼요. 3, 3, 8… 1, 2, 3… 4, 5, 6, 7.",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "note": "휴대폰 번호는 숫자 하나씩 끊어 읽는다: 338 123 4567.",
+   "rd": "체르또. 트레, 트레, 오또... 우노, 두에, 트레... 꽈트로, 친꿰, 쎄이, 쎄떼.",
+   "lemmas": [
+    [
+     "certo",
+     "certo",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "it": "Piano, piano! Tre, tre, otto, uno, due, tre...",
+   "ko": "천천히요! 3, 3, 8, 1, 2, 3…",
+   "emotion": "flustered",
+   "tags": [],
+   "new": [],
+   "rd": "삐아노, 삐아노! 트레, 트레, 오또, 우노, 두에, 트레...",
+   "lemmas": [
+    [
+     "piano",
+     "piano",
+     ""
+    ],
+    [
+     "piano",
+     "piano",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "it": "Quattro, cinque, sei, sette. Quarantatré! Quarantaquattro!",
+   "ko": "4, 5, 6, 7. 43번! 44번!",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "rd": "꽈트로, 친꿰, 쎄이, 쎄떼. 꽈란따트레! 꽈란따꽈트로!",
+   "lemmas": [
+    [
+     "quarantatré",
+     "quarantatré",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "it": "Vede? Va veloce, oggi.",
+   "ko": "봐요, 오늘은 빨리 가네.",
+   "emotion": "amused",
+   "tags": [],
+   "new": [],
+   "rd": "베데? 바 벨로체, 오찌.",
+   "lemmas": [
+    [
+     "vede",
+     "vedere",
+     ""
+    ],
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "veloce",
+     "veloce",
+     ""
+    ],
+    [
+     "oggi",
+     "oggi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "it": "Quarantasette! Chi ha il quarantasette?",
+   "ko": "47번! 47번 누구세요?",
+   "emotion": "excited",
+   "tags": [],
+   "new": [],
+   "rd": "꽈란따제떼! 끼 아 일 꽈란따제떼?",
+   "lemmas": [
+    [
+     "quarantasette",
+     "quarantasetto",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "it": "Io! Finalmente! Due etti di prosciutto, per favore.",
+   "ko": "저요! 드디어! 햄 200그램 주세요.",
+   "emotion": "excited",
+   "tags": [],
+   "new": [],
+   "rd": "이오! 피날멘떼! 두에 에띠 디 프로슈또, 뻬르 파보레.",
+   "lemmas": [
+    [
+     "finalmente",
+     "finalmente",
+     ""
+    ],
+    [
+     "etti",
+     "etto",
+     ""
+    ],
+    [
+     "prosciutto",
+     "prosciutto",
+     ""
+    ],
+    [
+     "favore",
+     "favore",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "it": "Mi dispiace, il prosciutto è finito. L'ultimo l'ha preso la signora.",
+   "ko": "죄송해요, 햄이 다 떨어졌어요. 마지막 건 저 아주머니가 가져가셨어요.",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "note": "반전: 47번까지 기다렸는데 햄이 떨어졌다.",
+   "rd": "미 디스삐아체, 일 프로슈또 에 피니또. 룰띠모 라 프레조 라 씨뇨라.",
+   "lemmas": [
+    [
+     "dispiace",
+     "dispiacere",
+     ""
+    ],
+    [
+     "prosciutto",
+     "prosciutto",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "finito",
+     "finire",
+     ""
+    ],
+    [
+     "ultimo",
+     "ultimo",
+     ""
+    ],
+    [
+     "ha",
+     "avere",
+     ""
+    ],
+    [
+     "preso",
+     "prendere",
+     ""
+    ]
+   ]
+  }
+ ],
+ "twist_type": "reveal"
+}
