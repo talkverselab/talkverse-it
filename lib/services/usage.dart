@@ -9,6 +9,10 @@ import '../data/account.dart';
 import '../data/entitlement.dart';
 import '../usage_log.dart';
 import 'dialogue_service.dart';
+import 'audio_service.dart';
+import 'l0_audio.dart';
+import 'speech_service.dart';
+import 'tts_service.dart';
 
 /// 화면 열람 기록(~/talkverse/_shared/talkverse_usage/USAGE_LOG.md) — 학습 화면 한 단위를 열 때 한 줄.
 /// 화면 ID 는 `tools/usage_catalog_it.py` 가 내보내는 목록(tool/usage_catalog.json)과 글자까지 같아야 한다 — 여기를 고치면 그 도구도 함께.
@@ -19,7 +23,8 @@ class Usage {
   /// 서버가 rule 을 안 줄 때의 환불 기준(%).
   static const refundCutPct = 30;
   static const refundUrl = 'https://talkverse.uk/refund/';
-  static String refundLine([int? pct]) => trf('유료 화면의 {0}% 이상을 열람하면 환불되지 않습니다', [pct ?? refundCutPct]);
+  // 「N% 이상 열람하면 환불되지 않습니다」처럼 앱이 못 박지 않는다 — 앱 안 결제 환불은 스토어가 정한다(외부 리뷰 12-13)
+  static String refundLine([int? pct]) => tr('환불은 구입한 스토어의 정책에 따릅니다');
 
   /// 이용권 사는 화면의 한 줄 — 30% 문구는 쓰지 않는다(앱 안 결제 환불은 스토어가 정함).
   static const storeRefundLine = '환불 심사 때 이용 기록이 스토어에 제공될 수 있습니다.';
@@ -76,6 +81,13 @@ class Usage {
 class _Flush with WidgetsBindingObserver {
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
-    if (state == AppLifecycleState.paused) UsageLog.flush();
+    if (state == AppLifecycleState.paused) {
+      UsageLog.flush();
+      // 앱이 뒤로 가면 소리·마이크를 멈춘다(외부 리뷰 12-13) — 회화 녹음은 TtsService.stop 이 같이 멈추고, 영상은 LessonVideo 가 스스로 멈춘다
+      TtsService.instance.stop().ignore();
+      AudioService.instance.stop().ignore();
+      L0Audio.stop().ignore();
+      SpeechService.instance.cancel().ignore();
+    }
   }
 }

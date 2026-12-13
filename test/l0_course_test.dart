@@ -5,6 +5,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:italian_universe/screens/l0_course_screen.dart';
 import 'package:italian_universe/services/l0_audio.dart';
+import 'package:italian_universe/widgets/l0_map.dart';
 
 List<L0Set> _sets() => L0Course.arrange(
     L0Course.parseItems(File('assets/data/sentences/l0_sentences_it.json').readAsStringSync()), File('assets/data/sentences/l0_situations.json').readAsStringSync());
@@ -84,5 +85,21 @@ void main() {
     await t.pumpAndSettle();
     expect(find.byKey(ValueKey('l0-mic-${sets[1].items.first.id}')), findsOneWidget);
     expect(t.takeException(), isNull);
+  });
+
+  test('동네 지도: 묶음마다 있는 장소에 걸리고, 장소 10곳 모두 묶음이 있다(핀 자리는 한국어앱 그대로)', () {
+    final places = L0Place.parse(File('assets/data/map_places.json').readAsStringSync());
+    final ids = {for (final p in places) p.id};
+    expect(ids, {'home', 'store', 'cafe', 'office', 'school', 'subway', 'restaurant', 'hospital', 'park', 'bus'});
+    final sets = _sets();
+    for (final x in sets) {
+      expect(ids, contains(L0Course.mapOf[x.id]), reason: x.id);
+    }
+    expect({for (final x in sets) L0Course.mapOf[x.id]}, ids);
+    final ko = L0Place.parse(File('../ko/assets/data/map_places.json').existsSync() ? File('../ko/assets/data/map_places.json').readAsStringSync() : File('assets/data/map_places.json').readAsStringSync());
+    for (final p in places) {
+      final k = ko.firstWhere((q) => q.id == p.id);
+      expect((p.x, p.y), (k.x, k.y), reason: p.id);
+    }
   });
 }

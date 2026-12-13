@@ -144,11 +144,11 @@ class Achieve {
     final areas = [
       AchArea('alpha', '🔤', tr('알파벳과 발음'), alphaSeen.length, alphaAll.length, tr('소리')),
       AchArea('sense', '🧠', tr('언어감각 익히기'), senseDone, senseIds.length, tr('회')),
-      AchArea('l0', '🗣️', tr('L0 자주 쓰는 문장'), l0Done, l0Days, tr('묶음')),
+      AchArea('l0', '🗣️', tr('자주 쓰는 문장'), l0Done, l0Days, tr('묶음')),
       for (final lv in DialogueService.levels)
         if (tt(lv) > 0) AchArea('dlg_$lv', '💬', trf('회화 {0}', [tr(DialogueService.levelKo[lv] ?? lv).split(' · ').first]), dn(lv), tt(lv), tr('편')),
       if (speakAll > 0) AchArea('speak', '🎤', tr('문장 말하기'), spoken.clamp(0, speakAll).toInt(), speakAll, tr('문장')),
-      if (cliffAll > 0) AchArea('cliff', '⛰️', tr('절벽 단어'), cliffSeen, cliffAll, tr('낱말')),
+      if (cliffAll > 0) AchArea('cliff', '⛰️', tr('자주 쓰는 단어'), cliffSeen, cliffAll, tr('낱말')),
     ];
     bool has(String k) => areas.any((a) => a.key == k && a.complete);
     final vowels = {for (final s in kItSoundGroups.first.sounds) '${kItSoundGroups.first.name}/${s.label}'};
@@ -158,10 +158,10 @@ class Achieve {
       AchBadge('sense1', '🧠', tr('감각의 시작'), tr('언어감각 한 회 끝내기'), senseDone >= 1),
       AchBadge('sense5', '📖', tr('언어감각 다섯 회'), tr('언어감각 다섯 회 끝내기'), senseDone >= 5),
       AchBadge('sense', '🎓', tr('언어감각 완주'), tr('언어감각을 모두 끝내기'), has('sense')),
-      AchBadge('l0d1', '🌱', tr('L0 첫날'), tr('L0 첫날 문장 마치기'), l0Done >= 1),
-      AchBadge('l0half', '🌿', tr('L0 절반'), tr('L0 를 절반 마치기'), l0Done * 2 >= l0Days),
-      AchBadge('l0', '🌳', tr('L0 완주'), tr('L0 문장을 끝까지 마치기'), has('l0')),
-      AchBadge('l0k100', '💯', tr('문장 100개'), tr('아는 L0 문장 100개'), l0Known >= 100),
+      AchBadge('l0d1', '🌱', tr('첫 묶음'), tr('자주 쓰는 문장 첫 묶음 마치기'), l0Done >= 1),
+      AchBadge('l0half', '🌿', tr('자주 쓰는 문장 절반'), tr('자주 쓰는 문장 묶음을 절반 마치기'), l0Done * 2 >= l0Days),
+      AchBadge('l0', '🌳', tr('자주 쓰는 문장 완주'), tr('자주 쓰는 문장을 끝까지 마치기'), has('l0')),
+      AchBadge('l0k100', '💯', tr('문장 100개'), tr('아는 자주 쓰는 문장 100개'), l0Known >= 100),
       AchBadge('dlg1', '💬', tr('첫 회화'), tr('회화 한 편 끝까지 듣기'), dlgDone >= 1),
       AchBadge('dlg10', '🗨️', tr('회화 10편'), tr('회화 10편 끝까지 듣기'), dlgDone >= 10),
       AchBadge('dlg30', '📚', tr('회화 30편'), tr('회화 30편 끝까지 듣기'), dlgDone >= 30),
@@ -169,8 +169,8 @@ class Achieve {
       AchBadge('dlgAll', '🏆', tr('회화 정복'), tr('회화를 모두 듣기'), dlgAll > 0 && dlgDone >= dlgAll),
       AchBadge('speak1', '🎉', tr('첫 말하기'), tr('문장 말하기에서 한 문장 통과'), spoken >= 1),
       AchBadge('speak20', '🎤', tr('말하기 스무 문장'), tr('문장 말하기에서 20문장 통과'), spoken >= 20),
-      AchBadge('cliff20', '🪨', tr('낱말 스무 개'), tr('절벽 단어 20개 들어 보기'), cliffSeen >= 20),
-      AchBadge('cliff200', '⛰️', tr('낱말 200개'), tr('절벽 단어 200개 들어 보기'), cliffSeen >= 200),
+      AchBadge('cliff20', '🪨', tr('낱말 스무 개'), tr('자주 쓰는 단어 20개 들어 보기'), cliffSeen >= 20),
+      AchBadge('cliff200', '⛰️', tr('낱말 200개'), tr('자주 쓰는 단어 200개 들어 보기'), cliffSeen >= 200),
       AchBadge('streak3', '🔥', tr('사흘 연속'), tr('사흘 이어서 공부하기'), streak >= 3),
       AchBadge('streak7', '☄️', tr('일주일 연속'), tr('이레 이어서 공부하기'), streak >= 7),
     ];

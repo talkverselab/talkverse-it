@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Bahasa Itali Universe";
+"NSMicrophoneUsageDescription" = "Merakam sebutan anda dalam latihan menyebut ayat untuk dinilai.";
+"NSSpeechRecognitionUsageDescription" = "Mengecam bahasa Itali yang anda sebut dan memberitahu perkataan yang tertinggal.";

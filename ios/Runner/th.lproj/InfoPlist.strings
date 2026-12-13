@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "ภาษาอิตาลี ยูนิเวิร์ส";
+"NSMicrophoneUsageDescription" = "บันทึกเสียงออกเสียงในการฝึกพูดประโยคเพื่อตัดสินผล";
+"NSSpeechRecognitionUsageDescription" = "รู้จำภาษาอิตาลีที่คุณพูดและบอกคำที่ขาดไป";

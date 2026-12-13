@@ -5,7 +5,7 @@ import '../services/chunk_index_service.dart';
 import '../services/ko_reading.dart';
 import '../services/speak_match.dart';
 import '../services/tts_service.dart';
-import '../widgets/spanish_decor.dart';
+import '../widgets/it_decor.dart';
 import '../core/platform.dart';
 import '../core/l10n.dart';
 

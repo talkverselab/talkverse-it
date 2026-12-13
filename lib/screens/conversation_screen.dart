@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../core/theme.dart';
 import '../embed.dart';
-import '../widgets/spanish_decor.dart';
+import '../widgets/it_decor.dart';
 import 'episode_screen.dart';
 import '../core/l10n.dart';
 import '../core/pane.dart';

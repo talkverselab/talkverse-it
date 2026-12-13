@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Vũ trụ tiếng Ý";
+"NSMicrophoneUsageDescription" = "Ghi âm phát âm của bạn trong bài luyện nói câu để chấm điểm.";
+"NSSpeechRecognitionUsageDescription" = "Nhận dạng tiếng Ý bạn nói và cho biết những từ còn thiếu.";

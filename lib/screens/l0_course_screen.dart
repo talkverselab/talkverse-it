@@ -14,6 +14,7 @@ import '../services/speak_match.dart';
 import '../services/speech_service.dart';
 import '../services/l0_audio.dart';
 import '../services/usage.dart';
+import '../widgets/l0_map.dart';
 
 /// L0 「자주 쓰는 문장」 — 이탈리아어 화자가 많이 쓰는 문장 200개를 상황 묶음(12문장 안팎)으로 배운다(사용자 2026-12-03, 베트남어앱 새 방식).
 /// 한 묶음 = 새 단어 → 문법 한 장 → 문장 → 플래시카드(지금까지 배운 문장 누적, 아는 문장만 체크 → 달성률) → 문장 말하기.
@@ -39,6 +40,13 @@ class L0Set {
 
 class L0Course {
   static const perDay = 12;
+
+  /// 상황 묶음 → 동네 지도 장소(assets/data/map_places.json 의 id, uk 12-13 L0 상황 지도).
+  /// 서버 원고(묶음 표)의 꼴은 그대로 두고 앱에서 잇는다 — 이탈리아 동네: 바 = 카페, 광장·공원 = 공원.
+  static const mapOf = {
+    'greet': 'park', 'know': 'cafe', 'go': 'bus', 'what': 'store', 'who': 'home', 'can': 'hospital', 'must': 'home', 'say': 'school',
+    'why': 'cafe', 'metoo': 'restaurant', 'want': 'park', 'see': 'office', 'here': 'subway', 'foryou': 'store', 'thereis': 'restaurant', 'ifand': 'subway',
+  };
   static const _kOldDays = 'l0_done_days', _kDone = 'l0_done_sets', _kKnown = 'l0_known';
   static List<L0Set>? _cache;
   static String _rev = '';
@@ -148,6 +156,7 @@ class L0CourseScreen extends StatefulWidget {
 class _L0CourseScreenState extends State<L0CourseScreen> {
   List<L0Set>? _sets;
   Set<int> _done = {};
+  List<L0Place> _places = const [];
 
   @override
   void initState() {
@@ -158,11 +167,50 @@ class _L0CourseScreenState extends State<L0CourseScreen> {
   Future<void> _load() async {
     final d = await L0Course.loadSets();
     final done = await L0Course.doneDays();
+    final places = await L0Place.load();
     if (!mounted) return;
     setState(() {
       _sets = d;
       _done = done;
+      _places = places;
     });
+  }
+
+  Future<void> _open(int day) async {
+    final sets = _sets;
+    if (sets == null) return;
+    Usage.l0Day(day);
+    await openFull(context, (_) => L0DayScreen(day: day, sets: sets));
+    _load();
+  }
+
+  /// 핀을 누르면 그 장소의 묶음 — 하나면 바로 열고, 여럿이면 고르는 창.
+  Future<void> _openPlace(L0Place p) async {
+    final sets = _sets ?? const <L0Set>[];
+    final ds = [for (var i = 0; i < sets.length; i++) if (L0Course.mapOf[sets[i].id] == p.id) i + 1];
+    if (ds.isEmpty) return;
+    if (ds.length == 1) return _open(ds.first);
+    final d = await showModalBottomSheet<int>(
+      context: context,
+      showDragHandle: true,
+      backgroundColor: Colors.white,
+      builder: (c) => SafeArea(
+        child: Column(mainAxisSize: MainAxisSize.min, children: [
+          Text('${p.emoji} ${tr(p.name)}', style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+          const SizedBox(height: 6),
+          for (final d in ds)
+            ListTile(
+              leading: Text(sets[d - 1].emoji, style: const TextStyle(fontSize: 20)),
+              title: Text('$d. ${sets[d - 1].title}', style: const TextStyle(fontWeight: FontWeight.w700)),
+              subtitle: Text(trf('{0}문장', [sets[d - 1].items.length]), style: const TextStyle(fontSize: 12, color: AppColors.muted)),
+              trailing: _done.contains(d) ? const Icon(Icons.check_circle, color: AppColors.matcha) : const Icon(Icons.chevron_right, color: AppColors.muted),
+              onTap: () => Navigator.pop(c, d),
+            ),
+          const SizedBox(height: 8),
+        ]),
+      ),
+    );
+    if (d != null) await _open(d);
   }
 
   @override
@@ -170,7 +218,7 @@ class _L0CourseScreenState extends State<L0CourseScreen> {
     final sets = _sets;
     return Scaffold(
       backgroundColor: AppColors.washi,
-      appBar: AppBar(title: Text(tr('L0 자주 쓰는 문장'))),
+      appBar: AppBar(title: Text(tr('자주 쓰는 문장'))),
       body: sets == null
           ? const Center(child: CircularProgressIndicator())
           : ListView(
@@ -182,6 +230,19 @@ class _L0CourseScreenState extends State<L0CourseScreen> {
                 Text(tr('이탈리아 사람들이 정말 많이 쓰는 문장을 상황별로 모았어요. 묶음마다 새 단어 → 문법 한 장 → 문장 → 플래시카드 → 말하기 차례로 갑니다.'),
                     style: const TextStyle(color: AppColors.muted, fontSize: 12.5, height: 1.5)),
                 const SizedBox(height: 12),
+                // L0 상황 지도(uk 12-13) — 핀 = 장소, 숫자 = 끝낸 묶음/전체
+                if (_places.isNotEmpty) ...[
+                  L0PlaceMap(
+                    places: _places,
+                    done: {
+                      for (final p in _places)
+                        p.id: [for (var i = 0; i < sets.length; i++) if (L0Course.mapOf[sets[i].id] == p.id && _done.contains(i + 1)) i].length,
+                    },
+                    total: {for (final p in _places) p.id: sets.where((s) => L0Course.mapOf[s.id] == p.id).length},
+                    onTap: _openPlace,
+                  ),
+                  const SizedBox(height: 12),
+                ],
                 Wrap(spacing: 8, runSpacing: 8, children: [
                   for (var i = 0; i < sets.length; i++)
                     FractionallySizedBox(
@@ -193,11 +254,7 @@ class _L0CourseScreenState extends State<L0CourseScreen> {
                         child: InkWell(
                           key: ValueKey('l0-day-${i + 1}'),
                           borderRadius: BorderRadius.circular(12),
-                          onTap: () async {
-                            Usage.l0Day(i + 1);
-                            await openFull(context, (_) => L0DayScreen(day: i + 1, sets: sets));
-                            _load();
-                          },
+                          onTap: () => _open(i + 1),
                           child: Padding(
                             padding: const EdgeInsets.fromLTRB(10, 10, 8, 10),
                             child: Row(children: [

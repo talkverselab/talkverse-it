@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "इतालवी यूनिवर्स";
+"NSMicrophoneUsageDescription" = "वाक्य बोलने के अभ्यास में आपका उच्चारण रिकॉर्ड करके उसे परखा जाता है।";
+"NSSpeechRecognitionUsageDescription" = "आपके बोले इतालवी को पहचानकर छूटे हुए शब्द बताता है।";

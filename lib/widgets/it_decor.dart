@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 
 import '../core/theme.dart';
 
-/// Azulejo — 타일 배지. 짧은 라벨(1~4자) 표시. zh 의 SealStamp 대응.
+/// 타일 배지. 짧은 라벨(1~4자) 표시. zh 의 SealStamp 대응.
 class TileBadge extends StatelessWidget {
   final String text;
   final double size;
@@ -85,22 +85,16 @@ class BandPanel extends StatelessWidget {
   }
 }
 
-/// 국기 삼색 띠 구분선 (rojo·gualda·rojo).
+/// 구분선 — 워드마크 그라데이션(스페인어 앱에서 온 국기색 띠를 뺌, 외부 리뷰 12-13).
 class BandDivider extends StatelessWidget {
   final double height;
   const BandDivider({super.key, this.height = 6});
 
   @override
-  Widget build(BuildContext context) {
-    return Column(
-      mainAxisSize: MainAxisSize.min,
-      children: [
-        Container(height: height / 4, color: AppColors.rojo),
-        Container(height: height / 2, color: AppColors.gualda),
-        Container(height: height / 4, color: AppColors.rojo),
-      ],
-    );
-  }
+  Widget build(BuildContext context) => Container(
+        height: height / 2,
+        decoration: BoxDecoration(gradient: AppColors.wordmark, borderRadius: BorderRadius.circular(height)),
+      );
 }
 
 /// 아줄레주 타일 패턴 배경 (Stack Positioned.fill 권장).

@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 
 import '../core/theme.dart';
 import '../embed.dart';
-import '../widgets/spanish_decor.dart';
+import '../widgets/it_decor.dart';
 import '../core/l10n.dart';
 
 /// 진행 — 턴 학습 / 동사 / 단어 집계.

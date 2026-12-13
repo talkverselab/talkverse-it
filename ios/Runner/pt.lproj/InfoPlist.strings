@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Universo Italiano";
+"NSMicrophoneUsageDescription" = "Grava sua pronúncia na prática de falar frases para avaliá-la.";
+"NSSpeechRecognitionUsageDescription" = "Reconhece o italiano que você fala e avisa as palavras que faltaram.";

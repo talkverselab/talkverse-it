@@ -40,8 +40,8 @@ void main() {
     }
   });
 
-  test('환불 기준 문구', () {
-    expect(Usage.refundLine(), contains('30%'));
-    expect(Usage.refundLine(40), contains('40%'));
+  test('환불 문구는 스토어 정책을 따른다(「N% 열람하면 환불 안 됨」으로 못 박지 않음, 외부 리뷰 12-13)', () {
+    expect(Usage.refundLine(), contains('스토어'));
+    expect(Usage.refundLine(40), isNot(contains('%')));
   });
 }

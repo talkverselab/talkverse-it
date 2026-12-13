@@ -4,6 +4,7 @@ import 'core/content_ready.dart';
 import 'package:flutter/material.dart';
 
 import 'core/embed_env.dart';
+import 'core/platform.dart';
 import 'core/l10n.dart';
 import 'core/theme.dart';
 import 'data/account.dart';
@@ -40,12 +41,20 @@ Future<void> embedInit({bool standalone = false}) async {
   embedded = !standalone;
   WidgetsFlutterBinding.ensureInitialized();
   appDb = AppDatabase();
-  await SeedLoader(appDb).seedIfNeeded();
+  // 준비 단계는 하나가 실패해도 다음으로 — 시작 화면에서 멈추지 않게(외부 리뷰 12-13)
+  Future<void> safe(Future<void> Function() f) async {
+    try {
+      await f();
+    } catch (e) {
+      debugPrint('embedInit: $e');
+    }
+  }
+  await safe(() => SeedLoader(appDb).seedIfNeeded());
   ContentReady.check(); // 빈 메뉴 숨기기(기다리지 않음 — 다 읽으면 메뉴가 다시 그려진다)
-  await KoReadingPrefs.load();
-  await UiLang.init(); // 화면 언어(번역 묶음은 앱 안 것 — 서버 판은 아래에서 받은 뒤 다시 읽는다)
-  await LearnerPrefs.load();
-  await AchievementService.instance.load();
+  await safe(KoReadingPrefs.load);
+  await safe(UiLang.init); // 화면 언어(번역 묶음은 앱 안 것 — 서버 판은 아래에서 받은 뒤 다시 읽는다)
+  await safe(LearnerPrefs.load);
+  await safe(AchievementService.instance.load);
   Account.load(); // 저장된 로그인 표시 + 뒤에서 토큰 갱신(기다리지 않음)
   Usage.init(); // 화면 열람 기록(기다리지 않음)
   DialogueAudio.ensureLoaded(); // 회화 녹음 목록(기다리지 않음 — 없으면 기기 음성)
@@ -69,7 +78,11 @@ Future<void> embedInit({bool standalone = false}) async {
   // 그림(장면 컷·단어 그림) 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(일본어앱 2026-11-04)
   final v = WidgetsBinding.instance.platformDispatcher.views.first;
   final wide = v.physicalSize.shortestSide / v.devicePixelRatio >= 600;
-  _syncFirst = await ContentSync.instance.init(large: wide);
+  try {
+    _syncFirst = await ContentSync.instance.init(large: wide).timeout(const Duration(seconds: 10)); // 그림 목록도 10초까지만(외부 리뷰 12-13)
+  } catch (_) {
+    _syncFirst = false;
+  }
 }
 
 /// runApp 에 넘기는 위젯(통합 앱은 이 언어 화면으로). [onSwitchLanguage] 가 있으면 프로필 · 설정에 「다른 언어 배우기」.
@@ -102,7 +115,7 @@ class ItalianUniverseApp extends StatelessWidget {
           if (onOrientation != null) WidgetsBinding.instance.addPostFrameCallback((_) => onOrientation!(mq.size.shortestSide));
           return MediaQuery(
             data: mq.copyWith(textScaler: mq.textScaler.clamp(maxScaleFactor: 1.2)),
-            child: child ?? const SizedBox.shrink(),
+            child: Builder(builder: (c) => avoidDisplayFeatures(c, child ?? const SizedBox.shrink())), // 듀오 좌우 시스템 여백·경첩 비키기(core/platform.dart, 외부 리뷰 12-13)
           );
         },
         // 처음 켰으면 화면 언어부터 고른다(고르면 앱이 그 언어로 다시 그려져 본 화면으로 간다)

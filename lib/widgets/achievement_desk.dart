@@ -5,7 +5,7 @@ import '../core/l10n.dart';
 import '../core/theme.dart';
 import '../services/achievement_service.dart';
 import '../services/dialogue_service.dart';
-import 'spanish_decor.dart';
+import 'it_decor.dart';
 
 /// 「나」 탭 성과 데스크 — 일본어앱에서 옮김(시안 02 §5, 이 앱 시안 it-01 「나」).
 /// 칸: 이번 주 한 줄 · 주간 점 · 주제별 진행(편 완주·핵심 표현). 커버율 링·절벽 마일스톤·동사 활용 맞힘은 그 엔진·데이터가 생긴 뒤. 큰 숫자 대신 문장 + 작은 진행 막대. 경쟁·순위·포인트·스트릭 없음.

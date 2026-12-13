@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Italiaans Universum";
+"NSMicrophoneUsageDescription" = "Neemt je uitspraak op bij het oefenen van zinnen en beoordeelt die.";
+"NSSpeechRecognitionUsageDescription" = "Herkent het Italiaans dat je spreekt en wijst op ontbrekende woorden.";

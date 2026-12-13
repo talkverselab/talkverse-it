@@ -36,6 +36,10 @@ def main():
     extra = ROOT / 'data/i18n/extra_keys.json'
     if extra.exists():
         keys.update(json.loads(extra.read_text(encoding='utf-8')))
+    # 코드 밖 화면 문구: L0 동네 지도 장소 이름(12-13, uk NOTICES — hi a00368d) — 화면에서 tr(place.name) 로 옮긴다
+    mp = ROOT / 'assets/data/map_places.json'
+    if mp.exists():
+        keys.update(p['name'] for p in json.loads(mp.read_text(encoding='utf-8'))['places'])
     keys = sorted(k for k in keys if HAN.search(k))
     (ROOT / 'data/i18n/ui_src.json').write_text(json.dumps({'s': keys}, ensure_ascii=False, indent=0) + '\n', encoding='utf-8')
     print(f'문구 {len(keys)}개 → data/i18n/ui_src.json')

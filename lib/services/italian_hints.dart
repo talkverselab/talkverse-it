@@ -39,7 +39,7 @@ class ItalianHints {
       }
     } catch (_) {}
     try {
-      final raw = await rootBundle.loadString(assetPath('assets/data/freq/lang_es_top.csv'));
+      final raw = await rootBundle.loadString(assetPath('assets/data/freq/lang_it_top.csv'));
       final rows = const CsvToListConverter(eol: '\n').convert(raw);
       for (var i = 1; i < rows.length; i++) {
         final r = rows[i];

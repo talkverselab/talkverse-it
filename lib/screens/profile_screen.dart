@@ -6,7 +6,7 @@ import 'login_screen.dart';
 
 import '../core/theme.dart';
 import '../widgets/achievement_desk.dart';
-import '../widgets/spanish_decor.dart';
+import '../widgets/it_decor.dart';
 import '../core/l10n.dart';
 import '../widgets/usage_rate_tile.dart';
 import '../core/pane.dart';
@@ -208,6 +208,7 @@ class _AccountSection extends StatelessWidget {
                 'pending' => tr('확인 중…'),
                 'restored' => tr('복원했습니다'),
                 'nothing' => tr('복원할 구매가 없습니다'),
+                'error' => tr('스토어에 연결하지 못했어요. 잠시 뒤 다시 시도해 주세요.'),
                 _ => tr('이전에 산 이용권을 이 기기에서 다시 엽니다'),
               },
               onTap: () => Purchase.restore()),
@@ -221,8 +222,8 @@ class _AccountSection extends StatelessWidget {
       context: context,
       builder: (c) => AlertDialog(
         title: Text(tr('계정을 삭제할까요?')),
-        content: Text(tr(
-            'Talkverse 계정과 이름·이메일·로그인 정보가 지워지고 모든 기기에서 로그아웃됩니다. 이 기기의 학습 기록은 그대로 남습니다. 되돌릴 수 없습니다.')),
+        content: Text('${tr('Talkverse 계정과 이름·이메일·로그인 정보가 지워지고 모든 기기에서 로그아웃됩니다. 이 기기의 학습 기록은 그대로 남습니다. 되돌릴 수 없습니다.')}\n\n'
+            '${tr('구독 중이면 계정을 지워도 결제는 멈추지 않습니다. 구독은 스토어(App Store·Google Play)에서 따로 해지해 주세요.')}'),
         actions: [
           TextButton(onPressed: () => Navigator.pop(c, false), child: Text(tr('취소'))),
           TextButton(

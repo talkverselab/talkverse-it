@@ -7,8 +7,8 @@ import os, subprocess, sys
 udid, out = sys.argv[1], sys.argv[2]
 os.makedirs(out, exist_ok=True)
 env = dict(os.environ, PATH='/opt/homebrew/bin:' + os.environ.get('PATH', ''))
-cmd = ['flutter', 'drive', '--driver=test_driver/integration_test.dart',
-       '--target=' + (sys.argv[3] if len(sys.argv) > 3 else 'integration_test/dialogue_pane_test.dart'), '-d', udid]
+cmd = ['flutter', 'test',  # 3.50 의 flutter drive 는 앱 print 를 안 넘긴다(NOTICES 12-13) — flutter test -d 로
+       (sys.argv[3] if len(sys.argv) > 3 else 'integration_test/dialogue_pane_test.dart'), '-d', udid]
 p = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, env=env, text=True, bufsize=1,
                      cwd=os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 for line in p.stdout:

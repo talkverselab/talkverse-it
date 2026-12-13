@@ -13,7 +13,7 @@ import '../widgets/lemma_chips.dart';
 import '../services/learner_prefs.dart';
 import '../services/tts_service.dart';
 import '../widgets/episode_play_pane.dart';
-import '../widgets/spanish_decor.dart';
+import '../widgets/it_decor.dart';
 import 'dialogue_card_screen.dart';
 
 /// 회화 홈(주제 목록) → 편 목록 → 편 화면 — 일본어앱 시안 02 「만화책 읽기형」을 옮김(2026-11-03, 이 앱 시안 it-01).

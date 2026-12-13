@@ -42,6 +42,16 @@ class _PaywallScreenState extends State<PaywallScreen> {
 
   String? _sel; // 미리 고르지 않는다
 
+  @override
+  void initState() {
+    super.initState();
+    // 앱 시작 때 상품을 못 받았으면 결제창을 열 때 다시 받는다(외부 리뷰 12-13)
+    if (Purchase.products.value.isEmpty && Purchase.loadState.value != 'loading') Purchase.loadProducts();
+  }
+
+  /// 스토어 가격을 받은 상품만 보인다(가격 없는 상품은 고를 수 없게)
+  Iterable<Plan> _shown(bool bundle) => Purchase.plans.where((x) => x.bundle == bundle && Purchase.price(x.id) != null);
+
   String _title(Plan p) => switch ((p.bundle, p.months)) {
         (false, 1) => tr('1개월'),
         (false, 3) => tr('3개월'),
@@ -68,39 +78,56 @@ class _PaywallScreenState extends State<PaywallScreen> {
             builder: (c, _, _) {
               final sel = _sel == null ? null : Purchase.plan(_sel!);
               final selPrice = sel == null ? null : Purchase.price(sel.id);
+              final langPlans = _shown(false).toList(), bundlePlans = _shown(true).toList();
+              final anyPlan = langPlans.isNotEmpty || bundlePlans.isNotEmpty;
               return SafeArea(
                 top: false,
-                child: SingleChildScrollView(
+                child: Stack(children: [
+                SingleChildScrollView(
                   padding: EdgeInsets.fromLTRB(20, 0, 20, 16 + bottomInset(context)),
                   child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                    Text(_appName, style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.rojo)),
+                    Padding(padding: const EdgeInsets.only(right: 40), child: Text(_appName, style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.rojo))),
                     Text(tr('이용권 선택'), style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: AppColors.tinta)),
                     const SizedBox(height: 10),
                     // 혜택 = PAYWALL_SPEC §2 유료 목록(맞춤 회화는 켜졌을 때만)
-                    _row(Icons.check_circle, tr('토크버스 커리큘럼 2단계 이상')),
-                    _row(Icons.check_circle, tr('회화 2단계 이상 모든 편')),
+                    // 내부 코드(L0·S6·「2단계 이상」) 대신 풀어 쓴다(외부 리뷰 12-13)
+                    _row(Icons.check_circle, tr('커리큘럼: 첫 단계 다음의 모든 단계')),
+                    _row(Icons.check_circle, tr('회화: 첫 단계 다음의 모든 편')),
                     // 무료 한도 위에 실제 내용이 있는 것만 적는다(NOTICES 12-09 03:30 ②) — 문법은 지금 강의 1편이라 모두 무료
-                    _row(Icons.check_circle, trf('언어감각 S{0}부터', [CurriculumService.instance.freeSenseLevels + 1])),
+                    _row(Icons.check_circle, trf('언어감각 익히기: 뒤쪽 단계(S{0}~S10)', [CurriculumService.instance.freeSenseLevels + 1])),
                     if (kCustomScriptLive) _row(Icons.check_circle, tr('맞춤 회화 만들기')),
                     _row(Icons.check_circle, isIOS ? tr('로그인하면 아이폰·아이패드 어디서나') : tr('로그인하면 다른 기기에서도')),
                     // 이용권 없이도 남는 범위(PAYWALL_SPEC §2) — 무엇이 잠기는지 한눈에
                     Padding(
                       padding: const EdgeInsets.only(top: 2, bottom: 2),
                       child: Text(
-                        trf('이용권 없이도 쓸 수 있는 것: 커리큘럼 1단계 · 회화 일부 편 · 문법 · 언어감각 S1~S{0} · L0 자주 쓰는 문장 · 알파벳과 발음', [CurriculumService.instance.freeSenseLevels]),
+                        trf('이용권 없이도 쓸 수 있는 것: 커리큘럼 첫 단계 · 회화 일부 편 · 문법 · 언어감각 앞쪽 단계(S1~S{0}) · 자주 쓰는 문장 · 알파벳과 발음', [CurriculumService.instance.freeSenseLevels]),
                         style: const TextStyle(fontSize: 12, height: 1.4, color: AppColors.tintaLight),
                       ),
                     ),
                     const SizedBox(height: 10),
-                    Text(_appName, style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.tintaLight)),
-                    const SizedBox(height: 6),
-                    for (final p in Purchase.plans.where((x) => !x.bundle)) _planTile(p, busy),
-                    const SizedBox(height: 8),
-                    Text(tr('종합 패키지 — Talkverse 모든 언어 앱'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.tintaLight)),
-                    const SizedBox(height: 6),
-                    for (final p in Purchase.plans.where((x) => x.bundle)) _planTile(p, busy),
+                    // 상품이 없는 묶음은 제목도 그리지 않는다(빈 제목 숨김)
+                    if (langPlans.isNotEmpty) ...[
+                      Text(_appName, style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.tintaLight)),
+                      const SizedBox(height: 6),
+                      for (final p in langPlans) _planTile(p, busy),
+                      const SizedBox(height: 8),
+                    ],
+                    if (bundlePlans.isNotEmpty) ...[
+                      Text(tr('종합 패키지 — Talkverse 모든 언어 앱'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.tintaLight)),
+                      const SizedBox(height: 6),
+                      for (final p in bundlePlans) _planTile(p, busy),
+                    ],
+                    if (!anyPlan)
+                      ValueListenableBuilder<String>(
+                        valueListenable: Purchase.loadState,
+                        builder: (c, ls, _) => ls == 'loading'
+                            ? const Padding(padding: EdgeInsets.symmetric(vertical: 14), child: Center(child: SizedBox(width: 22, height: 22, child: CircularProgressIndicator(strokeWidth: 2.5))))
+                            : const SizedBox.shrink(),
+                      ),
                     const SizedBox(height: 10),
                     if (st == 'error') Padding(padding: const EdgeInsets.only(bottom: 8), child: Text(tr('결제를 마치지 못했습니다. 다시 시도해 주세요.'), style: const TextStyle(color: Colors.redAccent, fontWeight: FontWeight.w700))),
+                    if (st == 'restored') Padding(padding: const EdgeInsets.only(bottom: 8), child: Text(tr('구매를 복원했습니다.'), style: const TextStyle(color: AppColors.tinta, fontWeight: FontWeight.w700))),
                     if (st == 'nothing') Padding(padding: const EdgeInsets.only(bottom: 8), child: Text(tr('복원할 구매가 없습니다.'), style: const TextStyle(color: AppColors.tintaLight, fontWeight: FontWeight.w700))),
                     if (sel != null)
                       Padding(
@@ -127,6 +154,8 @@ class _PaywallScreenState extends State<PaywallScreen> {
                               ]),
                             ),
                     ),
+                    // 상품을 못 받았으면 구매 단추·해지 안내를 숨긴다(위 「다시 시도」·「닫기」만)
+                    if (anyPlan) ...[
                     FilledButton(
                       style: FilledButton.styleFrom(backgroundColor: AppColors.rojo, foregroundColor: Colors.white, minimumSize: const Size.fromHeight(54), textStyle: const TextStyle(fontSize: 16.5, fontWeight: FontWeight.w900), shape: const StadiumBorder()),
                       onPressed: busy || sel == null || selPrice == null ? null : () => Purchase.buy(sel.id),
@@ -136,10 +165,11 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     ),
                     const SizedBox(height: 8),
                     Text(
-                      isIOS ? trf('구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소', [_appName]) : trf('구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → {0} → 해지', [_appName]),
+                      isIOS ? trf('구독 해지: 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소', [_appName]) : trf('구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → {0} → 해지', [_appName]),
                       textAlign: TextAlign.center,
                       style: const TextStyle(fontSize: 11.5, color: AppColors.tintaLight, height: 1.4),
                     ),
+                    ],
                     const SizedBox(height: 6),
                     OutlinedButton(
                       style: OutlinedButton.styleFrom(shape: const StadiumBorder(), side: const BorderSide(color: _line), minimumSize: const Size.fromHeight(44)),
@@ -164,6 +194,13 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     const LegalLinks(),
                   ]),
                 ),
+                // 오른쪽 위 닫기 — 스크롤과 상관없이 항상 보인다(외부 리뷰 12-13)
+                Positioned(
+                  top: 0,
+                  right: 4,
+                  child: IconButton(tooltip: tr('닫기'), icon: const Icon(Icons.close, color: AppColors.tinta), onPressed: () => Navigator.maybePop(c)),
+                ),
+                ]),
               );
             },
           );

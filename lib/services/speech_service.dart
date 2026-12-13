@@ -28,10 +28,11 @@ class SpeechService {
   String get status => _status;
   String? get lastError => _lastError;
   String get localeId => _localeId;
+  bool get ready => _available == true;
 
   /// 1회 초기화 (마이크 권한 요청 포함). 실패 시 false.
   Future<bool> init() async {
-    if (_available != null) return _available!;
+    if (_available == true) return true; // 실패는 기억하지 않는다 — 설정에서 허용한 뒤 다시 누르면 다시 시도(외부 리뷰 12-13)
     try {
       final ok = await _stt.initialize(
         onError: (SpeechRecognitionError e) => _lastError = e.errorMsg,

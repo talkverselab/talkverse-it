@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "イタリア語ユニバース";
+"NSMicrophoneUsageDescription" = "文を話す練習で発音を録音して判定します。";
+"NSSpeechRecognitionUsageDescription" = "話したイタリア語を認識して、抜けた単語を知らせます。";

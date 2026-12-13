@@ -10,7 +10,7 @@ import '../core/platform.dart';
 import '../core/theme.dart';
 import '../embed.dart';
 import '../services/dialogue_service.dart';
-import '../widgets/spanish_decor.dart';
+import '../widgets/it_decor.dart';
 import 'about_screen.dart';
 import 'chunk_search_screen.dart';
 import 'curriculum_screen.dart';
@@ -183,11 +183,11 @@ class HomeScreen extends StatelessWidget {
                 const CurriculumHomeCard(), // 토크버스 커리큘럼(2026-11-22 전 언어 공통, CURRICULUM_SPEC)
                 _section(tr('정규과정')),
                 _MenuGrid(items: [
-                  _MenuItem(label: tr('토크버스 커리큘럼'), sub: '1~5', badge: 'TV', color: AppColors.ai,
+                  _MenuItem(label: tr('토크버스 커리큘럼'), sub: tr('다섯 단계'), badge: 'TV', color: AppColors.ai,
                       builder: (_) => const CurriculumScreen()),
-                  _MenuItem(label: tr('L0 자주 쓰는 문장'), sub: tr('200문장 · 상황 묶음'), badge: 'L0', color: AppColors.beni,
+                  _MenuItem(label: tr('자주 쓰는 문장'), sub: tr('200문장 · 동네 지도 상황 묶음'), badge: '💬', color: AppColors.beni, // 화면에 L0·S1 같은 안쪽 코드를 쓰지 않는다(외부 리뷰 12-13)
                       builder: (_) => const L0CourseScreen()),
-                  _MenuItem(label: tr('언어감각 익히기'), sub: 'S1~S10', badge: 'S', color: AppColors.ai,
+                  _MenuItem(label: tr('언어감각 익히기'), sub: tr('관사부터 차례로 열 단계'), badge: 'S', color: AppColors.ai,
                       builder: (_) => const SenseCourseScreen()),
                 ]),
                 _section(tr('기초')),
@@ -222,7 +222,7 @@ class HomeScreen extends StatelessWidget {
                   builder: (context, _) {
                     final items = [
                       if (ContentReady.cliffWords.value)
-                        _MenuItem(label: tr('절벽 단어'), sub: 'L0~L3', badge: 'F', color: AppColors.italia,
+                        _MenuItem(label: tr('자주 쓰는 단어'), sub: tr('많이 쓰는 순서로'), badge: 'F', color: AppColors.italia,
                             builder: (_) => const WordFreqScreen()),
                       if (ContentReady.topicWords.value)
                         _MenuItem(label: tr('단어'), sub: 'Vocabolario', badge: 'W', color: AppColors.oliva,
@@ -636,8 +636,8 @@ class ExploreTab extends StatelessWidget {
                     _NavRow(
                       badge: 'F',
                       color: AppColors.italia,
-                      title: tr('절벽 단어'),
-                      subtitle: 'L0~L3',
+                      title: tr('자주 쓰는 단어'),
+                      subtitle: tr('많이 쓰는 순서로'),
                       onTap: () => openPane(context, (_) => const WordFreqScreen()),
                     ),
                   if (ContentReady.topicWords.value)
@@ -679,17 +679,17 @@ class ExploreTab extends StatelessWidget {
                 onTap: () => openPane(context, (_) => const CustomScriptScreen()),
               ),
             _NavRow(
-              badge: 'L0',
+              badge: '💬',
               color: AppColors.beni,
-              title: tr('L0 자주 쓰는 문장'),
-              subtitle: tr('200문장 · 상황 묶음 · 새 단어 → 문법 → 문장 → 카드 → 말하기'),
+              title: tr('자주 쓰는 문장'),
+              subtitle: tr('200문장 · 동네 지도 상황 묶음 · 새 단어 → 문법 → 문장 → 카드 → 말하기'),
               onTap: () => openPane(context, (_) => const L0CourseScreen()),
             ),
             _NavRow(
               badge: 'S',
               color: AppColors.ai,
               title: tr('언어감각 익히기'),
-              subtitle: tr('S1부터 S10까지 · 영상 → 대화 통째로 외우기'),
+              subtitle: tr('관사부터 차례로 열 단계 · 영상 → 대화 통째로 외우기'),
               onTap: () => openPane(context, (_) => const SenseCourseScreen()),
             ),
             _section(tr('문법')),

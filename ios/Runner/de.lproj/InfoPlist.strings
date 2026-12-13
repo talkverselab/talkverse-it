@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Italienisch-Universum";
+"NSMicrophoneUsageDescription" = "Nimmt deine Aussprache bei der Sprechübung für Sätze auf und bewertet sie.";
+"NSSpeechRecognitionUsageDescription" = "Erkennt dein gesprochenes Italienisch und zeigt dir fehlende Wörter.";

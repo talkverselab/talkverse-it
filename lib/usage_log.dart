@@ -9,7 +9,7 @@
 //
 // 규칙
 //   - 화면 ID 는 내용에 붙은 고정 이름이다(순서·제목이 바뀌어도 그대로). 글자: 영문·숫자·_ . / : # - , 120자 이하.
-//   - 같은 화면은 하루에 한 번만 보낸다. 로그인하지 않았으면 기기에 모아 두었다가 로그인 뒤 보낸다(최대 2,000건).
+//   - 같은 화면은 하루에 한 번만 보낸다. 로그인한 경우에만 기록한다(로그인 전 화면은 쌓지 않음). 로그아웃·탈퇴 때 UsageLog.clear().
 //   - 실패해도 앱 동작에는 영향이 없다(예외를 밖으로 던지지 않는다).
 import 'dart:async';
 import 'dart:convert';
@@ -66,6 +66,8 @@ class UsageLog {
   }
 
   static Future<void> _add(String lang, String page) async {
+    final tok = await _token?.call();
+    if (tok == null || tok.isEmpty) return; // 방침: 로그인한 경우에만 기록
     await _load();
     final now = _now().toUtc();
     final day = now.toIso8601String().substring(0, 10);
@@ -136,6 +138,20 @@ class UsageLog {
     } finally {
       _sending = false;
     }
+  }
+
+  /// 로그아웃·탈퇴 때 부른다 — 보내지 않은 기록과 오늘 보낸 표시를 지운다.
+  static Future<void> clear() async {
+    try {
+      _timer?.cancel();
+      _timer = null;
+      _queue.clear();
+      _sentToday.clear();
+      _loaded = true;
+      final p = await SharedPreferences.getInstance();
+      await p.remove(_kQueue);
+      await p.remove(_kSent);
+    } catch (_) {}
   }
 
   static String _platform() {

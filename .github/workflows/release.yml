@@ -30,7 +30,7 @@ jobs:
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
-          flutter-version: 3.47.7
+          flutter-version: 3.50.1  # 12-13 Gradle 9.3.1·AGP 9.1.1 로 올림(외부 리뷰) — fr 과 같은 판
           cache: true
 
       # 폰에 이미 깔린 앱과 같은 키로 서명해야 덮어쓰기 설치가 된다.
@@ -73,7 +73,7 @@ jobs:
             버전 ${{ steps.meta.outputs.ver }} · 빌드 ${{ github.run_number }}
             ${{ steps.meta.outputs.notes }}
 
-            앱의 「프로필 · 설정 → 앱 업데이트」에서 바로 받아 설치할 수 있습니다.
+            Zealot(apps.talkverse.uk)에서 설치합니다.
           make_latest: true
           files: |
             app-latest.apk

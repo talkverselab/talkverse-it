@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 
-import '../core/l10n.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
 import '../services/dialogue_service.dart';
@@ -24,6 +23,8 @@ class LemmaChips extends StatelessWidget {
       future: WordService.instance.byLemmas(lemmas.map((l) => l.base)),
       builder: (context, snap) {
         final found = snap.data ?? const <String, WordEntry>{};
+        // 단어장에 든 말이 하나도 없으면 회색 칩을 늘어놓지 않고 감춘다(외부 리뷰 12-13 — 단어표를 넣기 전까지)
+        if (found.isEmpty) return const SizedBox.shrink();
         return Wrap(
           spacing: 6,
           runSpacing: 6,
@@ -36,8 +37,6 @@ class LemmaChips extends StatelessWidget {
                 compact: compact,
                 onTap: found[l.base] == null ? null : () => showWordSheet(context, found[l.base]!),
               ),
-            if (snap.connectionState == ConnectionState.done && found.isEmpty)
-              Text(tr('단어장에 없는 말'), style: const TextStyle(fontSize: 10, color: AppColors.muted)),
           ],
         );
       },

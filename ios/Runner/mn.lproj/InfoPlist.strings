@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Итали хэлний ертөнц";
+"NSMicrophoneUsageDescription" = "Өгүүлбэр хэлэх дасгалд таны дуудлагыг бичиж үнэлнэ.";
+"NSSpeechRecognitionUsageDescription" = "Таны хэлсэн итали хэлийг таньж, алдсан үгсийг хэлж өгнө.";

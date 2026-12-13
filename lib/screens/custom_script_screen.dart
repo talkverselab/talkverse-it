@@ -11,7 +11,7 @@ import '../services/custom_script_service.dart';
 import '../services/dialogue_service.dart';
 import '../data/entitlement.dart';
 import '../services/learner_prefs.dart';
-import '../widgets/spanish_decor.dart';
+import '../widgets/it_decor.dart';
 import 'dialogue_screen.dart';
 
 /// 「맞춤 회화 만들기」 — 2026-11-02. 도메인(주제) · 상황 · 레벨을 고르면 그 사람만의 편 1개를 서버가 만든다(비동기, 몇 분~).

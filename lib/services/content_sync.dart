@@ -174,7 +174,7 @@ class ContentSync {
         if (res.statusCode != 200) return false;
         final tmp = File('${f.path}.part');
         final sink = tmp.openWrite();
-        await res.pipe(sink);
+        await res.pipe(sink).timeout(const Duration(seconds: 60)); // 본문 받기도 시간 제한(외부 리뷰 12-13)
         await tmp.rename(f.path);
         return true;
       } finally {

@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Universo Italiano";
+"NSMicrophoneUsageDescription" = "Registra la tua pronuncia nell'esercizio di pronuncia delle frasi per valutarla.";
+"NSSpeechRecognitionUsageDescription" = "Riconosce l'italiano che pronunci e ti indica le parole mancanti.";

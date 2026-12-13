@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Итальян тілі әлемі";
+"NSMicrophoneUsageDescription" = "Сөйлем айту жаттығуында айтылымыңызды жазып алып, бағалайды.";
+"NSSpeechRecognitionUsageDescription" = "Айтқан итальянша сөзіңізді танып, түсіп қалған сөздерді хабарлайды.";

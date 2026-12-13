@@ -3,6 +3,7 @@ import 'dart:async';
 
 import 'package:drift/drift.dart' hide Column;
 import 'package:flutter/material.dart';
+import 'package:url_launcher/url_launcher.dart';
 import '../core/prefs.dart';
 
 import '../core/theme.dart';
@@ -12,7 +13,7 @@ import '../services/ko_reading.dart';
 import '../services/speak_match.dart';
 import '../services/speech_service.dart';
 import '../services/tts_service.dart';
-import '../widgets/spanish_decor.dart';
+import '../widgets/it_decor.dart';
 import 'episode_screen.dart';
 import '../core/platform.dart';
 import '../core/l10n.dart';
@@ -198,7 +199,7 @@ class _Result {
   const _Result(this.turn, this.pass, this.heard);
 }
 
-enum _Phase { ready, listening, judged, batchResult, done, error }
+enum _Phase { intro, ready, listening, judged, batchResult, done, error }
 
 class SpeakingTestScreen extends StatefulWidget {
   final EpisodeMeta meta;
@@ -253,11 +254,23 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
     if (!mounted) return;
     setState(() {});
     if (_turns.isEmpty) return;
+    // 마이크 권한 창은 설명을 먼저 보이고 「시작」을 눌렀을 때 띄운다(외부 리뷰 12-13)
+    if (!SpeechService.instance.ready) {
+      setState(() => _phase = _Phase.intro);
+      return;
+    }
+    _startTurn();
+  }
+
+  Future<void> _begin() async {
     final ok = await SpeechService.instance.init();
+    if (!mounted) return;
     if (!ok) {
       setState(() {
         _phase = _Phase.error;
-        _error = tr('음성 인식을 쓸 수 없습니다. 마이크 권한과 Google 음성 인식 설치를 확인해 주세요.');
+        _error = isIOS
+            ? tr('음성 인식을 쓸 수 없습니다. 설정에서 이 앱의 마이크와 음성 인식을 허용해 주세요.')
+            : tr('음성 인식을 쓸 수 없습니다. 설정에서 이 앱의 마이크를 허용하고, 기기에 Google 음성 인식이 있는지 확인해 주세요.');
       });
       return;
     }
@@ -401,7 +414,8 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
       body: _turns.isEmpty
           ? const Center(child: CircularProgressIndicator())
           : switch (_phase) {
-              _Phase.error => _message(_error ?? tr('오류')),
+              _Phase.intro => _intro(),
+              _Phase.error => _message(_error ?? tr('오류'), retry: true),
               _Phase.batchResult => _resultView(
                   _results.sublist(_results.length - _batch.clamp(0, _results.length)),
                   button: tr('계속'),
@@ -413,10 +427,32 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
     );
   }
 
-  Widget _message(String text) => Center(
+  Widget _intro() => Center(
         child: Padding(
           padding: const EdgeInsets.all(32),
-          child: Text(text, textAlign: TextAlign.center, style: const TextStyle(height: 1.6)),
+          child: Column(mainAxisSize: MainAxisSize.min, children: [
+            const Icon(Icons.mic_none, size: 48, color: AppColors.rojo),
+            const SizedBox(height: 12),
+            Text(tr('문장을 이탈리아어로 소리 내 말하면 맞았는지 알려 줍니다. 시작하면 마이크와 음성 인식 허용을 묻습니다.'), textAlign: TextAlign.center, style: const TextStyle(height: 1.6)),
+            const SizedBox(height: 16),
+            FilledButton(onPressed: _begin, child: Text(tr('시작'))),
+          ]),
+        ),
+      );
+
+  Widget _message(String text, {bool retry = false}) => Center(
+        child: Padding(
+          padding: const EdgeInsets.all(32),
+          child: Column(mainAxisSize: MainAxisSize.min, children: [
+            Text(text, textAlign: TextAlign.center, style: const TextStyle(height: 1.6)),
+            if (retry) ...[
+              const SizedBox(height: 16),
+              Wrap(spacing: 8, alignment: WrapAlignment.center, children: [
+                if (isIOS) OutlinedButton(onPressed: () => launchUrl(Uri.parse('app-settings:')), child: Text(tr('설정 열기'))),
+                FilledButton(onPressed: _begin, child: Text(tr('다시 시도'))),
+              ]),
+            ],
+          ]),
         ),
       );
 

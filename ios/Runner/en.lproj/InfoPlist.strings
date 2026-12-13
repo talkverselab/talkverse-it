@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Italian Universe";
+"NSMicrophoneUsageDescription" = "Records your pronunciation in sentence speaking practice to check it.";
+"NSSpeechRecognitionUsageDescription" = "Recognizes the Italian you speak and points out missing words.";
