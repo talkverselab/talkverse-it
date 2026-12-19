@@ -1,440 +1,479 @@
 {
- "id": "tv_01",
- "free": true,
- "series": "토크버스 필수 회화",
- "region": "R1",
- "island": "survival",
- "kind": "short",
- "level": "L1",
- "title": "숫자 외우기 필수 다이얼로그 · 번호표 47번",
- "emoji": "🔢",
- "scene": "동네 식료품점 햄 코너. 번호표를 뽑고 차례를 기다린다.",
- "goal": "Must-know numbers: uno~dieci, 40s, reading a phone number digit by digit",
- "speakers": {
-  "A": "{name}",
-  "B": "Signor Bruno",
-  "C": "Signora Rina"
- },
- "register": "polite",
- "flags": [],
- "twist": 15,
- "expressions": [
-  "A che numero siamo?",
-  "Che numero ha?",
-  "Piano, piano!"
- ],
- "turns": [
-  {
-   "num": 1,
-   "speaker": "B",
-   "it": "Quarantuno! Chi ha il quarantuno?",
-   "ko": "41번! 41번 누구세요?",
-   "emotion": "excited",
-   "tags": [],
-   "new": [],
-   "note": "quarantuno = 41. 가게 번호표는 「numerino」.",
-   "rd": "꽈란뚜노! 끼 아 일 꽈란뚜노?",
-   "lemmas": [
-    [
-     "ha",
-     "avere",
-     ""
-    ]
-   ]
+  "id": "tv_01",
+  "free": true,
+  "series": "토크버스 필수 회화",
+  "region": "R1",
+  "island": "survival",
+  "kind": "short",
+  "level": "L1",
+  "title": "숫자 외우기 필수 다이얼로그 · 냅킨에 적은 번호",
+  "emoji": "🔢",
+  "scene": "마르코의 카페에서 키아라와 전화번호를 주고받는데, 휴대폰이 꺼져서 냅킨에 받아 적는다.",
+  "goal": "Must-know numbers: zero to nove, saying and repeating a phone number digit by digit",
+  "speakers": {
+    "A": "{name}",
+    "B": "Chiara",
+    "C": "Marco"
   },
-  {
-   "num": 2,
-   "speaker": "C",
-   "it": "Io! Due etti di prosciutto, per favore.",
-   "ko": "저요! 햄 200그램 주세요.",
-   "emotion": "cheerful",
-   "tags": [],
-   "new": [],
-   "note": "un etto = 100그램. 이탈리아 가게에서는 그램 대신 etto로 산다.",
-   "rd": "이오! 두에 에띠 디 프로슈또, 뻬르 파보레.",
-   "lemmas": [
-    [
-     "etti",
-     "etto",
-     ""
-    ],
-    [
-     "prosciutto",
-     "prosciutto",
-     ""
-    ],
-    [
-     "favore",
-     "favore",
-     ""
-    ]
-   ]
-  },
-  {
-   "num": 3,
-   "speaker": "B",
-   "it": "Ecco a lei. Quarantadue!",
-   "ko": "여기 있습니다. 42번!",
-   "emotion": "neutral",
-   "tags": [],
-   "new": [],
-   "rd": "에꼬 아 레이. 꽈란따두에!",
-   "lemmas": [
-    [
-     "ecco",
-     "ecco",
-     ""
-    ]
-   ]
-  },
-  {
-   "num": 4,
-   "speaker": "A",
-   "it": "Scusi, a che numero siamo?",
-   "ko": "저기요, 지금 몇 번이에요?",
-   "emotion": "neutral",
-   "tags": [],
-   "new": [],
-   "note": "a che numero siamo? = 지금 몇 번 차례예요?",
-   "rd": "스꾸지, 아 께 누메로 씨아모?",
-   "lemmas": [
-    [
-     "scusi",
-     "scusare",
-     ""
-    ],
-    [
-     "numero",
-     "numero",
-     ""
-    ],
-    [
-     "siamo",
-     "essere",
-     ""
-    ]
-   ]
-  },
-  {
-   "num": 5,
-   "speaker": "B",
-   "it": "Al quarantadue. Lei che numero ha?",
-   "ko": "42번이요. 손님은 몇 번이세요?",
-   "emotion": "neutral",
-   "tags": [],
-   "new": [],
-   "rd": "알 꽈란따두에. 레이 께 누메로 아?",
-   "lemmas": [
-    [
-     "numero",
-     "numero",
-     ""
-    ],
-    [
-     "ha",
-     "avere",
-     ""
-    ]
-   ]
-  },
-  {
-   "num": 6,
-   "speaker": "A",
-   "it": "Il quarantasette.",
-   "ko": "47번이요.",
-   "emotion": "neutral",
-   "tags": [],
-   "new": [],
-   "note": "quaranta + sette = 47.",
-   "rd": "일 꽈란따제떼.",
-   "lemmas": [
-    [
-     "quarantasette",
-     "quarantasette",
-     ""
-    ]
-   ]
-  },
-  {
-   "num": 7,
-   "speaker": "C",
-   "it": "Cinque numeri! Almeno dieci minuti.",
-   "ko": "다섯 번이나! 최소 10분이네.",
-   "emotion": "annoyed",
-   "tags": [],
-   "new": [],
-   "rd": "친꿰 누메리! 알메노 디에치 미누띠.",
-   "lemmas": [
-    [
-     "numeri",
-     "numero",
-     ""
-    ],
-    [
-     "almeno",
-     "almeno",
-     ""
-    ],
-    [
-     "minuti",
-     "minuto",
-     ""
-    ]
-   ]
-  },
-  {
-   "num": 8,
-   "speaker": "A",
-   "it": "Allora aspetto. Avete un numero di telefono? Così la prossima volta chiamo prima.",
-   "ko": "그럼 기다릴게요. 가게 전화번호 있어요? 다음엔 미리 전화하게요.",
-   "emotion": "neutral",
-   "tags": [],
-   "new": [],
-   "rd": "알로라 아스뻬또. 아베떼 운 누메로 디 뗄레포노? 꼬지 라 프로씨마 볼따 끼아모 프리마.",
-   "lemmas": [
-    [
-     "allora",
-     "allora",
-     ""
-    ],
-    [
-     "aspetto",
-     "aspetto",
-     ""
-    ],
-    [
-     "avete",
-     "avere",
-     ""
-    ],
-    [
-     "numero",
-     "numero",
-     ""
-    ],
-    [
-     "telefono",
-     "telefono",
-     ""
-    ],
-    [
-     "così",
-     "così",
-     ""
-    ],
-    [
-     "prossima",
-     "prossimo",
-     ""
-    ],
-    [
-     "volta",
-     "volta",
-     ""
-    ],
-    [
-     "chiamo",
-     "chiamare",
-     ""
-    ],
-    [
-     "prima",
-     "prima",
-     ""
-    ]
-   ]
-  },
-  {
-   "num": 9,
-   "speaker": "B",
-   "it": "Certo. Tre, tre, otto... uno, due, tre... quattro, cinque, sei, sette.",
-   "ko": "그럼요. 3, 3, 8… 1, 2, 3… 4, 5, 6, 7.",
-   "emotion": "neutral",
-   "tags": [],
-   "new": [],
-   "note": "휴대폰 번호는 숫자 하나씩 끊어 읽는다: 338 123 4567.",
-   "rd": "체르또. 트레, 트레, 오또... 우노, 두에, 트레... 꽈트로, 친꿰, 쎄이, 쎄떼.",
-   "lemmas": [
-    [
-     "certo",
-     "certo",
-     ""
-    ]
-   ]
-  },
-  {
-   "num": 10,
-   "speaker": "A",
-   "it": "Piano, piano! Tre, tre, otto, uno, due, tre...",
-   "ko": "천천히요! 3, 3, 8, 1, 2, 3…",
-   "emotion": "flustered",
-   "tags": [],
-   "new": [],
-   "rd": "삐아노, 삐아노! 트레, 트레, 오또, 우노, 두에, 트레...",
-   "lemmas": [
-    [
-     "piano",
-     "piano",
-     ""
-    ],
-    [
-     "piano",
-     "piano",
-     ""
-    ]
-   ]
-  },
-  {
-   "num": 11,
-   "speaker": "B",
-   "it": "Quattro, cinque, sei, sette. Quarantatré! Quarantaquattro!",
-   "ko": "4, 5, 6, 7. 43번! 44번!",
-   "emotion": "neutral",
-   "tags": [],
-   "new": [],
-   "rd": "꽈트로, 친꿰, 쎄이, 쎄떼. 꽈란따트레! 꽈란따꽈트로!",
-   "lemmas": [
-    [
-     "quarantatré",
-     "quarantatré",
-     ""
-    ]
-   ]
-  },
-  {
-   "num": 12,
-   "speaker": "C",
-   "it": "Vede? Va veloce, oggi.",
-   "ko": "봐요, 오늘은 빨리 가네.",
-   "emotion": "amused",
-   "tags": [],
-   "new": [],
-   "rd": "베데? 바 벨로체, 오찌.",
-   "lemmas": [
-    [
-     "vede",
-     "vedere",
-     ""
-    ],
-    [
-     "va",
-     "andare",
-     ""
-    ],
-    [
-     "veloce",
-     "veloce",
-     ""
-    ],
-    [
-     "oggi",
-     "oggi",
-     ""
-    ]
-   ]
-  },
-  {
-   "num": 13,
-   "speaker": "B",
-   "it": "Quarantasette! Chi ha il quarantasette?",
-   "ko": "47번! 47번 누구세요?",
-   "emotion": "excited",
-   "tags": [],
-   "new": [],
-   "rd": "꽈란따제떼! 끼 아 일 꽈란따제떼?",
-   "lemmas": [
-    [
-     "quarantasette",
-     "quarantasetto",
-     ""
-    ],
-    [
-     "ha",
-     "avere",
-     ""
-    ]
-   ]
-  },
-  {
-   "num": 14,
-   "speaker": "A",
-   "it": "Io! Finalmente! Due etti di prosciutto, per favore.",
-   "ko": "저요! 드디어! 햄 200그램 주세요.",
-   "emotion": "excited",
-   "tags": [],
-   "new": [],
-   "rd": "이오! 피날멘떼! 두에 에띠 디 프로슈또, 뻬르 파보레.",
-   "lemmas": [
-    [
-     "finalmente",
-     "finalmente",
-     ""
-    ],
-    [
-     "etti",
-     "etto",
-     ""
-    ],
-    [
-     "prosciutto",
-     "prosciutto",
-     ""
-    ],
-    [
-     "favore",
-     "favore",
-     ""
-    ]
-   ]
-  },
-  {
-   "num": 15,
-   "speaker": "B",
-   "it": "Mi dispiace, il prosciutto è finito. L'ultimo l'ha preso la signora.",
-   "ko": "죄송해요, 햄이 다 떨어졌어요. 마지막 건 저 아주머니가 가져가셨어요.",
-   "emotion": "neutral",
-   "tags": [],
-   "new": [],
-   "note": "반전: 47번까지 기다렸는데 햄이 떨어졌다.",
-   "rd": "미 디스삐아체, 일 프로슈또 에 피니또. 룰띠모 라 프레조 라 씨뇨라.",
-   "lemmas": [
-    [
-     "dispiace",
-     "dispiacere",
-     ""
-    ],
-    [
-     "prosciutto",
-     "prosciutto",
-     ""
-    ],
-    [
-     "è",
-     "essere",
-     ""
-    ],
-    [
-     "finito",
-     "finire",
-     ""
-    ],
-    [
-     "ultimo",
-     "ultimo",
-     ""
-    ],
-    [
-     "ha",
-     "avere",
-     ""
-    ],
-    [
-     "preso",
-     "prendere",
-     ""
-    ]
-   ]
-  }
- ],
- "twist_type": "reveal"
+  "register": "casual",
+  "flags": [],
+  "twist": 15,
+  "expressions": [
+    "Qual è il tuo numero?",
+    "Piano, piano!",
+    "Ti faccio uno squillo."
+  ],
+  "turns": [
+    {
+      "num": 1,
+      "speaker": "B",
+      "it": "Dai, scambiamoci i numeri! Qual è il tuo numero?",
+      "ko": "자, 우리 번호 교환하자! 네 번호 뭐야?",
+      "emotion": "cheerful",
+      "tags": [],
+      "new": [],
+      "note": "il numero = 번호. Qual è il tuo numero? = 네 번호가 뭐야?",
+      "rd": "다이, 스깜비아모치 이 누메리! 꽐 에 일 뚜오 누메로?",
+      "lemmas": [
+        [
+          "scambiamoci",
+          "scambiare",
+          ""
+        ],
+        [
+          "numeri",
+          "numero",
+          ""
+        ],
+        [
+          "è",
+          "essere",
+          ""
+        ],
+        [
+          "numero",
+          "numero",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 2,
+      "speaker": "A",
+      "it": "Volentieri! Tre quattro zero, uno due...",
+      "ko": "좋아! 삼 사 공, 일 이…",
+      "emotion": "cheerful",
+      "tags": [],
+      "new": [],
+      "note": "tre 3 · quattro 4 · zero 0 · uno 1 · due 2. 전화번호는 숫자를 하나씩 읽는다.",
+      "rd": "볼렌띠에리! 트레 꽈트로 쩨로, 우노 두에...",
+      "lemmas": [
+        [
+          "volentieri",
+          "volentieri",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 3,
+      "speaker": "B",
+      "it": "Piano, piano! Tre, quattro, zero. Uno, due. Poi?",
+      "ko": "천천히, 천천히! 삼, 사, 공. 일, 이. 그다음은?",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "piano = 천천히. poi? = 그다음은?",
+      "rd": "삐아노, 삐아노! 트레, 꽈트로, 쩨로. 우노, 두에. 뽀이?",
+      "lemmas": [
+        [
+          "piano",
+          "piano",
+          ""
+        ],
+        [
+          "piano",
+          "piano",
+          ""
+        ],
+        [
+          "poi",
+          "poi",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 4,
+      "speaker": "A",
+      "it": "Cinque sei, sette otto nove.",
+      "ko": "오 육, 칠 팔 구.",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "cinque 5 · sei 6 · sette 7 · otto 8 · nove 9.",
+      "rd": "친꿰 쎄이, 쎄떼 오또 노베.",
+      "lemmas": [
+        [
+          "cinque",
+          "cinque",
+          ""
+        ],
+        [
+          "sei",
+          "sei",
+          ""
+        ],
+        [
+          "sette",
+          "sette",
+          ""
+        ],
+        [
+          "otto",
+          "otto",
+          ""
+        ],
+        [
+          "nove",
+          "nove",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 5,
+      "speaker": "B",
+      "it": "Cinque, sei, sette, otto, nove. Fatto! Ti faccio uno squillo.",
+      "ko": "오, 육, 칠, 팔, 구. 됐다! 내가 전화 한 번 걸게.",
+      "emotion": "cheerful",
+      "tags": [],
+      "new": [],
+      "note": "fare uno squillo = 번호를 남기려고 한 번 울리고 끊는 것.",
+      "rd": "친꿰, 쎄이, 쎄떼, 오또, 노베. 파또! 띠 파쵸 우노 스뀔로.",
+      "lemmas": [
+        [
+          "fatto",
+          "fatto",
+          ""
+        ],
+        [
+          "faccio",
+          "fare",
+          ""
+        ],
+        [
+          "squillo",
+          "squillo",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 6,
+      "speaker": "A",
+      "it": "Aspetta! Il mio telefono è scarico.",
+      "ko": "잠깐! 내 휴대폰 배터리가 없어.",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "scarico = 배터리가 다 된.",
+      "rd": "아스뻬따! 일 미오 뗄레포노 에 스까리꼬.",
+      "lemmas": [
+        [
+          "aspetta",
+          "aspettare",
+          ""
+        ],
+        [
+          "telefono",
+          "telefono",
+          ""
+        ],
+        [
+          "è",
+          "essere",
+          ""
+        ],
+        [
+          "scarico",
+          "scarico",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 7,
+      "speaker": "B",
+      "it": "Allora scrivi il mio. Hai una penna?",
+      "ko": "그럼 내 번호를 적어. 펜 있어?",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "scrivi = 적어(scrivere). il mio = 내 것(내 번호). una penna = 펜.",
+      "rd": "알로라 스크리비 일 미오. 아이 우나 뻰나?",
+      "lemmas": [
+        [
+          "allora",
+          "allora",
+          ""
+        ],
+        [
+          "scrivi",
+          "scrivere",
+          ""
+        ],
+        [
+          "hai",
+          "avere",
+          ""
+        ],
+        [
+          "penna",
+          "penna",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 8,
+      "speaker": "C",
+      "it": "Ecco una penna. E un tovagliolino.",
+      "ko": "여기 펜. 그리고 냅킨 한 장.",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "un tovagliolino = 카페의 작은 종이 냅킨.",
+      "rd": "에꼬 우나 뻰나. 에 운 또발리올리노.",
+      "lemmas": [
+        [
+          "ecco",
+          "ecco",
+          ""
+        ],
+        [
+          "penna",
+          "penna",
+          ""
+        ],
+        [
+          "tovagliolino",
+          "tovagliolino",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 9,
+      "speaker": "A",
+      "it": "Grazie, Marco! Dimmi, Chiara.",
+      "ko": "고마워, 마르코! 불러 줘, 키아라.",
+      "emotion": "cheerful",
+      "tags": [],
+      "new": [],
+      "note": "dimmi = 말해 줘.",
+      "rd": "그라찌에, 마르꼬! 딤미, 끼아라.",
+      "lemmas": [
+        [
+          "grazie",
+          "grazie",
+          ""
+        ],
+        [
+          "dimmi",
+          "dire",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 10,
+      "speaker": "B",
+      "it": "Tre due zero, nove otto, sette sei...",
+      "ko": "삼 이 공, 구 팔, 칠 육…",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "이번에는 거꾸로: nove 9 → otto 8 → sette 7 → sei 6.",
+      "rd": "트레 두에 쩨로, 노베 오또, 쎄떼 쎄이...",
+      "lemmas": [
+        [
+          "tre",
+          "tre",
+          ""
+        ],
+        [
+          "due",
+          "due",
+          ""
+        ],
+        [
+          "zero",
+          "zero",
+          ""
+        ],
+        [
+          "nove",
+          "nove",
+          ""
+        ],
+        [
+          "otto",
+          "otto",
+          ""
+        ],
+        [
+          "sette",
+          "sette",
+          ""
+        ],
+        [
+          "sei",
+          "sei",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 11,
+      "speaker": "A",
+      "it": "Tre, due, zero. Nove, otto, sette, sei. Poi?",
+      "ko": "삼, 이, 공. 구, 팔, 칠, 육. 그다음은?",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "들은 숫자를 하나씩 따라 말하며 확인한다. Poi? = 그다음은?",
+      "rd": "트레, 두에, 쩨로. 노베, 오또, 쎄떼, 쎄이. 뽀이?",
+      "lemmas": [
+        [
+          "poi",
+          "poi",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 12,
+      "speaker": "B",
+      "it": "Cinque, quattro, tre. Dieci cifre in tutto.",
+      "ko": "오, 사, 삼. 모두 열 자리야.",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "dieci = 10. la cifra = 숫자 한 자리. 이탈리아 휴대폰 번호는 보통 열 자리.",
+      "rd": "친꿰, 꽈트로, 트레. 디에치 치프레 인 뚜또.",
+      "lemmas": [
+        [
+          "cifre",
+          "cifra",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 13,
+      "speaker": "A",
+      "it": "Perfetto, ce l'ho! Stasera ti scrivo.",
+      "ko": "완벽해, 다 적었어! 오늘 저녁에 문자할게.",
+      "emotion": "excited",
+      "tags": [],
+      "new": [],
+      "note": "ce l'ho = (그거) 나한테 있어.",
+      "rd": "뻬르페또, 체 로! 스따제라 띠 스크리보.",
+      "lemmas": [
+        [
+          "perfetto",
+          "perfetto",
+          ""
+        ],
+        [
+          "ho",
+          "avere",
+          ""
+        ],
+        [
+          "stasera",
+          "stasera",
+          ""
+        ],
+        [
+          "scrivo",
+          "scrivere",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 14,
+      "speaker": "B",
+      "it": "Bene! Ma... dov'è il tovagliolino?",
+      "ko": "좋아! 그런데… 냅킨 어디 갔어?",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "dov'è…? = ~ 어디 있어? (dove + è)",
+      "rd": "베네! 마... 도베 일 또발리올리노?",
+      "lemmas": [
+        [
+          "bene",
+          "bene",
+          ""
+        ],
+        [
+          "dov",
+          "dove",
+          ""
+        ],
+        [
+          "è",
+          "essere",
+          ""
+        ],
+        [
+          "tovagliolino",
+          "tovagliolino",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 15,
+      "speaker": "C",
+      "it": "Quello? Ho pulito il tavolo. Era importante?",
+      "ko": "그거? 내가 테이블 닦았는데. 중요한 거였어?",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "ho pulito = 닦았다(pulire).",
+      "rd": "꿸로? 오 뿔리또 일 따볼로. 에라 임뽀르딴떼?",
+      "lemmas": [
+        [
+          "ho",
+          "avere",
+          ""
+        ],
+        [
+          "pulito",
+          "pulire",
+          ""
+        ],
+        [
+          "tavolo",
+          "tavolo",
+          ""
+        ],
+        [
+          "era",
+          "essere",
+          ""
+        ],
+        [
+          "importante",
+          "importante",
+          ""
+        ]
+      ]
+    }
+  ],
+  "twist_type": "reveal"
 }
