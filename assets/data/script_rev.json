@@ -61,7 +61,7 @@
 "dialogues/R1/survival/l1_p1_07.json": "e4806d04eeca",
 "dialogues/R1/survival/r1_survival_s1.json": "b91d3b1cf7a1",
 "dialogues/R1/survival/r1_survival_s2.json": "88a15070d07a",
-"dialogues/R1/survival/tv_01.json": "50f13f1c2c62",
+"dialogues/R1/survival/tv_01.json": "d520716498e3",
 "dialogues/R1/survival/tv_04.json": "21e8cf58e49a",
 "dialogues/R1/travel/r1_travel_a1.json": "b9ba5070bc88",
 "dialogues/R1/work/l1_p5_01.json": "ddd35f6b5a95",
@@ -239,5 +239,5 @@
 "vocab/travel_expressions.json": "c734d2006a91",
 "vocab/travel_words.json": "a6f8b93f8615"
 },
-"rev": 24
+"rev": 25
 }
