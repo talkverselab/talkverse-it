@@ -15,7 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 HAN = re.compile('[가-힣]')
 PH = re.compile(r'\{\d+\}')
-CODES = 'en ja zh-Hant th id ms fil my km lo hi uz kk mn es pt de fr vi nl'.split()
+CODES = 'en ja zh-Hant th id ms fil my km lo hi uz kk mn es pt de fr vi nl zh-Hans ru tr pl hu el ar fa'.split()
 
 
 def sound_only(k, v):
