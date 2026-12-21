@@ -1,0 +1,179 @@
+{
+  "id": "tv_08",
+  "free": true,
+  "series": "토크버스 필수 회화",
+  "region": "R1",
+  "island": "friends",
+  "kind": "short",
+  "level": "L1",
+  "title": "essere와 avere 필수 다이얼로그 · 다 가진 키아라",
+  "emoji": "🍨",
+  "scene": "더운 오후, 키아라와 걷다가 젤라토 가게 앞에 선다.",
+  "goal": "Must-know essere vs avere: ho fame, ho sete, ho caldo, ho sonno, ho paura, ho vent'anni — but sono felice",
+  "speakers": {
+    "A": "{name}",
+    "B": "Chiara"
+  },
+  "register": "casual",
+  "flags": [],
+  "twist": 14,
+  "twist_type": "reveal",
+  "expressions": [
+    "Ho fame.",
+    "Quanti anni hai?",
+    "Ho vent'anni."
+  ],
+  "why": "한국어로는 「배고파·추워·스무 살이야」가 모두 「~이다」 꼴이라 sono 를 쓰기 쉽지만, 이탈리아어는 배고픔·나이를 「가진다」(avere)고 말한다.",
+  "turns": [
+    {
+      "num": 1,
+      "speaker": "A",
+      "it": "Chiara, sono fame!",
+      "ko": "키아라, 나는 배고픔이야!",
+      "emotion": "cheerful",
+      "tags": [],
+      "new": [],
+      "note": "일부러 넣은 틀린 말: sono fame ✗. 바른 말은 다음 줄에."
+    },
+    {
+      "num": 2,
+      "speaker": "B",
+      "it": "«Sono fame»? No! Tu non sei la fame. Tu hai fame.",
+      "ko": "「나는 배고픔이야」? 아니지! 네가 배고픔은 아니잖아. 너는 배고픔을 「가진」 거야.",
+      "emotion": "amused",
+      "tags": [],
+      "new": [],
+      "note": "la fame = 배고픔. hai fame = 너 배고프다(avere fame, 글자 그대로는 「배고픔을 가지다」)."
+    },
+    {
+      "num": 3,
+      "speaker": "A",
+      "it": "Ho fame? Come «ho un telefono»?",
+      "ko": "ho fame? 「휴대폰이 있다」 할 때처럼?",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "ho = 나는 가지고 있다(avere). ho fame = 배고파."
+    },
+    {
+      "num": 4,
+      "speaker": "B",
+      "it": "Esatto! Ho fame, ho sete, ho sonno: sempre «avere».",
+      "ko": "맞아! 배고파, 목말라, 졸려. 전부 avere야.",
+      "emotion": "cheerful",
+      "tags": [],
+      "new": [],
+      "note": "ho sete = 목말라. ho sonno = 졸려. sempre = 언제나."
+    },
+    {
+      "num": 5,
+      "speaker": "A",
+      "it": "Allora ho fame, ho sete e... ho felice!",
+      "ko": "그럼 배고프고, 목마르고… 행복을 가졌어!",
+      "emotion": "excited",
+      "tags": [],
+      "new": [],
+      "note": "일부러 넣은 틀린 말: ho felice ✗. felice(행복한)는 형용사라 essere와 쓴다."
+    },
+    {
+      "num": 6,
+      "speaker": "B",
+      "it": "No, no! Sei felice. Con «felice» si usa «essere».",
+      "ko": "아니, 아니! sei felice지. felice에는 essere를 써.",
+      "emotion": "amused",
+      "tags": [],
+      "new": [],
+      "note": "sei felice = 너는 행복하다. 형용사는 essere(sono, sei, è)와 함께."
+    },
+    {
+      "num": 7,
+      "speaker": "A",
+      "it": "Che confusione! Sono felice, ma ho fame.",
+      "ko": "헷갈려! 나는 행복해, 근데 배고파.",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "sono + 형용사(felice), ho + 명사(fame). che confusione = 정말 헷갈린다."
+    },
+    {
+      "num": 8,
+      "speaker": "B",
+      "it": "Perfetto! E quanti anni hai?",
+      "ko": "완벽해! 그럼 몇 살이야?",
+      "emotion": "teasing",
+      "tags": [],
+      "new": [],
+      "note": "Quanti anni hai? = 몇 살이야?(글자 그대로는 「몇 해를 가졌어?」)"
+    },
+    {
+      "num": 9,
+      "speaker": "A",
+      "it": "Sono... no, aspetta! Ho vent'anni.",
+      "ko": "나는… 아니, 잠깐! 스무 살이야.",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "나이도 avere: ho vent'anni = 스무 살이다. venti + anni → vent'anni."
+    },
+    {
+      "num": 10,
+      "speaker": "B",
+      "it": "Esatto! Dai, prendiamo un gelato. Anch'io ho fame.",
+      "ko": "맞아! 자, 젤라토 먹자. 나도 배고파.",
+      "emotion": "cheerful",
+      "tags": [],
+      "new": [],
+      "note": "anch'io = 나도. prendiamo = (우리) 먹자, 사자."
+    },
+    {
+      "num": 11,
+      "speaker": "A",
+      "it": "Solo fame?",
+      "ko": "배만 고파?",
+      "emotion": "teasing",
+      "tags": [],
+      "new": [],
+      "note": "solo = ~만, 오직."
+    },
+    {
+      "num": 12,
+      "speaker": "B",
+      "it": "No: ho fame, ho sete, ho caldo e ho anche sonno.",
+      "ko": "아니. 배고프고, 목마르고, 덥고, 졸리기까지 해.",
+      "emotion": "cheerful",
+      "tags": [],
+      "new": [],
+      "note": "ho caldo = 더워, ho freddo = 추워. 이것도 sono가 아니라 ho."
+    },
+    {
+      "num": 13,
+      "speaker": "A",
+      "it": "Chiara, tu hai proprio tutto!",
+      "ko": "키아라, 넌 정말 다 가졌구나!",
+      "emotion": "amused",
+      "tags": [],
+      "new": [],
+      "note": "hai tutto = 다 가졌다. proprio = 정말로."
+    },
+    {
+      "num": 14,
+      "speaker": "B",
+      "it": "Tutto no. Non ho il portafoglio. Paghi tu?",
+      "ko": "다는 아니야. 지갑이 없어. 네가 낼래?",
+      "emotion": "teasing",
+      "tags": [],
+      "new": [],
+      "note": "non ho… = ~이 없다. il portafoglio = 지갑. paghi tu? = 네가 낼래?"
+    },
+    {
+      "num": 15,
+      "speaker": "A",
+      "it": "Ecco. Adesso ho paura.",
+      "ko": "거봐. 이제는 겁이 나네.",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "ho paura = 무서워, 겁나. 무서움도 「가진다」."
+    }
+  ]
+}

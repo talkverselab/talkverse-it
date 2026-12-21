@@ -1,0 +1,159 @@
+{
+  "id": "tv_10",
+  "free": true,
+  "series": "토크버스 필수 회화",
+  "region": "R1",
+  "island": "love",
+  "kind": "short",
+  "level": "L1",
+  "title": "좋아한다고 말하기 필수 다이얼로그 · 초콜릿이 널 좋아해?",
+  "emoji": "🍓",
+  "scene": "저녁 산책길의 젤라토 가게 앞. 줄리아가 맛을 고르라고 한다.",
+  "goal": "Must-know piacere: mi piace + singular, mi piacciono + plural, ti piace?, mi piaci (the liked thing is the subject)",
+  "speakers": {
+    "A": "{name}",
+    "B": "Giulia"
+  },
+  "register": "casual",
+  "flags": [],
+  "twist": 13,
+  "twist_type": "reveal",
+  "expressions": [
+    "Ti piace il cioccolato?",
+    "Mi piacciono le fragole.",
+    "Mi piaci anche tu."
+  ],
+  "why": "「나는 ~을 좋아해」를 그대로 옮기면 io piaccio… 가 되어 뜻이 뒤집힌다. piacere 는 좋아하는 것이 주어라서 piace·piacciono·piaci 를 그쪽에 맞춰야 한다.",
+  "turns": [
+    {
+      "num": 1,
+      "speaker": "B",
+      "it": "Che gusto prendi? Ti piace il cioccolato?",
+      "ko": "무슨 맛으로 할래? 초콜릿 좋아해?",
+      "emotion": "cheerful",
+      "tags": [],
+      "new": [],
+      "note": "Ti piace…? = (너) ~ 좋아해? il gusto = 맛."
+    },
+    {
+      "num": 2,
+      "speaker": "A",
+      "it": "Sì! Io piaccio il cioccolato.",
+      "ko": "응! 나는 초콜릿이 좋아해.",
+      "emotion": "cheerful",
+      "tags": [],
+      "new": [],
+      "note": "일부러 넣은 틀린 말: io piaccio il cioccolato ✗. 바른 말은 다음 줄에."
+    },
+    {
+      "num": 3,
+      "speaker": "B",
+      "it": "Tu piaci al cioccolato? Che fortuna! No: si dice «mi piace il cioccolato».",
+      "ko": "초콜릿이 널 좋아한다고? 운도 좋네! 아니야, 「mi piace il cioccolato」라고 해.",
+      "emotion": "amused",
+      "tags": [],
+      "new": [],
+      "note": "piacere는 「~의 마음에 들다」. mi piace il cioccolato = 초콜릿이 내 마음에 든다 = 나는 초콜릿을 좋아한다."
+    },
+    {
+      "num": 4,
+      "speaker": "A",
+      "it": "Mi piace il cioccolato. E mi piace le fragole!",
+      "ko": "나는 초콜릿을 좋아해. 그리고 딸기도 좋아해!",
+      "emotion": "excited",
+      "tags": [],
+      "new": [],
+      "note": "앞 문장은 맞고, 뒤의 mi piace le fragole ✗는 일부러 넣은 틀린 말."
+    },
+    {
+      "num": 5,
+      "speaker": "B",
+      "it": "Quasi! Le fragole sono tante: «mi piacciono le fragole».",
+      "ko": "거의 맞았어! 딸기는 여러 개잖아. 「mi piacciono le fragole」.",
+      "emotion": "cheerful",
+      "tags": [],
+      "new": [],
+      "note": "좋아하는 것이 복수면 piacciono. le fragole = 딸기들."
+    },
+    {
+      "num": 6,
+      "speaker": "A",
+      "it": "Una cosa, «piace». Tante cose, «piacciono». Giusto?",
+      "ko": "하나면 piace. 여러 개면 piacciono. 맞지?",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "una cosa = 한 가지. tante cose = 여러 가지. giusto? = 맞아?"
+    },
+    {
+      "num": 7,
+      "speaker": "B",
+      "it": "Giusto! Dai, prova ancora.",
+      "ko": "맞아! 자, 더 해 봐.",
+      "emotion": "cheerful",
+      "tags": [],
+      "new": [],
+      "note": "prova ancora = 다시 해 봐(provare)."
+    },
+    {
+      "num": 8,
+      "speaker": "A",
+      "it": "Mi piace Roma. Mi piacciono i gatti. Mi piace questo gelato.",
+      "ko": "나는 로마가 좋아. 고양이들이 좋아. 이 젤라토가 좋아.",
+      "emotion": "cheerful",
+      "tags": [],
+      "new": [],
+      "note": "단수(Roma, questo gelato) → piace, 복수(i gatti) → piacciono."
+    },
+    {
+      "num": 9,
+      "speaker": "B",
+      "it": "Perfetto! E che altro ti piace?",
+      "ko": "완벽해! 또 뭐가 좋아?",
+      "emotion": "teasing",
+      "tags": [],
+      "new": [],
+      "note": "che altro = 또 무엇. ti piace = 네 마음에 든다."
+    },
+    {
+      "num": 10,
+      "speaker": "A",
+      "it": "Mi piace... no. Mi piaci tu.",
+      "ko": "나는… 아니다. 나는 네가 좋아.",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "mi piaci = 나는 네가 좋다. 좋아하는 대상이 tu라서 piaci."
+    },
+    {
+      "num": 11,
+      "speaker": "B",
+      "it": "Come? «Mi piaci»? È un errore?",
+      "ko": "뭐? 「mi piaci」? 틀린 말이야?",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "come? = 뭐라고? un errore = 틀린 것, 실수."
+    },
+    {
+      "num": 12,
+      "speaker": "A",
+      "it": "No. Questa volta è giusto.",
+      "ko": "아니. 이번에는 맞게 말한 거야.",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "questa volta = 이번에는."
+    },
+    {
+      "num": 13,
+      "speaker": "B",
+      "it": "Allora ti correggo lo stesso: «mi piaci anche tu».",
+      "ko": "그래도 하나 고쳐 줄게. 「mi piaci anche tu」.",
+      "emotion": "teasing",
+      "tags": [],
+      "new": [],
+      "note": "ti correggo = 너를 고쳐 준다. lo stesso = 그래도. mi piaci anche tu = 나도 네가 좋아 — 고쳐 주는 척하며 하는 대답."
+    }
+  ]
+}
