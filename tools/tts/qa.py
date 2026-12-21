@@ -7,7 +7,8 @@ import array, difflib, glob, json, math, os, re, shutil, subprocess, sys, unicod
 import mlx_whisper
 import ttslib as L
 M = 'mlx-community/whisper-large-v3-turbo'
-NUM = {'1': 'uno', '2': 'due', '3': 'tre', '8': 'otto', '15': 'quindici', '20': 'venti', '2000': 'duemila'}
+ALIAS = [(r"\bva be'?", 'vabbe'), (r"\bbe'", 'beh'), (r'\bm+h*m+\b', '')]   # 받아쓰기 표기 흔들림(Va be'↔Vabbè, Be'↔Beh, Mmm 생략) — 12-14 GB10 사본에서 가져옴
+NO_SLOW = os.environ.get('TTS_NO_SLOW') == '1'   # 12-11 사용자: 말 느림만은 MOSS 말투라 재작업 대상 아님
 RATE_MIN = 12 / 1.15   # 이탈리아어 일상 대화는 12~18 글자/초로 잡는다, pack 이 최대 1.15배 보정
 PASS = float(os.environ.get('TTS_PASS', '0.90'))   # 2026-11-07 품질 점검: 0.72 는 앞말 누락이 통과했다. 11-23 uk: 새로 만든 조각만 0.85 하한(TTS_PASS=0.85)
 FLOOR = -55.0   # 잡음 바닥(dB) — 이보다 크면 다시 만든다
@@ -17,7 +18,69 @@ TRIES = int(os.environ.get('TTS_TRIES', '3'))   # 재생성 한도. 나중 묶�
 def spell(s):
     """악센트를 없애고 숫자 표기를 맞춘다(8 = otto)."""
     s = ''.join(c for c in unicodedata.normalize('NFD', s.lower()) if not unicodedata.combining(c))
-    return re.sub(r'\d+', lambda m: NUM.get(m.group(0), m.group(0)), s)
+    for pat, rep in ALIAS:
+        s = re.sub(pat, rep, s)
+    return re.sub(r'\d+', lambda m: say(int(m.group(0))) if len(m.group(0)) <= 9 else m.group(0), s)
+
+
+_U = 'zero uno due tre quattro cinque sei sette otto nove dieci undici dodici tredici quattordici quindici sedici diciassette diciotto diciannove'.split()
+_T = 'venti trenta quaranta cinquanta sessanta settanta ottanta novanta'.split()
+
+
+def say(n):
+    """이탈리아어 수 읽기(0 ~ 999,999,999, 한 낱말로 붙여 씀: duemilacinquecento, ventotto)."""
+    if n < 20:
+        return _U[n]
+    if n < 100:
+        t, u = _T[n // 10 - 2], n % 10
+        return t if u == 0 else (t[:-1] if u in (1, 8) else t) + _U[u]
+    if n < 1000:
+        h = 'cento' if n < 200 else _U[n // 100] + 'cento'
+        return h + ('' if n % 100 == 0 else say(n % 100))
+    if n < 1000000:
+        k = n // 1000
+        return ('mille' if k == 1 else say(k) + 'mila') + ('' if n % 1000 == 0 else say(n % 1000))
+    m = n // 1000000
+    return ('un milione' if m == 1 else say(m) + ' milioni') + ('' if n % 1000000 == 0 else ' ' + say(n % 1000000))
+
+
+def num_reads(d):
+    """숫자 덩어리 하나 → 읽기 후보(수 전체 · 숫자 하나씩 · 시각/값처럼 앞·뒤 두 자리로 나눔)."""
+    c = {' '.join(_U[int(x)] for x in d)}
+    if d == '1':
+        c.update({'un', 'una'})   # 1 euro = un euro
+    if len(d) <= 9:
+        c.add(say(int(d)))
+        if len(d) in (3, 4) and d[-2] != '0' or len(d) in (3, 4) and d[-2:] == '00':
+            a, b = say(int(d[:-2])), int(d[-2:])
+            c.update({f'{a} e {say(b)}', f'{a} euro e {say(b)}', f'{a} {say(b)}'})
+            if b == 30:
+                c.add(f'{a} e mezza')
+            if b == 15:
+                c.add(f'{a} e un quarto')
+            if b == 45:
+                c.add(f'{a} e tre quarti')
+        if len(d) in (3, 4) and d[-2] == '0' and d[-1] != '0':
+            c.add(f'{say(int(d[:-2]))} e {say(int(d[-1]))}')
+    return sorted(c)
+
+
+def num_variants(raw):
+    """받아쓰기는 수를 아라비아 숫자로 쓴다(Duemilacinquecento → 2.500, 9:30, 6,50 €) — 읽기 후보 문장들(12-21, es 67aeeeb·id cefa0c9 와 같은 방식)."""
+    import itertools
+    t = re.sub(r'[€]\s*(\d(?:[\d.,:]*\d)?)', r'\1 euro', raw).replace('€', ' euro ').replace('%', ' per cento ')
+    t = re.sub(r'(?<=\d)[.,:](?=\d)', '', t)
+    parts = re.split(r'(\d+)', t)
+    nums = [i for i, x in enumerate(parts) if x.isdigit()]
+    if not nums:
+        return [raw]
+    out = []
+    for combo in itertools.islice(itertools.product(*[num_reads(parts[i]) for i in nums]), 256):
+        q = list(parts)
+        for i, r in zip(nums, combo):
+            q[i] = ' ' + r + ' '
+        out.append(''.join(q))
+    return out + [raw]
 
 
 def norm(s):
@@ -98,13 +161,16 @@ def score(f, text):
         return (1.0 if d <= 2.0 else 0.0), d
     if noisy(f) or peak(f) >= 0:   # 잡음(말 아닌 프레임만)·클리핑
         return 0.0, d
-    if len(w) >= 12 and speech(f) and len(w) / speech(f) < RATE_MIN:   # pack 의 1.15배로도 11 글자/초에 못 미친다
+    if not NO_SLOW and len(w) >= 12 and speech(f) and len(w) / speech(f) < RATE_MIN:   # pack 의 1.15배로도 11 글자/초에 못 미친다
         return 0.0, d
     raw = mlx_whisper.transcribe(f, path_or_hf_repo=M, language='it', condition_on_previous_text=False)['text']
-    a, b = words(text), words(raw)
-    if not b or a[0] != b[0] or a[-1] != b[-1]:   # 앞뒤 낱말이 빠지면 유사도가 높아도 불합격
-        return 0.0, d
-    return difflib.SequenceMatcher(None, w, norm(raw)).ratio(), d
+    a, best = words(text), 0.0
+    for g in num_variants(raw):
+        b = words(g)
+        if not b or a[0] != b[0] or a[-1] != b[-1]:   # 앞뒤 낱말이 빠지면 유사도가 높아도 불합격
+            continue
+        best = max(best, difflib.SequenceMatcher(None, w, norm(g)).ratio())
+    return best, d
 
 
 def main():
