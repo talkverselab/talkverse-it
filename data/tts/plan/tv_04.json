@@ -1,0 +1,128 @@
+{
+ "ep": "tv_04",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Buongiorno! Quanto costa un caffè?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Un euro e venti centesimi."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "E un cornetto?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Un euro e cinquanta. In tutto due euro e settanta."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Perfetto! Un caffè e un cornetto, per favore. Mi siedo fuori."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Prego, arrivo subito."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Buonissimo! Il conto, per favore."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Sono sei euro e cinquanta."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Sei e cinquanta? Ma prima ha detto due e settanta!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Due e settanta al banco. Al tavolo costa di più."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Ah... Ho capito. Ecco dieci euro."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Ecco il resto: tre euro e cinquanta."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Allora un altro caffè, per favore. Stavolta al banco!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "flustered",
+     "Un euro e venti. Scusi... dove va con la tazzina?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Al tavolo. Ma il caffè l'ho pagato al banco!"
+    ]
+   ]
+  }
+ }
+}

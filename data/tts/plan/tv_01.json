@@ -1,0 +1,129 @@
+{
+ "ep": "tv_01",
+ "cast": {
+  "B": "chiara",
+  "C": "marco"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Dai, scambiamoci i numeri! Qual è il tuo numero?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Volentieri! Zero zero zero, uno due..."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Piano, piano! Zero, zero, zero. Uno, due. Poi?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Tre quattro, cinque sei sette."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Tre, quattro, cinque, sei, sette. Fatto! Ti faccio uno squillo."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Aspetta! Il mio telefono è scarico."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Allora scrivi il mio. Hai una penna?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Ecco una penna. E un tovagliolino."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Grazie, Marco! Dimmi, Chiara."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Zero zero zero, nove otto, sette sei..."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Zero, zero, zero. Nove, otto, sette, sei. Poi?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Cinque, quattro, tre. Dieci cifre in tutto."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "excited",
+     "Perfetto, ce l'ho! Stasera ti scrivo."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "flustered",
+     "Bene! Ma... dov'è il tovagliolino?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "neutral",
+     "Quello? Ho pulito il tavolo. Era importante?"
+    ]
+   ]
+  }
+ }
+}

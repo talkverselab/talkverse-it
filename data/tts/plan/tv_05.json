@@ -1,0 +1,120 @@
+{
+ "ep": "tv_05",
+ "cast": {
+  "B": "giulia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Allora, cerchi una stanza? Guardiamo gli annunci."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Sì! Questa quanto costa al mese?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Seicento euro. Più cento di spese."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Settecento in tutto... E questo monolocale?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Milleduecento. Però è in centro."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Milleduecento?! Troppo! E quello con il terrazzo?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Duemilacinquecento al mese. Trentamila all'anno!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Trentamila?! Io ho mille euro in banca."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Mille? E poi c'è la caparra: due mesi."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Mamma mia... Aspetta! Guarda qui: centocinquanta al mese!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Centocinquanta? In centro? Fammi vedere."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Sì! Dodici metri quadri, piano terra. La prendo subito!"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Leggi bene qui sotto: non è una stanza. È un posto auto."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Ha un tetto? Allora va bene lo stesso!"
+    ]
+   ]
+  }
+ }
+}

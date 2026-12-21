@@ -1,0 +1,137 @@
+{
+ "ep": "tv_02",
+ "cast": {
+  "B": "giulia",
+  "C": "marco"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Pronto, Giulia? Dove sei? Io sono già in piazza."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "In piazza? Ma che ore sono?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Sono le dieci e mezza! L'appuntamento era alle dieci e un quarto."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "No, guarda bene. Sono le nove e mezza."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Come? Il mio orologio dice le dieci e mezza."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "E il telefono? Che ora dice?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Il telefono... dice le nove e mezza."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Ecco. Stanotte è cambiata l'ora: un'ora indietro."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Davvero? Allora mancano tre quarti d'ora!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Esatto. Io dormo ancora un po'. Ci vediamo alle dieci e un quarto."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "annoyed",
+     "E io che faccio fino alle dieci e un quarto?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Prendi un caffè da Marco. Apre alle nove meno un quarto."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "flustered",
+     "Marco, buongiorno! Perché è ancora chiuso? Sono le nove e mezza!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "neutral",
+     "Le nove e mezza? Per me sono le otto e mezza. Apro tra un quarto d'ora."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Marco... hai spostato l'orologio due volte!"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "neutral",
+     "Due volte? Ecco perché ho dormito così bene."
+    ]
+   ]
+  }
+ }
+}
