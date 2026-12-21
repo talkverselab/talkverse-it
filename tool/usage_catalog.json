@@ -1,4 +1,5 @@
 {
+ "build": 59,
  "pages": [
   {
    "page": "r0_friends_a1",
@@ -151,6 +152,11 @@
    "title": "소금 커피"
   },
   {
+   "page": "tv_02",
+   "tier": "free",
+   "title": "시간 읽기 필수 다이얼로그 · 저녁 8시 정각"
+  },
+  {
    "page": "l1_p6_01",
    "tier": "free",
    "title": "이 재킷 입어 봐도 돼요?"
@@ -194,6 +200,16 @@
    "page": "r1_life_a2",
    "tier": "pro",
    "title": "바나나 초상화"
+  },
+  {
+   "page": "tv_03",
+   "tier": "free",
+   "title": "요일 외우기 필수 다이얼로그 · 이발 예약"
+  },
+  {
+   "page": "tv_05",
+   "tier": "free",
+   "title": "큰 숫자 필수 다이얼로그 · 밀라노 월세"
   },
   {
    "page": "l1_p2_01",
@@ -289,6 +305,16 @@
    "page": "r1_survival_s2",
    "tier": "pro",
    "title": "선생님도 한 시간"
+  },
+  {
+   "page": "tv_01",
+   "tier": "free",
+   "title": "숫자 외우기 필수 다이얼로그 · 번호표 47번"
+  },
+  {
+   "page": "tv_04",
+   "tier": "free",
+   "title": "돈 계산 필수 다이얼로그 · 커피 한 잔에 50유로"
   },
   {
    "page": "r1_travel_a1",

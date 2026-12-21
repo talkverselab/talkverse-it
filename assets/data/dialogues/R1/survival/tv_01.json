@@ -1,0 +1,469 @@
+{
+ "id": "tv_01",
+ "free": true,
+ "series": "토크버스 필수 회화",
+ "region": "R1",
+ "island": "survival",
+ "kind": "short",
+ "level": "L1",
+ "title": "숫자 외우기 필수 다이얼로그 · 냅킨에 적은 번호",
+ "emoji": "🔢",
+ "scene": "마르코의 카페에서 키아라와 전화번호를 주고받는데, 휴대폰이 꺼져서 냅킨에 받아 적는다.",
+ "goal": "Must-know numbers: zero to nove, saying and repeating a phone number digit by digit",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chiara",
+  "C": "Marco"
+ },
+ "register": "casual",
+ "flags": [],
+ "twist": 15,
+ "expressions": [
+  "Qual è il tuo numero?",
+  "Piano, piano!",
+  "Ti faccio uno squillo."
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "it": "Dai, scambiamoci i numeri! Qual è il tuo numero?",
+   "ko": "자, 우리 번호 교환하자! 네 번호 뭐야?",
+   "emotion": "cheerful",
+   "tags": [],
+   "new": [],
+   "note": "il numero = 번호. Qual è il tuo numero? = 네 번호가 뭐야?",
+   "rd": "다이, 스깜비아모치 이 누메리! 꽐 에 일 뚜오 누메로?",
+   "lemmas": [
+    [
+     "scambiamoci",
+     "scambiare",
+     ""
+    ],
+    [
+     "numeri",
+     "numero",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "numero",
+     "numero",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "it": "Volentieri! Zero zero zero, uno due...",
+   "ko": "좋아! 공 공 공, 일 이…",
+   "emotion": "cheerful",
+   "tags": [],
+   "new": [],
+   "note": "zero 0 · uno 1 · due 2. 전화번호는 숫자를 하나씩 읽는다. (연습용으로 지어낸 번호)",
+   "lemmas": [
+    [
+     "volentieri",
+     "volentieri",
+     ""
+    ]
+   ],
+   "rd": "볼렌띠에리! 쩨로 쩨로 쩨로, 우노 두에..."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "it": "Piano, piano! Zero, zero, zero. Uno, due. Poi?",
+   "ko": "천천히, 천천히! 공, 공, 공. 일, 이. 그다음은?",
+   "emotion": "flustered",
+   "tags": [],
+   "new": [],
+   "note": "piano = 천천히. poi? = 그다음은?",
+   "lemmas": [
+    [
+     "piano",
+     "piano",
+     ""
+    ],
+    [
+     "piano",
+     "piano",
+     ""
+    ],
+    [
+     "poi",
+     "poi",
+     ""
+    ]
+   ],
+   "rd": "삐아노, 삐아노! 쩨로, 쩨로, 쩨로. 우노, 두에. 뽀이?"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "it": "Tre quattro, cinque sei sette.",
+   "ko": "삼 사, 오 육 칠.",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "note": "tre 3 · quattro 4 · cinque 5 · sei 6 · sette 7.",
+   "lemmas": [
+    [
+     "tre",
+     "tre",
+     ""
+    ],
+    [
+     "quattro",
+     "quattro",
+     ""
+    ],
+    [
+     "cinque",
+     "cinque",
+     ""
+    ],
+    [
+     "sei",
+     "sei",
+     ""
+    ],
+    [
+     "sette",
+     "sette",
+     ""
+    ]
+   ],
+   "rd": "트레 꽈트로, 친꿰 쎄이 쎄떼."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "it": "Tre, quattro, cinque, sei, sette. Fatto! Ti faccio uno squillo.",
+   "ko": "삼, 사, 오, 육, 칠. 됐다! 내가 전화 한 번 걸게.",
+   "emotion": "cheerful",
+   "tags": [],
+   "new": [],
+   "note": "fare uno squillo = 번호를 남기려고 한 번 울리고 끊는 것.",
+   "lemmas": [
+    [
+     "fatto",
+     "fatto",
+     ""
+    ],
+    [
+     "faccio",
+     "fare",
+     ""
+    ],
+    [
+     "squillo",
+     "squillo",
+     ""
+    ]
+   ],
+   "rd": "트레, 꽈트로, 친꿰, 쎄이, 쎄떼. 파또! 띠 파쵸 우노 스뀔로."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "it": "Aspetta! Il mio telefono è scarico.",
+   "ko": "잠깐! 내 휴대폰 배터리가 없어.",
+   "emotion": "flustered",
+   "tags": [],
+   "new": [],
+   "note": "scarico = 배터리가 다 된.",
+   "rd": "아스뻬따! 일 미오 뗄레포노 에 스까리꼬.",
+   "lemmas": [
+    [
+     "aspetta",
+     "aspettare",
+     ""
+    ],
+    [
+     "telefono",
+     "telefono",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "scarico",
+     "scarico",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "it": "Allora scrivi il mio. Hai una penna?",
+   "ko": "그럼 내 번호를 적어. 펜 있어?",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "note": "scrivi = 적어(scrivere). il mio = 내 것(내 번호). una penna = 펜.",
+   "rd": "알로라 스크리비 일 미오. 아이 우나 뻰나?",
+   "lemmas": [
+    [
+     "allora",
+     "allora",
+     ""
+    ],
+    [
+     "scrivi",
+     "scrivere",
+     ""
+    ],
+    [
+     "hai",
+     "avere",
+     ""
+    ],
+    [
+     "penna",
+     "penna",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "it": "Ecco una penna. E un tovagliolino.",
+   "ko": "여기 펜. 그리고 냅킨 한 장.",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "note": "un tovagliolino = 카페의 작은 종이 냅킨.",
+   "rd": "에꼬 우나 뻰나. 에 운 또발리올리노.",
+   "lemmas": [
+    [
+     "ecco",
+     "ecco",
+     ""
+    ],
+    [
+     "penna",
+     "penna",
+     ""
+    ],
+    [
+     "tovagliolino",
+     "tovagliolino",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Grazie, Marco! Dimmi, Chiara.",
+   "ko": "고마워, 마르코! 불러 줘, 키아라.",
+   "emotion": "cheerful",
+   "tags": [],
+   "new": [],
+   "note": "dimmi = 말해 줘.",
+   "rd": "그라찌에, 마르꼬! 딤미, 끼아라.",
+   "lemmas": [
+    [
+     "grazie",
+     "grazie",
+     ""
+    ],
+    [
+     "dimmi",
+     "dire",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Zero zero zero, nove otto, sette sei...",
+   "ko": "공 공 공, 구 팔, 칠 육…",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "note": "이번에는 거꾸로: nove 9 → otto 8 → sette 7 → sei 6.",
+   "lemmas": [
+    [
+     "zero",
+     "zero",
+     ""
+    ],
+    [
+     "nove",
+     "nove",
+     ""
+    ],
+    [
+     "otto",
+     "otto",
+     ""
+    ],
+    [
+     "sette",
+     "sette",
+     ""
+    ],
+    [
+     "sei",
+     "sei",
+     ""
+    ]
+   ],
+   "rd": "쩨로 쩨로 쩨로, 노베 오또, 쎄떼 쎄이..."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "Zero, zero, zero. Nove, otto, sette, sei. Poi?",
+   "ko": "공, 공, 공. 구, 팔, 칠, 육. 그다음은?",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "note": "들은 숫자를 하나씩 따라 말하며 확인한다. Poi? = 그다음은?",
+   "lemmas": [
+    [
+     "poi",
+     "poi",
+     ""
+    ]
+   ],
+   "rd": "쩨로, 쩨로, 쩨로. 노베, 오또, 쎄떼, 쎄이. 뽀이?"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Cinque, quattro, tre. Dieci cifre in tutto.",
+   "ko": "오, 사, 삼. 모두 열 자리야.",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "note": "dieci = 10. la cifra = 숫자 한 자리. 이탈리아 휴대폰 번호는 보통 열 자리.",
+   "rd": "친꿰, 꽈트로, 트레. 디에치 치프레 인 뚜또.",
+   "lemmas": [
+    [
+     "cifre",
+     "cifra",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "it": "Perfetto, ce l'ho! Stasera ti scrivo.",
+   "ko": "완벽해, 다 적었어! 오늘 저녁에 문자할게.",
+   "emotion": "excited",
+   "tags": [],
+   "new": [],
+   "note": "ce l'ho = (그거) 나한테 있어.",
+   "rd": "뻬르페또, 체 로! 스따제라 띠 스크리보.",
+   "lemmas": [
+    [
+     "perfetto",
+     "perfetto",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "stasera",
+     "stasera",
+     ""
+    ],
+    [
+     "scrivo",
+     "scrivere",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "it": "Bene! Ma... dov'è il tovagliolino?",
+   "ko": "좋아! 그런데… 냅킨 어디 갔어?",
+   "emotion": "flustered",
+   "tags": [],
+   "new": [],
+   "note": "dov'è…? = ~ 어디 있어? (dove + è)",
+   "rd": "베네! 마... 도베 일 또발리올리노?",
+   "lemmas": [
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "dov",
+     "dove",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "tovagliolino",
+     "tovagliolino",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "C",
+   "it": "Quello? Ho pulito il tavolo. Era importante?",
+   "ko": "그거? 내가 테이블 닦았는데. 중요한 거였어?",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "note": "ho pulito = 닦았다(pulire).",
+   "rd": "꿸로? 오 뿔리또 일 따볼로. 에라 임뽀르딴떼?",
+   "lemmas": [
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "pulito",
+     "pulire",
+     ""
+    ],
+    [
+     "tavolo",
+     "tavolo",
+     ""
+    ],
+    [
+     "era",
+     "essere",
+     ""
+    ],
+    [
+     "importante",
+     "importante",
+     ""
+    ]
+   ]
+  }
+ ],
+ "twist_type": "reveal"
+}

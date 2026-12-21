@@ -1,0 +1,612 @@
+{
+  "id": "tv_02",
+  "free": true,
+  "series": "토크버스 필수 회화",
+  "region": "R1",
+  "island": "friends",
+  "kind": "short",
+  "level": "L1",
+  "title": "시간 읽기 필수 다이얼로그 · 한 시간 일찍 온 아침",
+  "emoji": "🕥",
+  "scene": "일요일 아침 광장에서 줄리아를 기다리며 전화하는데, 간밤에 시계가 한 시간 뒤로 바뀐 날이다. 통화를 끊고 바로 앞 마르코의 카페로 가 보니 아직 문이 닫혀 있다.",
+  "goal": "Must-know time: Che ore sono?, sono le…, e mezza, e un quarto, meno un quarto, alle…",
+  "speakers": {
+    "A": "{name}",
+    "B": "Giulia",
+    "C": "Marco"
+  },
+  "register": "casual",
+  "flags": [],
+  "twist": 14,
+  "expressions": [
+    "Che ore sono?",
+    "Sono le nove e mezza.",
+    "Ci vediamo alle dieci e un quarto."
+  ],
+  "turns": [
+    {
+      "num": 1,
+      "speaker": "A",
+      "it": "Pronto, Giulia? Dove sei? Io sono già in piazza.",
+      "ko": "여보세요, 줄리아? 어디야? 난 벌써 광장이야.",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "Pronto? = 전화 받을 때·걸 때의 「여보세요」.",
+      "rd": "프론또, 줄리아? 도베 쎄이? 이오 쏘노 쟈 인 삐아짜.",
+      "lemmas": [
+        [
+          "pronto",
+          "pronto",
+          ""
+        ],
+        [
+          "dove",
+          "dove",
+          ""
+        ],
+        [
+          "sono",
+          "essere",
+          ""
+        ],
+        [
+          "già",
+          "già",
+          ""
+        ],
+        [
+          "piazza",
+          "piazza",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 2,
+      "speaker": "B",
+      "it": "In piazza? Ma che ore sono?",
+      "ko": "광장이라고? 근데 지금 몇 시야?",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "Che ore sono? = 몇 시야?",
+      "rd": "인 삐아짜? 마 께 오레 쏘노?",
+      "lemmas": [
+        [
+          "piazza",
+          "piazza",
+          ""
+        ],
+        [
+          "ore",
+          "ora",
+          ""
+        ],
+        [
+          "sono",
+          "essere",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 3,
+      "speaker": "A",
+      "it": "Sono le dieci e mezza! L'appuntamento era alle dieci e un quarto.",
+      "ko": "열 시 반이야! 약속은 열 시 십오 분이었잖아.",
+      "emotion": "annoyed",
+      "tags": [],
+      "new": [],
+      "note": "e mezza = 반. e un quarto = 15분. 「~시에」는 alle.",
+      "rd": "쏘노 레 디에치 에 메짜! 라뿐따멘또 에라 알레 디에치 에 운 꽈르또.",
+      "lemmas": [
+        [
+          "sono",
+          "essere",
+          ""
+        ],
+        [
+          "mezza",
+          "mezzo",
+          ""
+        ],
+        [
+          "appuntamento",
+          "appuntamento",
+          ""
+        ],
+        [
+          "era",
+          "essere",
+          ""
+        ],
+        [
+          "quarto",
+          "quarto",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 4,
+      "speaker": "B",
+      "it": "No, guarda bene. Sono le nove e mezza.",
+      "ko": "아니야, 잘 봐. 아홉 시 반이야.",
+      "emotion": "amused",
+      "tags": [],
+      "new": [],
+      "note": "sono le + 숫자 = ~시야. (1시만 è l'una.)",
+      "rd": "노, 구아르다 베네. 쏘노 레 노베 에 메짜.",
+      "lemmas": [
+        [
+          "guarda",
+          "guardare",
+          ""
+        ],
+        [
+          "bene",
+          "bene",
+          ""
+        ],
+        [
+          "sono",
+          "essere",
+          ""
+        ],
+        [
+          "mezza",
+          "mezzo",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 5,
+      "speaker": "A",
+      "it": "Come? Il mio orologio dice le dieci e mezza.",
+      "ko": "뭐? 내 시계는 열 시 반인데.",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "l'orologio = 시계.",
+      "rd": "꼬메? 일 미오 오롤로조 디체 레 디에치 에 메짜.",
+      "lemmas": [
+        [
+          "come",
+          "come",
+          ""
+        ],
+        [
+          "orologio",
+          "orologio",
+          ""
+        ],
+        [
+          "dice",
+          "dire",
+          ""
+        ],
+        [
+          "mezza",
+          "mezzo",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 6,
+      "speaker": "B",
+      "it": "E il telefono? Che ora dice?",
+      "ko": "휴대폰은? 몇 시래?",
+      "emotion": "teasing",
+      "tags": [],
+      "new": [],
+      "note": "Che ora dice? = (시계가) 몇 시래? dire = 말하다, 가리키다.",
+      "rd": "에 일 뗄레포노? 께 오라 디체?",
+      "lemmas": [
+        [
+          "telefono",
+          "telefono",
+          ""
+        ],
+        [
+          "ora",
+          "ora",
+          ""
+        ],
+        [
+          "dice",
+          "dire",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 7,
+      "speaker": "A",
+      "it": "Il telefono... dice le nove e mezza.",
+      "ko": "휴대폰은… 아홉 시 반이래.",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "il telefono = 전화기, 휴대폰. le nove e mezza = 9시 반.",
+      "rd": "일 뗄레포노... 디체 레 노베 에 메짜.",
+      "lemmas": [
+        [
+          "telefono",
+          "telefono",
+          ""
+        ],
+        [
+          "dice",
+          "dire",
+          ""
+        ],
+        [
+          "mezza",
+          "mezzo",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 8,
+      "speaker": "B",
+      "it": "Ecco. Stanotte è cambiata l'ora: un'ora indietro.",
+      "ko": "그거 봐. 간밤에 시간이 바뀌었어. 한 시간 뒤로.",
+      "emotion": "amused",
+      "tags": [],
+      "new": [],
+      "note": "이탈리아는 10월 마지막 일요일에 시계를 한 시간 늦춘다(ora solare). un'ora = 한 시간.",
+      "rd": "에꼬. 스따노떼 에 깜비아따 로라: 우노라 인디에트로.",
+      "lemmas": [
+        [
+          "ecco",
+          "ecco",
+          ""
+        ],
+        [
+          "stanotte",
+          "stanotte",
+          ""
+        ],
+        [
+          "è",
+          "essere",
+          ""
+        ],
+        [
+          "cambiata",
+          "cambiare",
+          ""
+        ],
+        [
+          "ora",
+          "ora",
+          ""
+        ],
+        [
+          "ora",
+          "ora",
+          ""
+        ],
+        [
+          "indietro",
+          "indietro",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 9,
+      "speaker": "A",
+      "it": "Davvero? Allora mancano tre quarti d'ora!",
+      "ko": "정말? 그럼 사십오 분이나 남았네!",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "tre quarti d'ora = 45분. mancano… = ~이 남았다.",
+      "rd": "다베로? 알로라 만까노 트레 꽈르띠 도라!",
+      "lemmas": [
+        [
+          "davvero",
+          "davvero",
+          ""
+        ],
+        [
+          "allora",
+          "allora",
+          ""
+        ],
+        [
+          "mancano",
+          "mancare",
+          ""
+        ],
+        [
+          "quarti",
+          "quarto",
+          ""
+        ],
+        [
+          "ora",
+          "ora",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 10,
+      "speaker": "B",
+      "it": "Esatto. Io dormo ancora un po'. Ci vediamo alle dieci e un quarto.",
+      "ko": "맞아. 난 조금 더 잘게. 열 시 십오 분에 봐.",
+      "emotion": "teasing",
+      "tags": [],
+      "new": [],
+      "note": "un po' = 조금.",
+      "rd": "에자또. 이오 도르모 안꼬라 운 뽀. 치 베디아모 알레 디에치 에 운 꽈르또.",
+      "lemmas": [
+        [
+          "esatto",
+          "esatto",
+          ""
+        ],
+        [
+          "dormo",
+          "dormire",
+          ""
+        ],
+        [
+          "ancora",
+          "ancora",
+          ""
+        ],
+        [
+          "po",
+          "poco",
+          ""
+        ],
+        [
+          "vediamo",
+          "vedere",
+          ""
+        ],
+        [
+          "quarto",
+          "quarto",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 11,
+      "speaker": "A",
+      "it": "E io che faccio fino alle dieci e un quarto?",
+      "ko": "그럼 난 열 시 십오 분까지 뭐 해?",
+      "emotion": "annoyed",
+      "tags": [],
+      "new": [],
+      "note": "fino alle… = ~시까지.",
+      "rd": "에 이오 께 파쵸 피노 알레 디에치 에 운 꽈르또?",
+      "lemmas": [
+        [
+          "faccio",
+          "fare",
+          ""
+        ],
+        [
+          "fino",
+          "fino",
+          ""
+        ],
+        [
+          "quarto",
+          "quarto",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 12,
+      "speaker": "B",
+      "it": "Prendi un caffè da Marco. Apre alle nove meno un quarto.",
+      "ko": "마르코네서 커피 마셔. 아홉 시 십오 분 전에 열어.",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "le nove meno un quarto = 9시 15분 전(8:45).",
+      "rd": "프렌디 운 까페 다 마르꼬. 아프레 알레 노베 메노 운 꽈르또.",
+      "lemmas": [
+        [
+          "prendi",
+          "prendere",
+          ""
+        ],
+        [
+          "caffè",
+          "caffè",
+          ""
+        ],
+        [
+          "apre",
+          "aprire",
+          ""
+        ],
+        [
+          "meno",
+          "meno",
+          ""
+        ],
+        [
+          "quarto",
+          "quarto",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 13,
+      "speaker": "A",
+      "it": "Marco, buongiorno! Perché è ancora chiuso? Sono le nove e mezza!",
+      "ko": "마르코, 안녕! 왜 아직 닫혀 있어? 아홉 시 반이야!",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "chiuso = (가게가) 닫힌.",
+      "rd": "마르꼬, 부온조르노! 뻬르께 에 안꼬라 끼우조? 쏘노 레 노베 에 메짜!",
+      "lemmas": [
+        [
+          "buongiorno",
+          "buongiorno",
+          ""
+        ],
+        [
+          "è",
+          "essere",
+          ""
+        ],
+        [
+          "ancora",
+          "ancora",
+          ""
+        ],
+        [
+          "chiuso",
+          "chiuso",
+          ""
+        ],
+        [
+          "sono",
+          "essere",
+          ""
+        ],
+        [
+          "mezza",
+          "mezzo",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 14,
+      "speaker": "C",
+      "it": "Le nove e mezza? Per me sono le otto e mezza. Apro tra un quarto d'ora.",
+      "ko": "아홉 시 반? 내 시계는 여덟 시 반인데. 십오 분 뒤에 열 거야.",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "tra un quarto d'ora = 15분 뒤에.",
+      "rd": "레 노베 에 메짜? 뻬르 메 쏘노 레 오또 에 메짜. 아프로 트라 운 꽈르또 도라.",
+      "lemmas": [
+        [
+          "mezza",
+          "mezzo",
+          ""
+        ],
+        [
+          "sono",
+          "essere",
+          ""
+        ],
+        [
+          "mezza",
+          "mezzo",
+          ""
+        ],
+        [
+          "apro",
+          "aprire",
+          ""
+        ],
+        [
+          "quarto",
+          "quarto",
+          ""
+        ],
+        [
+          "ora",
+          "ora",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 15,
+      "speaker": "A",
+      "it": "Marco... hai spostato l'orologio due volte!",
+      "ko": "마르코… 시계를 두 번 돌렸잖아!",
+      "emotion": "amused",
+      "tags": [],
+      "new": [],
+      "note": "due volte = 두 번.",
+      "rd": "마르꼬... 아이 스뽀스따또 로롤로조 두에 볼떼!",
+      "lemmas": [
+        [
+          "hai",
+          "avere",
+          ""
+        ],
+        [
+          "spostato",
+          "spostare",
+          ""
+        ],
+        [
+          "orologio",
+          "orologio",
+          ""
+        ],
+        [
+          "volte",
+          "volta",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 16,
+      "speaker": "C",
+      "it": "Due volte? Ecco perché ho dormito così bene.",
+      "ko": "두 번? 어쩐지 푹 잤더라.",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "ecco perché = 그래서 ~였구나.",
+      "rd": "두에 볼떼? 에꼬 뻬르께 오 도르미또 꼬지 베네.",
+      "lemmas": [
+        [
+          "volte",
+          "volta",
+          ""
+        ],
+        [
+          "ecco",
+          "ecco",
+          ""
+        ],
+        [
+          "ho",
+          "avere",
+          ""
+        ],
+        [
+          "dormito",
+          "dormire",
+          ""
+        ],
+        [
+          "così",
+          "così",
+          ""
+        ],
+        [
+          "bene",
+          "bene",
+          ""
+        ]
+      ]
+    }
+  ],
+  "twist_type": "reveal"
+}

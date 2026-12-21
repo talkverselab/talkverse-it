@@ -62,6 +62,16 @@ class _DialogueHomeScreenState extends State<DialogueHomeScreen> {
           : ListView(
               padding: EdgeInsets.fromLTRB(16, 8, 16, 24 + bottomInset(context)),
               children: [
+                // 묶음 태그 줄(「⭐ 토크버스 필수 회화」) — 서버 원고의 series 만 보고 맨 위에(12-14 uk)
+                for (final se in svc.seriesNames)
+                  _IslandRow(
+                    lv: '',
+                    island: '',
+                    series: se,
+                    count: svc.seriesList(se).length,
+                    onTap: () => openPane(context, (_) => DialogueListScreen(region: '', island: '', series: se)),
+                  ),
+                if (svc.seriesNames.isNotEmpty) const SizedBox(height: 6),
                 const TodayCutCard(),
                 const SizedBox(height: 10),
                 for (final lv in svc.regions)
@@ -148,7 +158,9 @@ class _IslandRow extends StatelessWidget {
   final String island;
   final int count;
   final VoidCallback onTap;
-  const _IslandRow({required this.lv, required this.island, required this.count, required this.onTap});
+  /// 묶음 태그 줄이면 그 이름(주제 대신).
+  final String? series;
+  const _IslandRow({required this.lv, required this.island, required this.count, required this.onTap, this.series});
   @override
   Widget build(BuildContext context) => Container(
         margin: const EdgeInsets.only(bottom: 8),
@@ -157,8 +169,8 @@ class _IslandRow extends StatelessWidget {
           color: Colors.transparent,
           child: ListTile(
             onTap: onTap,
-            leading: Text(DialogueService.islandEmoji[island] ?? '💬', style: const TextStyle(fontSize: 26)),
-            title: Text(tr(DialogueService.islandKo[island] ?? island), style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+            leading: Text(series != null ? '⭐' : DialogueService.islandEmoji[island] ?? '💬', style: const TextStyle(fontSize: 26)),
+            title: Text(series != null ? tr(series!) : tr(DialogueService.islandKo[island] ?? island), style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
             subtitle: Text(trf('{0}편', [count]), style: const TextStyle(fontSize: 11, color: AppColors.muted)),
             trailing: const Icon(Icons.chevron_right, color: AppColors.muted),
           ),
@@ -170,15 +182,17 @@ class _IslandRow extends StatelessWidget {
 class DialogueListScreen extends StatelessWidget {
   final String region;
   final String island;
-  const DialogueListScreen({super.key, required this.region, required this.island});
+  /// 묶음 태그 목록이면 그 이름(레벨·주제 대신).
+  final String? series;
+  const DialogueListScreen({super.key, required this.region, required this.island, this.series});
 
   @override
   Widget build(BuildContext context) {
-    final list = DialogueService.instance.list(region: region, island: island);
+    final list = series != null ? DialogueService.instance.seriesList(series!) : DialogueService.instance.list(region: region, island: island);
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(
-        title: Text('${DialogueService.islandEmoji[island] ?? ''} ${tr(DialogueService.islandKo[island] ?? island)} · ${tr(DialogueService.levelKo[region] ?? region)}',
+        title: Text(series != null ? '⭐ ${tr(series!)}' : '${DialogueService.islandEmoji[island] ?? ''} ${tr(DialogueService.islandKo[island] ?? island)} · ${tr(DialogueService.levelKo[region] ?? region)}',
             style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15)),
       ),
       body: ListView.separated(
@@ -196,7 +210,16 @@ class DialogueListScreen extends StatelessWidget {
                   if (await Entitlement.gate(context, Entitlement.dialogueOpen(d)) && context.mounted) openFull(context, (_) => DialogueScreen(dialogue: d));
                 },
                 leading: Text(d.emoji, style: const TextStyle(fontSize: 24)),
-                title: Text(d.title, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+                title: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  if (d.series != null)
+                    Container(
+                      margin: const EdgeInsets.only(bottom: 3),
+                      padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 1.5),
+                      decoration: BoxDecoration(color: AppColors.beni, borderRadius: BorderRadius.circular(5)),
+                      child: Text('★ ${tr('필수')}', style: const TextStyle(fontSize: 10.5, fontWeight: FontWeight.w800, color: Colors.white)),
+                    ),
+                  Text(d.title, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+                ]),
                 subtitle: Text(d.sceneShown, maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 11, color: AppColors.muted, height: 1.3)),
                 trailing: Entitlement.dialogueOpen(d) ? Text(trf('{0}턴', [d.turns.length]), style: const TextStyle(fontSize: 11, color: AppColors.muted)) : const LockBadge(),
               ),
@@ -415,3 +438,6 @@ class LockedDialogueState extends State<LockedDialogue> {
     );
   }
 }
+
+/// 묶음 태그 이름(서버 원고의 `series`) — 화면 문구 추출기가 번역 원본에 넣도록 여기 tr() 로 적어 둔다.
+List<String> seriesTextKeys() => [tr('토크버스 필수 회화')];

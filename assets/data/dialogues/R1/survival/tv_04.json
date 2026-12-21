@@ -1,0 +1,498 @@
+{
+  "id": "tv_04",
+  "free": true,
+  "series": "토크버스 필수 회화",
+  "region": "R1",
+  "island": "survival",
+  "kind": "short",
+  "level": "L1",
+  "title": "돈 계산 필수 다이얼로그 · 앉으면 비싼 커피",
+  "emoji": "💶",
+  "scene": "광장의 카페에서 커피와 크루아상 값을 묻고 바깥 자리에 앉았다가 계산서를 받는다.",
+  "goal": "Must-know money: Quanto costa?, euro e centesimi, il conto, il resto, al banco vs al tavolo",
+  "speakers": {
+    "A": "{name}",
+    "B": "Barista"
+  },
+  "register": "polite",
+  "flags": [],
+  "twist": 15,
+  "expressions": [
+    "Quanto costa un caffè?",
+    "Il conto, per favore.",
+    "Ecco il resto."
+  ],
+  "turns": [
+    {
+      "num": 1,
+      "speaker": "A",
+      "it": "Buongiorno! Quanto costa un caffè?",
+      "ko": "안녕하세요! 커피 한 잔 얼마예요?",
+      "emotion": "cheerful",
+      "tags": [],
+      "new": [],
+      "note": "Quanto costa…? = ~ 얼마예요?",
+      "rd": "부온조르노! 꽌또 꼬스따 운 까페?",
+      "lemmas": [
+        [
+          "buongiorno",
+          "buongiorno",
+          ""
+        ],
+        [
+          "costa",
+          "costare",
+          ""
+        ],
+        [
+          "caffè",
+          "caffè",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 2,
+      "speaker": "B",
+      "it": "Un euro e venti centesimi.",
+      "ko": "1유로 20센트입니다.",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "1유로 = 100 centesimi. euro는 복수도 euro. 보통은 centesimi를 빼고 「un euro e venti」라고 한다.",
+      "rd": "운 에우로 에 벤띠 첸떼지미.",
+      "lemmas": [
+        [
+          "euro",
+          "euro",
+          ""
+        ],
+        [
+          "centesimi",
+          "centesimo",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 3,
+      "speaker": "A",
+      "it": "E un cornetto?",
+      "ko": "크루아상은요?",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "il cornetto = 이탈리아식 크루아상(북부에서는 brioche).",
+      "rd": "에 운 꼬르네또?",
+      "lemmas": [
+        [
+          "cornetto",
+          "cornetto",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 4,
+      "speaker": "B",
+      "it": "Un euro e cinquanta. In tutto due euro e settanta.",
+      "ko": "1유로 50이요. 모두 2유로 70입니다.",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "venti 20 · cinquanta 50 · settanta 70. in tutto = 모두 합쳐서.",
+      "rd": "운 에우로 에 친꽌따. 인 뚜또 두에 에우로 에 쎄딴따.",
+      "lemmas": [
+        [
+          "euro",
+          "euro",
+          ""
+        ],
+        [
+          "tutto",
+          "tutto",
+          ""
+        ],
+        [
+          "euro",
+          "euro",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 5,
+      "speaker": "A",
+      "it": "Perfetto! Un caffè e un cornetto, per favore. Mi siedo fuori.",
+      "ko": "좋네요! 커피 하나, 크루아상 하나 주세요. 밖에 앉을게요.",
+      "emotion": "cheerful",
+      "tags": [],
+      "new": [],
+      "note": "mi siedo = (나) 앉는다. fuori = 밖에.",
+      "rd": "뻬르페또! 운 까페 에 운 꼬르네또, 뻬르 파보레. 미 씨에도 푸오리.",
+      "lemmas": [
+        [
+          "perfetto",
+          "perfetto",
+          ""
+        ],
+        [
+          "caffè",
+          "caffè",
+          ""
+        ],
+        [
+          "cornetto",
+          "cornetto",
+          ""
+        ],
+        [
+          "favore",
+          "favore",
+          ""
+        ],
+        [
+          "siedo",
+          "sedere",
+          ""
+        ],
+        [
+          "fuori",
+          "fuori",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 6,
+      "speaker": "B",
+      "it": "Prego, arrivo subito.",
+      "ko": "네, 금방 가져다드릴게요.",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "prego = 네, 그러세요. arrivo subito = 금방 갈게요.",
+      "rd": "프레고, 아리보 쑤비또.",
+      "lemmas": [
+        [
+          "prego",
+          "prego",
+          ""
+        ],
+        [
+          "arrivo",
+          "arrivare",
+          ""
+        ],
+        [
+          "subito",
+          "subito",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 7,
+      "speaker": "A",
+      "it": "Buonissimo! Il conto, per favore.",
+      "ko": "정말 맛있네요! 계산서 주세요.",
+      "emotion": "cheerful",
+      "tags": [],
+      "new": [],
+      "note": "il conto = 계산서.",
+      "rd": "부오니씨모! 일 꼰또, 뻬르 파보레.",
+      "lemmas": [
+        [
+          "buonissimo",
+          "buono",
+          ""
+        ],
+        [
+          "conto",
+          "conto",
+          ""
+        ],
+        [
+          "favore",
+          "favore",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 8,
+      "speaker": "B",
+      "it": "Sono sei euro e cinquanta.",
+      "ko": "6유로 50입니다.",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "값을 말할 때 「Sono + 금액」.",
+      "rd": "쏘노 쎄이 에우로 에 친꽌따.",
+      "lemmas": [
+        [
+          "sono",
+          "essere",
+          ""
+        ],
+        [
+          "euro",
+          "euro",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 9,
+      "speaker": "A",
+      "it": "Sei e cinquanta? Ma prima ha detto due e settanta!",
+      "ko": "6유로 50이요? 아까는 2유로 70이라고 하셨잖아요!",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "euro를 빼고 「sei e cinquanta」처럼 말하기도 한다.",
+      "rd": "쎄이 에 친꽌따? 마 프리마 아 데또 두에 에 쎄딴따!",
+      "lemmas": [
+        [
+          "prima",
+          "prima",
+          ""
+        ],
+        [
+          "ha",
+          "avere",
+          ""
+        ],
+        [
+          "detto",
+          "dire",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 10,
+      "speaker": "B",
+      "it": "Due e settanta al banco. Al tavolo costa di più.",
+      "ko": "2유로 70은 서서 드실 때요. 자리에 앉으면 더 비쌉니다.",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "al banco = 카운터에서 서서. al tavolo = 테이블에서. 이탈리아 카페는 앉으면 값이 오르는 곳이 많다.",
+      "rd": "두에 에 쎄딴따 알 반꼬. 알 따볼로 꼬스따 디 삐우.",
+      "lemmas": [
+        [
+          "banco",
+          "banco",
+          ""
+        ],
+        [
+          "tavolo",
+          "tavolo",
+          ""
+        ],
+        [
+          "costa",
+          "costare",
+          ""
+        ],
+        [
+          "più",
+          "più",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 11,
+      "speaker": "A",
+      "it": "Ah... Ho capito. Ecco dieci euro.",
+      "ko": "아… 알겠어요. 여기 10유로요.",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "dieci euro = 10유로.",
+      "rd": "아... 오 까삐또. 에꼬 디에치 에우로.",
+      "lemmas": [
+        [
+          "ah",
+          "ah",
+          ""
+        ],
+        [
+          "ho",
+          "avere",
+          ""
+        ],
+        [
+          "capito",
+          "capire",
+          ""
+        ],
+        [
+          "ecco",
+          "ecco",
+          ""
+        ],
+        [
+          "euro",
+          "euro",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 12,
+      "speaker": "B",
+      "it": "Ecco il resto: tre euro e cinquanta.",
+      "ko": "거스름돈 여기 있습니다. 3유로 50이요.",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "il resto = 거스름돈. 10 − 6,50 = 3,50.",
+      "rd": "에꼬 일 레스또: 트레 에우로 에 친꽌따.",
+      "lemmas": [
+        [
+          "ecco",
+          "ecco",
+          ""
+        ],
+        [
+          "resto",
+          "resto",
+          ""
+        ],
+        [
+          "euro",
+          "euro",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 13,
+      "speaker": "A",
+      "it": "Allora un altro caffè, per favore. Stavolta al banco!",
+      "ko": "그럼 커피 한 잔 더 주세요. 이번에는 카운터에서요!",
+      "emotion": "cheerful",
+      "tags": [],
+      "new": [],
+      "note": "un altro = 하나 더. stavolta = 이번에는.",
+      "rd": "알로라 운 알트로 까페, 뻬르 파보레. 스따볼따 알 반꼬!",
+      "lemmas": [
+        [
+          "allora",
+          "allora",
+          ""
+        ],
+        [
+          "altro",
+          "altro",
+          ""
+        ],
+        [
+          "caffè",
+          "caffè",
+          ""
+        ],
+        [
+          "favore",
+          "favore",
+          ""
+        ],
+        [
+          "stavolta",
+          "stavolta",
+          ""
+        ],
+        [
+          "banco",
+          "banco",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 14,
+      "speaker": "B",
+      "it": "Un euro e venti. Scusi... dove va con la tazzina?",
+      "ko": "1유로 20입니다. 저기요… 잔 들고 어디 가세요?",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "la tazzina = 에스프레소 잔.",
+      "rd": "운 에우로 에 벤띠. 스꾸지... 도베 바 꼰 라 따찌나?",
+      "lemmas": [
+        [
+          "euro",
+          "euro",
+          ""
+        ],
+        [
+          "venti",
+          "venti",
+          ""
+        ],
+        [
+          "scusi",
+          "scusare",
+          ""
+        ],
+        [
+          "dove",
+          "dove",
+          ""
+        ],
+        [
+          "va",
+          "andare",
+          ""
+        ],
+        [
+          "tazzina",
+          "tazzina",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 15,
+      "speaker": "A",
+      "it": "Al tavolo. Ma il caffè l'ho pagato al banco!",
+      "ko": "테이블로요. 커피값은 카운터에서 냈잖아요!",
+      "emotion": "teasing",
+      "tags": [],
+      "new": [],
+      "note": "ho pagato = 냈다(pagare).",
+      "rd": "알 따볼로. 마 일 까페 로 빠가또 알 반꼬!",
+      "lemmas": [
+        [
+          "tavolo",
+          "tavolo",
+          ""
+        ],
+        [
+          "caffè",
+          "caffè",
+          ""
+        ],
+        [
+          "ho",
+          "avere",
+          ""
+        ],
+        [
+          "pagato",
+          "pagare",
+          ""
+        ],
+        [
+          "banco",
+          "banco",
+          ""
+        ]
+      ]
+    }
+  ],
+  "twist_type": "reveal"
+}

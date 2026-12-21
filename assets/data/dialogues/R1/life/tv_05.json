@@ -1,0 +1,480 @@
+{
+  "id": "tv_05",
+  "free": true,
+  "series": "토크버스 필수 회화",
+  "region": "R1",
+  "island": "life",
+  "kind": "short",
+  "level": "L1",
+  "title": "큰 숫자 필수 다이얼로그 · 월세 150유로의 비밀",
+  "emoji": "🏠",
+  "scene": "줄리아와 함께 방 구하는 광고를 보다가 시내 한복판에서 월세 150유로짜리를 발견한다.",
+  "goal": "Must-know big numbers: cento, seicento, mille, milleduecento, duemila, trentamila; al mese / all'anno",
+  "speakers": {
+    "A": "{name}",
+    "B": "Giulia"
+  },
+  "register": "casual",
+  "flags": [],
+  "twist": 13,
+  "expressions": [
+    "Quanto costa al mese?",
+    "Milleduecento euro.",
+    "Fammi vedere."
+  ],
+  "turns": [
+    {
+      "num": 1,
+      "speaker": "B",
+      "it": "Allora, cerchi una stanza? Guardiamo gli annunci.",
+      "ko": "그러니까, 방 구하는 거지? 광고 보자.",
+      "emotion": "cheerful",
+      "tags": [],
+      "new": [],
+      "note": "una stanza = 방 한 칸. gli annunci = (집) 광고.",
+      "rd": "알로라, 체르끼 우나 스딴짜? 구아르디아모 리 안눈치.",
+      "lemmas": [
+        [
+          "allora",
+          "allora",
+          ""
+        ],
+        [
+          "cerchi",
+          "cercare",
+          ""
+        ],
+        [
+          "stanza",
+          "stanza",
+          ""
+        ],
+        [
+          "guardiamo",
+          "guardare",
+          ""
+        ],
+        [
+          "annunci",
+          "annuncio",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 2,
+      "speaker": "A",
+      "it": "Sì! Questa quanto costa al mese?",
+      "ko": "응! 이건 한 달에 얼마야?",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "al mese = 한 달에.",
+      "rd": "씨! 꿰스따 꽌또 꼬스따 알 메제?",
+      "lemmas": [
+        [
+          "costa",
+          "costare",
+          ""
+        ],
+        [
+          "mese",
+          "mese",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 3,
+      "speaker": "B",
+      "it": "Seicento euro. Più cento di spese.",
+      "ko": "600유로. 거기에 관리비 100.",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "cento = 100, seicento = 600. le spese = 관리비·공과금.",
+      "rd": "쎄이첸또 에우로. 삐우 첸또 디 스뻬제.",
+      "lemmas": [
+        [
+          "euro",
+          "euro",
+          ""
+        ],
+        [
+          "più",
+          "più",
+          ""
+        ],
+        [
+          "spese",
+          "spesa",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 4,
+      "speaker": "A",
+      "it": "Settecento in tutto... E questo monolocale?",
+      "ko": "모두 700이네… 이 원룸은?",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "settecento = 700. il monolocale = 원룸.",
+      "rd": "쎄떼첸또 인 뚜또... 에 꿰스또 모놀로깔레?",
+      "lemmas": [
+        [
+          "monolocale",
+          "monolocale",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 5,
+      "speaker": "B",
+      "it": "Milleduecento. Però è in centro.",
+      "ko": "1,200. 그래도 시내 한복판이야.",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "mille = 1,000. milleduecento = 1,200(붙여 쓴다).",
+      "rd": "밀레두에첸또. 뻬로 에 인 첸트로.",
+      "lemmas": [
+        [
+          "però",
+          "però",
+          ""
+        ],
+        [
+          "è",
+          "essere",
+          ""
+        ],
+        [
+          "centro",
+          "centro",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 6,
+      "speaker": "A",
+      "it": "Milleduecento?! Troppo! E quello con il terrazzo?",
+      "ko": "1,200?! 너무 비싸! 저 테라스 있는 건?",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "troppo = 너무 많이.",
+      "rd": "밀레두에첸또?! 트로뽀! 에 꿸로 꼰 일 떼라쪼?",
+      "lemmas": [
+        [
+          "troppo",
+          "troppo",
+          ""
+        ],
+        [
+          "terrazzo",
+          "terrazzo",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 7,
+      "speaker": "B",
+      "it": "Duemilacinquecento al mese. Trentamila all'anno!",
+      "ko": "한 달에 2,500. 일 년이면 3만이야!",
+      "emotion": "amused",
+      "tags": [],
+      "new": [],
+      "note": "mille의 복수는 mila: duemila 2,000 · trentamila 30,000. all'anno = 일 년에.",
+      "rd": "두에밀라친꿰첸또 알 메제. 트렌따밀라 알란노!",
+      "lemmas": [
+        [
+          "mese",
+          "mese",
+          ""
+        ],
+        [
+          "anno",
+          "anno",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 8,
+      "speaker": "A",
+      "it": "Trentamila?! Io ho mille euro in banca.",
+      "ko": "3만?! 난 은행에 1,000유로 있는데.",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "1,000만 mille, 2,000부터는 -mila.",
+      "rd": "트렌따밀라?! 이오 오 밀레 에우로 인 반까.",
+      "lemmas": [
+        [
+          "ho",
+          "avere",
+          ""
+        ],
+        [
+          "euro",
+          "euro",
+          ""
+        ],
+        [
+          "banca",
+          "banca",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 9,
+      "speaker": "B",
+      "it": "Mille? E poi c'è la caparra: due mesi.",
+      "ko": "1,000? 게다가 보증금도 있어. 두 달 치.",
+      "emotion": "teasing",
+      "tags": [],
+      "new": [],
+      "note": "la caparra = 보증금. 보통 월세 두세 달 치를 낸다.",
+      "rd": "밀레? 에 뽀이 체 라 까빠라: 두에 메지.",
+      "lemmas": [
+        [
+          "poi",
+          "poi",
+          ""
+        ],
+        [
+          "è",
+          "essere",
+          ""
+        ],
+        [
+          "caparra",
+          "caparra",
+          ""
+        ],
+        [
+          "mesi",
+          "mese",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 10,
+      "speaker": "A",
+      "it": "Mamma mia... Aspetta! Guarda qui: centocinquanta al mese!",
+      "ko": "세상에… 잠깐! 여기 봐. 한 달에 150!",
+      "emotion": "excited",
+      "tags": [],
+      "new": [],
+      "note": "centocinquanta = 150.",
+      "rd": "맘마 미아... 아스뻬따! 구아르다 뀌: 첸또친꽌따 알 메제!",
+      "lemmas": [
+        [
+          "mamma",
+          "mamma",
+          ""
+        ],
+        [
+          "aspetta",
+          "aspettare",
+          ""
+        ],
+        [
+          "guarda",
+          "guardare",
+          ""
+        ],
+        [
+          "qui",
+          "qui",
+          ""
+        ],
+        [
+          "mese",
+          "mese",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 11,
+      "speaker": "B",
+      "it": "Centocinquanta? In centro? Fammi vedere.",
+      "ko": "150? 시내에? 어디 봐.",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "fammi vedere = 나 좀 보여 줘.",
+      "rd": "첸또친꽌따? 인 첸트로? 팜미 베데레.",
+      "lemmas": [
+        [
+          "centro",
+          "centro",
+          ""
+        ],
+        [
+          "fammi",
+          "fare",
+          ""
+        ],
+        [
+          "vedere",
+          "vedere",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 12,
+      "speaker": "A",
+      "it": "Sì! Dodici metri quadri, piano terra. La prendo subito!",
+      "ko": "응! 12제곱미터, 1층. 당장 계약할래!",
+      "emotion": "excited",
+      "tags": [],
+      "new": [],
+      "note": "dodici = 12. metri quadri = 제곱미터. piano terra = 1층(지상층).",
+      "rd": "씨! 도디치 메트리 꽈드리, 삐아노 떼라. 라 프렌도 쑤비또!",
+      "lemmas": [
+        [
+          "metri",
+          "metro",
+          ""
+        ],
+        [
+          "quadri",
+          "quadro",
+          ""
+        ],
+        [
+          "piano",
+          "piano",
+          ""
+        ],
+        [
+          "terra",
+          "terra",
+          ""
+        ],
+        [
+          "prendo",
+          "prendere",
+          ""
+        ],
+        [
+          "subito",
+          "subito",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 13,
+      "speaker": "B",
+      "it": "Leggi bene qui sotto: non è una stanza. È un posto auto.",
+      "ko": "여기 아래 잘 읽어 봐. 방이 아니야. 주차 자리야.",
+      "emotion": "amused",
+      "tags": [],
+      "new": [],
+      "note": "un posto auto = 주차 자리. 집 광고에 함께 올라온다.",
+      "rd": "레찌 베네 뀌 쏘또: 논 에 우나 스딴짜. 에 운 뽀스또 아우또.",
+      "lemmas": [
+        [
+          "leggi",
+          "leggere",
+          ""
+        ],
+        [
+          "bene",
+          "bene",
+          ""
+        ],
+        [
+          "qui",
+          "qui",
+          ""
+        ],
+        [
+          "sotto",
+          "sotto",
+          ""
+        ],
+        [
+          "non",
+          "non",
+          ""
+        ],
+        [
+          "è",
+          "essere",
+          ""
+        ],
+        [
+          "stanza",
+          "stanza",
+          ""
+        ],
+        [
+          "è",
+          "essere",
+          ""
+        ],
+        [
+          "posto",
+          "posto",
+          ""
+        ],
+        [
+          "auto",
+          "auto",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 14,
+      "speaker": "A",
+      "it": "Ha un tetto? Allora va bene lo stesso!",
+      "ko": "지붕은 있어? 그럼 그래도 괜찮아!",
+      "emotion": "cheerful",
+      "tags": [],
+      "new": [],
+      "note": "lo stesso = 그래도, 마찬가지로.",
+      "rd": "아 운 떼또? 알로라 바 베네 로 스떼쏘!",
+      "lemmas": [
+        [
+          "ha",
+          "avere",
+          ""
+        ],
+        [
+          "tetto",
+          "tetto",
+          ""
+        ],
+        [
+          "allora",
+          "allora",
+          ""
+        ],
+        [
+          "va",
+          "andare",
+          ""
+        ],
+        [
+          "bene",
+          "bene",
+          ""
+        ]
+      ]
+    }
+  ],
+  "twist_type": "reveal"
+}
