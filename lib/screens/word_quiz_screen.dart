@@ -39,7 +39,7 @@ List<QuizStep> get kQuizSteps => [
 ];
 
 /// 「찾다 · 구하다」 → {찾다, 구하다}. 하나라도 겹치는 낱말은 보기로 같이 내지 않는다(둘 다 맞는 답이 된다).
-Set<String> senses(String gloss) => {for (final s in gloss.toLowerCase().split(RegExp(r'[·,、]'))) if (s.trim().isNotEmpty) s.trim()};
+Set<String> senses(String gloss) => {for (final s in gloss.toLowerCase().split(RegExp(r'[·・,、]'))) if (s.trim().isNotEmpty) s.trim().replaceFirst(RegExp(r'^to '), '')};
 
 class WordQuizScreen extends StatefulWidget {
   final int? seed;
