@@ -1,5 +1,267 @@
 [
 {
+"ko": "come mi sta = 나한테 어때요",
+"it": "Questa sì! Come mi sta?"
+},
+{
+"ko": "le sta bene = 잘 어울리세요",
+"it": "Le sta proprio bene."
+},
+{
+"ko": "quanto viene = 얼마예요",
+"it": "Quanto viene?"
+},
+{
+"ko": "백 유로요. 근데 오늘은 20% 빠져요!",
+"it": "Cento. Ma oggi meno venti per cento!"
+},
+{
+"ko": "per cento = 퍼센트",
+"it": "Cento. Ma oggi meno venti per cento!"
+},
+{
+"ko": "시장에서 흥정하기"
+},
+{
+"ko": "아침 시장 과일 가게, 빨갛게 익은 토마토가 쌓여 있다"
+},
+{
+"ko": "뭘 드릴까요?",
+"it": "Cosa le do?"
+},
+{
+"ko": "이건 얼마예요?",
+"it": "Quanto vengono questi?"
+},
+{
+"ko": "좀 비싸지 않아요?",
+"it": "Tre? Un po' cari, no?"
+},
+{
+"ko": "그럼 두 개 사면요?",
+"it": "E se ne prendo due?"
+},
+{
+"ko": "두 개면... 5유로로 하죠.",
+"it": "Due... facciamo cinque euro."
+},
+{
+"ko": "어휴, 고집 세시네!",
+"it": "Mamma mia, che testa!"
+},
+{
+"ko": "안녕하세요! 뭘 드릴까요?",
+"it": "Buongiorno! Cosa le do?"
+},
+{
+"ko": "cosa le do = 뭘 드릴까요",
+"it": "Buongiorno! Cosa le do?"
+},
+{
+"ko": "quanto vengono = 얼마예요(여럿)",
+"it": "Quanto vengono questi?"
+},
+{
+"ko": "3유로예요. 보세요, 얼마나 좋은지!",
+"it": "Tre euro. Guardi che belli!"
+},
+{
+"ko": "guardi = 보세요",
+"it": "Tre euro. Guardi che belli!"
+},
+{
+"ko": "3유로요? 좀 비싸지 않아요?",
+"it": "Tre? Un po' cari, no?"
+},
+{
+"ko": "cari = 비싼",
+"it": "Tre? Un po' cari, no?"
+},
+{
+"ko": "비싸다고요? 여기서 제일 맛있는데!",
+"it": "Cari? Sono i più buoni qui!"
+},
+{
+"ko": "i più buoni = 제일 맛있는",
+"it": "Cari? Sono i più buoni qui!"
+},
+{
+"ko": "se ne prendo due = 두 개 사면",
+"it": "E se ne prendo due?"
+},
+{
+"ko": "facciamo ~ = ~로 하죠",
+"it": "Due... facciamo cinque euro."
+},
+{
+"ko": "4유로면 바로 살게요.",
+"it": "Quattro e li prendo subito."
+},
+{
+"ko": "li prendo = 그거 살게요",
+"it": "Quattro e li prendo subito."
+},
+{
+"ko": "어휴, 고집 세시네! 알았어요, 4유로.",
+"it": "Mamma mia, che testa! Va bene, quattro."
+},
+{
+"ko": "che testa = 고집도 세다",
+"it": "Mamma mia, che testa! Va bene, quattro."
+},
+{
+"ko": "좋아요! 그럼 내일도 올게요.",
+"it": "Grande! Allora torno anche domani."
+},
+{
+"ko": "torno = 다시 올게요",
+"it": "Grande! Allora torno anche domani."
+},
+{
+"ko": "신발 바꾸러 왔어요"
+},
+{
+"ko": "이틀 전에 신발을 산 가게, 내가 상자를 들고 다시 들어온다"
+},
+{
+"ko": "무슨 문제 있으세요?",
+"it": "C'è un problema?"
+},
+{
+"ko": "너무 작아요. 발이 아파요.",
+"it": "Sono troppo piccole. Mi fanno male."
+},
+{
+"ko": "교환하시겠어요?",
+"it": "Le vuole cambiare?"
+},
+{
+"ko": "다행이네요! 신어 봐도 돼요?",
+"it": "Meno male! Posso provarle?"
+},
+{
+"ko": "그럼요. 어떠세요?",
+"it": "Certo. Come vanno?"
+},
+{
+"ko": "훨씬 나아요.",
+"it": "Molto meglio."
+},
+{
+"ko": "안녕하세요. 이틀 전에 여기서 이거 샀는데요.",
+"it": "Buongiorno. Ho preso queste qui due giorni fa."
+},
+{
+"ko": "due giorni fa = 이틀 전",
+"it": "Buongiorno. Ho preso queste qui due giorni fa."
+},
+{
+"ko": "네, 기억나요. 무슨 문제 있으세요?",
+"it": "Sì, mi ricordo. C'è un problema?"
+},
+{
+"ko": "mi ricordo = 기억나요",
+"it": "Sì, mi ricordo. C'è un problema?"
+},
+{
+"ko": "mi fanno male = 아프게 해요",
+"it": "Sono troppo piccole. Mi fanno male."
+},
+{
+"ko": "아, 죄송해요. 교환하시겠어요?",
+"it": "Ah, mi dispiace. Le vuole cambiare?"
+},
+{
+"ko": "cambiare = 바꾸다",
+"it": "Ah, mi dispiace. Le vuole cambiare?"
+},
+{
+"ko": "네. 한 치수 큰 거 있어요?",
+"it": "Sì. Avete un numero in più?"
+},
+{
+"ko": "un numero in più = 한 치수 위",
+"it": "Sì. Avete un numero in più?"
+},
+{
+"ko": "볼게요... 여기, 마지막 거예요!",
+"it": "Vediamo... ecco, le ultime!"
+},
+{
+"ko": "le ultime = 마지막 것",
+"it": "Vediamo... ecco, le ultime!"
+},
+{
+"ko": "provarle = 그걸 신어 보다",
+"it": "Meno male! Posso provarle?"
+},
+{
+"ko": "come vanno = 어때요(잘 맞나요)",
+"it": "Certo. Come vanno?"
+},
+{
+"ko": "훨씬 나아요. 이거예요!",
+"it": "Molto meglio. Queste sì!"
+},
+{
+"ko": "molto meglio = 훨씬 낫다",
+"it": "Molto meglio. Queste sì!"
+},
+{
+"ko": "좋아요, 그럼 바꿔 드릴게요.",
+"it": "Bene, allora facciamo il cambio."
+},
+{
+"ko": "il cambio = 교환",
+"it": "Bene, allora facciamo il cambio."
+},
+{
+"ko": "엄마 선물 고르기"
+},
+{
+"ko": "골목 기념품 가게, 줄리아가 엄마 선물 고르는 것을 도와준다"
+},
+{
+"ko": "줄리아, 도와줄래?",
+"it": "Giulia, mi aiuti?"
+},
+{
+"ko": "엄마 선물 찾고 있어.",
+"it": "Cerco qualcosa per mia madre."
+},
+{
+"ko": "예쁜데 너무 비싸.",
+"it": "Bello, ma è troppo caro."
+},
+{
+"ko": "그럼 이 작은 거? 손으로 만든 거야.",
+"it": "Allora questo piccolo? Fatto a mano."
+},
+{
+"ko": "오, 이거 진짜 맘에 든다.",
+"it": "Oh, questo mi piace proprio."
+},
+{
+"ko": "그래, 바로 그게 좋은 생각이지!",
+"it": "Ecco, questa sì che è un'idea!"
+},
+{
+"ko": "줄리아, 도와줄래? 엄마 선물 찾고 있어.",
+"it": "Giulia, mi aiuti? Cerco qualcosa per mia madre."
+},
+{
+"ko": "mi aiuti = 도와줄래",
+"it": "Giulia, mi aiuti? Cerco qualcosa per mia madre."
+},
+{
+"ko": "물론! 엄마는 뭐 좋아하셔?",
+"it": "Certo! Cosa le piace?"
+},
+{
+"ko": "le piace = 그분이 좋아하다",
+"it": "Certo! Cosa le piace?"
+},
+{
 "ko": "몰라. 다 좋다가도 다 싫대.",
 "it": "Non lo so. Tutto e niente."
 },
@@ -454,527 +716,265 @@
 "it": "Ma vorrei il mio ritratto."
 },
 {
-"ko": "내일 저녁 시간 있어?"
+"ko": "요일 외우기 필수 다이얼로그 · 쓰레기 당번표"
 },
 {
-"ko": "줄리아에게 용기 내서 내일 저녁 같이 먹자고 말한다."
+"ko": "셰어하우스 부엌에서 룸메이트 루카가 요일별 분리수거 달력과 당번표를 알려 준다."
 },
 {
-"ko": "이거 데이트야?",
-"it": "È un appuntamento?"
+"ko": "루카, 플라스틱은 언제 버려?",
+"it": "Luca, quando si butta la plastica?"
 },
 {
-"ko": "그럴지도.",
-"it": "Forse sì."
+"ko": "buttare = 버리다. 이탈리아는 요일마다 내놓는 쓰레기가 정해져 있다.",
+"it": "Luca, quando si butta la plastica?"
 },
 {
-"ko": "여덟 시 괜찮아?",
-"it": "Alle otto va bene?"
+"ko": "화요일마다. 달력 봐. 월요일은 음식물, 화요일은 플라스틱.",
+"it": "Il martedì. Guarda il calendario: lunedì l'umido, martedì la plastica."
 },
 {
-"ko": "장소는 네가 찾아.",
-"it": "Il posto lo trovi tu."
+"ko": "lunedì 월 · martedì 화. il martedì = 매주 화요일. l'umido = 음식물 쓰레기.",
+"it": "Il martedì. Guarda il calendario: lunedì l'umido, martedì la plastica."
 },
 {
-"ko": "어디 두고 보자.",
-"it": "Vediamo, eh."
+"ko": "수요일은?",
+"it": "E mercoledì?"
 },
 {
-"ko": "줄리아, 내일 저녁 시간 있어?",
-"it": "Giulia, domani sera sei libera?"
+"ko": "mercoledì = 수요일.",
+"it": "E mercoledì?"
 },
 {
-"ko": "내일? 그건 왜 물어?",
-"it": "Domani? Perché me lo chiedi?"
+"ko": "수요일은 종이. 목요일은 또 음식물.",
+"it": "Mercoledì la carta. Giovedì di nuovo l'umido."
 },
 {
-"ko": "chiedere = 묻다",
-"it": "Domani? Perché me lo chiedi?"
+"ko": "giovedì = 목요일. di nuovo = 다시.",
+"it": "Mercoledì la carta. Giovedì di nuovo l'umido."
 },
 {
-"ko": "그냥… 같이 뭐 좀 먹을까 해서.",
-"it": "Così… per mangiare qualcosa insieme."
+"ko": "복잡하다! 금요일은?",
+"it": "Che complicato! E venerdì?"
 },
 {
-"ko": "così = 그냥",
-"it": "Così… per mangiare qualcosa insieme."
+"ko": "venerdì = 금요일.",
+"it": "Che complicato! E venerdì?"
 },
 {
-"ko": "잠깐… 이거 데이트야?",
-"it": "Aspetta… è un appuntamento?"
+"ko": "금요일은 유리. 토요일은 나머지 전부.",
+"it": "Venerdì il vetro. Sabato tutto il resto."
 },
 {
-"ko": "appuntamento = 데이트, 약속",
-"it": "Aspetta… è un appuntamento?"
+"ko": "sabato = 토요일. il vetro = 유리. 나머지 일반 쓰레기는 달력에 보통 l'indifferenziato 또는 il secco라고 적혀 있다.",
+"it": "Venerdì il vetro. Sabato tutto il resto."
 },
 {
-"ko": "아니… 아님, 그럴지도.",
-"it": "Ma no… o forse sì."
+"ko": "일요일은?",
+"it": "E domenica?"
 },
 {
-"ko": "forse = 아마",
-"it": "Ma no… o forse sì."
+"ko": "domenica = 일요일.",
+"it": "E domenica?"
 },
 {
-"ko": "아, 알겠어. 그럼 좋아!",
-"it": "Ah, ho capito. Allora sì!"
+"ko": "일요일은 없어. 일요일은 쉬는 날이야.",
+"it": "Domenica niente. La domenica si riposa."
 },
 {
-"ko": "ho capito = 알겠어",
-"it": "Ah, ho capito. Allora sì!"
+"ko": "la domenica = 일요일마다(domenica만 여성). 요일은 소문자로 쓴다.",
+"it": "Domenica niente. La domenica si riposa."
 },
 {
-"ko": "진짜? 여덟 시 괜찮아?",
-"it": "Davvero? Alle otto va bene?"
+"ko": "알았어. 오늘은 무슨 요일이야?",
+"it": "Va bene. E oggi che giorno è?"
 },
 {
-"ko": "va bene = 괜찮아",
-"it": "Davvero? Alle otto va bene?"
+"ko": "Che giorno è oggi? = 오늘 무슨 요일이야?",
+"it": "Va bene. E oggi che giorno è?"
 },
 {
-"ko": "여덟 시. 근데 장소는 네가 찾아.",
-"it": "Alle otto. Ma il posto lo trovi tu."
+"ko": "오늘은 목요일. 음식물 차례야.",
+"it": "Oggi è giovedì. Tocca all'umido."
 },
 {
-"ko": "trovare = 찾다",
-"it": "Alle otto. Ma il posto lo trovi tu."
+"ko": "tocca a… = ~ 차례다.",
+"it": "Oggi è giovedì. Tocca all'umido."
 },
 {
-"ko": "당연하지! 진짜 좋은 데 알아.",
-"it": "Certo! Conosco un posto bello bello."
+"ko": "그럼 누가 들고 내려가? 당번 정할까?",
+"it": "E chi lo porta giù? Facciamo i turni?"
 },
 {
-"ko": "bello bello = 아주 좋은",
-"it": "Certo! Conosco un posto bello bello."
+"ko": "i turni = 당번. portare giù = 들고 내려가다.",
+"it": "E chi lo porta giù? Facciamo i turni?"
 },
 {
-"ko": "어디 두고 보자. 나 많이 먹는다!",
-"it": "Vediamo, eh. Io mangio tanto!"
+"ko": "그럼, 내가 벌써 다 짰어. 월요일부터 토요일까지는 네 차례야.",
+"it": "Certo, ho già fatto tutto io. Da lunedì a sabato tocca a te."
 },
 {
-"ko": "tanto = 많이",
-"it": "Vediamo, eh. Io mangio tanto!"
+"ko": "da lunedì a sabato = 월요일부터 토요일까지. tocca a te = 네 차례야.",
+"it": "Certo, ho già fatto tutto io. Da lunedì a sabato tocca a te."
 },
 {
-"ko": "늦은 사람"
+"ko": "엿새가 나라고?! 그럼 너는?",
+"it": "Sei giorni a me?! E tu?"
 },
 {
-"ko": "첫 데이트에 늦게 도착했다. 줄리아가 팔짱을 끼고 기다리고 있다."
+"ko": "sei giorni = 6일.",
+"it": "Sei giorni a me?! E tu?"
 },
 {
-"ko": "20분째 기다리고 있잖아!",
-"it": "Ti aspetto da venti minuti!"
+"ko": "나는 일요일 담당.",
+"it": "Io faccio la domenica."
 },
 {
-"ko": "일이 좀 있었어.",
-"it": "C'era un problema."
+"ko": "일요일에는 수거가 없다.",
+"it": "Io faccio la domenica."
 },
 {
-"ko": "그럼 전화라도 하든가!",
-"it": "E chiamarmi, no?"
+"ko": "큰 숫자 필수 다이얼로그 · 월세 150유로의 비밀"
 },
 {
-"ko": "다신 안 그럴게.",
-"it": "Non lo faccio più."
+"ko": "줄리아와 함께 방 구하는 광고를 보다가 시내 한복판에서 월세 150유로짜리를 발견한다."
 },
 {
-"ko": "이번만이야.",
-"it": "Per questa volta."
+"ko": "그러니까, 방 구하는 거지? 광고 보자.",
+"it": "Allora, cerchi una stanza? Guardiamo gli annunci."
 },
 {
-"ko": "이제 와서 착한 척이야?",
-"it": "Adesso fai il bravo?"
+"ko": "una stanza = 방 한 칸. gli annunci = (집) 광고.",
+"it": "Allora, cerchi una stanza? Guardiamo gli annunci."
 },
 {
-"ko": "드디어 왔네! 20분째 기다렸잖아!",
-"it": "Eccoti! Ti aspetto da venti minuti!"
+"ko": "응! 이건 한 달에 얼마야?",
+"it": "Sì! Questa quanto costa al mese?"
 },
 {
-"ko": "eccoti = 너 왔구나",
-"it": "Eccoti! Ti aspetto da venti minuti!"
+"ko": "al mese = 한 달에.",
+"it": "Sì! Questa quanto costa al mese?"
 },
 {
-"ko": "미안, 미안! 일이 좀 있었어.",
-"it": "Scusa, scusa! C'era un problema."
+"ko": "600유로. 거기에 관리비 100.",
+"it": "Seicento euro. Più cento di spese."
 },
 {
-"ko": "c'era = ~이 있었다",
-"it": "Scusa, scusa! C'era un problema."
+"ko": "cento = 100, seicento = 600. le spese = 관리비·공과금.",
+"it": "Seicento euro. Più cento di spese."
 },
 {
-"ko": "무슨 일? 어디 들어나 보자.",
-"it": "Che problema? Sentiamo."
+"ko": "모두 700이네… 이 원룸은?",
+"it": "Settecento in tutto... E questo monolocale?"
 },
 {
-"ko": "sentiamo = 들어 보자",
-"it": "Che problema? Sentiamo."
+"ko": "settecento = 700. il monolocale = 원룸.",
+"it": "Settecento in tutto... E questo monolocale?"
 },
 {
-"ko": "길을 못 찾았어.",
-"it": "Non trovavo la strada."
+"ko": "1,200. 그래도 시내 한복판이야.",
+"it": "Milleduecento. Però è in centro."
 },
 {
-"ko": "strada = 길",
-"it": "Non trovavo la strada."
+"ko": "mille = 1,000. milleduecento = 1,200(붙여 쓴다).",
+"it": "Milleduecento. Però è in centro."
 },
 {
-"ko": "chiamare = 전화하다",
-"it": "E chiamarmi, no?"
+"ko": "1,200?! 너무 비싸! 저 테라스 있는 건?",
+"it": "Milleduecento?! Troppo! E quello con il terrazzo?"
 },
 {
-"ko": "네 말이 맞아. 다신 안 그럴게.",
-"it": "Hai ragione. Non lo faccio più."
+"ko": "troppo = 너무 많이.",
+"it": "Milleduecento?! Troppo! E quello con il terrazzo?"
 },
 {
-"ko": "avere ragione = 말이 맞다",
-"it": "Hai ragione. Non lo faccio più."
+"ko": "한 달에 2,500. 일 년이면 3만이야!",
+"it": "Duemilacinquecento al mese. Trentamila all'anno!"
 },
 {
-"ko": "알았어, 이번만이야.",
-"it": "Va bene, per questa volta."
+"ko": "mille의 복수는 mila: duemila 2,000 · trentamila 30,000. all'anno = 일 년에.",
+"it": "Duemilacinquecento al mese. Trentamila all'anno!"
 },
 {
-"ko": "per questa volta = 이번만",
-"it": "Va bene, per questa volta."
+"ko": "3만?! 난 은행에 1,000유로 있는데.",
+"it": "Trentamila?! Io ho mille euro in banca."
 },
 {
-"ko": "너 진짜 예쁘다, 알아?",
-"it": "Sei molto bella, sai?"
+"ko": "1,000만 mille, 2,000부터는 -mila.",
+"it": "Trentamila?! Io ho mille euro in banca."
 },
 {
-"ko": "bello = 예쁜",
-"it": "Sei molto bella, sai?"
+"ko": "1,000? 게다가 보증금도 있어. 두 달 치.",
+"it": "Mille? E poi c'è la caparra: due mesi."
 },
 {
-"ko": "아, 이제 와서 착한 척이야?",
-"it": "Ah, adesso fai il bravo?"
+"ko": "la caparra = 보증금. 보통 월세 두세 달 치를 낸다.",
+"it": "Mille? E poi c'è la caparra: due mesi."
 },
 {
-"ko": "fare il bravo = 착하게 굴다",
-"it": "Ah, adesso fai il bravo?"
+"ko": "세상에… 잠깐! 여기 봐. 한 달에 150!",
+"it": "Mamma mia... Aspetta! Guarda qui: centocinquanta al mese!"
 },
 {
-"ko": "나 원래 착해! 갈까?",
-"it": "Sempre! Andiamo?"
+"ko": "150? 시내에? 어디 봐.",
+"it": "Centocinquanta? In centro? Fammi vedere."
 },
 {
-"ko": "andiamo = 가자",
-"it": "Sempre! Andiamo?"
+"ko": "fammi vedere = 나 좀 보여 줘.",
+"it": "Centocinquanta? In centro? Fammi vedere."
 },
 {
-"ko": "밤 산책"
+"ko": "응! 12제곱미터, 1층. 당장 계약할래!",
+"it": "Sì! Dodici metri quadri, piano terra. La prendo subito!"
 },
 {
-"ko": "저녁 먹고 강가를 걷는데 바람이 차다. 줄리아가 몸을 움츠린다."
+"ko": "dodici = 12. metri quadri = 제곱미터. piano terra = 1층(지상층).",
+"it": "Sì! Dodici metri quadri, piano terra. La prendo subito!"
 },
 {
-"ko": "내 재킷 입을래?",
-"it": "Vuoi la mia giacca?"
+"ko": "여기 아래 잘 읽어 봐. 방이 아니야. 주차 자리야.",
+"it": "Leggi bene qui sotto: non è una stanza. È un posto auto."
 },
 {
-"ko": "자, 받아.",
-"it": "Tieni."
+"ko": "un posto auto = 주차 자리. 집 광고에 함께 올라온다.",
+"it": "Leggi bene qui sotto: non è una stanza. È un posto auto."
 },
 {
-"ko": "정말 괜찮아?",
-"it": "Sei sicuro?"
+"ko": "지붕은 있어? 그럼 그래도 괜찮아!",
+"it": "Ha un tetto? Allora va bene lo stesso!"
 },
 {
-"ko": "좀 그렇긴 해.",
-"it": "Un po' sì."
+"ko": "lo stesso = 그래도, 마찬가지로.",
+"it": "Ha un tetto? Allora va bene lo stesso!"
 },
 {
-"ko": "이러니까 좀 나아?",
-"it": "Così va meglio?"
+"ko": "tu와 Lei 필수 다이얼로그 · 할머니의 비스킷"
 },
 {
-"ko": "추워? 내 재킷 입을래?",
-"it": "Hai freddo? Vuoi la mia giacca?"
+"ko": "셰어하우스 계단에서 룸메이트 루카와 함께 위층 로자 할머니를 만난다."
 },
 {
-"ko": "freddo = 추위",
-"it": "Hai freddo? Vuoi la mia giacca?"
+"ko": "안녕! 잘 지내?",
+"it": "Ciao! Come stai?"
 },
 {
-"ko": "아니, 괜찮아… 음, 조금.",
-"it": "No, sto bene… be', un po'."
+"ko": "ciao · come stai?는 친구에게 쓰는 tu(반말) 인사.",
+"it": "Ciao! Come stai?"
 },
 {
-"ko": "un po' = 조금",
-"it": "No, sto bene… be', un po'."
+"ko": "아니, 아니! 할머니께는 Lei로 말해야지. 「안녕하세요, 어떻게 지내세요?」",
+"it": "No, no! Alla signora dai del Lei. «Buongiorno, come sta?»"
 },
 {
-"ko": "자, 받아. 입어.",
-"it": "Tieni. Mettila."
+"ko": "dare del Lei = 높임말(Lei)로 말하다. 어른·처음 보는 사람에게는 buongiorno · come sta?",
+"it": "No, no! Alla signora dai del Lei. «Buongiorno, come sta?»"
 },
 {
-"ko": "mettere = 입다",
-"it": "Tieni. Mettila."
+"ko": "죄송해요, 할머니! 안녕하세요, 어떻게 지내세요?",
+"it": "Scusi, signora! Buongiorno, come sta?"
 },
 {
-"ko": "너는? 안 추워?",
-"it": "E tu? Non hai freddo?"
-},
-{
-"ko": "avere freddo = 춥다",
-"it": "E tu? Non hai freddo?"
-},
-{
-"ko": "나? 전혀.",
-"it": "Io? Mai."
-},
-{
-"ko": "mai = 절대",
-"it": "Io? Mai."
-},
-{
-"ko": "정말 괜찮아? 손이 차가운데.",
-"it": "Sei sicuro? Hai le mani fredde."
-},
-{
-"ko": "mano = 손",
-"it": "Sei sicuro? Hai le mani fredde."
-},
-{
-"ko": "뭐, 좀 춥긴 해.",
-"it": "Va be', un po' sì."
-},
-{
-"ko": "un po' sì = 조금은 그래",
-"it": "Va be', un po' sì."
-},
-{
-"ko": "에이, 이리 와.",
-"it": "Dai, vieni qua."
-},
-{
-"ko": "vieni qua = 이리 와",
-"it": "Dai, vieni qua."
-},
-{
-"ko": "훨씬 나아.",
-"it": "Molto meglio."
-},
-{
-"ko": "번호 좀 알려 줄래?"
-},
-{
-"ko": "처음 만난 날 헤어지기 전, 줄리아에게 전화번호를 묻는다."
-},
-{
-"ko": "그것 때문만이야?",
-"it": "Solo per questo?"
-},
-{
-"ko": "그것만은 아니고.",
-"it": "Non solo."
-},
-{
-"ko": "생각 좀 해 볼게.",
-"it": "Ci devo pensare."
-},
-{
-"ko": "천천히!",
-"it": "Più piano!"
-},
-{
-"ko": "대신 나중에 연락해, 알았지?",
-"it": "Poi però mi scrivi, eh?"
-},
-{
-"ko": "저기, 번호 좀 알려 줄래?",
-"it": "Senti, posso avere il tuo numero?"
-},
-{
-"ko": "numero = 번호",
-"it": "Senti, posso avere il tuo numero?"
-},
-{
-"ko": "내 번호? 왜?",
-"it": "Il mio numero? E perché?"
-},
-{
-"ko": "perché = 왜",
-"it": "Il mio numero? E perché?"
-},
-{
-"ko": "그… 맛집 물어보려고!",
-"it": "Per… chiederti dove mangiare!"
-},
-{
-"ko": "dove mangiare = 어디서 먹을지",
-"it": "Per… chiederti dove mangiare!"
-},
-{
-"ko": "아, 그것 때문만이야?",
-"it": "Ah, solo per questo?"
-},
-{
-"ko": "solo = ~만",
-"it": "Ah, solo per questo?"
-},
-{
-"ko": "음, 그것만은 아니고.",
-"it": "Be', non solo."
-},
-{
-"ko": "non solo = ~만은 아니다",
-"it": "Be', non solo."
-},
-{
-"ko": "그럼… 생각 좀 해 볼게.",
-"it": "Allora… ci devo pensare."
-},
-{
-"ko": "pensarci = 생각해 보다",
-"it": "Allora… ci devo pensare."
-},
-{
-"ko": "그래, 기다릴게. 시간 많아.",
-"it": "Ok, aspetto. Ho tempo."
-},
-{
-"ko": "aspettare = 기다리다",
-"it": "Ok, aspetto. Ho tempo."
-},
-{
-"ko": "자, 적어: 삼, 삼, 팔…",
-"it": "Ecco, scrivi: tre, tre, otto…"
-},
-{
-"ko": "scrivi = 적어",
-"it": "Ecco, scrivi: tre, tre, otto…"
-},
-{
-"ko": "잠깐, 잠깐! 천천히!",
-"it": "Aspetta, aspetta! Più piano!"
-},
-{
-"ko": "piano = 천천히",
-"it": "Aspetta, aspetta! Più piano!"
-},
-{
-"ko": "느리긴! 대신 나중에 연락해, 알았지?",
-"it": "Che lento! Poi però mi scrivi, eh?"
-},
-{
-"ko": "lento = 느린",
-"it": "Che lento! Poi però mi scrivi, eh?"
-},
-{
-"ko": "어젯밤엔 왜 연락 안 했어?"
-},
-{
-"ko": "어젯밤 약속을 잊고 잠들어 버렸다. 줄리아가 화가 나 있다."
-},
-{
-"ko": "문자 하나도 안 해?",
-"it": "E non mi scrivi niente?"
-},
-{
-"ko": "너무 피곤했어.",
-"it": "Ero troppo stanco."
-},
-{
-"ko": "저녁 내내 기다렸잖아!",
-"it": "Ti ho aspettato tutta la sera!"
-},
-{
-"ko": "진짜 미안해.",
-"it": "Mi dispiace tanto."
-},
-{
-"ko": "한두 번도 아니잖아.",
-"it": "Non è la prima volta."
-},
-{
-"ko": "어젯밤에 어디 있었어?",
-"it": "Dove sei stato ieri sera?"
-},
-{
-"ko": "집에. 일찍 잤어.",
-"it": "A casa. Sono andato a letto presto."
-},
-{
-"ko": "presto = 일찍",
-"it": "A casa. Sono andato a letto presto."
-},
-{
-"ko": "그래서 문자 하나도 안 해?",
-"it": "E non mi scrivi niente?"
-},
-{
-"ko": "scrivere = 문자하다",
-"it": "E non mi scrivi niente?"
-},
-{
-"ko": "너무 피곤했어, 진짜로.",
-"it": "Ero troppo stanco, davvero."
-},
-{
-"ko": "troppo = 너무",
-"it": "Ero troppo stanco, davvero."
-},
-{
-"ko": "나 저녁 내내 기다렸잖아!",
-"it": "Io ti ho aspettato tutta la sera!"
-},
-{
-"ko": "tutta la sera = 저녁 내내",
-"it": "Io ti ho aspettato tutta la sera!"
-},
-{
-"ko": "알아, 진짜 미안해.",
-"it": "Lo so, mi dispiace tanto."
-},
-{
-"ko": "mi dispiace = 미안해",
-"it": "Lo so, mi dispiace tanto."
-},
-{
-"ko": "la prima volta = 처음",
-"it": "Non è la prima volta, eh."
-},
-{
-"ko": "succedere = 일어나다",
-"it": "Hai ragione. Non succede più."
-},
-{
-"ko": "뭐. 두고 보자.",
-"it": "Va be'. Vediamo."
-},
-{
-"ko": "vediamo = 두고 보자",
-"it": "Va be'. Vediamo."
-},
-{
-"ko": "내일 맛있는 거 먹으러 갈래?",
-"it": "Domani ti porto a mangiare fuori?"
-},
-{
-"ko": "mangiare fuori = 외식하다",
-"it": "Domani ti porto a mangiare fuori?"
-},
-{
-"ko": "화해의 빵"
-},
-{
-"ko": "다툰 다음 날 아침, 줄리아 집 앞에 빵 봉지를 들고 서 있다."
-},
-{
-"ko": "들어가도 돼?",
-"it": "Posso entrare?"
-},
-{
-"ko": "손에 그거 뭐야?",
-"it": "Cos'hai in mano?"
-},
-{
-"ko": "너 이거 좋아하는 거 알아.",
-"it": "Lo so che ti piacciono."
-},
-{
-"ko": "이건 반칙이지.",
-"it": "Così non vale."
+"ko": "scusi = 죄송합니다(Lei). 친구에게는 scusa. stai → sta로 바뀐다.",
+"it": "Scusi, signora! Buongiorno, come sta?"
 }
 ]

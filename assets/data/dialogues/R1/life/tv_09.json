@@ -1,0 +1,634 @@
+{
+  "id": "tv_09",
+  "free": true,
+  "series": "토크버스 필수 회화",
+  "region": "R1",
+  "island": "life",
+  "kind": "short",
+  "level": "L1",
+  "title": "과거 말하기 필수 다이얼로그 · 사라진 케이크",
+  "emoji": "🍰",
+  "scene": "셰어하우스 부엌. 냉장고에 넣어 둔 케이크가 사라져서 루카와 줄리아에게 어젯밤 일을 캐묻는다.",
+  "goal": "Must-know passato prossimo: avere + participle (ho mangiato, ho dormito) vs essere + participle that agrees (sono andato / sono andata / siamo andate), l'ho mangiata",
+  "speakers": {
+    "A": "{name}",
+    "B": "Luca",
+    "C": "Giulia"
+  },
+  "register": "casual",
+  "flags": [],
+  "twist": 14,
+  "twist_type": "reveal",
+  "expressions": [
+    "Che cosa hai fatto?",
+    "Sono andato allo stadio.",
+    "Non ho mangiato niente!"
+  ],
+  "turns": [
+    {
+      "num": 1,
+      "speaker": "A",
+      "it": "Chi ha mangiato la mia torta? Ieri era in frigo!",
+      "ko": "누가 내 케이크 먹었어? 어제는 냉장고에 있었는데!",
+      "emotion": "annoyed",
+      "tags": [],
+      "new": [],
+      "note": "ha mangiato = 먹었다(avere + mangiato). chi = 누가. in frigo = 냉장고에.",
+      "rd": "끼 아 만쟈또 라 미아 또르따? 이에리 에라 인 프리고!",
+      "lemmas": [
+        [
+          "ha",
+          "avere",
+          ""
+        ],
+        [
+          "mangiato",
+          "mangiare",
+          ""
+        ],
+        [
+          "torta",
+          "torta",
+          ""
+        ],
+        [
+          "ieri",
+          "ieri",
+          ""
+        ],
+        [
+          "era",
+          "essere",
+          ""
+        ],
+        [
+          "frigo",
+          "frigo",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 2,
+      "speaker": "B",
+      "it": "Io no! Ieri sera sono andato allo stadio.",
+      "ko": "난 아니야! 어제저녁에 난 경기장에 갔어.",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "sono andato = 갔다(essere + andato). 루카는 남자라 -o.",
+      "rd": "이오 노! 이에리 쎄라 쏘노 안다또 알로 스따디오.",
+      "lemmas": [
+        [
+          "ieri",
+          "ieri",
+          ""
+        ],
+        [
+          "sera",
+          "sera",
+          ""
+        ],
+        [
+          "sono",
+          "essere",
+          ""
+        ],
+        [
+          "andato",
+          "andare",
+          ""
+        ],
+        [
+          "stadio",
+          "stadio",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 3,
+      "speaker": "A",
+      "it": "E dopo? Che cosa hai fatto?",
+      "ko": "그다음에는? 뭐 했어?",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "Che cosa hai fatto? = 뭐 했어?(fare → fatto)",
+      "rd": "에 도뽀? 께 꼬자 아이 파또?",
+      "lemmas": [
+        [
+          "dopo",
+          "dopo",
+          ""
+        ],
+        [
+          "hai",
+          "avere",
+          ""
+        ],
+        [
+          "fatto",
+          "fare",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 4,
+      "speaker": "B",
+      "it": "Sono tornato a mezzanotte e ho dormito. Non ho mangiato niente!",
+      "ko": "자정에 돌아와서 잤어. 아무것도 안 먹었어!",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "tornare(돌아오다)는 essere, dormire(자다)·mangiare(먹다)는 avere. non… niente = 아무것도 안.",
+      "rd": "쏘노 또르나또 아 메짜노떼 에 오 도르미또. 논 오 만쟈또 니엔떼!",
+      "lemmas": [
+        [
+          "sono",
+          "essere",
+          ""
+        ],
+        [
+          "tornato",
+          "tornare",
+          ""
+        ],
+        [
+          "mezzanotte",
+          "mezzanotte",
+          ""
+        ],
+        [
+          "ho",
+          "avere",
+          ""
+        ],
+        [
+          "dormito",
+          "dormire",
+          ""
+        ],
+        [
+          "non",
+          "non",
+          ""
+        ],
+        [
+          "ho",
+          "avere",
+          ""
+        ],
+        [
+          "mangiato",
+          "mangiare",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 5,
+      "speaker": "A",
+      "it": "E tu, Giulia? Ieri sera sei venuta qui, vero?",
+      "ko": "줄리아, 너는? 어제저녁에 여기 왔었지?",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "sei venuta = (네가) 왔다. 줄리아는 여자라 -a.",
+      "rd": "에 뚜, 줄리아? 이에리 쎄라 쎄이 베누따 뀌, 베로?",
+      "lemmas": [
+        [
+          "ieri",
+          "ieri",
+          ""
+        ],
+        [
+          "sera",
+          "sera",
+          ""
+        ],
+        [
+          "sei",
+          "essere",
+          ""
+        ],
+        [
+          "venuta",
+          "venire",
+          ""
+        ],
+        [
+          "qui",
+          "qui",
+          ""
+        ],
+        [
+          "vero",
+          "vero",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 6,
+      "speaker": "C",
+      "it": "Sì, sono arrivata alle otto con Chiara. Abbiamo guardato un film.",
+      "ko": "응, 키아라랑 여덟 시에 도착했어. 우리 영화 봤어.",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "sono arrivata = 도착했다(여자 -a). abbiamo guardato = 우리는 봤다(avere, 끝이 안 바뀜).",
+      "rd": "씨, 쏘노 아리바따 알레 오또 꼰 끼아라. 아비아모 구아르다또 운 필름.",
+      "lemmas": [
+        [
+          "sono",
+          "essere",
+          ""
+        ],
+        [
+          "arrivata",
+          "arrivare",
+          ""
+        ],
+        [
+          "abbiamo",
+          "avere",
+          ""
+        ],
+        [
+          "guardato",
+          "guardare",
+          ""
+        ],
+        [
+          "film",
+          "film",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 7,
+      "speaker": "A",
+      "it": "E poi? Avete aperto il frigo?",
+      "ko": "그러고는? 냉장고 열었어?",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "avete aperto = 너희는 열었다(aprire → aperto).",
+      "rd": "에 뽀이? 아베떼 아뻬르또 일 프리고?",
+      "lemmas": [
+        [
+          "poi",
+          "poi",
+          ""
+        ],
+        [
+          "avete",
+          "avere",
+          ""
+        ],
+        [
+          "aperto",
+          "aperto",
+          ""
+        ],
+        [
+          "frigo",
+          "frigo",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 8,
+      "speaker": "C",
+      "it": "Solo per prendere l'acqua! Poi siamo andate via alle dieci.",
+      "ko": "물 꺼내려고만! 그러고 열 시에 갔어.",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "siamo andate via = 우리는 떠났다. 여자 둘이라 -e. 남자가 섞이면 andati.",
+      "rd": "쏠로 뻬르 프렌데레 라꽈! 뽀이 씨아모 안다떼 비아 알레 디에치.",
+      "lemmas": [
+        [
+          "solo",
+          "solo",
+          ""
+        ],
+        [
+          "prendere",
+          "prendere",
+          ""
+        ],
+        [
+          "acqua",
+          "acqua",
+          ""
+        ],
+        [
+          "poi",
+          "poi",
+          ""
+        ],
+        [
+          "siamo",
+          "essere",
+          ""
+        ],
+        [
+          "andate",
+          "andare",
+          ""
+        ],
+        [
+          "via",
+          "via",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 9,
+      "speaker": "A",
+      "it": "«Sono andato», «sono arrivata»... Perché cambia?",
+      "ko": "sono andato, sono arrivata… 왜 끝이 바뀌어?",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "cambia = 바뀐다. 끝의 -o / -a를 눈여겨본다.",
+      "rd": "\"쏘노 안다또\", \"쏘노 아리바따\"... 뻬르께 깜비아?",
+      "lemmas": [
+        [
+          "sono",
+          "essere",
+          ""
+        ],
+        [
+          "andato",
+          "andare",
+          ""
+        ],
+        [
+          "sono",
+          "essere",
+          ""
+        ],
+        [
+          "arrivata",
+          "arrivare",
+          ""
+        ],
+        [
+          "cambia",
+          "cambiare",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 10,
+      "speaker": "C",
+      "it": "Con «essere» cambia: Luca è andato, io sono andata. Con «avere» no: ho guardato, ho dormito.",
+      "ko": "essere랑 쓰면 바뀌어. 루카는 è andato, 나는 sono andata. avere랑 쓰면 안 바뀌고. ho guardato, ho dormito.",
+      "emotion": "cheerful",
+      "tags": [],
+      "new": [],
+      "note": "essere + 과거분사는 주어에 맞춰 -o/-a/-i/-e. avere + 과거분사는 주어에 맞추지 않는다. 단, 앞에 lo·la 같은 대명사가 오면 예외 — 마지막에 나온다.",
+      "rd": "꼰 \"에쎄레\" 깜비아: 루까 에 안다또, 이오 쏘노 안다따. 꼰 \"아베레\" 노: 오 구아르다또, 오 도르미또.",
+      "lemmas": [
+        [
+          "essere",
+          "essere",
+          ""
+        ],
+        [
+          "cambia",
+          "cambia",
+          ""
+        ],
+        [
+          "è",
+          "essere",
+          ""
+        ],
+        [
+          "andato",
+          "andare",
+          ""
+        ],
+        [
+          "sono",
+          "essere",
+          ""
+        ],
+        [
+          "andata",
+          "andare",
+          ""
+        ],
+        [
+          "avere",
+          "avere",
+          ""
+        ],
+        [
+          "ho",
+          "ho",
+          ""
+        ],
+        [
+          "guardato",
+          "guardare",
+          ""
+        ],
+        [
+          "ho",
+          "avere",
+          ""
+        ],
+        [
+          "dormito",
+          "dormire",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 11,
+      "speaker": "B",
+      "it": "Aspetta! Stanotte alle tre ho sentito un rumore in cucina.",
+      "ko": "잠깐! 간밤 세 시에 부엌에서 소리를 들었어.",
+      "emotion": "excited",
+      "tags": [],
+      "new": [],
+      "note": "ho sentito = 들었다(sentire). un rumore = 소리. stanotte = 간밤에.",
+      "rd": "아스뻬따! 스따노떼 알레 트레 오 쎈띠또 운 루모레 인 꾸치나.",
+      "lemmas": [
+        [
+          "aspetta",
+          "aspettare",
+          ""
+        ],
+        [
+          "stanotte",
+          "stanotte",
+          ""
+        ],
+        [
+          "ho",
+          "avere",
+          ""
+        ],
+        [
+          "sentito",
+          "sentire",
+          ""
+        ],
+        [
+          "rumore",
+          "rumore",
+          ""
+        ],
+        [
+          "cucina",
+          "cucina",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 12,
+      "speaker": "A",
+      "it": "Alle tre? Oh no... Stanotte avevo fame.",
+      "ko": "세 시? 아 이런… 간밤에 내가 배가 고팠어.",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "avevo fame = 배가 고팠다. 「배고팠다」 같은 과거의 상태는 보통 avevo(avere의 반과거)로 말한다. 1번 줄의 era(있었다)도 같은 시제.",
+      "rd": "알레 트레? 오 노... 스따노떼 아베보 파메.",
+      "lemmas": [
+        [
+          "oh",
+          "oh",
+          ""
+        ],
+        [
+          "stanotte",
+          "stanotte",
+          ""
+        ],
+        [
+          "avevo",
+          "avere",
+          ""
+        ],
+        [
+          "fame",
+          "fame",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 13,
+      "speaker": "C",
+      "it": "E allora? Chi ha mangiato la torta?",
+      "ko": "그래서? 케이크는 누가 먹었는데?",
+      "emotion": "teasing",
+      "tags": [],
+      "new": [],
+      "note": "e allora? = 그래서?",
+      "rd": "에 알로라? 끼 아 만쟈또 라 또르따?",
+      "lemmas": [
+        [
+          "allora",
+          "allora",
+          ""
+        ],
+        [
+          "ha",
+          "avere",
+          ""
+        ],
+        [
+          "mangiato",
+          "mangiare",
+          ""
+        ],
+        [
+          "torta",
+          "torta",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 14,
+      "speaker": "A",
+      "it": "...L'ho mangiata io.",
+      "ko": "…내가 먹었어.",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "l'ho mangiata = 그것을 먹었다. 앞에 la(= la torta)가 오면 avere여도 mangiata처럼 그 명사에 맞춘다 — 먹은 사람이 아니라 케이크에 맞춘 -a.",
+      "rd": "...로 만쟈따 이오.",
+      "lemmas": [
+        [
+          "ho",
+          "avere",
+          ""
+        ],
+        [
+          "mangiata",
+          "mangiare",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 15,
+      "speaker": "C",
+      "it": "«L'ho mangiata»: colpevole, ma la grammatica è perfetta!",
+      "ko": "「L'ho mangiata」라… 범인이긴 한데, 문법은 완벽하네!",
+      "emotion": "amused",
+      "tags": [],
+      "new": [],
+      "note": "colpevole = 범인, 죄가 있는. la grammatica = 문법.",
+      "rd": "\"로 만쟈따\": 꼴뻬볼레, 마 라 그람마띠까 에 뻬르페따!",
+      "lemmas": [
+        [
+          "ho",
+          "avere",
+          ""
+        ],
+        [
+          "mangiata",
+          "mangiare",
+          ""
+        ],
+        [
+          "colpevole",
+          "colpevole",
+          ""
+        ],
+        [
+          "grammatica",
+          "grammatica",
+          ""
+        ],
+        [
+          "è",
+          "essere",
+          ""
+        ],
+        [
+          "perfetta",
+          "perfetto",
+          ""
+        ]
+      ]
+    }
+  ]
+}

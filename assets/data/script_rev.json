@@ -31,6 +31,7 @@
 "dialogues/R1/friends/r1_friends_a3.json": "4726dae73152",
 "dialogues/R1/friends/r1_friends_b1.json": "ed6fb4e8de89",
 "dialogues/R1/friends/tv_02.json": "da36d746f79a",
+"dialogues/R1/friends/tv_08.json": "e1321064b995",
 "dialogues/R1/life/l1_p6_01.json": "920ea6f59f54",
 "dialogues/R1/life/l1_p6_02.json": "04904097d0c2",
 "dialogues/R1/life/l1_p6_03.json": "438a3893be55",
@@ -40,8 +41,10 @@
 "dialogues/R1/life/l1_p6_07.json": "305a8ac33e05",
 "dialogues/R1/life/r1_life_a1.json": "64ab67f6f3df",
 "dialogues/R1/life/r1_life_a2.json": "8ae03261edb2",
-"dialogues/R1/life/tv_03.json": "8b50ea89094d",
-"dialogues/R1/life/tv_05.json": "9046990df891",
+"dialogues/R1/life/tv_03.json": "5d416099f11e",
+"dialogues/R1/life/tv_05.json": "0929f6c56359",
+"dialogues/R1/life/tv_07.json": "5439cd3e952d",
+"dialogues/R1/life/tv_09.json": "ace774f6a3f1",
 "dialogues/R1/love/l1_p2_01.json": "bae5641a46f6",
 "dialogues/R1/love/l1_p2_02.json": "6878ce53b992",
 "dialogues/R1/love/l1_p2_03.json": "06089844b640",
@@ -52,6 +55,7 @@
 "dialogues/R1/love/r1_love_a1.json": "08cfd0cf7eed",
 "dialogues/R1/love/r1_love_a2.json": "a2f4be090d81",
 "dialogues/R1/love/r1_love_a3.json": "f816179ab72f",
+"dialogues/R1/love/tv_10.json": "d33a6d128759",
 "dialogues/R1/survival/l1_p1_01.json": "17bc7f0c8f2e",
 "dialogues/R1/survival/l1_p1_02.json": "eca39f6aba00",
 "dialogues/R1/survival/l1_p1_03.json": "ce93175b5dc2",
@@ -63,6 +67,7 @@
 "dialogues/R1/survival/r1_survival_s2.json": "88a15070d07a",
 "dialogues/R1/survival/tv_01.json": "d520716498e3",
 "dialogues/R1/survival/tv_04.json": "21e8cf58e49a",
+"dialogues/R1/survival/tv_06.json": "84bd478710b1",
 "dialogues/R1/travel/r1_travel_a1.json": "b9ba5070bc88",
 "dialogues/R1/work/l1_p5_01.json": "ddd35f6b5a95",
 "dialogues/R1/work/l1_p5_02.json": "aaef63b92a77",
@@ -239,5 +244,5 @@
 "vocab/travel_expressions.json": "c734d2006a91",
 "vocab/travel_words.json": "a6f8b93f8615"
 },
-"rev": 25
+"rev": 26
 }

@@ -7,12 +7,12 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   SharedPreferences.setMockInitialValues({});
 
-  test('필수 회화 5편은 series 로 맨 위 묶음, 주제 줄에서는 빠진다', () async {
+  test('필수 회화 10편은 series 로 맨 위 묶음, 주제 줄에서는 빠진다', () async {
     final svc = DialogueService.instance;
     await svc.ensureLoaded();
     expect(svc.seriesNames, ['토크버스 필수 회화']);
     final tv = svc.seriesList('토크버스 필수 회화');
-    expect(tv.map((d) => d.id), ['tv_01', 'tv_02', 'tv_03', 'tv_04', 'tv_05']);
+    expect(tv.map((d) => d.id), ['tv_01', 'tv_02', 'tv_03', 'tv_04', 'tv_05', 'tv_06', 'tv_07', 'tv_08', 'tv_09', 'tv_10']);
     expect(svc.list(region: 'R1', island: 'survival').any((d) => d.id.startsWith('tv_')), isFalse);
   });
 

@@ -1,0 +1,469 @@
+{
+  "id": "tv_06",
+  "free": true,
+  "series": "토크버스 필수 회화",
+  "region": "R1",
+  "island": "survival",
+  "kind": "short",
+  "level": "L1",
+  "title": "명사의 성과 관사 필수 다이얼로그 · 행주 넣은 커피",
+  "emoji": "🧽",
+  "scene": "마르코의 카페에서 줄리아에게 il·la 고르는 법을 배우고, 배운 대로 바로 주문해 본다.",
+  "goal": "Must-know noun gender and articles: il/la, un/una, the -o / -a rule and its exceptions (il panno vs la panna, il problema)",
+  "speakers": {
+    "A": "{name}",
+    "B": "Giulia",
+    "C": "Marco"
+  },
+  "register": "casual",
+  "flags": [],
+  "twist": 15,
+  "twist_type": "reveal",
+  "expressions": [
+    "Il cornetto, la spremuta.",
+    "Un cornetto e una spremuta, per favore.",
+    "Questo è il problema."
+  ],
+  "turns": [
+    {
+      "num": 1,
+      "speaker": "A",
+      "it": "Giulia, aiuto! «Il» o «la»? Sbaglio sempre.",
+      "ko": "줄리아, 도와줘! il이야 la야? 난 맨날 틀려.",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "il = 남성 명사 앞, la = 여성 명사 앞에 붙는 관사. sbaglio = 틀린다(sbagliare).",
+      "rd": "줄리아, 아이우또! \"일\" 오 \"라\"? 스발리오 쎔프레.",
+      "lemmas": [
+        [
+          "aiuto",
+          "aiuto",
+          ""
+        ],
+        [
+          "sbaglio",
+          "sbaglio",
+          ""
+        ],
+        [
+          "sempre",
+          "sempre",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 2,
+      "speaker": "B",
+      "it": "È facile. Finisce in «o»? Allora «il». Finisce in «a»? Allora «la».",
+      "ko": "쉬워. o로 끝나? 그럼 il. a로 끝나? 그럼 la.",
+      "emotion": "cheerful",
+      "tags": [],
+      "new": [],
+      "note": "기본 규칙: -o로 끝나면 남성(il), -a로 끝나면 여성(la). finisce in… = ~로 끝난다.",
+      "rd": "에 파칠레. 피니셰 인 \"오\"? 알로라 \"일\". 피니셰 인 \"아\"? 알로라 \"라\".",
+      "lemmas": [
+        [
+          "è",
+          "essere",
+          ""
+        ],
+        [
+          "facile",
+          "facile",
+          ""
+        ],
+        [
+          "finisce",
+          "finire",
+          ""
+        ],
+        [
+          "allora",
+          "allora",
+          ""
+        ],
+        [
+          "finisce",
+          "finire",
+          ""
+        ],
+        [
+          "allora",
+          "allora",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 3,
+      "speaker": "A",
+      "it": "Allora... il cornetto, la spremuta?",
+      "ko": "그럼… il cornetto, la spremuta?",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "il cornetto = 크루아상(남성). la spremuta = 생과일 주스(여성).",
+      "rd": "알로라... 일 꼬르네또, 라 스프레무따?",
+      "lemmas": [
+        [
+          "allora",
+          "allora",
+          ""
+        ],
+        [
+          "cornetto",
+          "cornetto",
+          ""
+        ],
+        [
+          "spremuta",
+          "spremuta",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 4,
+      "speaker": "B",
+      "it": "Esatto! E poi «un» e «una»: un cornetto, una spremuta.",
+      "ko": "맞아! 그리고 un과 una도 있어. un cornetto, una spremuta.",
+      "emotion": "cheerful",
+      "tags": [],
+      "new": [],
+      "note": "「하나의」도 성에 따라 un(남성) · una(여성).",
+      "rd": "에자또! 에 뽀이 \"운\" 에 \"우나\": 운 꼬르네또, 우나 스프레무따.",
+      "lemmas": [
+        [
+          "esatto",
+          "esatto",
+          ""
+        ],
+        [
+          "poi",
+          "poi",
+          ""
+        ],
+        [
+          "cornetto",
+          "cornetto",
+          ""
+        ],
+        [
+          "spremuta",
+          "spremuta",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 5,
+      "speaker": "A",
+      "it": "Facile! Marco, un cornetto e una spremuta, per favore.",
+      "ko": "쉽네! 마르코, 크루아상 하나랑 주스 하나 줘.",
+      "emotion": "excited",
+      "tags": [],
+      "new": [],
+      "note": "주문할 때는 un/una + 명사 + per favore.",
+      "rd": "파칠레! 마르꼬, 운 꼬르네또 에 우나 스프레무따, 뻬르 파보레.",
+      "lemmas": [
+        [
+          "facile",
+          "facile",
+          ""
+        ],
+        [
+          "cornetto",
+          "cornetto",
+          ""
+        ],
+        [
+          "spremuta",
+          "spremuta",
+          ""
+        ],
+        [
+          "favore",
+          "favore",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 6,
+      "speaker": "C",
+      "it": "Arrivano subito.",
+      "ko": "금방 나와.",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "arrivano = (그것들이) 온다. subito = 금방.",
+      "rd": "아리바노 쑤비또.",
+      "lemmas": [
+        [
+          "arrivano",
+          "arrivare",
+          ""
+        ],
+        [
+          "subito",
+          "subito",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 7,
+      "speaker": "A",
+      "it": "E per Giulia... un caffè con il panno!",
+      "ko": "그리고 줄리아한테는… 행주 넣은 커피 하나!",
+      "emotion": "cheerful",
+      "tags": [],
+      "new": [],
+      "note": "말하려던 것은 la panna(생크림). il panno는 「천, 행주」. 보통은 관사 없이 caffè con panna라고 한다.",
+      "rd": "에 뻬르 줄리아... 운 까페 꼰 일 빤노!",
+      "lemmas": [
+        [
+          "caffè",
+          "caffè",
+          ""
+        ],
+        [
+          "panno",
+          "panno",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 8,
+      "speaker": "C",
+      "it": "Il panno? Eccolo. Pulisci tu il tavolo?",
+      "ko": "행주? 여기. 테이블은 네가 닦을래?",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "eccolo = 여기 있어(ecco + lo). pulisci = 닦아(pulire).",
+      "rd": "일 빤노? 에꼴로. 뿔리시 뚜 일 따볼로?",
+      "lemmas": [
+        [
+          "panno",
+          "panno",
+          ""
+        ],
+        [
+          "eccolo",
+          "eccolo",
+          ""
+        ],
+        [
+          "pulisci",
+          "pulisci",
+          ""
+        ],
+        [
+          "tavolo",
+          "tavolo",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 9,
+      "speaker": "B",
+      "it": "La panna, non il panno! Il panno è per pulire.",
+      "ko": "la panna지, il panno가 아니라! il panno는 닦는 거야.",
+      "emotion": "amused",
+      "tags": [],
+      "new": [],
+      "note": "la panna = 생크림, il panno = 천. 끝 글자와 관사가 바뀌면 다른 낱말이 된다.",
+      "rd": "라 빤나, 논 일 빤노! 일 빤노 에 뻬르 뿔리레.",
+      "lemmas": [
+        [
+          "panna",
+          "panna",
+          ""
+        ],
+        [
+          "non",
+          "non",
+          ""
+        ],
+        [
+          "panno",
+          "panno",
+          ""
+        ],
+        [
+          "panno",
+          "panno",
+          ""
+        ],
+        [
+          "è",
+          "essere",
+          ""
+        ],
+        [
+          "pulire",
+          "pulire",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 10,
+      "speaker": "A",
+      "it": "Una sola lettera e cambia tutto!",
+      "ko": "글자 하나에 다 바뀌네!",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "una lettera = 글자 하나. cambia tutto = 전부 바뀐다.",
+      "rd": "우나 쏠라 레떼라 에 깜비아 뚜또!",
+      "lemmas": [
+        [
+          "sola",
+          "solo",
+          ""
+        ],
+        [
+          "lettera",
+          "lettera",
+          ""
+        ],
+        [
+          "cambia",
+          "cambiare",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 11,
+      "speaker": "B",
+      "it": "Dai, hai quasi capito tutto.",
+      "ko": "에이, 거의 다 알았잖아.",
+      "emotion": "cheerful",
+      "tags": [],
+      "new": [],
+      "note": "dai = 에이, 자. quasi = 거의. hai capito = 이해했다.",
+      "rd": "다이, 아이 꽈지 까삐또 뚜또.",
+      "lemmas": [
+        [
+          "hai",
+          "avere",
+          ""
+        ],
+        [
+          "quasi",
+          "quasi",
+          ""
+        ],
+        [
+          "capito",
+          "capire",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 12,
+      "speaker": "A",
+      "it": "Sì, ma ho una problema: le parole sono troppe!",
+      "ko": "응, 근데 문제가 하나 있어. 낱말이 너무 많아!",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "일부러 넣은 틀린 말: una problema ✗. 바른 말은 다음 줄에.",
+      "rd": "씨, 마 오 우나 프로블레마: 레 빠롤레 쏘노 트로뻬!",
+      "lemmas": [
+        [
+          "ho",
+          "avere",
+          ""
+        ],
+        [
+          "problema",
+          "problema",
+          ""
+        ],
+        [
+          "parole",
+          "parola",
+          ""
+        ],
+        [
+          "sono",
+          "essere",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 13,
+      "speaker": "B",
+      "it": "Un problema.",
+      "ko": "un problema야.",
+      "emotion": "teasing",
+      "tags": [],
+      "new": [],
+      "note": "problema는 -a로 끝나지만 남성: il problema, un problema. -ma로 끝나는 남성 명사가 몇 개 있다(il tema, il sistema).",
+      "rd": "운 프로블레마.",
+      "lemmas": [
+        [
+          "problema",
+          "problema",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 14,
+      "speaker": "A",
+      "it": "Ma finisce in «a»!",
+      "ko": "근데 a로 끝나잖아!",
+      "emotion": "annoyed",
+      "tags": [],
+      "new": [],
+      "note": "ma = 그런데, 하지만.",
+      "rd": "마 피니셰 인 \"아\"!",
+      "lemmas": [
+        [
+          "finisce",
+          "finire",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 15,
+      "speaker": "C",
+      "it": "Ecco. Questo è il problema.",
+      "ko": "그래. 그게 문제야.",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "「그게 바로 (그) 문제야」— 규칙에는 예외가 있다는 말을 il problema로 보여 준다.",
+      "rd": "에꼬. 꿰스또 에 일 프로블레마.",
+      "lemmas": [
+        [
+          "ecco",
+          "ecco",
+          ""
+        ],
+        [
+          "è",
+          "essere",
+          ""
+        ],
+        [
+          "problema",
+          "problema",
+          ""
+        ]
+      ]
+    }
+  ]
+}

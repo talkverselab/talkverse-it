@@ -1,0 +1,537 @@
+{
+  "id": "tv_07",
+  "free": true,
+  "series": "토크버스 필수 회화",
+  "region": "R1",
+  "island": "life",
+  "kind": "short",
+  "level": "L1",
+  "title": "tu와 Lei 필수 다이얼로그 · 할머니의 비스킷",
+  "emoji": "🍪",
+  "scene": "셰어하우스 계단에서 룸메이트 루카와 함께 위층 로자 할머니를 만난다.",
+  "goal": "Must-know tu vs Lei: Come stai? / Come sta?, dare del tu / dare del Lei, Lei = polite 'you' (not 'she')",
+  "speakers": {
+    "A": "{name}",
+    "B": "Luca",
+    "C": "Rosa"
+  },
+  "register": "polite",
+  "flags": [],
+  "twist": 15,
+  "twist_type": "reveal",
+  "expressions": [
+    "Buongiorno, come sta?",
+    "Dammi del tu!",
+    "Perché a Luca dai del Lei?"
+  ],
+  "turns": [
+    {
+      "num": 1,
+      "speaker": "A",
+      "it": "Ciao! Come stai?",
+      "ko": "안녕! 잘 지내?",
+      "emotion": "cheerful",
+      "tags": [],
+      "new": [],
+      "note": "ciao · come stai?는 친구에게 쓰는 tu(반말) 인사.",
+      "rd": "챠오! 꼬메 스따이?",
+      "lemmas": [
+        [
+          "ciao",
+          "ciao",
+          ""
+        ],
+        [
+          "come",
+          "come",
+          ""
+        ],
+        [
+          "stai",
+          "stare",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 2,
+      "speaker": "B",
+      "it": "No, no! Alla signora dai del Lei. «Buongiorno, come sta?»",
+      "ko": "아니, 아니! 할머니께는 Lei로 말해야지. 「안녕하세요, 어떻게 지내세요?」",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "dare del Lei = 높임말(Lei)로 말하다. 어른·처음 보는 사람에게는 buongiorno · come sta?",
+      "rd": "노, 노! 알라 씨뇨라 다이 델 레이. \"부온조르노, 꼬메 스따?\"",
+      "lemmas": [
+        [
+          "signora",
+          "signora",
+          ""
+        ],
+        [
+          "buongiorno",
+          "buongiorno",
+          ""
+        ],
+        [
+          "sta",
+          "stare",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 3,
+      "speaker": "A",
+      "it": "Scusi, signora! Buongiorno, come sta?",
+      "ko": "죄송해요, 할머니! 안녕하세요, 어떻게 지내세요?",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "scusi = 죄송합니다(Lei). 친구에게는 scusa. stai → sta로 바뀐다.",
+      "rd": "스꾸지, 씨뇨라! 부온조르노, 꼬메 스따?",
+      "lemmas": [
+        [
+          "scusi",
+          "scusare",
+          ""
+        ],
+        [
+          "signora",
+          "signora",
+          ""
+        ],
+        [
+          "buongiorno",
+          "buongiorno",
+          ""
+        ],
+        [
+          "sta",
+          "stare",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 4,
+      "speaker": "C",
+      "it": "Bene, grazie. E Lei?",
+      "ko": "잘 지내요, 고마워요. 그쪽은요?",
+      "emotion": "cheerful",
+      "tags": [],
+      "new": [],
+      "note": "E Lei? = 당신은요? 높임의 Lei는 대문자로 쓰기도 한다.",
+      "rd": "베네, 그라찌에. 에 레이?",
+      "lemmas": [
+        [
+          "bene",
+          "bene",
+          ""
+        ],
+        [
+          "grazie",
+          "grazie",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 5,
+      "speaker": "A",
+      "it": "Lei? Lei chi? Qui ci siamo solo noi.",
+      "ko": "lei? 그 여자가 누군데요? 여기 우리밖에 없는데요.",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "lei는 원래 「그 여자」. ci siamo solo noi = 우리만 있다.",
+      "rd": "레이? 레이 끼? 뀌 치 씨아모 쏠로 노이.",
+      "lemmas": [
+        [
+          "qui",
+          "qui",
+          ""
+        ],
+        [
+          "siamo",
+          "essere",
+          ""
+        ],
+        [
+          "solo",
+          "solo",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 6,
+      "speaker": "B",
+      "it": "«Lei» sei tu! È il «tu» formale.",
+      "ko": "Lei가 너야! 격식을 차린 「너」라고.",
+      "emotion": "amused",
+      "tags": [],
+      "new": [],
+      "note": "높임의 Lei는 상대가 남자든 여자든 똑같이 쓴다. 동사는 3인칭 단수.",
+      "rd": "\"레이\" 쎄이 뚜! 에 일 \"뚜\" 포르말레.",
+      "lemmas": [
+        [
+          "sei",
+          "essere",
+          ""
+        ],
+        [
+          "è",
+          "essere",
+          ""
+        ],
+        [
+          "formale",
+          "formale",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 7,
+      "speaker": "A",
+      "it": "Ah, io sono «Lei»! Bene, grazie. Lei come si chiama, signora?",
+      "ko": "아, 제가 Lei군요! 잘 지내요, 감사합니다. 할머니는 성함이 어떻게 되세요?",
+      "emotion": "cheerful",
+      "tags": [],
+      "new": [],
+      "note": "Come si chiama? = 성함이 어떻게 되세요?(Lei) 친구에게는 Come ti chiami?",
+      "rd": "아, 이오 쏘노 \"레이\"! 베네, 그라찌에. 레이 꼬메 씨 끼아마, 씨뇨라?",
+      "lemmas": [
+        [
+          "ah",
+          "ah",
+          ""
+        ],
+        [
+          "sono",
+          "essere",
+          ""
+        ],
+        [
+          "bene",
+          "bene",
+          ""
+        ],
+        [
+          "grazie",
+          "grazie",
+          ""
+        ],
+        [
+          "chiama",
+          "chiamare",
+          ""
+        ],
+        [
+          "signora",
+          "signora",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 8,
+      "speaker": "C",
+      "it": "Rosa. Ma dammi del tu! Ho solo ottant'anni.",
+      "ko": "로자예요. 근데 말 놔요! 나 겨우 여든이야.",
+      "emotion": "cheerful",
+      "tags": [],
+      "new": [],
+      "note": "dammi del tu = 나한테 tu로 말해(말 놓자). ottant'anni = 80살.",
+      "rd": "로자. 마 담미 델 뚜! 오 쏠로 오딴딴니.",
+      "lemmas": [
+        [
+          "dammi",
+          "dare",
+          ""
+        ],
+        [
+          "ho",
+          "avere",
+          ""
+        ],
+        [
+          "solo",
+          "solo",
+          ""
+        ],
+        [
+          "anni",
+          "anno",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 9,
+      "speaker": "A",
+      "it": "Va bene... Ciao, Rosa! Come stai?",
+      "ko": "알겠어요… 안녕, 로자! 잘 지내?",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "허락을 받았으니 다시 tu: ciao, come stai?",
+      "rd": "바 베네... 챠오, 로자! 꼬메 스따이?",
+      "lemmas": [
+        [
+          "va",
+          "andare",
+          ""
+        ],
+        [
+          "bene",
+          "bene",
+          ""
+        ],
+        [
+          "ciao",
+          "ciao",
+          ""
+        ],
+        [
+          "stai",
+          "stare",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 10,
+      "speaker": "C",
+      "it": "Benissimo! Vuoi un biscotto? Li ho fatti io.",
+      "ko": "아주 잘 지내지! 비스킷 먹을래? 내가 만들었어.",
+      "emotion": "cheerful",
+      "tags": [],
+      "new": [],
+      "note": "vuoi = 원하니(tu). Lei라면 vuole. li ho fatti io = 내가 그것들을 만들었다.",
+      "rd": "베니씨모! 부오이 운 비스꼬또? 리 오 파띠 이오.",
+      "lemmas": [
+        [
+          "benissimo",
+          "bene",
+          ""
+        ],
+        [
+          "vuoi",
+          "volere",
+          ""
+        ],
+        [
+          "biscotto",
+          "biscotto",
+          ""
+        ],
+        [
+          "ho",
+          "avere",
+          ""
+        ],
+        [
+          "fatti",
+          "fare",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 11,
+      "speaker": "A",
+      "it": "Grazie, Rosa! Sei molto gentile.",
+      "ko": "고마워, 로자! 정말 친절하다.",
+      "emotion": "cheerful",
+      "tags": [],
+      "new": [],
+      "note": "sei = 너는 ~이다(tu). Lei라면 è molto gentile.",
+      "rd": "그라찌에, 로자! 쎄이 몰또 젠띨레.",
+      "lemmas": [
+        [
+          "grazie",
+          "grazie",
+          ""
+        ],
+        [
+          "sei",
+          "essere",
+          ""
+        ],
+        [
+          "molto",
+          "molto",
+          ""
+        ],
+        [
+          "gentile",
+          "gentile",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 12,
+      "speaker": "B",
+      "it": "Rosa, uno anche a me?",
+      "ko": "로자, 나도 하나 줄래?",
+      "emotion": "cheerful",
+      "tags": [],
+      "new": [],
+      "note": "anche a me = 나에게도. 루카도 슬쩍 tu로 말해 본다.",
+      "rd": "로자, 우노 안께 아 메?",
+      "lemmas": [
+        [
+          "anche",
+          "anche",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 13,
+      "speaker": "C",
+      "it": "Signor Luca, Lei mi dà del tu?",
+      "ko": "루카 씨, 지금 저한테 말을 놓으시는 거예요?",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "dare del tu = 말을 놓다. signor + 이름과 Lei로 일부러 거리를 둔다.",
+      "rd": "씨뇨르 루까, 레이 미 다 델 뚜?",
+      "lemmas": [
+        [
+          "signor",
+          "signore",
+          ""
+        ],
+        [
+          "dà",
+          "dare",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 14,
+      "speaker": "A",
+      "it": "Rosa, perché a Luca dai del Lei?",
+      "ko": "로자, 왜 루카한테는 Lei로 말해?",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "perché = 왜. dai = (네가) 준다(dare).",
+      "rd": "로자, 뻬르께 아 루까 다이 델 레이?",
+      "lemmas": [
+        [
+          "Rosa",
+          "Rosa",
+          ""
+        ],
+        [
+          "perché",
+          "perché",
+          ""
+        ],
+        [
+          "Luca",
+          "Luca",
+          ""
+        ],
+        [
+          "dai",
+          "dare",
+          ""
+        ],
+        [
+          "Lei",
+          "Lei",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 15,
+      "speaker": "C",
+      "it": "Il «tu» è per gli amici. Lui non paga l'affitto da due mesi.",
+      "ko": "tu는 친구한테 쓰는 거야. 쟤는 두 달째 월세를 안 내고 있거든.",
+      "emotion": "teasing",
+      "tags": [],
+      "new": [],
+      "note": "l'affitto = 월세. da due mesi = 두 달째. 로자 할머니는 집주인이었다.",
+      "rd": "일 \"뚜\" 에 뻬르 리 아미치. 루이 논 빠가 라피또 다 두에 메지.",
+      "lemmas": [
+        [
+          "è",
+          "essere",
+          ""
+        ],
+        [
+          "amici",
+          "amico",
+          ""
+        ],
+        [
+          "non",
+          "non",
+          ""
+        ],
+        [
+          "paga",
+          "pagare",
+          ""
+        ],
+        [
+          "affitto",
+          "affitto",
+          ""
+        ],
+        [
+          "mesi",
+          "mese",
+          ""
+        ]
+      ]
+    },
+    {
+      "num": 16,
+      "speaker": "B",
+      "it": "Signora Rosa, mi scusi! Pago domani. E il biscotto...?",
+      "ko": "로자 할머니, 죄송합니다! 내일 낼게요. 그런데 비스킷은…?",
+      "emotion": "flustered",
+      "tags": [],
+      "new": [],
+      "note": "mi scusi = 죄송합니다(Lei). 루카는 얼른 Lei로 돌아간다. pago domani = 내일 낼게요.",
+      "rd": "씨뇨라 로자, 미 스꾸지! 빠고 도마니. 에 일 비스꼬또...?",
+      "lemmas": [
+        [
+          "signora",
+          "signora",
+          ""
+        ],
+        [
+          "scusi",
+          "scusare",
+          ""
+        ],
+        [
+          "pago",
+          "pagare",
+          ""
+        ],
+        [
+          "domani",
+          "domani",
+          ""
+        ],
+        [
+          "biscotto",
+          "biscotto",
+          ""
+        ]
+      ]
+    }
+  ]
+}

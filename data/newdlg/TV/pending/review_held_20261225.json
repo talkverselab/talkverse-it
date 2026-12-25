@@ -1,0 +1,150 @@
+{
+  "tv_02": {
+    "num": 14,
+    "reviewed": {
+      "num": 14,
+      "speaker": "C",
+      "it": "Le nove e mezza? Il mio orologio dice le otto e mezza. Apro tra un quarto d'ora.",
+      "ko": "아홉 시 반? 내 시계는 여덟 시 반인데. 십오 분 뒤에 열 거야.",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "il mio orologio dice… = 내 시계로는 ~시야. tra un quarto d'ora = 15분 뒤에.",
+      "rd": "레 노베 에 메짜? 일 미오 오롤로조 디체 레 오또 에 메짜. 아프로 트라 운 꽈르또 도라.",
+      "lemmas": [
+        [
+          "nove",
+          "nove",
+          ""
+        ],
+        [
+          "mezza",
+          "mezzo",
+          ""
+        ],
+        [
+          "orologio",
+          "orologio",
+          ""
+        ],
+        [
+          "dice",
+          "dire",
+          ""
+        ],
+        [
+          "otto",
+          "otto",
+          ""
+        ],
+        [
+          "apro",
+          "aprire",
+          ""
+        ],
+        [
+          "quarto",
+          "quarto",
+          ""
+        ],
+        [
+          "ora",
+          "ora",
+          ""
+        ]
+      ]
+    },
+    "server": {
+      "num": 14,
+      "speaker": "C",
+      "it": "Le nove e mezza? Per me sono le otto e mezza. Apro tra un quarto d'ora.",
+      "ko": "아홉 시 반? 내 시계는 여덟 시 반인데. 십오 분 뒤에 열 거야.",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "tra un quarto d'ora = 15분 뒤에.",
+      "rd": "레 노베 에 메짜? 뻬르 메 쏘노 레 오또 에 메짜. 아프로 트라 운 꽈르또 도라.",
+      "lemmas": [
+        [
+          "mezza",
+          "mezzo",
+          ""
+        ],
+        [
+          "sono",
+          "essere",
+          ""
+        ],
+        [
+          "mezza",
+          "mezzo",
+          ""
+        ],
+        [
+          "apro",
+          "aprire",
+          ""
+        ],
+        [
+          "quarto",
+          "quarto",
+          ""
+        ],
+        [
+          "ora",
+          "ora",
+          ""
+        ]
+      ]
+    }
+  },
+  "tv_04": {
+    "num": 2,
+    "reviewed": {
+      "num": 2,
+      "speaker": "B",
+      "it": "Un euro e venti.",
+      "ko": "1유로 20이요.",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.",
+      "rd": "운 에우로 에 벤띠.",
+      "lemmas": [
+        [
+          "euro",
+          "euro",
+          ""
+        ],
+        [
+          "venti",
+          "venti",
+          ""
+        ]
+      ]
+    },
+    "server": {
+      "num": 2,
+      "speaker": "B",
+      "it": "Un euro e venti centesimi.",
+      "ko": "1유로 20센트입니다.",
+      "emotion": "neutral",
+      "tags": [],
+      "new": [],
+      "note": "1유로 = 100 centesimi. euro는 복수도 euro. 보통은 centesimi를 빼고 「un euro e venti」라고 한다.",
+      "rd": "운 에우로 에 벤띠 첸떼지미.",
+      "lemmas": [
+        [
+          "euro",
+          "euro",
+          ""
+        ],
+        [
+          "centesimi",
+          "centesimo",
+          ""
+        ]
+      ]
+    }
+  }
+}

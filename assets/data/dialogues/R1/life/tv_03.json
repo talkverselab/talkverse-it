@@ -1,455 +1,455 @@
 {
-  "id": "tv_03",
-  "free": true,
-  "series": "토크버스 필수 회화",
-  "region": "R1",
-  "island": "life",
-  "kind": "short",
-  "level": "L1",
-  "title": "요일 외우기 필수 다이얼로그 · 쓰레기 당번표",
-  "emoji": "🗓️",
-  "scene": "셰어하우스 부엌에서 룸메이트 루카가 요일별 분리수거 달력과 당번표를 알려 준다.",
-  "goal": "Must-know days: lunedì to domenica, Che giorno è oggi?, il + day for 'every …'",
-  "speakers": {
-    "A": "{name}",
-    "B": "Luca"
+ "id": "tv_03",
+ "free": true,
+ "series": "토크버스 필수 회화",
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "level": "L1",
+ "title": "요일 외우기 필수 다이얼로그 · 쓰레기 당번표",
+ "emoji": "🗓️",
+ "scene": "셰어하우스 부엌에서 룸메이트 루카가 요일별 분리수거 달력과 당번표를 알려 준다.",
+ "goal": "Must-know days: lunedì to domenica, Che giorno è oggi?, il + day for 'every …'",
+ "speakers": {
+  "A": "{name}",
+  "B": "Luca"
+ },
+ "register": "casual",
+ "flags": [],
+ "twist": 14,
+ "expressions": [
+  "Che giorno è oggi?",
+  "Oggi è giovedì.",
+  "Tocca a te."
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "it": "Luca, quando si butta la plastica?",
+   "ko": "루카, 플라스틱은 언제 버려?",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "note": "buttare = 버리다. 이탈리아는 요일마다 내놓는 쓰레기가 정해져 있다.",
+   "rd": "루까, 꽌도 씨 부따 라 플라스띠까?",
+   "lemmas": [
+    [
+     "butta",
+     "buttare",
+     ""
+    ],
+    [
+     "plastica",
+     "plastica",
+     ""
+    ]
+   ]
   },
-  "register": "casual",
-  "flags": [],
-  "twist": 14,
-  "expressions": [
-    "Che giorno è oggi?",
-    "Oggi è giovedì.",
-    "Tocca a te."
-  ],
-  "turns": [
-    {
-      "num": 1,
-      "speaker": "A",
-      "it": "Luca, quando si butta la plastica?",
-      "ko": "루카, 플라스틱은 언제 버려?",
-      "emotion": "neutral",
-      "tags": [],
-      "new": [],
-      "note": "buttare = 버리다. 이탈리아는 요일마다 내놓는 쓰레기가 정해져 있다.",
-      "rd": "루까, 꽌도 씨 부따 라 플라스띠까?",
-      "lemmas": [
-        [
-          "butta",
-          "buttare",
-          ""
-        ],
-        [
-          "plastica",
-          "plastica",
-          ""
-        ]
-      ]
-    },
-    {
-      "num": 2,
-      "speaker": "B",
-      "it": "Il martedì. Guarda il calendario: lunedì l'umido, martedì la plastica.",
-      "ko": "화요일마다. 달력 봐. 월요일은 음식물, 화요일은 플라스틱.",
-      "emotion": "neutral",
-      "tags": [],
-      "new": [],
-      "note": "lunedì 월 · martedì 화. il martedì = 매주 화요일. l'umido = 음식물 쓰레기.",
-      "rd": "일 마르떼디. 구아르다 일 깔렌다리오: 루네디 루미도, 마르떼디 라 플라스띠까.",
-      "lemmas": [
-        [
-          "martedì",
-          "martedì",
-          ""
-        ],
-        [
-          "guarda",
-          "guardare",
-          ""
-        ],
-        [
-          "calendario",
-          "calendario",
-          ""
-        ],
-        [
-          "lunedì",
-          "lunedì",
-          ""
-        ],
-        [
-          "umido",
-          "umido",
-          ""
-        ],
-        [
-          "martedì",
-          "martedì",
-          ""
-        ],
-        [
-          "plastica",
-          "plastica",
-          ""
-        ]
-      ]
-    },
-    {
-      "num": 3,
-      "speaker": "A",
-      "it": "E mercoledì?",
-      "ko": "수요일은?",
-      "emotion": "neutral",
-      "tags": [],
-      "new": [],
-      "note": "mercoledì = 수요일.",
-      "rd": "에 메르꼴레디?",
-      "lemmas": [
-        [
-          "mercoledì",
-          "mercoledì",
-          ""
-        ]
-      ]
-    },
-    {
-      "num": 4,
-      "speaker": "B",
-      "it": "Mercoledì la carta. Giovedì di nuovo l'umido.",
-      "ko": "수요일은 종이. 목요일은 또 음식물.",
-      "emotion": "neutral",
-      "tags": [],
-      "new": [],
-      "note": "giovedì = 목요일. di nuovo = 다시.",
-      "rd": "메르꼴레디 라 까르따. 조베디 디 누오보 루미도.",
-      "lemmas": [
-        [
-          "mercoledì",
-          "mercoledì",
-          ""
-        ],
-        [
-          "carta",
-          "carta",
-          ""
-        ],
-        [
-          "giovedì",
-          "giovedì",
-          ""
-        ],
-        [
-          "nuovo",
-          "nuovo",
-          ""
-        ],
-        [
-          "umido",
-          "umido",
-          ""
-        ]
-      ]
-    },
-    {
-      "num": 5,
-      "speaker": "A",
-      "it": "Che complicato! E venerdì?",
-      "ko": "복잡하다! 금요일은?",
-      "emotion": "flustered",
-      "tags": [],
-      "new": [],
-      "note": "venerdì = 금요일.",
-      "rd": "께 꼼플리까또! 에 베네르디?",
-      "lemmas": [
-        [
-          "complicato",
-          "complicato",
-          ""
-        ],
-        [
-          "venerdì",
-          "venerdì",
-          ""
-        ]
-      ]
-    },
-    {
-      "num": 6,
-      "speaker": "B",
-      "it": "Venerdì il vetro. Sabato tutto il resto.",
-      "ko": "금요일은 유리. 토요일은 나머지 전부.",
-      "emotion": "neutral",
-      "tags": [],
-      "new": [],
-      "note": "sabato = 토요일. il vetro = 유리.",
-      "rd": "베네르디 일 베트로. 싸바또 뚜또 일 레스또.",
-      "lemmas": [
-        [
-          "venerdì",
-          "venerdì",
-          ""
-        ],
-        [
-          "vetro",
-          "vetro",
-          ""
-        ],
-        [
-          "sabato",
-          "sabato",
-          ""
-        ],
-        [
-          "resto",
-          "resto",
-          ""
-        ]
-      ]
-    },
-    {
-      "num": 7,
-      "speaker": "A",
-      "it": "E domenica?",
-      "ko": "일요일은?",
-      "emotion": "neutral",
-      "tags": [],
-      "new": [],
-      "note": "domenica = 일요일.",
-      "rd": "에 도메니까?",
-      "lemmas": [
-        [
-          "domenica",
-          "domenica",
-          ""
-        ]
-      ]
-    },
-    {
-      "num": 8,
-      "speaker": "B",
-      "it": "Domenica niente. La domenica si riposa.",
-      "ko": "일요일은 없어. 일요일은 쉬는 날이야.",
-      "emotion": "cheerful",
-      "tags": [],
-      "new": [],
-      "note": "la domenica = 일요일마다(domenica만 여성). 요일은 소문자로 쓴다.",
-      "rd": "도메니까 니엔떼. 라 도메니까 씨 리뽀자.",
-      "lemmas": [
-        [
-          "domenica",
-          "domenica",
-          ""
-        ],
-        [
-          "domenica",
-          "domenica",
-          ""
-        ],
-        [
-          "riposa",
-          "riposare",
-          ""
-        ]
-      ]
-    },
-    {
-      "num": 9,
-      "speaker": "A",
-      "it": "Va bene. E oggi che giorno è?",
-      "ko": "알았어. 오늘은 무슨 요일이야?",
-      "emotion": "neutral",
-      "tags": [],
-      "new": [],
-      "note": "Che giorno è oggi? = 오늘 무슨 요일이야?",
-      "rd": "바 베네. 에 오찌 께 조르노 에?",
-      "lemmas": [
-        [
-          "va",
-          "andare",
-          ""
-        ],
-        [
-          "bene",
-          "bene",
-          ""
-        ],
-        [
-          "oggi",
-          "oggi",
-          ""
-        ],
-        [
-          "giorno",
-          "giorno",
-          ""
-        ],
-        [
-          "è",
-          "essere",
-          ""
-        ]
-      ]
-    },
-    {
-      "num": 10,
-      "speaker": "B",
-      "it": "Oggi è giovedì. Tocca all'umido.",
-      "ko": "오늘은 목요일. 음식물 차례야.",
-      "emotion": "neutral",
-      "tags": [],
-      "new": [],
-      "note": "tocca a… = ~ 차례다.",
-      "rd": "오찌 에 조베디. 또까 알루미도.",
-      "lemmas": [
-        [
-          "oggi",
-          "oggi",
-          ""
-        ],
-        [
-          "è",
-          "essere",
-          ""
-        ],
-        [
-          "giovedì",
-          "giovedì",
-          ""
-        ],
-        [
-          "tocca",
-          "toccare",
-          ""
-        ],
-        [
-          "umido",
-          "umido",
-          ""
-        ]
-      ]
-    },
-    {
-      "num": 11,
-      "speaker": "A",
-      "it": "E chi lo porta giù? Facciamo i turni?",
-      "ko": "그럼 누가 들고 내려가? 당번 정할까?",
-      "emotion": "neutral",
-      "tags": [],
-      "new": [],
-      "note": "i turni = 당번. portare giù = 들고 내려가다.",
-      "rd": "에 끼 로 뽀르따 주? 파챠모 이 뚜르니?",
-      "lemmas": [
-        [
-          "porta",
-          "portare",
-          ""
-        ],
-        [
-          "giù",
-          "giù",
-          ""
-        ],
-        [
-          "facciamo",
-          "fare",
-          ""
-        ],
-        [
-          "turni",
-          "turno",
-          ""
-        ]
-      ]
-    },
-    {
-      "num": 12,
-      "speaker": "B",
-      "it": "Certo, ho già fatto tutto io. Da lunedì a sabato tocca a te.",
-      "ko": "그럼, 내가 벌써 다 짰어. 월요일부터 토요일까지는 네 차례야.",
-      "emotion": "cheerful",
-      "tags": [],
-      "new": [],
-      "note": "da lunedì a sabato = 월요일부터 토요일까지. tocca a te = 네 차례야.",
-      "rd": "체르또, 오 쟈 파또 뚜또 이오. 다 루네디 아 싸바또 또까 아 떼.",
-      "lemmas": [
-        [
-          "certo",
-          "certo",
-          ""
-        ],
-        [
-          "ho",
-          "avere",
-          ""
-        ],
-        [
-          "già",
-          "già",
-          ""
-        ],
-        [
-          "fatto",
-          "fare",
-          ""
-        ],
-        [
-          "lunedì",
-          "lunedì",
-          ""
-        ],
-        [
-          "sabato",
-          "sabato",
-          ""
-        ],
-        [
-          "tocca",
-          "toccare",
-          ""
-        ]
-      ]
-    },
-    {
-      "num": 13,
-      "speaker": "A",
-      "it": "Sei giorni a me?! E tu?",
-      "ko": "엿새가 나라고?! 그럼 너는?",
-      "emotion": "annoyed",
-      "tags": [],
-      "new": [],
-      "note": "sei giorni = 6일.",
-      "rd": "쎄이 조르니 아 메?! 에 뚜?",
-      "lemmas": [
-        [
-          "giorni",
-          "giorno",
-          ""
-        ]
-      ]
-    },
-    {
-      "num": 14,
-      "speaker": "B",
-      "it": "Io faccio la domenica.",
-      "ko": "나는 일요일 담당.",
-      "emotion": "teasing",
-      "tags": [],
-      "new": [],
-      "note": "일요일에는 수거가 없다.",
-      "rd": "이오 파쵸 라 도메니까.",
-      "lemmas": [
-        [
-          "faccio",
-          "fare",
-          ""
-        ],
-        [
-          "domenica",
-          "domenica",
-          ""
-        ]
-      ]
-    }
-  ],
-  "twist_type": "reveal"
+  {
+   "num": 2,
+   "speaker": "B",
+   "it": "Il martedì. Guarda il calendario: lunedì l'umido, martedì la plastica.",
+   "ko": "화요일마다. 달력 봐. 월요일은 음식물, 화요일은 플라스틱.",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "note": "lunedì 월 · martedì 화. il martedì = 매주 화요일. l'umido = 음식물 쓰레기.",
+   "rd": "일 마르떼디. 구아르다 일 깔렌다리오: 루네디 루미도, 마르떼디 라 플라스띠까.",
+   "lemmas": [
+    [
+     "martedì",
+     "martedì",
+     ""
+    ],
+    [
+     "guarda",
+     "guardare",
+     ""
+    ],
+    [
+     "calendario",
+     "calendario",
+     ""
+    ],
+    [
+     "lunedì",
+     "lunedì",
+     ""
+    ],
+    [
+     "umido",
+     "umido",
+     ""
+    ],
+    [
+     "martedì",
+     "martedì",
+     ""
+    ],
+    [
+     "plastica",
+     "plastica",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "it": "E mercoledì?",
+   "ko": "수요일은?",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "note": "mercoledì = 수요일.",
+   "rd": "에 메르꼴레디?",
+   "lemmas": [
+    [
+     "mercoledì",
+     "mercoledì",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "it": "Mercoledì la carta. Giovedì di nuovo l'umido.",
+   "ko": "수요일은 종이. 목요일은 또 음식물.",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "note": "giovedì = 목요일. di nuovo = 다시.",
+   "rd": "메르꼴레디 라 까르따. 조베디 디 누오보 루미도.",
+   "lemmas": [
+    [
+     "mercoledì",
+     "mercoledì",
+     ""
+    ],
+    [
+     "carta",
+     "carta",
+     ""
+    ],
+    [
+     "giovedì",
+     "giovedì",
+     ""
+    ],
+    [
+     "nuovo",
+     "nuovo",
+     ""
+    ],
+    [
+     "umido",
+     "umido",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "it": "Che complicato! E venerdì?",
+   "ko": "복잡하다! 금요일은?",
+   "emotion": "flustered",
+   "tags": [],
+   "new": [],
+   "note": "venerdì = 금요일.",
+   "rd": "께 꼼플리까또! 에 베네르디?",
+   "lemmas": [
+    [
+     "complicato",
+     "complicato",
+     ""
+    ],
+    [
+     "venerdì",
+     "venerdì",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "it": "Venerdì il vetro. Sabato tutto il resto.",
+   "ko": "금요일은 유리. 토요일은 나머지 전부.",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "note": "sabato = 토요일. il vetro = 유리. 나머지 일반 쓰레기는 달력에 보통 l'indifferenziato 또는 il secco라고 적혀 있다.",
+   "rd": "베네르디 일 베트로. 싸바또 뚜또 일 레스또.",
+   "lemmas": [
+    [
+     "venerdì",
+     "venerdì",
+     ""
+    ],
+    [
+     "vetro",
+     "vetro",
+     ""
+    ],
+    [
+     "sabato",
+     "sabato",
+     ""
+    ],
+    [
+     "resto",
+     "resto",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "it": "E domenica?",
+   "ko": "일요일은?",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "note": "domenica = 일요일.",
+   "rd": "에 도메니까?",
+   "lemmas": [
+    [
+     "domenica",
+     "domenica",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "it": "Domenica niente. La domenica si riposa.",
+   "ko": "일요일은 없어. 일요일은 쉬는 날이야.",
+   "emotion": "cheerful",
+   "tags": [],
+   "new": [],
+   "note": "la domenica = 일요일마다(domenica만 여성). 요일은 소문자로 쓴다.",
+   "rd": "도메니까 니엔떼. 라 도메니까 씨 리뽀자.",
+   "lemmas": [
+    [
+     "domenica",
+     "domenica",
+     ""
+    ],
+    [
+     "domenica",
+     "domenica",
+     ""
+    ],
+    [
+     "riposa",
+     "riposare",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "it": "Va bene. E oggi che giorno è?",
+   "ko": "알았어. 오늘은 무슨 요일이야?",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "note": "Che giorno è oggi? = 오늘 무슨 요일이야?",
+   "rd": "바 베네. 에 오찌 께 조르노 에?",
+   "lemmas": [
+    [
+     "va",
+     "andare",
+     ""
+    ],
+    [
+     "bene",
+     "bene",
+     ""
+    ],
+    [
+     "oggi",
+     "oggi",
+     ""
+    ],
+    [
+     "giorno",
+     "giorno",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "it": "Oggi è giovedì. Tocca all'umido.",
+   "ko": "오늘은 목요일. 음식물 차례야.",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "note": "tocca a… = ~ 차례다.",
+   "rd": "오찌 에 조베디. 또까 알루미도.",
+   "lemmas": [
+    [
+     "oggi",
+     "oggi",
+     ""
+    ],
+    [
+     "è",
+     "essere",
+     ""
+    ],
+    [
+     "giovedì",
+     "giovedì",
+     ""
+    ],
+    [
+     "tocca",
+     "toccare",
+     ""
+    ],
+    [
+     "umido",
+     "umido",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "it": "E chi lo porta giù? Facciamo i turni?",
+   "ko": "그럼 누가 들고 내려가? 당번 정할까?",
+   "emotion": "neutral",
+   "tags": [],
+   "new": [],
+   "note": "i turni = 당번. portare giù = 들고 내려가다.",
+   "rd": "에 끼 로 뽀르따 주? 파챠모 이 뚜르니?",
+   "lemmas": [
+    [
+     "porta",
+     "portare",
+     ""
+    ],
+    [
+     "giù",
+     "giù",
+     ""
+    ],
+    [
+     "facciamo",
+     "fare",
+     ""
+    ],
+    [
+     "turni",
+     "turno",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "it": "Certo, ho già fatto tutto io. Da lunedì a sabato tocca a te.",
+   "ko": "그럼, 내가 벌써 다 짰어. 월요일부터 토요일까지는 네 차례야.",
+   "emotion": "cheerful",
+   "tags": [],
+   "new": [],
+   "note": "da lunedì a sabato = 월요일부터 토요일까지. tocca a te = 네 차례야.",
+   "rd": "체르또, 오 쟈 파또 뚜또 이오. 다 루네디 아 싸바또 또까 아 떼.",
+   "lemmas": [
+    [
+     "certo",
+     "certo",
+     ""
+    ],
+    [
+     "ho",
+     "avere",
+     ""
+    ],
+    [
+     "già",
+     "già",
+     ""
+    ],
+    [
+     "fatto",
+     "fare",
+     ""
+    ],
+    [
+     "lunedì",
+     "lunedì",
+     ""
+    ],
+    [
+     "sabato",
+     "sabato",
+     ""
+    ],
+    [
+     "tocca",
+     "toccare",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "it": "Sei giorni a me?! E tu?",
+   "ko": "엿새가 나라고?! 그럼 너는?",
+   "emotion": "annoyed",
+   "tags": [],
+   "new": [],
+   "note": "sei giorni = 6일.",
+   "rd": "쎄이 조르니 아 메?! 에 뚜?",
+   "lemmas": [
+    [
+     "giorni",
+     "giorno",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "it": "Io faccio la domenica.",
+   "ko": "나는 일요일 담당.",
+   "emotion": "teasing",
+   "tags": [],
+   "new": [],
+   "note": "일요일에는 수거가 없다.",
+   "rd": "이오 파쵸 라 도메니까.",
+   "lemmas": [
+    [
+     "faccio",
+     "fare",
+     ""
+    ],
+    [
+     "domenica",
+     "domenica",
+     ""
+    ]
+   ]
+  }
+ ],
+ "twist_type": "reveal"
 }
