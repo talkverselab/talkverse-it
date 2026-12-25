@@ -118,9 +118,17 @@ class ItalianUniverseApp extends StatelessWidget {
             child: Builder(builder: (c) => avoidDisplayFeatures(c, child ?? const SizedBox.shrink())), // 듀오 좌우 시스템 여백·경첩 비키기(core/platform.dart, 외부 리뷰 12-13)
           );
         },
-        // 처음 켰으면 화면 언어부터 고른다(고르면 앱이 그 언어로 다시 그려져 본 화면으로 간다)
-        home: !UiLang.chosen ? UiLangSelectScreen(onDone: () {}) : (syncFirst ? const SyncScreen(next: MainScreen()) : const MainScreen()),
+        // 첫 실행 순서 = 그림 내려받기 → 화면 언어 → 홈(전 언어앱 공통, 12-25). 언어를 고르면 앱이 그 언어로 다시 그려져 홈으로 간다.
+        home: syncFirst && !SyncScreen.passed ? const SyncScreen(next: FirstLang()) : const FirstLang(),
       ),
     );
   }
+}
+
+/// 처음 켰을 때 한 번 화면 언어를 고르게 하고 홈으로. 이미 고른 사람은 바로 홈.
+class FirstLang extends StatelessWidget {
+  const FirstLang({super.key});
+
+  @override
+  Widget build(BuildContext context) => UiLang.chosen ? const MainScreen() : UiLangSelectScreen(onDone: () {});
 }

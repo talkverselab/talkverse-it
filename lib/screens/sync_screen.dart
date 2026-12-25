@@ -9,6 +9,10 @@ import '../widgets/it_decor.dart';
 /// 「나중에」 = 앱을 먼저 열고 뒤에서 계속 받는다(일본어앱 sync_screen 을 옮김, 2026-11-04).
 class SyncScreen extends StatefulWidget {
   final Widget next;
+
+  /// 한 번 지나갔으면 다시 보이지 않는다 — 화면 언어를 고르면 앱 전체가 새로 그려져 이 화면이 또 나온다.
+  static bool passed = false;
+
   const SyncScreen({super.key, required this.next});
 
   @override
@@ -36,7 +40,9 @@ class _SyncScreenState extends State<SyncScreen> {
   }
 
   void _go() {
+    if (_left) return;
     _left = true;
+    SyncScreen.passed = true;
     Navigator.of(context).pushReplacement(PageRouteBuilder(
       pageBuilder: (_, _, _) => widget.next,
       transitionsBuilder: (_, a, _, child) => FadeTransition(opacity: a, child: child),

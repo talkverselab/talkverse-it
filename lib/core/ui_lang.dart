@@ -70,6 +70,10 @@ class UiLang {
     if (c != null && langs.any((l) => l.$1 == c)) {
       code = c;
       await _load();
+    } else {
+      // 아직 고르기 전 — 먼저 나오는 내려받기 화면이 읽히게 기기 언어로 보인다(고른 것으로 치지 않는다)
+      code = guess();
+      await _load();
     }
     notifier.value++;
   }
@@ -106,7 +110,7 @@ class UiLang {
       if (!f.existsSync()) f = await _contentFile('en'); // 전에 대신 받아 둔 영어
       if (f.existsSync()) _c = Map<String, String>.from(json.decode(await f.readAsString()) as Map);
     } catch (_) {}
-    if (!fetch) return;
+    if (!fetch || !chosen) return; // 고르기 전에는 뜻풀이를 받지 않는다
     // 방금 고른 언어의 뜻풀이가 기기에 아직 없으면 받고 나서 넘어간다(안 그러면 첫 화면이 한국어로 남는다)
     if (wait && _c.isEmpty) {
       await _fetchContent(code);

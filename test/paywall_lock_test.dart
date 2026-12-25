@@ -39,7 +39,11 @@ void main() {
     expect(Entitlement.stageOpen('2'), isFalse);
     expect(Entitlement.stageOpen('5'), isFalse);
     final svc = DialogueService.instance;
-    int open(List<String> rs) => [for (final r in rs) ...svc.list(region: r)].where(Entitlement.dialogueOpen).length;
+    // 필수 회화(series) 10편은 모두 무료라 따로 센다
+    int open(List<String> rs) => [for (final r in rs) ...svc.list(region: r)].where((d) => d.series == null && Entitlement.dialogueOpen(d)).length;
+    final tv = svc.seriesList('토크버스 필수 회화');
+    expect(tv.length, 10);
+    expect(tv.every(Entitlement.dialogueOpen), isTrue);
     expect(open(['R0', 'R1']), 33); // L1 = 레벨 0·1, 66편(옛 26 + 새 40)의 절반
     expect(open(['R2']), 5);
     expect(open(['R3']), 5);
