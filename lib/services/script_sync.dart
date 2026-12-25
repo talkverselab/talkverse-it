@@ -32,14 +32,14 @@ class ScriptSync {
 
   static const root = 'https://auth.talkverse.uk/art/script/it';
   static const _kBaseline = 'assets/data/script_rev.json';
-  static const startupWait = Duration(seconds: 4); // 15초 → 4초(외부 리뷰 12-13) — 못 끝내면 뒤에서 마저 받고 새 판은 다음 화면부터
+  static const startupWait = Duration(seconds: 3); // 15초 → 4초(외부 리뷰 12-13) → 3초(12-25) — 못 끝내면 뒤에서 마저 받고 목록을 다시 읽는다
 
   Directory? _testDir;
   Map<String, dynamic>? _testBaseline;
   Future<String?> Function(String url)? _fetch;
 
   Directory? _dir;
-  bool _ready = false;
+  Future<void>? _ready;
   int baseRev = 0;
   Map<String, String> _base = {};
 
@@ -58,10 +58,10 @@ class ScriptSync {
   /// 앱 안에 없는 새 파일(새 회화 편).
   Iterable<String> get added => _over.keys.where((p) => !_base.containsKey(p));
 
-  /// 기기 상태만 읽는다(네트워크 없음). 여러 번 불러도 한 번만.
-  Future<void> init() async {
-    if (_ready) return;
-    _ready = true;
+  /// 기기 상태만 읽는다(네트워크 없음). 여러 번 불러도 한 번만 — 읽는 중에 또 부르면 같이 기다린다(시작 일이 나란히 돈다).
+  Future<void> init() => _ready ??= _init();
+
+  Future<void> _init() async {
     try {
       final b = _testBaseline ?? json.decode(utf8.decode((await rootBundle.load(assetPath(_kBaseline))).buffer.asUint8List())) as Map<String, dynamic>;
       baseRev = (b['rev'] as int?) ?? 0;
@@ -110,9 +110,14 @@ class ScriptSync {
   /// 서버 판을 확인하고 바뀐 파일을 받는다. 무엇이든 바뀌었으면 true(읽어 둔 원고를 다시 읽을 것).
   /// 동시에 두 번 불러도 한 번만 돈다(앱 시작 때 기다리는 호출 + 회화를 읽은 뒤의 호출).
   /// 이번 실행에서 서버 목록을 한 번 확인했으면 다시 묻지 않는다.
-  Future<bool> refresh() => _checked ? Future.value(false) : (_running ??= _refresh().whenComplete(() => _running = null));
+  Future<bool> refresh() => _checked ? Future.value(false) : (_running ??= _refresh().whenComplete(() {
+        _running = null;
+        _client?.close(force: true);
+        _client = null;
+      }));
   bool _checked = false;
   Future<bool>? _running;
+  HttpClient? _client;
 
   Future<bool> _refresh() async {
     await init();
@@ -176,15 +181,14 @@ class ScriptSync {
   }
 
   Future<String?> _get(String url) async {
-    final client = HttpClient()..connectionTimeout = const Duration(seconds: 8);
-    try {
-      final req = await client.getUrl(Uri.parse(url));
-      req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-it/0.1');
-      final res = await req.close().timeout(const Duration(seconds: 12));
-      if (res.statusCode != 200) return null;
-      return await res.transform(utf8.decoder).join();
-    } finally {
-      client.close(force: true);
+    final client = _client ??= HttpClient()..connectionTimeout = const Duration(seconds: 8); // 파일마다 새로 연결하지 않는다
+    final req = await client.getUrl(Uri.parse(url));
+    req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-it/0.1');
+    final res = await req.close().timeout(const Duration(seconds: 12));
+    if (res.statusCode != 200) {
+      await res.drain<void>();
+      return null;
     }
+    return await res.transform(utf8.decoder).join().timeout(const Duration(seconds: 20));
   }
 }

@@ -82,4 +82,14 @@ void main() {
     final s = ScriptSync.forTest(dir: dir, fetch: (u) async => json.encode({'rev': 2, 'files': {a: 'x'}}), baseline: base(2));
     expect(await s.refresh(), isFalse);
   });
+
+  test('읽는 중에 또 불러도 기기에 받아 둔 판을 놓치지 않는다', () async {
+    File('${dir.path}/files/$a')
+      ..createSync(recursive: true)
+      ..writeAsStringSync(newA);
+    File('${dir.path}/state.json').writeAsStringSync(json.encode({'rev': 3, 'files': {a: sha(newA)}, 'removed': []}));
+    final s = ScriptSync.forTest(dir: dir, fetch: (_) async => null, baseline: base(2));
+    final got = await Future.wait([s.load(a), s.load(a)]);
+    expect(got, [newA, newA]);
+  });
 }

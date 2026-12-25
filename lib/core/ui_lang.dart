@@ -95,15 +95,21 @@ class UiLang {
   }
 
   /// 서버 원고가 바뀐 뒤 묶음을 다시 읽는다.
-  static Future<void> reload() => _load();
+  static Future<void> reload() => _load(keep: true);
 
-  static Future<void> _load({bool fetch = true, bool wait = false}) async {
-    _s = const {};
-    _c = const {};
+  static Future<void> _load({bool fetch = true, bool wait = false, bool keep = false}) async {
+    final want = code;
+    if (!keep) {
+      _s = const {};
+      _c = const {};
+    }
     _contentRev++;
     if (code == 'ko') return;
     try {
-      _s = parse(await ScriptSync.instance.load('i18n/$code.json'));
+      final s = parse(await ScriptSync.instance.load('i18n/$want.json'));
+      if (want != code) return; // 읽는 사이에 다른 언어를 골랐다
+      _s = s;
+      if (keep) _contentRev++;
     } catch (_) {/* 묶음이 없으면 한국어 그대로 */}
     try {
       var f = await _contentFile(code);
