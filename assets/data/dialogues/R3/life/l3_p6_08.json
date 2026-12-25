@@ -10,7 +10,7 @@
  "scene": "파티에서 와인을 쏟은 가죽 재킷을 세탁소에 맡긴다",
  "speakers": {
   "A": "{name}",
-  "B": "Signora della lavanderia"
+  "B": "Teresa"
  },
  "register": "formal",
  "flags": [],

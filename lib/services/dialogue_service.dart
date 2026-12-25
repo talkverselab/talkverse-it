@@ -129,6 +129,8 @@ class Dialogue {
     // 새 회화(섀도잉 편)의 장면 인물
     'Davide', 'Matteo', 'Paolo', 'Sandro', 'Signor Aldo', 'Signor Bruno', 'Signor Piero', 'Signor Franco', 'Direttore Bassi', 'Dottor Ferri',
     'Cameriere', 'Venditore', 'Commesso', 'Tassista', 'Signore', 'Il signore del banco',
+    // 역할로만 적혀 있던 조연에게 지은 이름(12-25)
+    'Giovanni', 'Salvatore', 'Simone', 'Stefano', 'Lorenzo', 'Vincenzo', 'Fabio', 'Antonio', 'Roberto', 'Giuseppe', 'Riccardo', 'Maurizio',
   };
 
   factory Dialogue.fromJson(Map<String, dynamic> j) {
@@ -182,6 +184,7 @@ class Dialogue {
     'Signor Piero': '피에로 씨', 'Signora Moretti': '모레티 부인', 'Signora Neri': '네리 부인', 'Signora Galli': '갈리 부인',
     'Signora Conti': '콘티 부인', 'Signora Rinaldi': '리날디 부인', 'Signora Rita': '리타 아주머니', 'Signora Bruna': '브루나 아주머니',
     'Nonna Rosa': '로사 할머니', 'Nonno Bruno': '브루노 할아버지', 'Dottor Bruni': '브루니 선생님', 'Dottor Ferri': '페리 선생님',
+    'Silvia': '실비아', 'Giovanni': '조반니', 'Martina': '마르티나', 'Salvatore': '살바토레', 'Simone': '시모네', 'Stefano': '스테파노', 'Francesca': '프란체스카', 'Lorenzo': '로렌초', 'Vincenzo': '빈첸초', 'Fabio': '파비오', 'Antonio': '안토니오', 'Federica': '페데리카', 'Roberto': '로베르토', 'Valentina': '발렌티나', 'Giuseppe': '주세페', 'Riccardo': '리카르도', 'Teresa': '테레사', 'Maurizio': '마우리치오',
     'Dottoressa Ferri': '페리 선생님', 'Direttore Bassi': '바씨 부장님', 'Professoressa Conti': '콘티 교수님',
   };
 

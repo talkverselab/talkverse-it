@@ -10,7 +10,7 @@
  "scene": "아침 시장 생선 가게. 내가 값을 깎아 보려 한다.",
  "speakers": {
   "A": "{name}",
-  "B": "Venditore"
+  "B": "Vincenzo"
  },
  "register": "formal",
  "flags": [],

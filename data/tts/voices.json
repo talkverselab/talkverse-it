@@ -122,7 +122,7 @@
    "ko": "영어"
   }
  },
- "cast": {
+ "cast": {"Silvia": "woman_m", "Giovanni": "man_m", "Martina": "chiara", "Salvatore": "man_m", "Simone": "luca", "Stefano": "marco", "Francesca": "chiara", "Lorenzo": "luca", "Vincenzo": "man_m", "Fabio": "marco", "Antonio": "man_m", "Federica": "chiara", "Roberto": "marco", "Valentina": "chiara", "Giuseppe": "man_m", "Riccardo": "marco", "Teresa": "woman_m", "Maurizio": "man_m", 
   "Giulia": "giulia",
   "Chiara": "chiara",
   "Marco": "marco",

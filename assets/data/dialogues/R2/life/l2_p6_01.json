@@ -10,7 +10,7 @@
  "scene": "시내 신발 가게. 내가 마음에 드는 신발을 신어 본다.",
  "speakers": {
   "A": "{name}",
-  "B": "Commessa"
+  "B": "Francesca"
  },
  "register": "formal",
  "flags": [],

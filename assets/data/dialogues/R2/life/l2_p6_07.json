@@ -10,7 +10,7 @@
  "scene": "시골 마을의 작은 식당, 저녁에 혼자 들어가 마당 자리를 부탁한다.",
  "speakers": {
   "A": "{name}",
-  "B": "La cameriera"
+  "B": "Federica"
  },
  "register": "formal",
  "flags": [],

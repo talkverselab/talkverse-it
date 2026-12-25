@@ -10,7 +10,7 @@
  "scene": "동네 트라토리아. 혼자 저녁을 먹으러 온 나를 웨이터가 맞는다.",
  "speakers": {
   "A": "{name}",
-  "B": "Cameriere"
+  "B": "Roberto"
  },
  "register": "formal",
  "flags": [],

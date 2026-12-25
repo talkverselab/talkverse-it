@@ -10,7 +10,7 @@
  "scene": "동네 식당에서 혼자 저녁을 먹으며 종업원에게 추천을 받는다.",
  "speakers": {
   "A": "{name}",
-  "B": "Cameriere"
+  "B": "Riccardo"
  },
  "register": "formal",
  "flags": [

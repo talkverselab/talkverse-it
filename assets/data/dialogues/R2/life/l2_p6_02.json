@@ -10,7 +10,7 @@
  "scene": "옷 가게 계산대. 내가 선물 받은 옷을 바꾸러 왔다.",
  "speakers": {
   "A": "{name}",
-  "B": "Commesso"
+  "B": "Lorenzo"
  },
  "register": "formal",
  "flags": [],

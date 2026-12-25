@@ -11,7 +11,7 @@
  "scene": "기차 시간이 다가오는데 길을 잃어 지나가던 아저씨에게 역을 묻는다.",
  "speakers": {
   "A": "{name}",
-  "B": "Signore"
+  "B": "Giovanni"
  },
  "register": "formal",
  "flags": [],
