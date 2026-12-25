@@ -1,5 +1,6 @@
 import 'screens/ui_lang_select_screen.dart';
 import 'services/dialogue_audio.dart';
+import 'services/dialogue_service.dart';
 import 'core/content_ready.dart';
 import 'package:flutter/foundation.dart' show ValueListenable;
 import 'package:flutter/material.dart';
@@ -71,6 +72,7 @@ Future<void> embedInit({bool standalone = false}) async {
     Plan('all_life', 0, bundle: true),
   ]);
   CurriculumService.instance.ensureLoaded(); // 잠금 값(무료 단계·스텝)도 커리큘럼 JSON 에서 — 뒤에서 읽음
+  UiLang.contentTick.addListener(() => DialogueService.instance.ensureLoaded()); // 새 뜻풀이로 회화 목록을 다시 읽는다
   // 기다리지 않는다 — 시작 화면을 먼저 그리고, 시간이 걸리는 일은 뒤에서(12-25, 전에는 다 끝날 때까지 로고에 멈췄다)
   _startupWork().then((v) => _startup.value = v);
 }
@@ -133,7 +135,9 @@ class ItalianUniverseApp extends StatelessWidget {
     // 표시 언어가 바뀌면 key 가 바뀌어 앱 전체가 새로 그려진다 (홈으로 돌아감).
     return ValueListenableBuilder<int>(
       valueListenable: UiLang.notifier,
-      builder: (context, lang, _) => MaterialApp(
+      builder: (context, lang, _) => RedrawOn(
+        signal: UiLang.contentTick, // 뜻풀이가 늦게 와도 보던 화면(내려받기·회화)은 그대로 두고 글자만
+        child: MaterialApp(
         key: ValueKey('${UiLang.code}:$lang'),
         title: tr('이탈리아어유니버스'),
         debugShowCheckedModeBanner: false,
@@ -153,9 +157,46 @@ class ItalianUniverseApp extends StatelessWidget {
         home: startup == null
             ? _open(syncFirst)
             : ValueListenableBuilder<bool?>(valueListenable: startup!, builder: (_, sync, _) => sync == null ? const StartingScreen() : _open(sync)),
+        ),
       ),
     );
   }
+}
+
+/// [signal] 이 오르면 떠 있는 화면을 모두 다시 그린다. 상태·열린 화면은 그대로 둔다(일본어앱 78e33c0 과 같음, 2026-12-25).
+class RedrawOn extends StatefulWidget {
+  final Listenable signal;
+  final Widget child;
+  const RedrawOn({super.key, required this.signal, required this.child});
+  @override
+  State<RedrawOn> createState() => _RedrawOnState();
+}
+
+class _RedrawOnState extends State<RedrawOn> {
+  @override
+  void initState() {
+    super.initState();
+    widget.signal.addListener(_redraw);
+  }
+
+  @override
+  void dispose() {
+    widget.signal.removeListener(_redraw);
+    super.dispose();
+  }
+
+  void _redraw() {
+    if (!mounted) return;
+    void mark(Element e) {
+      e.markNeedsBuild();
+      e.visitChildren(mark);
+    }
+
+    (context as Element).visitChildren(mark);
+  }
+
+  @override
+  Widget build(BuildContext context) => widget.child;
 }
 
 /// 시작 일을 하는 동안 바로 보이는 첫 화면 — 배우는 언어 이름과 도는 표시만.

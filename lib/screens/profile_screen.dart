@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 
 import 'about_screen.dart';
 import 'login_screen.dart';
+import 'sync_screen.dart';
 
 import '../core/theme.dart';
 import '../widgets/achievement_desk.dart';
@@ -15,6 +16,7 @@ import '../data/account.dart';
 import '../data/entitlement.dart';
 import '../data/purchase.dart';
 import '../services/achievement_service.dart';
+import '../services/content_sync.dart';
 import '../services/ko_reading.dart';
 import '../services/learner_prefs.dart';
 
@@ -40,6 +42,13 @@ class ProfileSections extends StatelessWidget {
     if (context.mounted) {
       ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(tr('초기화 완료'))));
     }
+  }
+
+  static String _artLeft() {
+    final s = ContentSync.instance;
+    if (!s.listed) return tr('탭하면 받을 그림을 확인합니다');
+    final (n, mb) = s.estimate;
+    return n == 0 ? tr('그림을 모두 받았습니다.') : trf('남은 그림 {0}장 · 약 {1}MB', [n, mb]);
   }
 
   @override
@@ -73,9 +82,9 @@ class ProfileSections extends StatelessWidget {
         const SizedBox(height: 16),
         _SectionTitle(tr('설정')),
         const SizedBox(height: 8),
-        ValueListenableBuilder<bool>(
-          valueListenable: KoReadingPrefs.show,
-          builder: (context, on, _) => _SettingsGroup(items: [
+        ListenableBuilder(
+          listenable: Listenable.merge([KoReadingPrefs.show, ContentSync.instance.progress]),
+          builder: (context, _) => _SettingsGroup(items: [
             if (switchLanguage != null)
               _SettingItem(icon: Icons.swap_horiz, title: tr('다른 언어 배우기'), subtitle: tr('Talkverse 의 다른 언어로 이동'), onTap: switchLanguage!),
             _SettingItem(
@@ -86,8 +95,14 @@ class ProfileSections extends StatelessWidget {
             _SettingItem(
                 icon: Icons.record_voice_over_outlined,
                 title: tr('한글 독음 표시'),
-                subtitle: on ? tr('켜짐 — 탭하면 숨김') : tr('꺼짐 — 탭하면 표시'),
+                subtitle: KoReadingPrefs.show.value ? tr('켜짐 — 탭하면 숨김') : tr('꺼짐 — 탭하면 표시'),
                 onTap: () => KoReadingToggleAction.toggle(context)),
+            // 첫 화면에서 「나중에」를 골랐거나 받다 멈춘 그림을 이어 받는 곳(2026-12-25)
+            _SettingItem(
+                icon: Icons.download_outlined,
+                title: tr('그림 내려받기'),
+                subtitle: _artLeft(),
+                onTap: () => openFull(context, (_) => const SyncScreen())),
           ]),
         ),
         const SizedBox(height: 16),

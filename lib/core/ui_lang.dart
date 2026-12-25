@@ -94,28 +94,34 @@ class UiLang {
     notifier.value++;
   }
 
-  /// 서버 원고가 바뀐 뒤 묶음을 다시 읽는다.
-  static Future<void> reload() => _load(keep: true);
+  /// 뜻풀이·문구가 같은 언어로 새로 왔을 때 오른다 — 열린 화면은 두고 글자만 다시 그린다(embed.dart 의 RedrawOn).
+  static final ValueNotifier<int> contentTick = ValueNotifier<int>(0);
 
-  static Future<void> _load({bool fetch = true, bool wait = false, bool keep = false}) async {
+  /// 서버 원고가 바뀐 뒤 묶음을 다시 읽는다.
+  static Future<void> reload() async {
+    await _load();
+    contentTick.value++;
+  }
+
+  /// 다 읽은 뒤 한꺼번에 바꾼다 — 먼저 비우면 그사이 한국어가 비친다(uk 공지 12-25 ④).
+  static Future<void> _load({bool fetch = true, bool wait = false}) async {
     final want = code;
-    if (!keep) {
-      _s = const {};
-      _c = const {};
-    }
-    _contentRev++;
-    if (code == 'ko') return;
-    try {
-      final s = parse(await ScriptSync.instance.load('i18n/$want.json'));
+    var s = const <String, String>{}, c = const <String, String>{};
+    if (want != 'ko') {
+      try {
+        s = parse(await ScriptSync.instance.load('i18n/$want.json'));
+      } catch (_) {/* 묶음이 없으면 한국어 그대로 */}
+      try {
+        var f = await _contentFile(want);
+        if (!f.existsSync()) f = await _contentFile('en'); // 전에 대신 받아 둔 영어
+        if (f.existsSync()) c = Map<String, String>.from(json.decode(await f.readAsString()) as Map);
+      } catch (_) {}
       if (want != code) return; // 읽는 사이에 다른 언어를 골랐다
-      _s = s;
-      if (keep) _contentRev++;
-    } catch (_) {/* 묶음이 없으면 한국어 그대로 */}
-    try {
-      var f = await _contentFile(code);
-      if (!f.existsSync()) f = await _contentFile('en'); // 전에 대신 받아 둔 영어
-      if (f.existsSync()) _c = Map<String, String>.from(json.decode(await f.readAsString()) as Map);
-    } catch (_) {}
+    }
+    _s = s;
+    _c = c;
+    _contentRev++;
+    if (want == 'ko') return;
     if (!fetch || !chosen) return; // 고르기 전에는 뜻풀이를 받지 않는다
     // 방금 고른 언어의 뜻풀이가 기기에 아직 없으면 받고 나서 넘어간다(안 그러면 첫 화면이 한국어로 남는다)
     if (wait && _c.isEmpty) {
@@ -145,7 +151,7 @@ class UiLang {
           if (c == code && en.existsSync()) {
             _c = Map<String, String>.from(json.decode(await en.readAsString()) as Map);
             _contentRev++;
-            notifier.value++;
+            contentTick.value++;
           }
         }
         return;
@@ -157,7 +163,7 @@ class UiLang {
       if (tag != null) await p.setString(tagKey, tag);
       if (c == code) {
         await _load(fetch: false);
-        notifier.value++;
+        contentTick.value++;
       }
     } catch (_) {/* 없거나 끊기면 다음에 */}
   }
