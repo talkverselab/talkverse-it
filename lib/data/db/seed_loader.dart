@@ -22,7 +22,7 @@ class SeedLoader {
     final prefs = await Prefs.getInstance();
     final bundled = await bundledVersion();
     final stored = prefs.getInt(_kDbVersion) ?? 0; // 옛 키만 있던 설치 = 0 → 한 번 다시 채움
-    // 낱말표는 번호(`words`)가 따로다 — `db` 를 올리면 회화 턴과 함께 학습 기록까지 새로 시작되므로, 낱말만 바뀌면 낱말만 다시 채운다(12-26).
+    // 낱말표는 번호(`words`)가 따로다 — 낱말만 바뀌면 낱말만 다시 채운다(12-26).
     final words = await bundledVersion('words');
     if (stored != bundled || prefs.getInt(_kWordsVersion) != words) {
       await db.transaction(() async {
@@ -31,6 +31,7 @@ class SeedLoader {
       });
       await prefs.setInt(_kWordsVersion, words);
     }
+    await _moveSpeakKeys(prefs); // 턴 id 가 새로 매겨지기 전에
     if (stored == bundled) return;
 
     await db.delete(db.verbs).go();
@@ -142,11 +143,55 @@ class SeedLoader {
       }
     }
     if (batch.isNotEmpty) {
-      // 재시딩: 이전 버전 턴·진행 기록 제거 후 삽입 (turnId 재발급)
-      await db.delete(db.userProgress).go();
-      await db.delete(db.turns).go();
-      await db.batch((b) => b.insertAll(db.turns, batch));
+      // 다시 채우면 turnId 가 새로 매겨진다 → 학습 기록을 (단계·편·턴 번호)로 기억했다가 새 id 에 되붙인다(12-26 사용자 결정).
+      // 한 트랜잭션이라 중간에 앱이 꺼지면 처음 그대로 남는다.
+      await db.transaction(() async {
+        final saved = await _snapshotProgress();
+        await db.delete(db.userProgress).go();
+        await db.delete(db.turns).go();
+        await db.batch((b) => b.insertAll(db.turns, batch));
+        await _restoreProgress(saved);
+      });
     }
+  }
+
+  /// 말하기 최고 단계의 저장 이름 — 턴 id 가 아니라 (단계·편·턴 번호)라 자료를 다시 넣어도 그대로다.
+  static String speakKey(TurnRow t) => 'speak_best_${t.level}/${t.episodeId}/${t.num}';
+
+  /// 빌드 60 까지는 턴 id 로 적었다 → 지금 턴에 맞춰 새 이름으로 옮긴다. 옮길 것이 없으면 아무 일도 안 한다.
+  Future<void> _moveSpeakKeys(Prefs prefs) async {
+    final old = {
+      for (final k in prefs.getKeys())
+        if (k.startsWith('speak_best_'))
+          if (int.tryParse(k.substring('speak_best_'.length)) case final id?) id: k,
+    };
+    if (old.isEmpty) return;
+    final byId = {for (final t in await db.select(db.turns).get()) t.id: t};
+    for (final MapEntry(key: id, value: k) in old.entries) {
+      final best = prefs.getInt(k) ?? 0;
+      if (byId[id] case final t? when best > (prefs.getInt(speakKey(t)) ?? 0)) await prefs.setInt(speakKey(t), best);
+      await prefs.remove(k);
+    }
+  }
+
+  static (String, String?, int) _turnKey(TurnRow t) => (t.level, t.episodeId, t.num);
+
+  Future<Map<(String, String?, int), UserProgressRow>> _snapshotProgress() async {
+    final byId = {for (final t in await db.select(db.turns).get()) t.id: t};
+    return {
+      for (final p in await db.select(db.userProgress).get())
+        if (byId[p.turnId] case final t?) _turnKey(t): p,
+    };
+  }
+
+  /// 없어진 턴의 기록만 버린다.
+  Future<void> _restoreProgress(Map<(String, String?, int), UserProgressRow> saved) async {
+    if (saved.isEmpty) return;
+    final rows = [
+      for (final t in await db.select(db.turns).get())
+        if (saved[_turnKey(t)] case final p?) p.copyWith(turnId: t.id),
+    ];
+    await db.batch((b) => b.insertAll(db.userProgress, rows));
   }
 
   Future<int> turnCount() => db.turns.count().getSingle();

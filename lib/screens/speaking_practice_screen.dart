@@ -8,6 +8,7 @@ import '../core/prefs.dart';
 
 import '../core/theme.dart';
 import '../data/db/app_database.dart';
+import '../data/db/seed_loader.dart';
 import '../embed.dart';
 import '../services/ko_reading.dart';
 import '../services/speak_match.dart';
@@ -63,7 +64,7 @@ class _SpeakingPracticeScreenState extends State<SpeakingPracticeScreen> {
       final ep = turns.where((t) => t.level == meta.level && t.episodeId == meta.id).toList();
       if (ep.isEmpty) continue;
       final learned = ep.where((t) => learnedIds.contains(t.id)).length;
-      final passed3 = ep.where((t) => (prefs.getInt('speak_best_${t.id}') ?? 0) >= 3).length;
+      final passed3 = ep.where((t) => (prefs.getInt(SeedLoader.speakKey(t)) ?? 0) >= 3).length;
       items.add(_EpItem(meta, ep.length, learned, passed3));
     }
     final anyLearned = items.any((e) => e.learned > 0);
@@ -330,7 +331,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
     final turn = _turns[_i];
     if (pass) {
       final prefs = await Prefs.getInstance();
-      final key = 'speak_best_${turn.id}';
+      final key = SeedLoader.speakKey(turn);
       if ((prefs.getInt(key) ?? 0) < widget.stage) {
         await prefs.setInt(key, widget.stage);
         await Achieve.touch();
