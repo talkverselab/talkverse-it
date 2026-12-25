@@ -370,6 +370,381 @@
      ]
     }
    }
+  },
+  "l2_p6_07": {
+   "meta": {
+    "title": "말고기는 처음이라"
+   },
+   "turns": {
+    "8": {
+     "old_it": "Cavallo?! No, grazie… povero animale!",
+     "emotion": "surprised",
+     "it": "Cavallo? Non l'ho mai mangiato... Stasera no, grazie.",
+     "rd": "까발로? 논 로 마이 만쟈또... 스따쎄라 노, 그라찌에.",
+     "ko": "말고기요? 한 번도 안 먹어 봤어요… 오늘은 괜찮아요.",
+     "note": "non l'ho mai mangiato = 한 번도 안 먹어 봤다",
+     "lemmas": [
+      [
+       "cavallo",
+       "cavallo",
+       ""
+      ],
+      [
+       "ho",
+       "avere",
+       ""
+      ],
+      [
+       "mai",
+       "mai",
+       ""
+      ],
+      [
+       "mangiato",
+       "mangiare",
+       ""
+      ],
+      [
+       "stasera",
+       "stasera",
+       ""
+      ]
+     ]
+    },
+    "12": {
+     "old_it": "Perfetto. E al cavallo dica buonanotte da parte mia!",
+     "emotion": "teasing",
+     "it": "Perfetto. E dopo cena niente sigaretta, promesso!",
+     "rd": "뻬르페또. 에 도뽀 체나 니엔떼 씨가레따, 쁘로메쏘!",
+     "ko": "좋아요. 그리고 저녁 먹고 담배도 안 피울게요, 약속해요!",
+     "note": "niente + 명사 = ~은 없이, ~ 안 하기. promesso = 약속해요",
+     "lemmas": [
+      [
+       "perfetto",
+       "perfetto",
+       ""
+      ],
+      [
+       "dopo",
+       "dopo",
+       ""
+      ],
+      [
+       "cena",
+       "cena",
+       ""
+      ],
+      [
+       "niente",
+       "niente",
+       ""
+      ],
+      [
+       "sigaretta",
+       "sigaretta",
+       ""
+      ],
+      [
+       "promesso",
+       "promettere",
+       ""
+      ]
+     ]
+    }
+   }
+  },
+  "r1_travel_a1": {
+   "meta": {
+    "title": "역 앞의 선글라스 낀 여자",
+    "scene": "로마에 처음 놀러 온 내가 역 앞에서 마중 나오기로 한 줄리아에게 전화한다. 줄리아는 안 보이고, 웬 선글라스 낀 여자가 자꾸 손을 흔든다"
+   },
+   "turns": {
+    "3": {
+     "old_it": "C'è una bella ragazza.",
+     "emotion": "shy",
+     "it": "C'è una ragazza con gli occhiali da sole.",
+     "rd": "체 우나 라가짜 꼰 리 오끼알리 다 쏠레.",
+     "ko": "선글라스 낀 여자가 있어.",
+     "note": "una ragazza = 젊은 여자(여). occhiali da sole = 선글라스",
+     "lemmas": [
+      [
+       "c'è",
+       "esserci",
+       ""
+      ],
+      [
+       "ragazza",
+       "ragazza",
+       ""
+      ],
+      [
+       "occhiali",
+       "occhiale",
+       ""
+      ],
+      [
+       "sole",
+       "sole",
+       ""
+      ]
+     ]
+    },
+    "5": {
+     "old_it": "Sì, la guardo un po'.",
+     "emotion": "flustered",
+     "it": "Sì, mi saluta.",
+     "rd": "씨, 미 쌀루따.",
+     "ko": "응, 나한테 인사하는데.",
+     "note": "mi saluta = 나에게 인사해",
+     "lemmas": [
+      [
+       "saluta",
+       "salutare",
+       ""
+      ]
+     ]
+    }
+   }
+  },
+  "r3_travel_a1": {
+   "meta": {
+    "title": "역 앞의 선글라스 낀 두 사람",
+    "scene": "R1 「역 앞의 선글라스 낀 여자」의 복수판. 이번엔 나와 루카가 같이 로마에 도착했고, 마중 나온 줄리아와 키아라가 안 보인다"
+   },
+   "turns": {
+    "3": {
+     "old_it": "Ma dove sono le due donne molto belle?",
+     "emotion": "shy",
+     "it": "Ma chi sono quelle due con gli occhiali da sole?",
+     "rd": "마 끼 쏘노 꿸레 두에 꼰 리 오끼알리 다 쏠레?",
+     "ko": "그런데 선글라스 낀 저 두 사람은 누구야?",
+     "note": "quelle due = 저 두 사람(여)",
+     "lemmas": [
+      [
+       "sono",
+       "essere",
+       ""
+      ],
+      [
+       "quelle",
+       "quello",
+       ""
+      ],
+      [
+       "due",
+       "due",
+       ""
+      ],
+      [
+       "occhiali",
+       "occhiale",
+       ""
+      ],
+      [
+       "sole",
+       "sole",
+       ""
+      ]
+     ]
+    },
+    "8": {
+     "old_it": "Sì, siamo noi le belle!",
+     "emotion": "teasing",
+     "it": "Sì, siamo noi le due con gli occhiali!",
+     "rd": "씨, 씨아모 노이 레 두에 꼰 리 오끼알리!",
+     "ko": "응, 선글라스 낀 두 사람이 바로 우리야!",
+     "note": "siamo = 우리이다",
+     "lemmas": [
+      [
+       "siamo",
+       "essere",
+       ""
+      ],
+      [
+       "due",
+       "due",
+       ""
+      ],
+      [
+       "occhiali",
+       "occhiale",
+       ""
+      ]
+     ]
+    }
+   }
+  },
+  "r3_friends_a3": {
+   "meta": {},
+   "turns": {
+    "6": {
+     "old_it": "Sono belle le ragazze?",
+     "emotion": "surprised",
+     "it": "Sono simpatiche le ragazze?",
+     "rd": "쏘노 씸빠띠께 레 라가쩨?",
+     "ko": "여자애들 성격 좋아?",
+     "note": "simpatiche = 성격 좋은(여 복수)",
+     "lemmas": [
+      [
+       "sono",
+       "essere",
+       ""
+      ],
+      [
+       "simpatiche",
+       "simpatico",
+       ""
+      ],
+      [
+       "ragazze",
+       "ragazza",
+       ""
+      ]
+     ]
+    }
+   }
+  },
+  "l3_p1_07": {
+   "meta": {
+    "scene": "이사 온 지 일주일, 오후 세 시에 아래층 바에 처음 들어가 바리스타 마르코와 인사한다"
+   },
+   "turns": {
+    "5": {
+     "old_it": "Alle undici? Qui il cappuccino si beve la mattina.",
+     "emotion": "teasing",
+     "it": "Alle tre? Qui il cappuccino si beve la mattina.",
+     "rd": "알레 뜨레? 뀌 일 까푸치노 씨 베베 라 마띠나.",
+     "ko": "세 시에? 여기선 카푸치노는 아침에 마셔.",
+     "note": "si beve = 마신다(일반). 이탈리아 사람은 카푸치노를 보통 아침에 마신다. 오후에 시켜도 실례는 아니다.",
+     "lemmas": [
+      [
+       "tre",
+       "tre",
+       ""
+      ],
+      [
+       "cappuccino",
+       "cappuccino",
+       ""
+      ],
+      [
+       "beve",
+       "bere",
+       ""
+      ],
+      [
+       "mattina",
+       "mattina",
+       ""
+      ]
+     ]
+    }
+   }
+  },
+  "r5_culture_b1": {
+   "meta": {},
+   "turns": {
+    "9": {
+     "old_it": "Cosa?! Hai portato solo una? È un casino!",
+     "emotion": "shout",
+     "it": "Cosa?! Ne hai portata solo una? È un disastro!",
+     "rd": "꼬자?! 네 아이 뽀르따따 쏠로 우나? 에 운 디자스뜨로!",
+     "ko": "뭐?! 하나만 가져왔어? 큰일 났네!",
+     "note": "un disastro = 큰일, 엉망",
+     "lemmas": [
+      [
+       "hai",
+       "avere",
+       ""
+      ],
+      [
+       "portata",
+       "portare",
+       ""
+      ],
+      [
+       "solo",
+       "solo",
+       ""
+      ],
+      [
+       "è",
+       "essere",
+       ""
+      ],
+      [
+       "disastro",
+       "disastro",
+       ""
+      ]
+     ]
+    }
+   }
+  },
+  "r5_work_b1": {
+   "meta": {},
+   "turns": {
+    "5": {
+     "old_it": "I soldi fanno sempre casino, vero?",
+     "emotion": "tsukkomi",
+     "it": "I soldi sono sempre un problema, vero?",
+     "rd": "이 쏠디 쏘노 쎔프레 운 프로블레마, 베로?",
+     "ko": "돈은 늘 문제야, 그치?",
+     "note": "problema = 문제(-a 로 끝나지만 남성)",
+     "lemmas": [
+      [
+       "soldi",
+       "soldi",
+       ""
+      ],
+      [
+       "sono",
+       "essere",
+       ""
+      ],
+      [
+       "sempre",
+       "sempre",
+       ""
+      ],
+      [
+       "problema",
+       "problema",
+       ""
+      ],
+      [
+       "vero",
+       "vero",
+       ""
+      ]
+     ]
+    },
+    "13": {
+     "old_it": "Oddio, e i clienti? Che casino qui.",
+     "emotion": null,
+     "it": "Oddio, e i clienti? Che confusione qui.",
+     "rd": "오디오, 에 이 끌리엔띠? 께 꼰푸지오네 뀌.",
+     "ko": "어머, 손님들은요? 여기 정신이 하나도 없네요.",
+     "note": "confusione = 혼란, 어수선함",
+     "lemmas": [
+      [
+       "oddio",
+       "oddio",
+       ""
+      ],
+      [
+       "clienti",
+       "cliente",
+       ""
+      ],
+      [
+       "confusione",
+       "confusione",
+       ""
+      ]
+     ]
+    }
+   }
   }
  },
  "tr": {
@@ -392,7 +767,41 @@
    "레몬? 왜?": "Die Zitrone? Warum?",
    "미안. 말하지 마. 레몬만 그릴게.": "Sorry. Redet nicht. Ich zeichne nur die Zitronen.",
    "봐, 레몬 그릴게. 미안!": "Schau, ich zeichne die Zitrone. Sorry!",
-   "이건 재밌어! 젊은 군인 이야기야.": "Der hier ist schön! Er handelt von einem jungen Soldaten."
+   "이건 재밌어! 젊은 군인 이야기야.": "Der hier ist schön! Er handelt von einem jungen Soldaten.",
+   "R1 「역 앞의 선글라스 낀 여자」의 복수판. 이번엔 나와 루카가 같이 로마에 도착했고, 마중 나온 줄리아와 키아라가 안 보인다": "Die Mehrzahl-Version von R1 „Die Frau mit Sonnenbrille vor dem Bahnhof“. Diesmal kommen Luca und ich zusammen in Rom an, und Giulia und Chiara, die uns abholen wollten, sind nirgends zu sehen",
+   "brutto fallo = 심한 반칙. idiota = 바보. 거친 말이라 친한 사이에서만 쓴다.": "brutto fallo = böses Foul. idiota = Idiot. Derber Ausdruck, nur unter engen Freunden.",
+   "casino = 난리, 소란. 거친 말이라 친한 사이에서만 쓴다. 점잖은 말은 confusione.": "casino = Chaos, Radau. Derber Ausdruck, nur unter engen Freunden. Die höfliche Variante ist confusione.",
+   "confusione = 혼란, 어수선함": "confusione = Durcheinander, Trubel",
+   "fare schifo = 별로다, 구리다. 거친 말이라 친한 사이에서만 쓴다.": "fare schifo = mies sein, ätzend sein. Derber Ausdruck, nur unter engen Freunden.",
+   "maledetto = 망할, 저주받은. 거친 말이라 친한 사이에서만 쓴다.": "maledetto = verdammt, verflucht. Derber Ausdruck, nur unter engen Freunden.",
+   "meritare = ~받을 자격이 있다. cretino = 멍청한 놈. 거친 말이라 친한 사이에서만 쓴다.": "meritare = etwas verdienen. cretino = Trottel. Derber Ausdruck, nur unter engen Freunden.",
+   "mi saluta = 나에게 인사해": "mi saluta = sie/er grüßt mich",
+   "niente + 명사 = ~은 없이, ~ 안 하기. promesso = 약속해요": "niente + Nomen = kein/e ~, ohne ~. promesso = versprochen",
+   "non l'ho mai mangiato = 한 번도 안 먹어 봤다": "non l'ho mai mangiato = ich habe es noch nie gegessen",
+   "problema = 문제(-a 로 끝나지만 남성)": "problema = Problem (endet auf -a, ist aber maskulin)",
+   "quelle due = 저 두 사람(여)": "quelle due = die beiden da (feminin)",
+   "si beve = 마신다(일반). 이탈리아 사람은 카푸치노를 보통 아침에 마신다. 오후에 시켜도 실례는 아니다.": "si beve = man trinkt (allgemein). Italiener trinken Cappuccino meist morgens. Ihn nachmittags zu bestellen ist aber nicht unhöflich.",
+   "siamo = 우리이다": "siamo = wir sind",
+   "simpatiche = 성격 좋은(여 복수)": "simpatiche = nett, sympathisch (feminin Plural)",
+   "umano = 인간적인, 사람다운. cretino = 바보. 거친 말이라 친한 사이에서만 쓴다.": "umano = menschlich. cretino = Trottel. Derber Ausdruck, nur unter engen Freunden.",
+   "un disastro = 큰일, 엉망": "un disastro = eine Katastrophe, ein Desaster",
+   "una ragazza = 젊은 여자(여). occhiali da sole = 선글라스": "una ragazza = eine junge Frau (feminin). occhiali da sole = Sonnenbrille",
+   "그런데 선글라스 낀 저 두 사람은 누구야?": "Aber wer sind die beiden da mit den Sonnenbrillen?",
+   "돈은 늘 문제야, 그치?": "Geld ist immer ein Problem, oder?",
+   "로마에 처음 놀러 온 내가 역 앞에서 마중 나오기로 한 줄리아에게 전화한다. 줄리아는 안 보이고, 웬 선글라스 낀 여자가 자꾸 손을 흔든다": "Ich bin zum ersten Mal in Rom und rufe vor dem Bahnhof Giulia an, die mich abholen wollte. Giulia ist nicht zu sehen, aber eine Frau mit Sonnenbrille winkt mir ständig zu",
+   "말고기는 처음이라": "Zum ersten Mal Pferdefleisch",
+   "말고기요? 한 번도 안 먹어 봤어요… 오늘은 괜찮아요.": "Pferd? Das habe ich noch nie gegessen … Heute Abend nicht, danke.",
+   "뭐?! 하나만 가져왔어? 큰일 났네!": "Was?! Du hast nur eine mitgebracht? Das ist eine Katastrophe!",
+   "선글라스 낀 여자가 있어.": "Da ist eine Frau mit Sonnenbrille.",
+   "세 시에? 여기선 카푸치노는 아침에 마셔.": "Um drei? Hier trinkt man Cappuccino morgens.",
+   "어머, 손님들은요? 여기 정신이 하나도 없네요.": "Oje, und die Gäste? Was für ein Durcheinander hier.",
+   "여자애들 성격 좋아?": "Sind die Mädels nett?",
+   "역 앞의 선글라스 낀 두 사람": "Die zwei mit Sonnenbrille vor dem Bahnhof",
+   "역 앞의 선글라스 낀 여자": "Die Frau mit Sonnenbrille vor dem Bahnhof",
+   "응, 나한테 인사하는데.": "Ja, sie grüßt mich.",
+   "응, 선글라스 낀 두 사람이 바로 우리야!": "Ja, die zwei mit den Sonnenbrillen, das sind wir!",
+   "이사 온 지 일주일, 오후 세 시에 아래층 바에 처음 들어가 바리스타 마르코와 인사한다": "Eine Woche nach dem Umzug gehe ich um drei Uhr nachmittags zum ersten Mal in die Bar unten im Haus und lerne den Barista Marco kennen",
+   "좋아요. 그리고 저녁 먹고 담배도 안 피울게요, 약속해요!": "Perfekt. Und nach dem Abendessen keine Zigarette, versprochen!"
   },
   "en": {
    "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 euro 20 cents. When saying prices, centesimi (cents) is usually left out. The plural of euro is also euro.",
@@ -413,7 +822,41 @@
    "레몬? 왜?": "The lemon? Why?",
    "미안. 말하지 마. 레몬만 그릴게.": "Sorry. Don't talk. I'm only drawing the lemons.",
    "봐, 레몬 그릴게. 미안!": "Look, I'll draw the lemon. Sorry!",
-   "이건 재밌어! 젊은 군인 이야기야.": "This one's good! It's about a young soldier."
+   "이건 재밌어! 젊은 군인 이야기야.": "This one's good! It's about a young soldier.",
+   "R1 「역 앞의 선글라스 낀 여자」의 복수판. 이번엔 나와 루카가 같이 로마에 도착했고, 마중 나온 줄리아와 키아라가 안 보인다": "The plural version of R1 “The Woman in Sunglasses Outside the Station”. This time Luca and I arrive in Rome together, and Giulia and Chiara, who came to meet us, are nowhere to be seen",
+   "brutto fallo = 심한 반칙. idiota = 바보. 거친 말이라 친한 사이에서만 쓴다.": "brutto fallo = nasty foul. idiota = idiot. Rough language, only for close friends.",
+   "casino = 난리, 소란. 거친 말이라 친한 사이에서만 쓴다. 점잖은 말은 confusione.": "casino = mess, racket. Rough language, only for close friends. The polite word is confusione.",
+   "confusione = 혼란, 어수선함": "confusione = confusion, chaos",
+   "fare schifo = 별로다, 구리다. 거친 말이라 친한 사이에서만 쓴다.": "fare schifo = to suck, to be lousy. Rough language, only for close friends.",
+   "maledetto = 망할, 저주받은. 거친 말이라 친한 사이에서만 쓴다.": "maledetto = damn, cursed. Rough language, only for close friends.",
+   "meritare = ~받을 자격이 있다. cretino = 멍청한 놈. 거친 말이라 친한 사이에서만 쓴다.": "meritare = to deserve. cretino = moron. Rough language, only for close friends.",
+   "mi saluta = 나에게 인사해": "mi saluta = she/he is waving at me, greeting me",
+   "niente + 명사 = ~은 없이, ~ 안 하기. promesso = 약속해요": "niente + noun = no ~, without ~. promesso = I promise",
+   "non l'ho mai mangiato = 한 번도 안 먹어 봤다": "non l'ho mai mangiato = I've never eaten it",
+   "problema = 문제(-a 로 끝나지만 남성)": "problema = problem (ends in -a but is masculine)",
+   "quelle due = 저 두 사람(여)": "quelle due = those two (feminine)",
+   "si beve = 마신다(일반). 이탈리아 사람은 카푸치노를 보통 아침에 마신다. 오후에 시켜도 실례는 아니다.": "si beve = people drink (in general). Italians usually drink cappuccino in the morning. Ordering one in the afternoon isn't rude, though.",
+   "siamo = 우리이다": "siamo = we are",
+   "simpatiche = 성격 좋은(여 복수)": "simpatiche = nice, friendly (feminine plural)",
+   "umano = 인간적인, 사람다운. cretino = 바보. 거친 말이라 친한 사이에서만 쓴다.": "umano = human, humane. cretino = idiot. Rough language, only for close friends.",
+   "un disastro = 큰일, 엉망": "un disastro = a disaster, a mess",
+   "una ragazza = 젊은 여자(여). occhiali da sole = 선글라스": "una ragazza = a young woman (feminine). occhiali da sole = sunglasses",
+   "그런데 선글라스 낀 저 두 사람은 누구야?": "But who are those two in the sunglasses?",
+   "돈은 늘 문제야, 그치?": "Money's always a problem, isn't it?",
+   "로마에 처음 놀러 온 내가 역 앞에서 마중 나오기로 한 줄리아에게 전화한다. 줄리아는 안 보이고, 웬 선글라스 낀 여자가 자꾸 손을 흔든다": "On my first trip to Rome, I call Giulia from outside the station, where she was supposed to meet me. There's no sign of Giulia, but some woman in sunglasses keeps waving",
+   "말고기는 처음이라": "First Time with Horse Meat",
+   "말고기요? 한 번도 안 먹어 봤어요… 오늘은 괜찮아요.": "Horse? I've never eaten it... Not tonight, thank you.",
+   "뭐?! 하나만 가져왔어? 큰일 났네!": "What?! You only brought one? That's a disaster!",
+   "선글라스 낀 여자가 있어.": "There's a woman in sunglasses.",
+   "세 시에? 여기선 카푸치노는 아침에 마셔.": "At three? Here we drink cappuccino in the morning.",
+   "어머, 손님들은요? 여기 정신이 하나도 없네요.": "Oh my, what about the customers? It's so hectic in here.",
+   "여자애들 성격 좋아?": "Are the girls nice?",
+   "역 앞의 선글라스 낀 두 사람": "The Two in Sunglasses Outside the Station",
+   "역 앞의 선글라스 낀 여자": "The Woman in Sunglasses Outside the Station",
+   "응, 나한테 인사하는데.": "Yeah, she's waving at me.",
+   "응, 선글라스 낀 두 사람이 바로 우리야!": "Yes, the two in sunglasses are us!",
+   "이사 온 지 일주일, 오후 세 시에 아래층 바에 처음 들어가 바리스타 마르코와 인사한다": "A week after moving in, I step into the bar downstairs for the first time at three in the afternoon and meet Marco, the barista",
+   "좋아요. 그리고 저녁 먹고 담배도 안 피울게요, 약속해요!": "Perfect. And no cigarette after dinner, I promise!"
   },
   "es": {
    "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 euro con 20 céntimos. Al decir precios se suele omitir centesimi (céntimos). El plural de euro también es euro.",
@@ -434,7 +877,41 @@
    "레몬? 왜?": "¿El limón? ¿Por qué?",
    "미안. 말하지 마. 레몬만 그릴게.": "Perdón. No habléis. Solo dibujo los limones.",
    "봐, 레몬 그릴게. 미안!": "Mira, dibujaré el limón. ¡Perdón!",
-   "이건 재밌어! 젊은 군인 이야기야.": "¡Este es bueno! Trata de un joven soldado."
+   "이건 재밌어! 젊은 군인 이야기야.": "¡Este es bueno! Trata de un joven soldado.",
+   "R1 「역 앞의 선글라스 낀 여자」의 복수판. 이번엔 나와 루카가 같이 로마에 도착했고, 마중 나온 줄리아와 키아라가 안 보인다": "La versión en plural de R1 «La chica de las gafas de sol frente a la estación». Esta vez Luca y yo llegamos juntos a Roma, y no vemos a Giulia y Chiara, que venían a buscarnos",
+   "brutto fallo = 심한 반칙. idiota = 바보. 거친 말이라 친한 사이에서만 쓴다.": "brutto fallo = falta fea, entrada dura. idiota = idiota. Es una expresión fuerte, solo se usa entre amigos íntimos.",
+   "casino = 난리, 소란. 거친 말이라 친한 사이에서만 쓴다. 점잖은 말은 confusione.": "casino = lío, jaleo. Es una expresión fuerte, solo se usa entre amigos íntimos. La palabra educada es confusione.",
+   "confusione = 혼란, 어수선함": "confusione = confusión, desorden",
+   "fare schifo = 별로다, 구리다. 거친 말이라 친한 사이에서만 쓴다.": "fare schifo = dar asco, ser pésimo. Es una expresión fuerte, solo se usa entre amigos íntimos.",
+   "maledetto = 망할, 저주받은. 거친 말이라 친한 사이에서만 쓴다.": "maledetto = maldito. Es una expresión fuerte, solo se usa entre amigos íntimos.",
+   "meritare = ~받을 자격이 있다. cretino = 멍청한 놈. 거친 말이라 친한 사이에서만 쓴다.": "meritare = merecer. cretino = cretino, imbécil. Es una expresión fuerte, solo se usa entre amigos íntimos.",
+   "mi saluta = 나에게 인사해": "mi saluta = me saluda",
+   "niente + 명사 = ~은 없이, ~ 안 하기. promesso = 약속해요": "niente + sustantivo = nada de ~, sin ~. promesso = prometido",
+   "non l'ho mai mangiato = 한 번도 안 먹어 봤다": "non l'ho mai mangiato = no lo he comido nunca",
+   "problema = 문제(-a 로 끝나지만 남성)": "problema = problema (termina en -a, pero es masculino)",
+   "quelle due = 저 두 사람(여)": "quelle due = esas dos (femenino)",
+   "si beve = 마신다(일반). 이탈리아 사람은 카푸치노를 보통 아침에 마신다. 오후에 시켜도 실례는 아니다.": "si beve = se bebe (en general). Los italianos suelen tomar el capuchino por la mañana. Pedirlo por la tarde tampoco es de mala educación.",
+   "siamo = 우리이다": "siamo = somos",
+   "simpatiche = 성격 좋은(여 복수)": "simpatiche = simpáticas (femenino plural)",
+   "umano = 인간적인, 사람다운. cretino = 바보. 거친 말이라 친한 사이에서만 쓴다.": "umano = humano. cretino = idiota. Es una expresión fuerte, solo se usa entre amigos íntimos.",
+   "un disastro = 큰일, 엉망": "un disastro = un desastre",
+   "una ragazza = 젊은 여자(여). occhiali da sole = 선글라스": "una ragazza = una chica (femenino). occhiali da sole = gafas de sol",
+   "그런데 선글라스 낀 저 두 사람은 누구야?": "Pero ¿quiénes son esas dos con gafas de sol?",
+   "돈은 늘 문제야, 그치?": "El dinero siempre es un problema, ¿verdad?",
+   "로마에 처음 놀러 온 내가 역 앞에서 마중 나오기로 한 줄리아에게 전화한다. 줄리아는 안 보이고, 웬 선글라스 낀 여자가 자꾸 손을 흔든다": "Es mi primera visita a Roma y, frente a la estación, llamo a Giulia, que iba a venir a buscarme. No la veo por ningún lado, y una chica con gafas de sol no para de saludar con la mano",
+   "말고기는 처음이라": "Mi primera vez con la carne de caballo",
+   "말고기요? 한 번도 안 먹어 봤어요… 오늘은 괜찮아요.": "¿Caballo? No lo he comido nunca... Esta noche no, gracias.",
+   "뭐?! 하나만 가져왔어? 큰일 났네!": "¿Qué? ¿Solo has traído una? ¡Es un desastre!",
+   "선글라스 낀 여자가 있어.": "Hay una chica con gafas de sol.",
+   "세 시에? 여기선 카푸치노는 아침에 마셔.": "¿A las tres? Aquí el capuchino se toma por la mañana.",
+   "어머, 손님들은요? 여기 정신이 하나도 없네요.": "Ay, Dios, ¿y los clientes? Qué lío hay aquí.",
+   "여자애들 성격 좋아?": "¿Son simpáticas las chicas?",
+   "역 앞의 선글라스 낀 두 사람": "Las dos de las gafas de sol frente a la estación",
+   "역 앞의 선글라스 낀 여자": "La chica de las gafas de sol frente a la estación",
+   "응, 나한테 인사하는데.": "Sí, me está saludando.",
+   "응, 선글라스 낀 두 사람이 바로 우리야!": "¡Sí, las dos de las gafas somos nosotras!",
+   "이사 온 지 일주일, 오후 세 시에 아래층 바에 처음 들어가 바리스타 마르코와 인사한다": "Una semana después de mudarme, a las tres de la tarde, entro por primera vez en el bar de abajo y conozco a Marco, el barista",
+   "좋아요. 그리고 저녁 먹고 담배도 안 피울게요, 약속해요!": "Perfecto. Y después de cenar, nada de cigarrillos, ¡prometido!"
   },
   "fil": {
    "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 euro at 20 sentimo. Kapag nagsasabi ng presyo, karaniwang inaalis ang centesimi (sentimo). euro pa rin ang pangmaramihan ng euro.",
@@ -455,7 +932,41 @@
    "레몬? 왜?": "Ang limon? Bakit?",
    "미안. 말하지 마. 레몬만 그릴게.": "Sorry. Huwag kayong magsalita. Mga limon lang ang iguguhit ko.",
    "봐, 레몬 그릴게. 미안!": "Tingnan mo, iguguhit ko ang limon. Sorry!",
-   "이건 재밌어! 젊은 군인 이야기야.": "Maganda ito! Tungkol ito sa isang batang sundalo."
+   "이건 재밌어! 젊은 군인 이야기야.": "Maganda ito! Tungkol ito sa isang batang sundalo.",
+   "R1 「역 앞의 선글라스 낀 여자」의 복수판. 이번엔 나와 루카가 같이 로마에 도착했고, 마중 나온 줄리아와 키아라가 안 보인다": "Ang bersiyong pangmaramihan ng R1 “Ang Babaeng Naka-shades sa Harap ng Istasyon”. Ngayon, magkasama kami ni Luca na dumating sa Roma, at hindi namin makita sina Giulia at Chiara na susundo sa amin",
+   "brutto fallo = 심한 반칙. idiota = 바보. 거친 말이라 친한 사이에서만 쓴다.": "brutto fallo = malalang foul. idiota = tanga. Magaspang na salita, para lang sa malalapit na kaibigan.",
+   "casino = 난리, 소란. 거친 말이라 친한 사이에서만 쓴다. 점잖은 말은 confusione.": "casino = gulo, ingay. Magaspang na salita, para lang sa malalapit na kaibigan. Ang magalang na salita ay confusione.",
+   "confusione = 혼란, 어수선함": "confusione = kalituhan, kaguluhan",
+   "fare schifo = 별로다, 구리다. 거친 말이라 친한 사이에서만 쓴다.": "fare schifo = pangit, bulok. Magaspang na salita, para lang sa malalapit na kaibigan.",
+   "maledetto = 망할, 저주받은. 거친 말이라 친한 사이에서만 쓴다.": "maledetto = bwisit, isinumpa. Magaspang na salita, para lang sa malalapit na kaibigan.",
+   "meritare = ~받을 자격이 있다. cretino = 멍청한 놈. 거친 말이라 친한 사이에서만 쓴다.": "meritare = maging karapat-dapat sa ~. cretino = gago. Magaspang na salita, para lang sa malalapit na kaibigan.",
+   "mi saluta = 나에게 인사해": "mi saluta = binabati niya ako",
+   "niente + 명사 = ~은 없이, ~ 안 하기. promesso = 약속해요": "niente + pangngalan = walang ~, hindi mag-~. promesso = pangako",
+   "non l'ho mai mangiato = 한 번도 안 먹어 봤다": "non l'ho mai mangiato = hindi ko pa ito nakakain kailanman",
+   "problema = 문제(-a 로 끝나지만 남성)": "problema = problema (nagtatapos sa -a pero panlalaki)",
+   "quelle due = 저 두 사람(여)": "quelle due = ang dalawang iyon (pambabae)",
+   "si beve = 마신다(일반). 이탈리아 사람은 카푸치노를 보통 아침에 마신다. 오후에 시켜도 실례는 아니다.": "si beve = iniinom (sa pangkalahatan). Karaniwang sa umaga umiinom ng cappuccino ang mga Italyano. Hindi naman bastos kung oorder ka nito sa hapon.",
+   "siamo = 우리이다": "siamo = kami ay / tayo ay",
+   "simpatiche = 성격 좋은(여 복수)": "simpatiche = mababait, magaan kasama (pambabae, maramihan)",
+   "umano = 인간적인, 사람다운. cretino = 바보. 거친 말이라 친한 사이에서만 쓴다.": "umano = makatao. cretino = tanga. Magaspang na salita, para lang sa malalapit na kaibigan.",
+   "un disastro = 큰일, 엉망": "un disastro = malaking problema, kapalpakan",
+   "una ragazza = 젊은 여자(여). occhiali da sole = 선글라스": "una ragazza = isang dalaga (pambabae). occhiali da sole = shades",
+   "그런데 선글라스 낀 저 두 사람은 누구야?": "Pero sino 'yung dalawang naka-shades?",
+   "돈은 늘 문제야, 그치?": "Lagi na lang problema ang pera, 'no?",
+   "로마에 처음 놀러 온 내가 역 앞에서 마중 나오기로 한 줄리아에게 전화한다. 줄리아는 안 보이고, 웬 선글라스 낀 여자가 자꾸 손을 흔든다": "Unang beses kong bumisita sa Roma at tinatawagan ko sa harap ng istasyon si Giulia, na susundo dapat sa akin. Hindi ko makita si Giulia, pero may babaeng naka-shades na kaway nang kaway",
+   "말고기는 처음이라": "Unang Beses sa Karne ng Kabayo",
+   "말고기요? 한 번도 안 먹어 봤어요… 오늘은 괜찮아요.": "Kabayo po? Hindi pa po ako nakakain niyan... Huwag po muna ngayong gabi, salamat po.",
+   "뭐?! 하나만 가져왔어? 큰일 났네!": "Ano?! Isa lang ang dinala mo? Naku, patay tayo!",
+   "선글라스 낀 여자가 있어.": "May babaeng naka-shades.",
+   "세 시에? 여기선 카푸치노는 아침에 마셔.": "Alas-tres? Dito, sa umaga iniinom ang cappuccino.",
+   "어머, 손님들은요? 여기 정신이 하나도 없네요.": "Naku, paano po ang mga customer? Ang gulo po rito.",
+   "여자애들 성격 좋아?": "Mababait ba 'yung mga babae?",
+   "역 앞의 선글라스 낀 두 사람": "Ang Dalawang Naka-shades sa Harap ng Istasyon",
+   "역 앞의 선글라스 낀 여자": "Ang Babaeng Naka-shades sa Harap ng Istasyon",
+   "응, 나한테 인사하는데.": "Oo, kinakawayan niya ako.",
+   "응, 선글라스 낀 두 사람이 바로 우리야!": "Oo, kami 'yung dalawang naka-shades!",
+   "이사 온 지 일주일, 오후 세 시에 아래층 바에 처음 들어가 바리스타 마르코와 인사한다": "Isang linggo pagkalipat ko, alas-tres ng hapon, unang beses akong pumasok sa bar sa ibaba at nakilala ko si Marco, ang barista",
+   "좋아요. 그리고 저녁 먹고 담배도 안 피울게요, 약속해요!": "Ayos po. At wala pong sigarilyo pagkatapos ng hapunan, pangako!"
   },
   "fr": {
    "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 euro 20 centimes. Quand on dit un prix, on omet généralement centesimi (centimes). Le pluriel de euro est aussi euro.",
@@ -476,7 +987,41 @@
    "레몬? 왜?": "Le citron ? Pourquoi ?",
    "미안. 말하지 마. 레몬만 그릴게.": "Pardon. Ne parlez pas. Je dessine seulement les citrons.",
    "봐, 레몬 그릴게. 미안!": "Voilà, je vais faire le citron. Pardon !",
-   "이건 재밌어! 젊은 군인 이야기야.": "Celui-ci est bien ! Ça parle d'un jeune soldat."
+   "이건 재밌어! 젊은 군인 이야기야.": "Celui-ci est bien ! Ça parle d'un jeune soldat.",
+   "R1 「역 앞의 선글라스 낀 여자」의 복수판. 이번엔 나와 루카가 같이 로마에 도착했고, 마중 나온 줄리아와 키아라가 안 보인다": "La version au pluriel de R1 « La fille aux lunettes de soleil devant la gare ». Cette fois, Luca et moi arrivons ensemble à Rome, et Giulia et Chiara, venues nous chercher, sont introuvables",
+   "brutto fallo = 심한 반칙. idiota = 바보. 거친 말이라 친한 사이에서만 쓴다.": "brutto fallo = vilaine faute. idiota = idiot. Expression grossière, à réserver aux amis proches.",
+   "casino = 난리, 소란. 거친 말이라 친한 사이에서만 쓴다. 점잖은 말은 confusione.": "casino = bazar, boucan. Expression grossière, à réserver aux amis proches. Le mot poli est confusione.",
+   "confusione = 혼란, 어수선함": "confusione = confusion, désordre",
+   "fare schifo = 별로다, 구리다. 거친 말이라 친한 사이에서만 쓴다.": "fare schifo = être nul, craindre. Expression grossière, à réserver aux amis proches.",
+   "maledetto = 망할, 저주받은. 거친 말이라 친한 사이에서만 쓴다.": "maledetto = maudit, fichu. Expression grossière, à réserver aux amis proches.",
+   "meritare = ~받을 자격이 있다. cretino = 멍청한 놈. 거친 말이라 친한 사이에서만 쓴다.": "meritare = mériter. cretino = crétin. Expression grossière, à réserver aux amis proches.",
+   "mi saluta = 나에게 인사해": "mi saluta = elle/il me salue",
+   "niente + 명사 = ~은 없이, ~ 안 하기. promesso = 약속해요": "niente + nom = pas de ~, sans ~. promesso = promis",
+   "non l'ho mai mangiato = 한 번도 안 먹어 봤다": "non l'ho mai mangiato = je n'en ai jamais mangé",
+   "problema = 문제(-a 로 끝나지만 남성)": "problema = problème (finit en -a mais est masculin)",
+   "quelle due = 저 두 사람(여)": "quelle due = ces deux-là (féminin)",
+   "si beve = 마신다(일반). 이탈리아 사람은 카푸치노를 보통 아침에 마신다. 오후에 시켜도 실례는 아니다.": "si beve = on boit (en général). Les Italiens boivent généralement le cappuccino le matin. En commander un l'après-midi n'a toutefois rien d'impoli.",
+   "siamo = 우리이다": "siamo = nous sommes",
+   "simpatiche = 성격 좋은(여 복수)": "simpatiche = sympathiques (féminin pluriel)",
+   "umano = 인간적인, 사람다운. cretino = 바보. 거친 말이라 친한 사이에서만 쓴다.": "umano = humain. cretino = crétin. Expression grossière, à réserver aux amis proches.",
+   "un disastro = 큰일, 엉망": "un disastro = une catastrophe, un désastre",
+   "una ragazza = 젊은 여자(여). occhiali da sole = 선글라스": "una ragazza = une jeune femme (féminin). occhiali da sole = lunettes de soleil",
+   "그런데 선글라스 낀 저 두 사람은 누구야?": "Mais c'est qui, ces deux filles avec des lunettes de soleil ?",
+   "돈은 늘 문제야, 그치?": "L'argent, c'est toujours un problème, hein ?",
+   "로마에 처음 놀러 온 내가 역 앞에서 마중 나오기로 한 줄리아에게 전화한다. 줄리아는 안 보이고, 웬 선글라스 낀 여자가 자꾸 손을 흔든다": "C'est ma première visite à Rome et, devant la gare, j'appelle Giulia, qui devait venir me chercher. Pas de Giulia en vue, mais une fille à lunettes de soleil n'arrête pas de faire signe",
+   "말고기는 처음이라": "Du cheval pour la première fois",
+   "말고기요? 한 번도 안 먹어 봤어요… 오늘은 괜찮아요.": "Du cheval ? Je n'en ai jamais mangé... Pas ce soir, merci.",
+   "뭐?! 하나만 가져왔어? 큰일 났네!": "Quoi ?! Tu n'en as apporté qu'une ? C'est la catastrophe !",
+   "선글라스 낀 여자가 있어.": "Il y a une fille avec des lunettes de soleil.",
+   "세 시에? 여기선 카푸치노는 아침에 마셔.": "À trois heures ? Ici, le cappuccino se boit le matin.",
+   "어머, 손님들은요? 여기 정신이 하나도 없네요.": "Mon Dieu, et les clients ? Quelle agitation ici.",
+   "여자애들 성격 좋아?": "Elles sont sympas, les filles ?",
+   "역 앞의 선글라스 낀 두 사람": "Les deux filles aux lunettes de soleil devant la gare",
+   "역 앞의 선글라스 낀 여자": "La fille aux lunettes de soleil devant la gare",
+   "응, 나한테 인사하는데.": "Oui, elle me fait signe.",
+   "응, 선글라스 낀 두 사람이 바로 우리야!": "Oui, les deux filles à lunettes, c'est nous !",
+   "이사 온 지 일주일, 오후 세 시에 아래층 바에 처음 들어가 바리스타 마르코와 인사한다": "Une semaine après mon emménagement, à trois heures de l'après-midi, j'entre pour la première fois dans le bar d'en bas et je fais la connaissance de Marco, le barista",
+   "좋아요. 그리고 저녁 먹고 담배도 안 피울게요, 약속해요!": "Parfait. Et après le dîner, pas de cigarette, promis !"
   },
   "hi": {
    "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 यूरो 20 सेंट। दाम बताते समय आम तौर पर centesimi (सेंट) नहीं बोला जाता। euro का बहुवचन भी euro ही है।",
@@ -497,7 +1042,41 @@
    "레몬? 왜?": "नींबू? क्यों?",
    "미안. 말하지 마. 레몬만 그릴게.": "सॉरी। बात मत करो। मैं सिर्फ़ नींबू बना रही हूँ।",
    "봐, 레몬 그릴게. 미안!": "देखो, मैं नींबू बनाऊँगी। सॉरी!",
-   "이건 재밌어! 젊은 군인 이야기야.": "यह वाली अच्छी है! यह एक जवान सैनिक की कहानी है।"
+   "이건 재밌어! 젊은 군인 이야기야.": "यह वाली अच्छी है! यह एक जवान सैनिक की कहानी है।",
+   "R1 「역 앞의 선글라스 낀 여자」의 복수판. 이번엔 나와 루카가 같이 로마에 도착했고, 마중 나온 줄리아와 키아라가 안 보인다": "R1 “स्टेशन के सामने धूप के चश्मे वाली लड़की” का बहुवचन रूप। इस बार लूका और मैं साथ में रोम पहुँचे हैं, और हमें लेने आई जूलिया और कियारा कहीं दिख नहीं रहीं",
+   "brutto fallo = 심한 반칙. idiota = 바보. 거친 말이라 친한 사이에서만 쓴다.": "brutto fallo = बुरा फ़ाउल। idiota = बेवकूफ़। यह रूखी भाषा है, सिर्फ़ क़रीबी दोस्तों के बीच बोली जाती है।",
+   "casino = 난리, 소란. 거친 말이라 친한 사이에서만 쓴다. 점잖은 말은 confusione.": "casino = हंगामा, शोर-शराबा। यह रूखी भाषा है, सिर्फ़ क़रीबी दोस्तों के बीच बोली जाती है। शालीन शब्द confusione है।",
+   "confusione = 혼란, 어수선함": "confusione = अफ़रा-तफ़री, गड़बड़ी",
+   "fare schifo = 별로다, 구리다. 거친 말이라 친한 사이에서만 쓴다.": "fare schifo = घटिया होना, बेकार होना। यह रूखी भाषा है, सिर्फ़ क़रीबी दोस्तों के बीच बोली जाती है।",
+   "maledetto = 망할, 저주받은. 거친 말이라 친한 사이에서만 쓴다.": "maledetto = कमबख़्त, शापित। यह रूखी भाषा है, सिर्फ़ क़रीबी दोस्तों के बीच बोली जाती है।",
+   "meritare = ~받을 자격이 있다. cretino = 멍청한 놈. 거친 말이라 친한 사이에서만 쓴다.": "meritare = ~ के लायक़ होना। cretino = मूर्ख। यह रूखी भाषा है, सिर्फ़ क़रीबी दोस्तों के बीच बोली जाती है।",
+   "mi saluta = 나에게 인사해": "mi saluta = वह मेरा अभिवादन कर रही/रहा है",
+   "niente + 명사 = ~은 없이, ~ 안 하기. promesso = 약속해요": "niente + संज्ञा = ~ नहीं, बिना ~ के। promesso = वादा रहा",
+   "non l'ho mai mangiato = 한 번도 안 먹어 봤다": "non l'ho mai mangiato = मैंने इसे कभी नहीं खाया",
+   "problema = 문제(-a 로 끝나지만 남성)": "problema = समस्या (-a पर ख़त्म होता है, पर पुल्लिंग है)",
+   "quelle due = 저 두 사람(여)": "quelle due = वे दोनों (स्त्रीलिंग)",
+   "si beve = 마신다(일반). 이탈리아 사람은 카푸치노를 보통 아침에 마신다. 오후에 시켜도 실례는 아니다.": "si beve = पिया जाता है (सामान्य कथन)। इटली के लोग कैपुचीनो आम तौर पर सुबह पीते हैं। दोपहर में मँगाना भी बदतमीज़ी नहीं है।",
+   "siamo = 우리이다": "siamo = हम हैं",
+   "simpatiche = 성격 좋은(여 복수)": "simpatiche = मिलनसार, अच्छे स्वभाव की (स्त्रीलिंग बहुवचन)",
+   "umano = 인간적인, 사람다운. cretino = 바보. 거친 말이라 친한 사이에서만 쓴다.": "umano = मानवीय, इंसानी। cretino = बेवकूफ़। यह रूखी भाषा है, सिर्फ़ क़रीबी दोस्तों के बीच बोली जाती है।",
+   "un disastro = 큰일, 엉망": "un disastro = बड़ी मुसीबत, सत्यानाश",
+   "una ragazza = 젊은 여자(여). occhiali da sole = 선글라스": "una ragazza = एक युवती (स्त्रीलिंग)। occhiali da sole = धूप का चश्मा",
+   "그런데 선글라스 낀 저 두 사람은 누구야?": "पर धूप के चश्मे वाली वे दोनों कौन हैं?",
+   "돈은 늘 문제야, 그치?": "पैसा हमेशा एक समस्या है, है न?",
+   "로마에 처음 놀러 온 내가 역 앞에서 마중 나오기로 한 줄리아에게 전화한다. 줄리아는 안 보이고, 웬 선글라스 낀 여자가 자꾸 손을 흔든다": "रोम की मेरी पहली यात्रा है और मैं स्टेशन के सामने से जूलिया को फ़ोन लगा रहा/रही हूँ, जो मुझे लेने आने वाली थी। जूलिया दिख नहीं रही, और धूप के चश्मे वाली कोई लड़की बार-बार हाथ हिला रही है",
+   "말고기는 처음이라": "घोड़े का मांस पहली बार",
+   "말고기요? 한 번도 안 먹어 봤어요… 오늘은 괜찮아요.": "घोड़े का मांस? मैंने कभी नहीं खाया... आज रात नहीं, शुक्रिया।",
+   "뭐?! 하나만 가져왔어? 큰일 났네!": "क्या?! सिर्फ़ एक लाए हो? यह तो आफ़त हो गई!",
+   "선글라스 낀 여자가 있어.": "धूप के चश्मे वाली एक लड़की है।",
+   "세 시에? 여기선 카푸치노는 아침에 마셔.": "तीन बजे? यहाँ कैपुचीनो सुबह पिया जाता है।",
+   "어머, 손님들은요? 여기 정신이 하나도 없네요.": "हे भगवान, और ग्राहक? यहाँ तो बड़ी अफ़रा-तफ़री है।",
+   "여자애들 성격 좋아?": "लड़कियाँ अच्छे स्वभाव की हैं?",
+   "역 앞의 선글라스 낀 두 사람": "स्टेशन के सामने धूप के चश्मे वाली दो लड़कियाँ",
+   "역 앞의 선글라스 낀 여자": "स्टेशन के सामने धूप के चश्मे वाली लड़की",
+   "응, 나한테 인사하는데.": "हाँ, वह मुझे हाथ हिला रही है।",
+   "응, 선글라스 낀 두 사람이 바로 우리야!": "हाँ, चश्मे वाली वे दोनों हम ही हैं!",
+   "이사 온 지 일주일, 오후 세 시에 아래층 바에 처음 들어가 바리스타 마르코와 인사한다": "नए घर में आए एक हफ़्ता हुआ है; दोपहर तीन बजे मैं पहली बार नीचे वाले बार में क़दम रखता/रखती हूँ और बरिस्ता मार्को से मुलाक़ात होती है",
+   "좋아요. 그리고 저녁 먹고 담배도 안 피울게요, 약속해요!": "बढ़िया। और रात के खाने के बाद सिगरेट नहीं, वादा रहा!"
   },
   "id": {
    "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 euro 20 sen. Saat menyebut harga, centesimi (sen) biasanya dihilangkan. Bentuk jamak euro juga euro.",
@@ -518,7 +1097,41 @@
    "레몬? 왜?": "Lemon? Kenapa?",
    "미안. 말하지 마. 레몬만 그릴게.": "Maaf. Jangan bicara. Aku cuma menggambar lemonnya.",
    "봐, 레몬 그릴게. 미안!": "Lihat, aku akan gambar lemonnya. Maaf!",
-   "이건 재밌어! 젊은 군인 이야기야.": "Yang ini bagus! Ceritanya tentang seorang prajurit muda."
+   "이건 재밌어! 젊은 군인 이야기야.": "Yang ini bagus! Ceritanya tentang seorang prajurit muda.",
+   "R1 「역 앞의 선글라스 낀 여자」의 복수판. 이번엔 나와 루카가 같이 로마에 도착했고, 마중 나온 줄리아와 키아라가 안 보인다": "Versi jamak dari R1 “Perempuan Berkacamata Hitam di Depan Stasiun”. Kali ini aku dan Luca tiba di Roma bersama, dan Giulia serta Chiara yang datang menjemput tidak kelihatan",
+   "brutto fallo = 심한 반칙. idiota = 바보. 거친 말이라 친한 사이에서만 쓴다.": "brutto fallo = pelanggaran keras. idiota = bodoh. Kata kasar, hanya dipakai di antara teman dekat.",
+   "casino = 난리, 소란. 거친 말이라 친한 사이에서만 쓴다. 점잖은 말은 confusione.": "casino = kekacauan, keributan. Kata kasar, hanya dipakai di antara teman dekat. Kata sopannya confusione.",
+   "confusione = 혼란, 어수선함": "confusione = kekacauan, keadaan semrawut",
+   "fare schifo = 별로다, 구리다. 거친 말이라 친한 사이에서만 쓴다.": "fare schifo = jelek banget, payah. Kata kasar, hanya dipakai di antara teman dekat.",
+   "maledetto = 망할, 저주받은. 거친 말이라 친한 사이에서만 쓴다.": "maledetto = sialan, terkutuk. Kata kasar, hanya dipakai di antara teman dekat.",
+   "meritare = ~받을 자격이 있다. cretino = 멍청한 놈. 거친 말이라 친한 사이에서만 쓴다.": "meritare = pantas mendapatkan ~. cretino = orang tolol. Kata kasar, hanya dipakai di antara teman dekat.",
+   "mi saluta = 나에게 인사해": "mi saluta = dia menyapaku",
+   "niente + 명사 = ~은 없이, ~ 안 하기. promesso = 약속해요": "niente + kata benda = tanpa ~, tidak ada ~. promesso = janji",
+   "non l'ho mai mangiato = 한 번도 안 먹어 봤다": "non l'ho mai mangiato = aku belum pernah memakannya",
+   "problema = 문제(-a 로 끝나지만 남성)": "problema = masalah (berakhiran -a, tetapi maskulin)",
+   "quelle due = 저 두 사람(여)": "quelle due = kedua orang itu (feminin)",
+   "si beve = 마신다(일반). 이탈리아 사람은 카푸치노를 보통 아침에 마신다. 오후에 시켜도 실례는 아니다.": "si beve = diminum (secara umum). Orang Italia biasanya minum cappuccino di pagi hari. Memesannya di sore hari juga tidak dianggap tidak sopan.",
+   "siamo = 우리이다": "siamo = kami/kita adalah",
+   "simpatiche = 성격 좋은(여 복수)": "simpatiche = ramah, menyenangkan (feminin jamak)",
+   "umano = 인간적인, 사람다운. cretino = 바보. 거친 말이라 친한 사이에서만 쓴다.": "umano = manusiawi. cretino = bodoh. Kata kasar, hanya dipakai di antara teman dekat.",
+   "un disastro = 큰일, 엉망": "un disastro = bencana, kacau balau",
+   "una ragazza = 젊은 여자(여). occhiali da sole = 선글라스": "una ragazza = seorang perempuan muda (feminin). occhiali da sole = kacamata hitam",
+   "그런데 선글라스 낀 저 두 사람은 누구야?": "Tapi siapa dua orang berkacamata hitam itu?",
+   "돈은 늘 문제야, 그치?": "Uang selalu jadi masalah, ya kan?",
+   "로마에 처음 놀러 온 내가 역 앞에서 마중 나오기로 한 줄리아에게 전화한다. 줄리아는 안 보이고, 웬 선글라스 낀 여자가 자꾸 손을 흔든다": "Aku baru pertama kali ke Roma dan menelepon Giulia, yang janji menjemputku di depan stasiun. Giulia tidak kelihatan, malah ada perempuan berkacamata hitam yang terus melambaikan tangan",
+   "말고기는 처음이라": "Pertama Kali Ketemu Daging Kuda",
+   "말고기요? 한 번도 안 먹어 봤어요… 오늘은 괜찮아요.": "Daging kuda? Saya belum pernah makan... Malam ini tidak dulu, terima kasih.",
+   "뭐?! 하나만 가져왔어? 큰일 났네!": "Apa?! Kamu cuma bawa satu? Gawat, nih!",
+   "선글라스 낀 여자가 있어.": "Ada perempuan berkacamata hitam.",
+   "세 시에? 여기선 카푸치노는 아침에 마셔.": "Jam tiga? Di sini cappuccino diminum pagi hari.",
+   "어머, 손님들은요? 여기 정신이 하나도 없네요.": "Astaga, lalu para tamu bagaimana? Kacau sekali di sini.",
+   "여자애들 성격 좋아?": "Cewek-ceweknya ramah?",
+   "역 앞의 선글라스 낀 두 사람": "Dua Orang Berkacamata Hitam di Depan Stasiun",
+   "역 앞의 선글라스 낀 여자": "Perempuan Berkacamata Hitam di Depan Stasiun",
+   "응, 나한테 인사하는데.": "Iya, dia menyapaku.",
+   "응, 선글라스 낀 두 사람이 바로 우리야!": "Iya, dua orang berkacamata hitam itu kami!",
+   "이사 온 지 일주일, 오후 세 시에 아래층 바에 처음 들어가 바리스타 마르코와 인사한다": "Seminggu setelah pindah, pukul tiga sore, aku pertama kali masuk ke bar di lantai bawah dan berkenalan dengan Marco, sang barista",
+   "좋아요. 그리고 저녁 먹고 담배도 안 피울게요, 약속해요!": "Baik. Dan setelah makan malam tidak ada rokok, janji!"
   },
   "ja": {
    "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1ユーロ20セント。値段を言うときは、ふつう centesimi(セント)を省く。euro は複数形も euro。",
@@ -539,7 +1152,41 @@
    "레몬? 왜?": "レモン? なんで?",
    "미안. 말하지 마. 레몬만 그릴게.": "ごめん。しゃべらないで。レモンだけ描くね。",
    "봐, 레몬 그릴게. 미안!": "ほら、レモンを描くよ。ごめん!",
-   "이건 재밌어! 젊은 군인 이야기야.": "これ、おもしろいよ! 若い兵士の話なんだ。"
+   "이건 재밌어! 젊은 군인 이야기야.": "これ、おもしろいよ! 若い兵士の話なんだ。",
+   "R1 「역 앞의 선글라스 낀 여자」의 복수판. 이번엔 나와 루카가 같이 로마에 도착했고, 마중 나온 줄리아와 키아라가 안 보인다": "R1「駅前のサングラスの女」の複数形バージョン。今回は私とルカが一緒にローマに到着し、迎えに来たジュリアとキアラが見当たらない",
+   "brutto fallo = 심한 반칙. idiota = 바보. 거친 말이라 친한 사이에서만 쓴다.": "brutto fallo = ひどい反則。idiota = ばか。荒い言葉なので、親しい間柄でだけ使う。",
+   "casino = 난리, 소란. 거친 말이라 친한 사이에서만 쓴다. 점잖은 말은 confusione.": "casino = 大騒ぎ、めちゃくちゃ。荒い言葉なので、親しい間柄でだけ使う。上品な言い方は confusione。",
+   "confusione = 혼란, 어수선함": "confusione = 混乱、ごたごた",
+   "fare schifo = 별로다, 구리다. 거친 말이라 친한 사이에서만 쓴다.": "fare schifo = 最低だ、ひどい。荒い言葉なので、親しい間柄でだけ使う。",
+   "maledetto = 망할, 저주받은. 거친 말이라 친한 사이에서만 쓴다.": "maledetto = いまいましい、呪われた。荒い言葉なので、親しい間柄でだけ使う。",
+   "meritare = ~받을 자격이 있다. cretino = 멍청한 놈. 거친 말이라 친한 사이에서만 쓴다.": "meritare = 〜に値する。cretino = まぬけ。荒い言葉なので、親しい間柄でだけ使う。",
+   "mi saluta = 나에게 인사해": "mi saluta = 私にあいさつしている",
+   "niente + 명사 = ~은 없이, ~ 안 하기. promesso = 약속해요": "niente + 名詞 = 〜なし、〜はしない。promesso = 約束します",
+   "non l'ho mai mangiato = 한 번도 안 먹어 봤다": "non l'ho mai mangiato = 一度も食べたことがない",
+   "problema = 문제(-a 로 끝나지만 남성)": "problema = 問題(-a で終わるが男性名詞)",
+   "quelle due = 저 두 사람(여)": "quelle due = あの二人(女性)",
+   "si beve = 마신다(일반). 이탈리아 사람은 카푸치노를 보통 아침에 마신다. 오후에 시켜도 실례는 아니다.": "si beve = 飲む(一般論)。イタリア人はカプチーノをたいてい朝に飲む。午後に頼んでも失礼ではない。",
+   "siamo = 우리이다": "siamo = 私たちは〜だ",
+   "simpatiche = 성격 좋은(여 복수)": "simpatiche = 感じのいい(女性複数)",
+   "umano = 인간적인, 사람다운. cretino = 바보. 거친 말이라 친한 사이에서만 쓴다.": "umano = 人間的な、人間らしい。cretino = ばか。荒い言葉なので、親しい間柄でだけ使う。",
+   "un disastro = 큰일, 엉망": "un disastro = 大変なこと、めちゃくちゃ",
+   "una ragazza = 젊은 여자(여). occhiali da sole = 선글라스": "una ragazza = 若い女性(女性名詞)。occhiali da sole = サングラス",
+   "그런데 선글라스 낀 저 두 사람은 누구야?": "ところで、あのサングラスの二人は誰?",
+   "돈은 늘 문제야, 그치?": "お金はいつも悩みの種だよね?",
+   "로마에 처음 놀러 온 내가 역 앞에서 마중 나오기로 한 줄리아에게 전화한다. 줄리아는 안 보이고, 웬 선글라스 낀 여자가 자꾸 손을 흔든다": "初めてローマに遊びに来た私が、駅前で、迎えに来るはずのジュリアに電話する。ジュリアは見当たらず、サングラスをかけた見知らぬ女性がしきりに手を振っている",
+   "말고기는 처음이라": "馬肉は初めてで",
+   "말고기요? 한 번도 안 먹어 봤어요… 오늘은 괜찮아요.": "馬肉ですか?一度も食べたことがなくて……今夜はやめておきます。",
+   "뭐?! 하나만 가져왔어? 큰일 났네!": "えっ?!一つしか持ってきてないの?大変だ!",
+   "선글라스 낀 여자가 있어.": "サングラスをかけた女の人がいるよ。",
+   "세 시에? 여기선 카푸치노는 아침에 마셔.": "三時に?ここではカプチーノは朝に飲むんだよ。",
+   "어머, 손님들은요? 여기 정신이 하나도 없네요.": "あら、お客さんたちは?ここ、すごくバタバタしていますね。",
+   "여자애들 성격 좋아?": "女の子たち、感じいい?",
+   "역 앞의 선글라스 낀 두 사람": "駅前のサングラスの二人",
+   "역 앞의 선글라스 낀 여자": "駅前のサングラスの女",
+   "응, 나한테 인사하는데.": "うん、私にあいさつしてる。",
+   "응, 선글라스 낀 두 사람이 바로 우리야!": "そう、サングラスの二人が私たちだよ!",
+   "이사 온 지 일주일, 오후 세 시에 아래층 바에 처음 들어가 바리스타 마르코와 인사한다": "引っ越して一週間、午後三時に下の階のバールに初めて入り、バリスタのマルコとあいさつを交わす",
+   "좋아요. 그리고 저녁 먹고 담배도 안 피울게요, 약속해요!": "いいですね。それに夕食のあとのタバコもなし、約束します!"
   },
   "kk": {
    "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 еуро 20 цент. Баға айтқанда centesimi (цент) сөзі әдетте айтылмайды. euro сөзінің көпше түрі де euro.",
@@ -560,7 +1207,41 @@
    "레몬? 왜?": "Лимон ба? Неге?",
    "미안. 말하지 마. 레몬만 그릴게.": "Кешіріңдер. Сөйлемеңдерші. Мен тек лимондарды саламын.",
    "봐, 레몬 그릴게. 미안!": "Міне, лимонды саламын. Кешір!",
-   "이건 재밌어! 젊은 군인 이야기야.": "Мынау жақсы! Жас сарбаз туралы."
+   "이건 재밌어! 젊은 군인 이야기야.": "Мынау жақсы! Жас сарбаз туралы.",
+   "R1 「역 앞의 선글라스 낀 여자」의 복수판. 이번엔 나와 루카가 같이 로마에 도착했고, 마중 나온 줄리아와 키아라가 안 보인다": "R1 «Вокзал алдындағы күннен қорғайтын көзілдірік таққан қыз» әңгімесінің көпше түрі. Бұл жолы Лука екеуміз Римге бірге келдік, ал бізді күтіп алуға шыққан Джулия мен Кьяра көрінбейді",
+   "brutto fallo = 심한 반칙. idiota = 바보. 거친 말이라 친한 사이에서만 쓴다.": "brutto fallo = өрескел фол. idiota = ақымақ. Дөрекі сөз, тек жақын достар арасында айтылады.",
+   "casino = 난리, 소란. 거친 말이라 친한 사이에서만 쓴다. 점잖은 말은 confusione.": "casino = у-шу, бардак. Дөрекі сөз, тек жақын достар арасында айтылады. Сыпайы нұсқасы — confusione.",
+   "confusione = 혼란, 어수선함": "confusione = абыр-сабыр, шатасу",
+   "fare schifo = 별로다, 구리다. 거친 말이라 친한 사이에서만 쓴다.": "fare schifo = өте нашар болу, сұмдық болу. Дөрекі сөз, тек жақын достар арасында айтылады.",
+   "maledetto = 망할, 저주받은. 거친 말이라 친한 사이에서만 쓴다.": "maledetto = қарғыс атқыр. Дөрекі сөз, тек жақын достар арасында айтылады.",
+   "meritare = ~받을 자격이 있다. cretino = 멍청한 놈. 거친 말이라 친한 사이에서만 쓴다.": "meritare = бірдеңеге лайық болу. cretino = миғұла. Дөрекі сөз, тек жақын достар арасында айтылады.",
+   "mi saluta = 나에게 인사해": "mi saluta = маған сәлем беріп тұр",
+   "niente + 명사 = ~은 없이, ~ 안 하기. promesso = 약속해요": "niente + зат есім = ~ жоқ, ~сыз. promesso = уәде беремін",
+   "non l'ho mai mangiato = 한 번도 안 먹어 봤다": "non l'ho mai mangiato = мұны ешқашан жеп көрмегенмін",
+   "problema = 문제(-a 로 끝나지만 남성)": "problema = мәселе (-a-ға аяқталады, бірақ ер текті)",
+   "quelle due = 저 두 사람(여)": "quelle due = анау екеуі (әйел тегі)",
+   "si beve = 마신다(일반). 이탈리아 사람은 카푸치노를 보통 아침에 마신다. 오후에 시켜도 실례는 아니다.": "si beve = ішіледі (жалпы). Италиялықтар капучиноны әдетте таңертең ішеді. Түстен кейін тапсырыс беру де әдепсіздік емес.",
+   "siamo = 우리이다": "siamo = біз ~быз",
+   "simpatiche = 성격 좋은(여 복수)": "simpatiche = жағымды, ақжарқын (әйел тегі, көпше)",
+   "umano = 인간적인, 사람다운. cretino = 바보. 거친 말이라 친한 사이에서만 쓴다.": "umano = адамгершілікті, адами. cretino = ақымақ. Дөрекі сөз, тек жақын достар арасында айтылады.",
+   "un disastro = 큰일, 엉망": "un disastro = сұмдық, нағыз апат",
+   "una ragazza = 젊은 여자(여). occhiali da sole = 선글라스": "una ragazza = жас әйел, қыз (әйел тегі). occhiali da sole = күннен қорғайтын көзілдірік",
+   "그런데 선글라스 낀 저 두 사람은 누구야?": "Айтпақшы, күннен қорғайтын көзілдірік таққан анау екеуі кім?",
+   "돈은 늘 문제야, 그치?": "Ақша әрқашан мәселе ғой, ә?",
+   "로마에 처음 놀러 온 내가 역 앞에서 마중 나오기로 한 줄리아에게 전화한다. 줄리아는 안 보이고, 웬 선글라스 낀 여자가 자꾸 손을 흔든다": "Римге алғаш рет келген мен вокзал алдында мені күтіп алуы керек Джулияға қоңырау шаламын. Джулия көрінбейді, ал күннен қорғайтын көзілдірік таққан бір қыз қайта-қайта қол бұлғайды",
+   "말고기는 처음이라": "Жылқы етін алғаш көруім",
+   "말고기요? 한 번도 안 먹어 봤어요… 오늘은 괜찮아요.": "Жылқы еті ме? Ешқашан жеп көрмеппін... Бүгін кешке жоқ, рақмет.",
+   "뭐?! 하나만 가져왔어? 큰일 났네!": "Не?! Біреуін ғана әкелдің бе? Құрыдық қой!",
+   "선글라스 낀 여자가 있어.": "Күннен қорғайтын көзілдірік таққан бір қыз тұр.",
+   "세 시에? 여기선 카푸치노는 아침에 마셔.": "Сағат үште ме? Мұнда капучиноны таңертең ішеді.",
+   "어머, 손님들은요? 여기 정신이 하나도 없네요.": "Ойбай, қонақтар қайтеді? Мұнда абыр-сабыр екен.",
+   "여자애들 성격 좋아?": "Қыздар жағымды ма?",
+   "역 앞의 선글라스 낀 두 사람": "Вокзал алдындағы күннен қорғайтын көзілдірік таққан екеу",
+   "역 앞의 선글라스 낀 여자": "Вокзал алдындағы күннен қорғайтын көзілдірік таққан қыз",
+   "응, 나한테 인사하는데.": "Иә, маған сәлем беріп тұр.",
+   "응, 선글라스 낀 두 사람이 바로 우리야!": "Иә, көзілдірік таққан екеуі — біз ғой!",
+   "이사 온 지 일주일, 오후 세 시에 아래층 바에 처음 들어가 바리스타 마르코와 인사한다": "Көшіп келгеніме бір апта болды, түскі сағат үште төменгі қабаттағы барға алғаш кіріп, бариста Маркомен танысамын",
+   "좋아요. 그리고 저녁 먹고 담배도 안 피울게요, 약속해요!": "Тамаша. Кешкі астан кейін темекі де жоқ, уәде беремін!"
   },
   "km": {
    "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 អឺរ៉ូ 20 សេន។ ពេលនិយាយតម្លៃ គេច្រើនលុប centesimi (សេន) ចោល។ ពហុវចនៈរបស់ euro ក៏ euro ដែរ។",
@@ -581,7 +1262,41 @@
    "레몬? 왜?": "ក្រូចឆ្មា? ហេតុអី?",
    "미안. 말하지 마. 레몬만 그릴게.": "សុំទោស។ កុំនិយាយ។ ខ្ញុំគូរតែក្រូចឆ្មាទេ។",
    "봐, 레몬 그릴게. 미안!": "មើល ខ្ញុំនឹងគូរក្រូចឆ្មា។ សុំទោស!",
-   "이건 재밌어! 젊은 군인 이야기야.": "រឿងនេះល្អ! វានិយាយពីទាហានវ័យក្មេងម្នាក់។"
+   "이건 재밌어! 젊은 군인 이야기야.": "រឿងនេះល្អ! វានិយាយពីទាហានវ័យក្មេងម្នាក់។",
+   "R1 「역 앞의 선글라스 낀 여자」의 복수판. 이번엔 나와 루카가 같이 로마에 도착했고, 마중 나온 줄리아와 키아라가 안 보인다": "ជាកំណែពហុវចនៈនៃ R1 «នារីពាក់វ៉ែនតាខ្មៅនៅមុខស្ថានីយ»។ លើកនេះ ខ្ញុំនិង Luca មកដល់រ៉ូមជាមួយគ្នា ហើយមើលមិនឃើញ Giulia និង Chiara ដែលមកទទួលទេ",
+   "brutto fallo = 심한 반칙. idiota = 바보. 거친 말이라 친한 사이에서만 쓴다.": "brutto fallo = ការលេងខុសធ្ងន់ធ្ងរ។ idiota = មនុស្សល្ងង់។ ជាពាក្យគ្រោតគ្រាត ប្រើតែក្នុងចំណោមមិត្តជិតស្និទ្ធប៉ុណ្ណោះ។",
+   "casino = 난리, 소란. 거친 말이라 친한 사이에서만 쓴다. 점잖은 말은 confusione.": "casino = ភាពវឹកវរ ភាពអ៊ូអរ។ ជាពាក្យគ្រោតគ្រាត ប្រើតែក្នុងចំណោមមិត្តជិតស្និទ្ធប៉ុណ្ណោះ។ ពាក្យសមរម្យគឺ confusione។",
+   "confusione = 혼란, 어수선함": "confusione = ភាពច្របូកច្របល់ ភាពរញ៉េរញ៉ៃ",
+   "fare schifo = 별로다, 구리다. 거친 말이라 친한 사이에서만 쓴다.": "fare schifo = អន់ណាស់ មិនបានការ។ ជាពាក្យគ្រោតគ្រាត ប្រើតែក្នុងចំណោមមិត្តជិតស្និទ្ធប៉ុណ្ណោះ។",
+   "maledetto = 망할, 저주받은. 거친 말이라 친한 사이에서만 쓴다.": "maledetto = ចង្រៃ ត្រូវបណ្តាសា។ ជាពាក្យគ្រោតគ្រាត ប្រើតែក្នុងចំណោមមិត្តជិតស្និទ្ធប៉ុណ្ណោះ។",
+   "meritare = ~받을 자격이 있다. cretino = 멍청한 놈. 거친 말이라 친한 사이에서만 쓴다.": "meritare = សមនឹងទទួលបាន ~។ cretino = អាល្ងង់។ ជាពាក្យគ្រោតគ្រាត ប្រើតែក្នុងចំណោមមិត្តជិតស្និទ្ធប៉ុណ្ណោះ។",
+   "mi saluta = 나에게 인사해": "mi saluta = គេកំពុងស្វាគមន៍ខ្ញុំ",
+   "niente + 명사 = ~은 없이, ~ 안 하기. promesso = 약속해요": "niente + នាម = គ្មាន ~ មិន ~។ promesso = ខ្ញុំសន្យា",
+   "non l'ho mai mangiato = 한 번도 안 먹어 봤다": "non l'ho mai mangiato = ខ្ញុំមិនដែលញ៉ាំវាទេ",
+   "problema = 문제(-a 로 끝나지만 남성)": "problema = បញ្ហា (បញ្ចប់ដោយ -a ប៉ុន្តែជាភេទប្រុស)",
+   "quelle due = 저 두 사람(여)": "quelle due = អ្នកទាំងពីរនោះ (ភេទស្រី)",
+   "si beve = 마신다(일반). 이탈리아 사람은 카푸치노를 보통 아침에 마신다. 오후에 시켜도 실례는 아니다.": "si beve = គេផឹក (ជាទូទៅ)។ ជនជាតិអ៊ីតាលីច្រើនផឹកកាពូឈីណូនៅពេលព្រឹក។ កុម្ម៉ង់នៅពេលរសៀលក៏មិនមែនជាការឈ្លើយដែរ។",
+   "siamo = 우리이다": "siamo = យើងគឺជា",
+   "simpatiche = 성격 좋은(여 복수)": "simpatiche = រួសរាយ ចរិតល្អ (ភេទស្រី ពហុវចនៈ)",
+   "umano = 인간적인, 사람다운. cretino = 바보. 거친 말이라 친한 사이에서만 쓴다.": "umano = មានមនុស្សធម៌ ជាមនុស្ស។ cretino = មនុស្សល្ងង់។ ជាពាក្យគ្រោតគ្រាត ប្រើតែក្នុងចំណោមមិត្តជិតស្និទ្ធប៉ុណ្ណោះ។",
+   "un disastro = 큰일, 엉망": "un disastro = រឿងធំ មហន្តរាយ",
+   "una ragazza = 젊은 여자(여). occhiali da sole = 선글라스": "una ragazza = នារីវ័យក្មេងម្នាក់ (ភេទស្រី)។ occhiali da sole = វ៉ែនតាខ្មៅ",
+   "그런데 선글라스 낀 저 두 사람은 누구야?": "ចុះពីរនាក់ពាក់វ៉ែនតាខ្មៅនោះជានរណា?",
+   "돈은 늘 문제야, 그치?": "លុយតែងតែជាបញ្ហា មែនទេ?",
+   "로마에 처음 놀러 온 내가 역 앞에서 마중 나오기로 한 줄리아에게 전화한다. 줄리아는 안 보이고, 웬 선글라스 낀 여자가 자꾸 손을 흔든다": "ខ្ញុំមកលេងរ៉ូមជាលើកដំបូង ហើយទូរសព្ទពីមុខស្ថានីយទៅ Giulia ដែលសន្យាមកទទួល។ មើលមិនឃើញ Giulia ទេ តែមាននារីពាក់វ៉ែនតាខ្មៅម្នាក់ចេះតែបក់ដៃ",
+   "말고기는 처음이라": "សាច់សេះលើកដំបូង",
+   "말고기요? 한 번도 안 먹어 봤어요… 오늘은 괜찮아요.": "សាច់សេះមែនទេ? ខ្ញុំមិនដែលញ៉ាំទេ... យប់នេះមិនយកទេ សូមអរគុណ។",
+   "뭐?! 하나만 가져왔어? 큰일 났네!": "ម៉េច?! យកមកតែមួយទេ? ស្លាប់ហើយ!",
+   "선글라스 낀 여자가 있어.": "មាននារីម្នាក់ពាក់វ៉ែនតាខ្មៅ។",
+   "세 시에? 여기선 카푸치노는 아침에 마셔.": "ម៉ោងបី? នៅទីនេះ គេផឹកកាពូឈីណូពេលព្រឹក។",
+   "어머, 손님들은요? 여기 정신이 하나도 없네요.": "អូព្រះអើយ ចុះភ្ញៀវវិញ? នៅទីនេះច្របូកច្របល់ណាស់។",
+   "여자애들 성격 좋아?": "ស្រីៗទាំងនោះចរិតល្អទេ?",
+   "역 앞의 선글라스 낀 두 사람": "អ្នកពាក់វ៉ែនតាខ្មៅពីរនាក់នៅមុខស្ថានីយ",
+   "역 앞의 선글라스 낀 여자": "នារីពាក់វ៉ែនតាខ្មៅនៅមុខស្ថានីយ",
+   "응, 나한테 인사하는데.": "មែនហើយ គេកំពុងបក់ដៃរកខ្ញុំ។",
+   "응, 선글라스 낀 두 사람이 바로 우리야!": "មែនហើយ ពីរនាក់ពាក់វ៉ែនតានោះគឺពួកយើងហ្នឹងហើយ!",
+   "이사 온 지 일주일, 오후 세 시에 아래층 바에 처음 들어가 바리스타 마르코와 인사한다": "មួយសប្តាហ៍ក្រោយរើផ្ទះ នៅម៉ោងបីរសៀល ខ្ញុំចូលបារជាន់ក្រោមជាលើកដំបូង ហើយស្គាល់ Marco ដែលជាបារីស្តា",
+   "좋아요. 그리고 저녁 먹고 담배도 안 피울게요, 약속해요!": "ល្អណាស់។ ហើយក្រោយអាហារពេលល្ងាច គ្មានបារីទេ ខ្ញុំសន្យា!"
   },
   "lo": {
    "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 ເອີໂຣ 20 ເຊັນ. ເວລາບອກລາຄາ ມັກຈະຕັດ centesimi (ເຊັນ) ອອກ. ພະຫູພົດຂອງ euro ກໍແມ່ນ euro.",
@@ -602,7 +1317,41 @@
    "레몬? 왜?": "ໝາກນາວຫວາ? ເປັນຫຍັງ?",
    "미안. 말하지 마. 레몬만 그릴게.": "ຂໍໂທດ. ຢ່າເວົ້າເດີ້. ຂ້ອຍແຕ້ມແຕ່ໝາກນາວ.",
    "봐, 레몬 그릴게. 미안!": "ເບິ່ງແມ້, ຂ້ອຍຊິແຕ້ມໝາກນາວ. ຂໍໂທດ!",
-   "이건 재밌어! 젊은 군인 이야기야.": "ເລື່ອງນີ້ດີ! ກ່ຽວກັບທະຫານໜຸ່ມຄົນໜຶ່ງ."
+   "이건 재밌어! 젊은 군인 이야기야.": "ເລື່ອງນີ້ດີ! ກ່ຽວກັບທະຫານໜຸ່ມຄົນໜຶ່ງ.",
+   "R1 「역 앞의 선글라스 낀 여자」의 복수판. 이번엔 나와 루카가 같이 로마에 도착했고, 마중 나온 줄리아와 키아라가 안 보인다": "ສະບັບພະຫູພົດຂອງ R1 “ຜູ້ຍິງໃສ່ແວ່ນກັນແດດຢູ່ໜ້າສະຖານີ”. ເທື່ອນີ້ຂ້ອຍກັບ Luca ມາຮອດໂຣມນຳກັນ ແລະ ບໍ່ເຫັນ Giulia ກັບ Chiara ທີ່ມາຮັບ",
+   "brutto fallo = 심한 반칙. idiota = 바보. 거친 말이라 친한 사이에서만 쓴다.": "brutto fallo = ການຟາວທີ່ຮຸນແຮງ. idiota = ຄົນໂງ່. ເປັນຄຳຫຍາບ ໃຊ້ສະເພາະໃນໝູ່ເພື່ອນສະໜິດ.",
+   "casino = 난리, 소란. 거친 말이라 친한 사이에서만 쓴다. 점잖은 말은 confusione.": "casino = ຄວາມວຸ້ນວາຍ, ສຽງອຶກກະທຶກ. ເປັນຄຳຫຍາບ ໃຊ້ສະເພາະໃນໝູ່ເພື່ອນສະໜິດ. ຄຳສຸພາບແມ່ນ confusione.",
+   "confusione = 혼란, 어수선함": "confusione = ຄວາມສັບສົນ, ຄວາມວຸ້ນວາຍ",
+   "fare schifo = 별로다, 구리다. 거친 말이라 친한 사이에서만 쓴다.": "fare schifo = ຂີ້ຮ້າຍ, ບໍ່ໄດ້ເລື່ອງ. ເປັນຄຳຫຍາບ ໃຊ້ສະເພາະໃນໝູ່ເພື່ອນສະໜິດ.",
+   "maledetto = 망할, 저주받은. 거친 말이라 친한 사이에서만 쓴다.": "maledetto = ບັດຊົບ, ຖືກສາບແຊ່ງ. ເປັນຄຳຫຍາບ ໃຊ້ສະເພາະໃນໝູ່ເພື່ອນສະໜິດ.",
+   "meritare = ~받을 자격이 있다. cretino = 멍청한 놈. 거친 말이라 친한 사이에서만 쓴다.": "meritare = ສົມຄວນໄດ້ຮັບ ~. cretino = ຄົນໂງ່. ເປັນຄຳຫຍາບ ໃຊ້ສະເພາະໃນໝູ່ເພື່ອນສະໜິດ.",
+   "mi saluta = 나에게 인사해": "mi saluta = ລາວທັກທາຍຂ້ອຍ",
+   "niente + 명사 = ~은 없이, ~ 안 하기. promesso = 약속해요": "niente + ຄຳນາມ = ບໍ່ມີ ~, ບໍ່ ~. promesso = ສັນຍາ",
+   "non l'ho mai mangiato = 한 번도 안 먹어 봤다": "non l'ho mai mangiato = ບໍ່ເຄີຍກິນຈັກເທື່ອ",
+   "problema = 문제(-a 로 끝나지만 남성)": "problema = ບັນຫາ (ລົງທ້າຍດ້ວຍ -a ແຕ່ເປັນເພດຊາຍ)",
+   "quelle due = 저 두 사람(여)": "quelle due = ສອງຄົນນັ້ນ (ເພດຍິງ)",
+   "si beve = 마신다(일반). 이탈리아 사람은 카푸치노를 보통 아침에 마신다. 오후에 시켜도 실례는 아니다.": "si beve = ດື່ມ (ໂດຍທົ່ວໄປ). ຄົນອີຕາລີມັກດື່ມຄາປູຊິໂນໃນຕອນເຊົ້າ. ສັ່ງຕອນບ່າຍກໍບໍ່ໄດ້ເສຍມາລະຍາດ.",
+   "siamo = 우리이다": "siamo = ພວກເຮົາແມ່ນ",
+   "simpatiche = 성격 좋은(여 복수)": "simpatiche = ນິໄສດີ, ເປັນກັນເອງ (ເພດຍິງ ພະຫູພົດ)",
+   "umano = 인간적인, 사람다운. cretino = 바보. 거친 말이라 친한 사이에서만 쓴다.": "umano = ມີມະນຸດສະທຳ, ເປັນມະນຸດ. cretino = ຄົນໂງ່. ເປັນຄຳຫຍາບ ໃຊ້ສະເພາະໃນໝູ່ເພື່ອນສະໜິດ.",
+   "un disastro = 큰일, 엉망": "un disastro = ເລື່ອງໃຫຍ່, ຄວາມພິນາດ",
+   "una ragazza = 젊은 여자(여). occhiali da sole = 선글라스": "una ragazza = ຍິງສາວຄົນໜຶ່ງ (ເພດຍິງ). occhiali da sole = ແວ່ນກັນແດດ",
+   "그런데 선글라스 낀 저 두 사람은 누구야?": "ວ່າແຕ່ສອງຄົນທີ່ໃສ່ແວ່ນກັນແດດນັ້ນແມ່ນໃຜ?",
+   "돈은 늘 문제야, 그치?": "ເງິນເປັນບັນຫາຕະຫຼອດເນາະ?",
+   "로마에 처음 놀러 온 내가 역 앞에서 마중 나오기로 한 줄리아에게 전화한다. 줄리아는 안 보이고, 웬 선글라스 낀 여자가 자꾸 손을 흔든다": "ຂ້ອຍມາທ່ຽວໂຣມເປັນເທື່ອທຳອິດ ແລະ ໂທຫາ Giulia ທີ່ນັດວ່າຈະມາຮັບຢູ່ໜ້າສະຖານີ. ບໍ່ເຫັນ Giulia ແຕ່ມີຜູ້ຍິງໃສ່ແວ່ນກັນແດດຄົນໜຶ່ງໂບກມືຢູ່ເລື້ອຍໆ",
+   "말고기는 처음이라": "ຊີ້ນມ້າເທື່ອທຳອິດ",
+   "말고기요? 한 번도 안 먹어 봤어요… 오늘은 괜찮아요.": "ຊີ້ນມ້າບໍ? ຂ້ອຍບໍ່ເຄີຍກິນຈັກເທື່ອ... ຄືນນີ້ບໍ່ເອົາເດີ້, ຂອບໃຈ.",
+   "뭐?! 하나만 가져왔어? 큰일 났네!": "ຫຍັງ?! ເອົາມາແຕ່ອັນດຽວບໍ? ຕາຍແລ້ວ!",
+   "선글라스 낀 여자가 있어.": "ມີຜູ້ຍິງໃສ່ແວ່ນກັນແດດຄົນໜຶ່ງ.",
+   "세 시에? 여기선 카푸치노는 아침에 마셔.": "ບ່າຍສາມໂມງບໍ? ຢູ່ນີ້ເຂົາດື່ມຄາປູຊິໂນຕອນເຊົ້າ.",
+   "어머, 손님들은요? 여기 정신이 하나도 없네요.": "ໂອ້ຍ, ແລ້ວລູກຄ້າເດ? ຢູ່ນີ້ວຸ້ນວາຍແທ້.",
+   "여자애들 성격 좋아?": "ພວກຜູ້ຍິງນິໄສດີບໍ?",
+   "역 앞의 선글라스 낀 두 사람": "ສອງຄົນໃສ່ແວ່ນກັນແດດຢູ່ໜ້າສະຖານີ",
+   "역 앞의 선글라스 낀 여자": "ຜູ້ຍິງໃສ່ແວ່ນກັນແດດຢູ່ໜ້າສະຖານີ",
+   "응, 나한테 인사하는데.": "ແມ່ນ, ລາວທັກຂ້ອຍຢູ່.",
+   "응, 선글라스 낀 두 사람이 바로 우리야!": "ແມ່ນແລ້ວ, ສອງຄົນທີ່ໃສ່ແວ່ນນັ້ນແມ່ນພວກເຮົາເອງ!",
+   "이사 온 지 일주일, 오후 세 시에 아래층 바에 처음 들어가 바리스타 마르코와 인사한다": "ຍ້າຍມາໄດ້ໜຶ່ງອາທິດ, ຕອນບ່າຍສາມໂມງຂ້ອຍເຂົ້າບາຊັ້ນລຸ່ມເປັນເທື່ອທຳອິດ ແລະ ໄດ້ຮູ້ຈັກກັບ Marco ທີ່ເປັນບາຣິສຕາ",
+   "좋아요. 그리고 저녁 먹고 담배도 안 피울게요, 약속해요!": "ດີຫຼາຍ. ແລະ ຫຼັງອາຫານແລງຈະບໍ່ມີຢາສູບ, ສັນຍາ!"
   },
   "mn": {
    "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 евро 20 цент. Үнэ хэлэхдээ centesimi (цент) гэдгийг ихэвчлэн орхидог. euro-гийн олон тоо нь мөн euro.",
@@ -623,7 +1372,41 @@
    "레몬? 왜?": "Нимбэг үү? Яагаад?",
    "미안. 말하지 마. 레몬만 그릴게.": "Уучлаарай. Битгий ярьцгаа. Би зөвхөн нимбэгнүүдийг зурна.",
    "봐, 레몬 그릴게. 미안!": "Хараач, би нимбэгийг зурна. Уучлаарай!",
-   "이건 재밌어! 젊은 군인 이야기야.": "Энэ гоё шүү! Залуу цэргийн тухай."
+   "이건 재밌어! 젊은 군인 이야기야.": "Энэ гоё шүү! Залуу цэргийн тухай.",
+   "R1 「역 앞의 선글라스 낀 여자」의 복수판. 이번엔 나와 루카가 같이 로마에 도착했고, 마중 나온 줄리아와 키아라가 안 보인다": "R1 “Буудлын өмнөх нарны шилтэй бүсгүй”-н олон тооны хувилбар. Энэ удаа Лука бид хоёр Ромд хамт ирсэн бөгөөд биднийг тосохоор ирсэн Жулиа, Кьяра хоёр харагдахгүй байна",
+   "brutto fallo = 심한 반칙. idiota = 바보. 거친 말이라 친한 사이에서만 쓴다.": "brutto fallo = бүдүүлэг алдаа (фол). idiota = тэнэг. Бүдүүлэг үг тул зөвхөн дотны найзуудын дунд хэрэглэнэ.",
+   "casino = 난리, 소란. 거친 말이라 친한 사이에서만 쓴다. 점잖은 말은 confusione.": "casino = бантан, үймээн. Бүдүүлэг үг тул зөвхөн дотны найзуудын дунд хэрэглэнэ. Эелдэг үг нь confusione.",
+   "confusione = 혼란, 어수선함": "confusione = будлиан, эмх замбараагүй байдал",
+   "fare schifo = 별로다, 구리다. 거친 말이라 친한 사이에서만 쓴다.": "fare schifo = муухай байх, новшийн байх. Бүдүүлэг үг тул зөвхөн дотны найзуудын дунд хэрэглэнэ.",
+   "maledetto = 망할, 저주받은. 거친 말이라 친한 사이에서만 쓴다.": "maledetto = хараал идсэн. Бүдүүлэг үг тул зөвхөн дотны найзуудын дунд хэрэглэнэ.",
+   "meritare = ~받을 자격이 있다. cretino = 멍청한 놈. 거친 말이라 친한 사이에서만 쓴다.": "meritare = ямар нэг зүйлийг хүртэх эрхтэй байх. cretino = мангар. Бүдүүлэг үг тул зөвхөн дотны найзуудын дунд хэрэглэнэ.",
+   "mi saluta = 나에게 인사해": "mi saluta = надтай мэндэлж байна",
+   "niente + 명사 = ~은 없이, ~ 안 하기. promesso = 약속해요": "niente + нэр үг = ~гүй, ~ байхгүй. promesso = амлая",
+   "non l'ho mai mangiato = 한 번도 안 먹어 봤다": "non l'ho mai mangiato = нэг ч удаа идэж үзээгүй",
+   "problema = 문제(-a 로 끝나지만 남성)": "problema = асуудал (-a-аар төгсдөг ч эр хүйстэй)",
+   "quelle due = 저 두 사람(여)": "quelle due = тэр хоёр (эм хүйс)",
+   "si beve = 마신다(일반). 이탈리아 사람은 카푸치노를 보통 아침에 마신다. 오후에 시켜도 실례는 아니다.": "si beve = уудаг (ерөнхий). Италичууд капучиног ихэвчлэн өглөө уудаг. Үдээс хойш захиалсан ч бүдүүлэг явдал биш.",
+   "siamo = 우리이다": "siamo = бид ~ юм",
+   "simpatiche = 성격 좋은(여 복수)": "simpatiche = найрсаг, сайхан ааштай (эм хүйс, олон тоо)",
+   "umano = 인간적인, 사람다운. cretino = 바보. 거친 말이라 친한 사이에서만 쓴다.": "umano = хүнлэг. cretino = тэнэг. Бүдүүлэг үг тул зөвхөн дотны найзуудын дунд хэрэглэнэ.",
+   "un disastro = 큰일, 엉망": "un disastro = гай, сүйрэл",
+   "una ragazza = 젊은 여자(여). occhiali da sole = 선글라스": "una ragazza = залуу бүсгүй (эм хүйс). occhiali da sole = нарны шил",
+   "그런데 선글라스 낀 저 두 사람은 누구야?": "Харин нарны шилтэй тэр хоёр хэн юм бэ?",
+   "돈은 늘 문제야, 그치?": "Мөнгө үргэлж л асуудал, тийм ээ?",
+   "로마에 처음 놀러 온 내가 역 앞에서 마중 나오기로 한 줄리아에게 전화한다. 줄리아는 안 보이고, 웬 선글라스 낀 여자가 자꾸 손을 흔든다": "Ромд анх удаа ирсэн би буудлын өмнөөс намайг тосох ёстой Жулиа руу утасдана. Жулиа харагдахгүй, харин нарны шилтэй нэг бүсгүй байн байн гараа даллана",
+   "말고기는 처음이라": "Адууны мах анх удаа",
+   "말고기요? 한 번도 안 먹어 봤어요… 오늘은 괜찮아요.": "Адууны мах уу? Би нэг ч удаа идэж үзээгүй... Өнөө орой болъё, баярлалаа.",
+   "뭐?! 하나만 가져왔어? 큰일 났네!": "Юу?! Ганцыг л авчирсан юм уу? Гай боллоо!",
+   "선글라스 낀 여자가 있어.": "Нарны шилтэй нэг бүсгүй байна.",
+   "세 시에? 여기선 카푸치노는 아침에 마셔.": "Гурван цагт уу? Энд капучиног өглөө уудаг.",
+   "어머, 손님들은요? 여기 정신이 하나도 없네요.": "Ээ бурхан минь, үйлчлүүлэгчид яах вэ? Энд ямар их үймээнтэй юм бэ.",
+   "여자애들 성격 좋아?": "Охидууд нь найрсаг уу?",
+   "역 앞의 선글라스 낀 두 사람": "Буудлын өмнөх нарны шилтэй хоёр",
+   "역 앞의 선글라스 낀 여자": "Буудлын өмнөх нарны шилтэй бүсгүй",
+   "응, 나한테 인사하는데.": "Тийм, надтай мэндэлж байна.",
+   "응, 선글라스 낀 두 사람이 바로 우리야!": "Тийм, нарны шилтэй хоёр чинь бид шүү дээ!",
+   "이사 온 지 일주일, 오후 세 시에 아래층 바에 처음 들어가 바리스타 마르코와 인사한다": "Нүүж ирээд долоо хонож байна. Үдээс хойш гурван цагт доод давхрын баранд анх удаа орж, бариста Маркотой танилцана",
+   "좋아요. 그리고 저녁 먹고 담배도 안 피울게요, 약속해요!": "Гайхалтай. Оройн хоолны дараа тамхи ч үгүй, амлая!"
   },
   "ms": {
    "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 euro 20 sen. Apabila menyebut harga, centesimi (sen) biasanya digugurkan. Bentuk jamak euro juga euro.",
@@ -644,7 +1427,41 @@
    "레몬? 왜?": "Lemon? Kenapa?",
    "미안. 말하지 마. 레몬만 그릴게.": "Maaf. Jangan bercakap. Aku lukis lemon saja.",
    "봐, 레몬 그릴게. 미안!": "Tengok, aku akan lukis lemon. Maaf!",
-   "이건 재밌어! 젊은 군인 이야기야.": "Yang ini best! Kisah seorang askar muda."
+   "이건 재밌어! 젊은 군인 이야기야.": "Yang ini best! Kisah seorang askar muda.",
+   "R1 「역 앞의 선글라스 낀 여자」의 복수판. 이번엔 나와 루카가 같이 로마에 도착했고, 마중 나온 줄리아와 키아라가 안 보인다": "Versi jamak bagi R1 “Wanita Bercermin Mata Hitam di Depan Stesen”. Kali ini saya dan Luca tiba di Rom bersama-sama, dan Giulia serta Chiara yang datang menjemput tidak kelihatan",
+   "brutto fallo = 심한 반칙. idiota = 바보. 거친 말이라 친한 사이에서만 쓴다.": "brutto fallo = kekasaran teruk (dalam sukan). idiota = bodoh. Bahasa kasar, hanya digunakan sesama kawan rapat.",
+   "casino = 난리, 소란. 거친 말이라 친한 사이에서만 쓴다. 점잖은 말은 confusione.": "casino = kecoh, kelam-kabut. Bahasa kasar, hanya digunakan sesama kawan rapat. Perkataan yang sopan ialah confusione.",
+   "confusione = 혼란, 어수선함": "confusione = kekeliruan, keadaan kelam-kabut",
+   "fare schifo = 별로다, 구리다. 거친 말이라 친한 사이에서만 쓴다.": "fare schifo = teruk, tak guna. Bahasa kasar, hanya digunakan sesama kawan rapat.",
+   "maledetto = 망할, 저주받은. 거친 말이라 친한 사이에서만 쓴다.": "maledetto = celaka, terkutuk. Bahasa kasar, hanya digunakan sesama kawan rapat.",
+   "meritare = ~받을 자격이 있다. cretino = 멍청한 놈. 거친 말이라 친한 사이에서만 쓴다.": "meritare = layak mendapat ~. cretino = si bodoh. Bahasa kasar, hanya digunakan sesama kawan rapat.",
+   "mi saluta = 나에게 인사해": "mi saluta = dia menyapa saya",
+   "niente + 명사 = ~은 없이, ~ 안 하기. promesso = 약속해요": "niente + kata nama = tanpa ~, tiada ~. promesso = janji",
+   "non l'ho mai mangiato = 한 번도 안 먹어 봤다": "non l'ho mai mangiato = tidak pernah memakannya",
+   "problema = 문제(-a 로 끝나지만 남성)": "problema = masalah (berakhir dengan -a tetapi maskulin)",
+   "quelle due = 저 두 사람(여)": "quelle due = dua orang itu (feminin)",
+   "si beve = 마신다(일반). 이탈리아 사람은 카푸치노를 보통 아침에 마신다. 오후에 시켜도 실례는 아니다.": "si beve = diminum (secara umum). Orang Itali biasanya minum cappuccino pada waktu pagi. Memesannya pada waktu petang pun tidak dianggap biadab.",
+   "siamo = 우리이다": "siamo = kami/kita ialah",
+   "simpatiche = 성격 좋은(여 복수)": "simpatiche = peramah, baik (feminin jamak)",
+   "umano = 인간적인, 사람다운. cretino = 바보. 거친 말이라 친한 사이에서만 쓴다.": "umano = berperikemanusiaan. cretino = bodoh. Bahasa kasar, hanya digunakan sesama kawan rapat.",
+   "un disastro = 큰일, 엉망": "un disastro = bencana, kacau-bilau",
+   "una ragazza = 젊은 여자(여). occhiali da sole = 선글라스": "una ragazza = seorang wanita muda (feminin). occhiali da sole = cermin mata hitam",
+   "그런데 선글라스 낀 저 두 사람은 누구야?": "Tapi siapa dua orang yang pakai cermin mata hitam tu?",
+   "돈은 늘 문제야, 그치?": "Duit memang selalu jadi masalah, kan?",
+   "로마에 처음 놀러 온 내가 역 앞에서 마중 나오기로 한 줄리아에게 전화한다. 줄리아는 안 보이고, 웬 선글라스 낀 여자가 자꾸 손을 흔든다": "Saya pertama kali melawat Rom dan menelefon Giulia, yang berjanji menjemput saya di depan stesen. Giulia tidak kelihatan, tetapi ada seorang wanita bercermin mata hitam asyik melambai",
+   "말고기는 처음이라": "Pertama Kali Jumpa Daging Kuda",
+   "말고기요? 한 번도 안 먹어 봤어요… 오늘은 괜찮아요.": "Daging kuda? Saya tak pernah makan... Malam ini tidak, terima kasih.",
+   "뭐?! 하나만 가져왔어? 큰일 났네!": "Apa?! Kau bawa satu saja? Habislah kita!",
+   "선글라스 낀 여자가 있어.": "Ada seorang wanita pakai cermin mata hitam.",
+   "세 시에? 여기선 카푸치노는 아침에 마셔.": "Pukul tiga? Di sini cappuccino diminum waktu pagi.",
+   "어머, 손님들은요? 여기 정신이 하나도 없네요.": "Alamak, pelanggan pula bagaimana? Kelam-kabut betul di sini.",
+   "여자애들 성격 좋아?": "Budak-budak perempuan tu peramah tak?",
+   "역 앞의 선글라스 낀 두 사람": "Dua Orang Bercermin Mata Hitam di Depan Stesen",
+   "역 앞의 선글라스 낀 여자": "Wanita Bercermin Mata Hitam di Depan Stesen",
+   "응, 나한테 인사하는데.": "Ya, dia menyapa aku.",
+   "응, 선글라스 낀 두 사람이 바로 우리야!": "Ya, dua orang yang pakai cermin mata hitam tu kamilah!",
+   "이사 온 지 일주일, 오후 세 시에 아래층 바에 처음 들어가 바리스타 마르코와 인사한다": "Seminggu selepas berpindah, pada pukul tiga petang, saya masuk ke bar di tingkat bawah buat kali pertama dan berkenalan dengan Marco, si barista",
+   "좋아요. 그리고 저녁 먹고 담배도 안 피울게요, 약속해요!": "Bagus. Dan selepas makan malam tiada rokok, janji!"
   },
   "my": {
    "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 ယူရို 20 ဆင့်။ ဈေးနှုန်းပြောတဲ့အခါ centesimi (ဆင့်) ကို များသောအားဖြင့် ချန်ထားတယ်။ euro ရဲ့ အများကိန်းကလည်း euro ပဲ။",
@@ -665,7 +1482,41 @@
    "레몬? 왜?": "သံပုရာသီးလား။ ဘာလို့လဲ။",
    "미안. 말하지 마. 레몬만 그릴게.": "ဆောရီး။ စကားမပြောကြနဲ့။ သံပုရာသီးတွေပဲ ဆွဲမယ်။",
    "봐, 레몬 그릴게. 미안!": "ကြည့်၊ သံပုရာသီး ဆွဲမယ်။ ဆောရီး!",
-   "이건 재밌어! 젊은 군인 이야기야.": "ဒါက ကောင်းတယ်! စစ်သားလူငယ်လေးတစ်ယောက်အကြောင်း။"
+   "이건 재밌어! 젊은 군인 이야기야.": "ဒါက ကောင်းတယ်! စစ်သားလူငယ်လေးတစ်ယောက်အကြောင်း။",
+   "R1 「역 앞의 선글라스 낀 여자」의 복수판. 이번엔 나와 루카가 같이 로마에 도착했고, 마중 나온 줄리아와 키아라가 안 보인다": "R1 “ဘူတာရှေ့က နေကာမျက်မှန်နဲ့ အမျိုးသမီး” ရဲ့ အများကိန်းဗားရှင်း။ ဒီတစ်ခါ Luca နဲ့ ကိုယ် ရောမကို အတူရောက်လာပြီး လာကြိုတဲ့ Giulia နဲ့ Chiara ကို မတွေ့ရဘူး",
+   "brutto fallo = 심한 반칙. idiota = 바보. 거친 말이라 친한 사이에서만 쓴다.": "brutto fallo = ဆိုးရွားတဲ့ ဖောင်း။ idiota = ငတုံး။ ရိုင်းတဲ့စကားမို့ ရင်းနှီးသူအချင်းချင်းသာ သုံးတယ်။",
+   "casino = 난리, 소란. 거친 말이라 친한 사이에서만 쓴다. 점잖은 말은 confusione.": "casino = ရှုပ်ရှက်ခတ်မှု၊ ဆူညံမှု။ ရိုင်းတဲ့စကားမို့ ရင်းနှီးသူအချင်းချင်းသာ သုံးတယ်။ ယဉ်ကျေးတဲ့စကားလုံးက confusione။",
+   "confusione = 혼란, 어수선함": "confusione = ရှုပ်ထွေးမှု၊ ကမောက်ကမဖြစ်မှု",
+   "fare schifo = 별로다, 구리다. 거친 말이라 친한 사이에서만 쓴다.": "fare schifo = ညံ့ဖျင်းတယ်၊ စုတ်ပြတ်တယ်။ ရိုင်းတဲ့စကားမို့ ရင်းနှီးသူအချင်းချင်းသာ သုံးတယ်။",
+   "maledetto = 망할, 저주받은. 거친 말이라 친한 사이에서만 쓴다.": "maledetto = သောက်ကျိုးနည်း၊ ကျိန်စာသင့်။ ရိုင်းတဲ့စကားမို့ ရင်းနှီးသူအချင်းချင်းသာ သုံးတယ်။",
+   "meritare = ~받을 자격이 있다. cretino = 멍청한 놈. 거친 말이라 친한 사이에서만 쓴다.": "meritare = ~ နဲ့ ထိုက်တန်တယ်။ cretino = ငတုံးကောင်။ ရိုင်းတဲ့စကားမို့ ရင်းနှီးသူအချင်းချင်းသာ သုံးတယ်။",
+   "mi saluta = 나에게 인사해": "mi saluta = ကိုယ့်ကို နှုတ်ဆက်နေတယ်",
+   "niente + 명사 = ~은 없이, ~ 안 하기. promesso = 약속해요": "niente + နာမ် = ~ မပါ၊ ~ မလုပ်။ promesso = ကတိပေးပါတယ်",
+   "non l'ho mai mangiato = 한 번도 안 먹어 봤다": "non l'ho mai mangiato = တစ်ခါမှ မစားဖူးဘူး",
+   "problema = 문제(-a 로 끝나지만 남성)": "problema = ပြဿနာ (-a နဲ့ဆုံးပေမဲ့ ပုလ္လိင်)",
+   "quelle due = 저 두 사람(여)": "quelle due = ဟိုနှစ်ယောက် (ဣတ္ထိလိင်)",
+   "si beve = 마신다(일반). 이탈리아 사람은 카푸치노를 보통 아침에 마신다. 오후에 시켜도 실례는 아니다.": "si beve = သောက်ကြတယ် (ယေဘုယျ)။ အီတလီလူမျိုးတွေက ကပူချီနိုကို များသောအားဖြင့် မနက်ပိုင်းမှာ သောက်ကြတယ်။ နေ့လယ်ပိုင်းမှာ မှာလည်း မယဉ်ကျေးရာ မရောက်ပါဘူး။",
+   "siamo = 우리이다": "siamo = ကိုယ်တို့ဟာ ~ ဖြစ်တယ်",
+   "simpatiche = 성격 좋은(여 복수)": "simpatiche = သဘောကောင်းတဲ့ (ဣတ္ထိလိင် အများကိန်း)",
+   "umano = 인간적인, 사람다운. cretino = 바보. 거친 말이라 친한 사이에서만 쓴다.": "umano = လူသားဆန်တဲ့။ cretino = ငတုံး။ ရိုင်းတဲ့စကားမို့ ရင်းနှီးသူအချင်းချင်းသာ သုံးတယ်။",
+   "un disastro = 큰일, 엉망": "un disastro = ဒုက္ခကြီး၊ ကမောက်ကမ",
+   "una ragazza = 젊은 여자(여). occhiali da sole = 선글라스": "una ragazza = အမျိုးသမီးငယ်တစ်ယောက် (ဣတ္ထိလိင်)။ occhiali da sole = နေကာမျက်မှန်",
+   "그런데 선글라스 낀 저 두 사람은 누구야?": "ဒါနဲ့ နေကာမျက်မှန်နဲ့ ဟိုနှစ်ယောက်က ဘယ်သူတွေလဲ?",
+   "돈은 늘 문제야, 그치?": "ပိုက်ဆံက အမြဲ ပြဿနာပဲ၊ မဟုတ်လား?",
+   "로마에 처음 놀러 온 내가 역 앞에서 마중 나오기로 한 줄리아에게 전화한다. 줄리아는 안 보이고, 웬 선글라스 낀 여자가 자꾸 손을 흔든다": "ရောမကို ပထမဆုံးအကြိမ် လာလည်တဲ့ ကိုယ်က လာကြိုမယ်ဆိုတဲ့ Giulia ကို ဘူတာရှေ့ကနေ ဖုန်းဆက်တယ်။ Giulia ကို မတွေ့ရဘဲ နေကာမျက်မှန်နဲ့ အမျိုးသမီးတစ်ယောက်က လက်ကို ခဏခဏ ဝှေ့ယမ်းပြနေတယ်",
+   "말고기는 처음이라": "မြင်းသား ပထမဆုံးအကြိမ်",
+   "말고기요? 한 번도 안 먹어 봤어요… 오늘은 괜찮아요.": "မြင်းသားလား? တစ်ခါမှ မစားဖူးပါဘူး... ဒီည မစားတော့ပါဘူး၊ ကျေးဇူးတင်ပါတယ်။",
+   "뭐?! 하나만 가져왔어? 큰일 났네!": "ဘာ?! တစ်ခုတည်း ယူလာတာလား? ဒုက္ခပါပဲ!",
+   "선글라스 낀 여자가 있어.": "နေကာမျက်မှန်နဲ့ အမျိုးသမီးတစ်ယောက် ရှိတယ်။",
+   "세 시에? 여기선 카푸치노는 아침에 마셔.": "သုံးနာရီမှာလား? ဒီမှာ ကပူချီနိုကို မနက်ပိုင်းမှာ သောက်ကြတယ်။",
+   "어머, 손님들은요? 여기 정신이 하나도 없네요.": "အို ဘုရားရေ၊ ဧည့်သည်တွေကရော? ဒီမှာ ရှုပ်ရှက်ခတ်နေတာပါပဲ။",
+   "여자애들 성격 좋아?": "ကောင်မလေးတွေ သဘောကောင်းလား?",
+   "역 앞의 선글라스 낀 두 사람": "ဘူတာရှေ့က နေကာမျက်မှန်နဲ့ နှစ်ယောက်",
+   "역 앞의 선글라스 낀 여자": "ဘူတာရှေ့က နေကာမျက်မှန်နဲ့ အမျိုးသမီး",
+   "응, 나한테 인사하는데.": "အင်း၊ ကိုယ့်ကို နှုတ်ဆက်နေတယ်။",
+   "응, 선글라스 낀 두 사람이 바로 우리야!": "အင်း၊ နေကာမျက်မှန်နဲ့ နှစ်ယောက်က ငါတို့ပဲလေ!",
+   "이사 온 지 일주일, 오후 세 시에 아래층 바에 처음 들어가 바리스타 마르코와 인사한다": "အိမ်ပြောင်းလာပြီး တစ်ပတ်အကြာ နေ့လယ်သုံးနာရီမှာ အောက်ထပ်က ဘားကို ပထမဆုံး ဝင်ပြီး ဘာရစ္စတာ Marco နဲ့ နှုတ်ဆက်မိတ်ဆက်တယ်",
+   "좋아요. 그리고 저녁 먹고 담배도 안 피울게요, 약속해요!": "ကောင်းပါပြီ။ ညစာစားပြီးရင်လည်း ဆေးလိပ် မသောက်ပါဘူး၊ ကတိပေးပါတယ်!"
   },
   "nl": {
    "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 euro 20 cent. Bij het noemen van prijzen laat je centesimi (cent) meestal weg. Het meervoud van euro is ook euro.",
@@ -686,7 +1537,41 @@
    "레몬? 왜?": "De citroen? Waarom?",
    "미안. 말하지 마. 레몬만 그릴게.": "Sorry. Niet praten. Ik teken alleen de citroenen.",
    "봐, 레몬 그릴게. 미안!": "Kijk, ik ga de citroen tekenen. Sorry!",
-   "이건 재밌어! 젊은 군인 이야기야.": "Deze is leuk! Hij gaat over een jonge soldaat."
+   "이건 재밌어! 젊은 군인 이야기야.": "Deze is leuk! Hij gaat over een jonge soldaat.",
+   "R1 「역 앞의 선글라스 낀 여자」의 복수판. 이번엔 나와 루카가 같이 로마에 도착했고, 마중 나온 줄리아와 키아라가 안 보인다": "De meervoudsversie van R1 ‘De vrouw met de zonnebril voor het station’. Deze keer komen Luca en ik samen in Rome aan, en Giulia en Chiara, die ons komen ophalen, zijn nergens te zien",
+   "brutto fallo = 심한 반칙. idiota = 바보. 거친 말이라 친한 사이에서만 쓴다.": "brutto fallo = gemene overtreding. idiota = idioot. Grof taalgebruik, alleen onder goede vrienden.",
+   "casino = 난리, 소란. 거친 말이라 친한 사이에서만 쓴다. 점잖은 말은 confusione.": "casino = zooitje, herrie. Grof taalgebruik, alleen onder goede vrienden. Het nette woord is confusione.",
+   "confusione = 혼란, 어수선함": "confusione = verwarring, drukte",
+   "fare schifo = 별로다, 구리다. 거친 말이라 친한 사이에서만 쓴다.": "fare schifo = waardeloos zijn, klote zijn. Grof taalgebruik, alleen onder goede vrienden.",
+   "maledetto = 망할, 저주받은. 거친 말이라 친한 사이에서만 쓴다.": "maledetto = verdomd, vervloekt. Grof taalgebruik, alleen onder goede vrienden.",
+   "meritare = ~받을 자격이 있다. cretino = 멍청한 놈. 거친 말이라 친한 사이에서만 쓴다.": "meritare = verdienen. cretino = sukkel. Grof taalgebruik, alleen onder goede vrienden.",
+   "mi saluta = 나에게 인사해": "mi saluta = ze/hij groet me",
+   "niente + 명사 = ~은 없이, ~ 안 하기. promesso = 약속해요": "niente + zelfstandig naamwoord = geen ~, zonder ~. promesso = beloofd",
+   "non l'ho mai mangiato = 한 번도 안 먹어 봤다": "non l'ho mai mangiato = ik heb het nog nooit gegeten",
+   "problema = 문제(-a 로 끝나지만 남성)": "problema = probleem (eindigt op -a, maar is mannelijk)",
+   "quelle due = 저 두 사람(여)": "quelle due = die twee (vrouwelijk)",
+   "si beve = 마신다(일반). 이탈리아 사람은 카푸치노를 보통 아침에 마신다. 오후에 시켜도 실례는 아니다.": "si beve = men drinkt (algemeen). Italianen drinken cappuccino meestal 's ochtends. Er 's middags een bestellen is niet onbeleefd.",
+   "siamo = 우리이다": "siamo = wij zijn",
+   "simpatiche = 성격 좋은(여 복수)": "simpatiche = aardig, leuk (vrouwelijk meervoud)",
+   "umano = 인간적인, 사람다운. cretino = 바보. 거친 말이라 친한 사이에서만 쓴다.": "umano = menselijk. cretino = idioot. Grof taalgebruik, alleen onder goede vrienden.",
+   "un disastro = 큰일, 엉망": "un disastro = een ramp, een puinhoop",
+   "una ragazza = 젊은 여자(여). occhiali da sole = 선글라스": "una ragazza = een jonge vrouw (vrouwelijk). occhiali da sole = zonnebril",
+   "그런데 선글라스 낀 저 두 사람은 누구야?": "Maar wie zijn die twee met die zonnebrillen?",
+   "돈은 늘 문제야, 그치?": "Geld is altijd een probleem, hè?",
+   "로마에 처음 놀러 온 내가 역 앞에서 마중 나오기로 한 줄리아에게 전화한다. 줄리아는 안 보이고, 웬 선글라스 낀 여자가 자꾸 손을 흔든다": "Ik ben voor het eerst in Rome en bel voor het station Giulia, die me zou ophalen. Giulia is nergens te zien, maar een vrouw met een zonnebril blijft maar zwaaien",
+   "말고기는 처음이라": "Voor het eerst paardenvlees",
+   "말고기요? 한 번도 안 먹어 봤어요… 오늘은 괜찮아요.": "Paard? Dat heb ik nog nooit gegeten... Vanavond niet, dank u.",
+   "뭐?! 하나만 가져왔어? 큰일 났네!": "Wat?! Heb je er maar één meegenomen? Wat een ramp!",
+   "선글라스 낀 여자가 있어.": "Er staat een vrouw met een zonnebril.",
+   "세 시에? 여기선 카푸치노는 아침에 마셔.": "Om drie uur? Hier drink je cappuccino 's ochtends.",
+   "어머, 손님들은요? 여기 정신이 하나도 없네요.": "O jee, en de klanten dan? Wat een drukte hier.",
+   "여자애들 성격 좋아?": "Zijn die meiden aardig?",
+   "역 앞의 선글라스 낀 두 사람": "De twee met zonnebril voor het station",
+   "역 앞의 선글라스 낀 여자": "De vrouw met de zonnebril voor het station",
+   "응, 나한테 인사하는데.": "Ja, ze groet me.",
+   "응, 선글라스 낀 두 사람이 바로 우리야!": "Ja, die twee met zonnebril, dat zijn wij!",
+   "이사 온 지 일주일, 오후 세 시에 아래층 바에 처음 들어가 바리스타 마르코와 인사한다": "Een week na mijn verhuizing stap ik om drie uur 's middags voor het eerst de bar beneden binnen en maak ik kennis met barista Marco",
+   "좋아요. 그리고 저녁 먹고 담배도 안 피울게요, 약속해요!": "Perfect. En na het eten geen sigaret, beloofd!"
   },
   "pt": {
    "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 euro e 20 centavos. Ao dizer preços, geralmente se omite centesimi (centavos). O plural de euro também é euro.",
@@ -707,7 +1592,41 @@
    "레몬? 왜?": "O limão? Por quê?",
    "미안. 말하지 마. 레몬만 그릴게.": "Desculpa. Não falem. Só vou desenhar os limões.",
    "봐, 레몬 그릴게. 미안!": "Olha, vou desenhar o limão. Desculpa!",
-   "이건 재밌어! 젊은 군인 이야기야.": "Este é legal! É sobre um jovem soldado."
+   "이건 재밌어! 젊은 군인 이야기야.": "Este é legal! É sobre um jovem soldado.",
+   "R1 「역 앞의 선글라스 낀 여자」의 복수판. 이번엔 나와 루카가 같이 로마에 도착했고, 마중 나온 줄리아와 키아라가 안 보인다": "A versão no plural de R1 “A moça de óculos escuros em frente à estação”. Desta vez, Luca e eu chegamos juntos a Roma, e não vemos Giulia e Chiara, que vieram nos buscar",
+   "brutto fallo = 심한 반칙. idiota = 바보. 거친 말이라 친한 사이에서만 쓴다.": "brutto fallo = falta feia. idiota = idiota. Linguagem grosseira, só entre amigos íntimos.",
+   "casino = 난리, 소란. 거친 말이라 친한 사이에서만 쓴다. 점잖은 말은 confusione.": "casino = zona, bagunça. Linguagem grosseira, só entre amigos íntimos. A palavra educada é confusione.",
+   "confusione = 혼란, 어수선함": "confusione = confusão, bagunça",
+   "fare schifo = 별로다, 구리다. 거친 말이라 친한 사이에서만 쓴다.": "fare schifo = ser uma droga, ser péssimo. Linguagem grosseira, só entre amigos íntimos.",
+   "maledetto = 망할, 저주받은. 거친 말이라 친한 사이에서만 쓴다.": "maledetto = maldito, desgraçado. Linguagem grosseira, só entre amigos íntimos.",
+   "meritare = ~받을 자격이 있다. cretino = 멍청한 놈. 거친 말이라 친한 사이에서만 쓴다.": "meritare = merecer. cretino = cretino, imbecil. Linguagem grosseira, só entre amigos íntimos.",
+   "mi saluta = 나에게 인사해": "mi saluta = está me cumprimentando",
+   "niente + 명사 = ~은 없이, ~ 안 하기. promesso = 약속해요": "niente + substantivo = nada de ~, sem ~. promesso = prometido",
+   "non l'ho mai mangiato = 한 번도 안 먹어 봤다": "non l'ho mai mangiato = nunca comi isso",
+   "problema = 문제(-a 로 끝나지만 남성)": "problema = problema (termina em -a, mas é masculino)",
+   "quelle due = 저 두 사람(여)": "quelle due = aquelas duas (feminino)",
+   "si beve = 마신다(일반). 이탈리아 사람은 카푸치노를 보통 아침에 마신다. 오후에 시켜도 실례는 아니다.": "si beve = bebe-se (em geral). Os italianos costumam tomar cappuccino de manhã. Pedir um à tarde também não é falta de educação.",
+   "siamo = 우리이다": "siamo = somos",
+   "simpatiche = 성격 좋은(여 복수)": "simpatiche = simpáticas (feminino plural)",
+   "umano = 인간적인, 사람다운. cretino = 바보. 거친 말이라 친한 사이에서만 쓴다.": "umano = humano. cretino = idiota. Linguagem grosseira, só entre amigos íntimos.",
+   "un disastro = 큰일, 엉망": "un disastro = um desastre",
+   "una ragazza = 젊은 여자(여). occhiali da sole = 선글라스": "una ragazza = uma moça (feminino). occhiali da sole = óculos escuros",
+   "그런데 선글라스 낀 저 두 사람은 누구야?": "Mas quem são aquelas duas de óculos escuros?",
+   "돈은 늘 문제야, 그치?": "Dinheiro é sempre um problema, né?",
+   "로마에 처음 놀러 온 내가 역 앞에서 마중 나오기로 한 줄리아에게 전화한다. 줄리아는 안 보이고, 웬 선글라스 낀 여자가 자꾸 손을 흔든다": "Na minha primeira visita a Roma, ligo em frente à estação para Giulia, que ficou de me buscar. Nada de Giulia, e uma moça de óculos escuros não para de acenar",
+   "말고기는 처음이라": "Carne de cavalo pela primeira vez",
+   "말고기요? 한 번도 안 먹어 봤어요… 오늘은 괜찮아요.": "Cavalo? Nunca comi... Hoje à noite não, agradeço.",
+   "뭐?! 하나만 가져왔어? 큰일 났네!": "O quê?! Você só trouxe uma? Que desastre!",
+   "선글라스 낀 여자가 있어.": "Tem uma moça de óculos escuros.",
+   "세 시에? 여기선 카푸치노는 아침에 마셔.": "Às três? Aqui se toma cappuccino de manhã.",
+   "어머, 손님들은요? 여기 정신이 하나도 없네요.": "Meu Deus, e os clientes? Que confusão aqui.",
+   "여자애들 성격 좋아?": "As meninas são simpáticas?",
+   "역 앞의 선글라스 낀 두 사람": "As duas de óculos escuros em frente à estação",
+   "역 앞의 선글라스 낀 여자": "A moça de óculos escuros em frente à estação",
+   "응, 나한테 인사하는데.": "Sim, ela está me cumprimentando.",
+   "응, 선글라스 낀 두 사람이 바로 우리야!": "Sim, as duas de óculos escuros somos nós!",
+   "이사 온 지 일주일, 오후 세 시에 아래층 바에 처음 들어가 바리스타 마르코와 인사한다": "Uma semana depois da mudança, às três da tarde, entro pela primeira vez no bar do térreo e conheço Marco, o barista",
+   "좋아요. 그리고 저녁 먹고 담배도 안 피울게요, 약속해요!": "Perfeito. E nada de cigarro depois do jantar, prometido!"
   },
   "th": {
    "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 ยูโร 20 เซนต์ เวลาบอกราคามักจะละ centesimi (เซนต์) ส่วน euro รูปพหูพจน์ก็ยังเป็น euro",
@@ -728,7 +1647,41 @@
    "레몬? 왜?": "เลมอนเหรอ ทำไมล่ะ",
    "미안. 말하지 마. 레몬만 그릴게.": "ขอโทษนะ อย่าเพิ่งพูดกัน ฉันจะวาดแค่เลมอน",
    "봐, 레몬 그릴게. 미안!": "ดูนะ ฉันจะวาดเลมอน ขอโทษที!",
-   "이건 재밌어! 젊은 군인 이야기야.": "เรื่องนี้ดีนะ! เป็นเรื่องของทหารหนุ่มคนหนึ่ง"
+   "이건 재밌어! 젊은 군인 이야기야.": "เรื่องนี้ดีนะ! เป็นเรื่องของทหารหนุ่มคนหนึ่ง",
+   "R1 「역 앞의 선글라스 낀 여자」의 복수판. 이번엔 나와 루카가 같이 로마에 도착했고, 마중 나온 줄리아와 키아라가 안 보인다": "เวอร์ชันพหูพจน์ของ R1 “สาวแว่นกันแดดหน้าสถานี” คราวนี้ฉันกับลูกาไปถึงโรมด้วยกัน แต่มองไม่เห็นจูเลียกับเคียราที่มารับ",
+   "brutto fallo = 심한 반칙. idiota = 바보. 거친 말이라 친한 사이에서만 쓴다.": "brutto fallo = ฟาวล์รุนแรง idiota = ไอ้โง่ เป็นคำหยาบ ใช้เฉพาะกับคนสนิทเท่านั้น",
+   "casino = 난리, 소란. 거친 말이라 친한 사이에서만 쓴다. 점잖은 말은 confusione.": "casino = ความวุ่นวาย เสียงเอะอะ เป็นคำหยาบ ใช้เฉพาะกับคนสนิทเท่านั้น คำสุภาพคือ confusione",
+   "confusione = 혼란, 어수선함": "confusione = ความสับสน ความวุ่นวาย",
+   "fare schifo = 별로다, 구리다. 거친 말이라 친한 사이에서만 쓴다.": "fare schifo = ห่วย แย่มาก เป็นคำหยาบ ใช้เฉพาะกับคนสนิทเท่านั้น",
+   "maledetto = 망할, 저주받은. 거친 말이라 친한 사이에서만 쓴다.": "maledetto = บ้าเอ๊ย ต้องสาป เป็นคำหยาบ ใช้เฉพาะกับคนสนิทเท่านั้น",
+   "meritare = ~받을 자격이 있다. cretino = 멍청한 놈. 거친 말이라 친한 사이에서만 쓴다.": "meritare = สมควรได้รับ ~ cretino = ไอ้งั่ง เป็นคำหยาบ ใช้เฉพาะกับคนสนิทเท่านั้น",
+   "mi saluta = 나에게 인사해": "mi saluta = เขาทักทายฉัน",
+   "niente + 명사 = ~은 없이, ~ 안 하기. promesso = 약속해요": "niente + คำนาม = ไม่มี ~, งด ~ promesso = สัญญา",
+   "non l'ho mai mangiato = 한 번도 안 먹어 봤다": "non l'ho mai mangiato = ไม่เคยกินเลย",
+   "problema = 문제(-a 로 끝나지만 남성)": "problema = ปัญหา (ลงท้ายด้วย -a แต่เป็นเพศชาย)",
+   "quelle due = 저 두 사람(여)": "quelle due = สองคนนั้น (เพศหญิง)",
+   "si beve = 마신다(일반). 이탈리아 사람은 카푸치노를 보통 아침에 마신다. 오후에 시켜도 실례는 아니다.": "si beve = ดื่มกัน (โดยทั่วไป) คนอิตาลีมักดื่มคาปูชิโนตอนเช้า แต่สั่งตอนบ่ายก็ไม่เสียมารยาท",
+   "siamo = 우리이다": "siamo = พวกเราคือ",
+   "simpatiche = 성격 좋은(여 복수)": "simpatiche = นิสัยดี เป็นกันเอง (เพศหญิง พหูพจน์)",
+   "umano = 인간적인, 사람다운. cretino = 바보. 거친 말이라 친한 사이에서만 쓴다.": "umano = มีความเป็นมนุษย์ cretino = ไอ้โง่ เป็นคำหยาบ ใช้เฉพาะกับคนสนิทเท่านั้น",
+   "un disastro = 큰일, 엉망": "un disastro = เรื่องใหญ่ หายนะ",
+   "una ragazza = 젊은 여자(여). occhiali da sole = 선글라스": "una ragazza = หญิงสาว (เพศหญิง) occhiali da sole = แว่นกันแดด",
+   "그런데 선글라스 낀 저 두 사람은 누구야?": "ว่าแต่สองคนที่ใส่แว่นกันแดดนั่นใครน่ะ?",
+   "돈은 늘 문제야, 그치?": "เรื่องเงินเป็นปัญหาตลอดเลยเนอะ?",
+   "로마에 처음 놀러 온 내가 역 앞에서 마중 나오기로 한 줄리아에게 전화한다. 줄리아는 안 보이고, 웬 선글라스 낀 여자가 자꾸 손을 흔든다": "ฉันมาเที่ยวโรมเป็นครั้งแรก และโทรหาจูเลียที่นัดว่าจะมารับหน้าสถานี มองไม่เห็นจูเลียเลย มีแต่ผู้หญิงใส่แว่นกันแดดคนหนึ่งโบกมืออยู่เรื่อย ๆ",
+   "말고기는 처음이라": "เนื้อม้าครั้งแรก",
+   "말고기요? 한 번도 안 먹어 봤어요… 오늘은 괜찮아요.": "เนื้อม้าเหรอ? ไม่เคยกินเลย... คืนนี้ขอผ่านก่อนนะ ขอบคุณมาก",
+   "뭐?! 하나만 가져왔어? 큰일 났네!": "อะไรนะ?! เอามาแค่อันเดียวเหรอ? แย่แล้ว!",
+   "선글라스 낀 여자가 있어.": "มีผู้หญิงใส่แว่นกันแดดอยู่คนหนึ่ง",
+   "세 시에? 여기선 카푸치노는 아침에 마셔.": "บ่ายสามเนี่ยนะ? ที่นี่เขาดื่มคาปูชิโนกันตอนเช้า",
+   "어머, 손님들은요? 여기 정신이 하나도 없네요.": "ตายจริง แล้วลูกค้าล่ะ? ที่นี่วุ่นวายจังเลยนะ",
+   "여자애들 성격 좋아?": "สาว ๆ นิสัยดีไหม?",
+   "역 앞의 선글라스 낀 두 사람": "สองสาวแว่นกันแดดหน้าสถานี",
+   "역 앞의 선글라스 낀 여자": "สาวแว่นกันแดดหน้าสถานี",
+   "응, 나한테 인사하는데.": "ใช่ เขาทักฉันอยู่",
+   "응, 선글라스 낀 두 사람이 바로 우리야!": "ใช่ สองคนที่ใส่แว่นกันแดดก็พวกเรานี่แหละ!",
+   "이사 온 지 일주일, 오후 세 시에 아래층 바에 처음 들어가 바리스타 마르코와 인사한다": "ย้ายบ้านมาได้หนึ่งสัปดาห์ ตอนบ่ายสามโมงฉันเข้าบาร์ชั้นล่างเป็นครั้งแรก และได้ทักทายกับมาร์โก บาริสต้าของร้าน",
+   "좋아요. 그리고 저녁 먹고 담배도 안 피울게요, 약속해요!": "เยี่ยมเลย แล้วหลังมื้อเย็นก็งดบุหรี่ด้วย สัญญา!"
   },
   "uz": {
    "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 yevro 20 sent. Narx aytilganda centesimi (sent) odatda tushirib qoldiriladi. euro soʻzining koʻpligi ham euro.",
@@ -749,7 +1702,41 @@
    "레몬? 왜?": "Limonmi? Nega?",
    "미안. 말하지 마. 레몬만 그릴게.": "Kechiringlar. Gapirmanglar. Men faqat limonlarni chizaman.",
    "봐, 레몬 그릴게. 미안!": "Mana, limonni chizaman. Kechir!",
-   "이건 재밌어! 젊은 군인 이야기야.": "Bunisi zoʻr! Yosh askar haqida."
+   "이건 재밌어! 젊은 군인 이야기야.": "Bunisi zoʻr! Yosh askar haqida.",
+   "R1 「역 앞의 선글라스 낀 여자」의 복수판. 이번엔 나와 루카가 같이 로마에 도착했고, 마중 나온 줄리아와 키아라가 안 보인다": "R1 “Vokzal oldidagi quyosh ko‘zoynakli qiz” hikoyasining ko‘plikdagi varianti. Bu safar Luka ikkimiz Rimga birga keldik, bizni kutib olgani chiqqan Julia bilan Kyara esa ko‘rinmayapti",
+   "brutto fallo = 심한 반칙. idiota = 바보. 거친 말이라 친한 사이에서만 쓴다.": "brutto fallo = qo‘pol foul. idiota = ahmoq. Qo‘pol so‘z, faqat yaqin do‘stlar orasida ishlatiladi.",
+   "casino = 난리, 소란. 거친 말이라 친한 사이에서만 쓴다. 점잖은 말은 confusione.": "casino = to‘polon, g‘ala-g‘ovur. Qo‘pol so‘z, faqat yaqin do‘stlar orasida ishlatiladi. Odobli varianti — confusione.",
+   "confusione = 혼란, 어수선함": "confusione = chalkashlik, tartibsizlik",
+   "fare schifo = 별로다, 구리다. 거친 말이라 친한 사이에서만 쓴다.": "fare schifo = rasvo bo‘lmoq, juda yomon bo‘lmoq. Qo‘pol so‘z, faqat yaqin do‘stlar orasida ishlatiladi.",
+   "maledetto = 망할, 저주받은. 거친 말이라 친한 사이에서만 쓴다.": "maledetto = la’nati. Qo‘pol so‘z, faqat yaqin do‘stlar orasida ishlatiladi.",
+   "meritare = ~받을 자격이 있다. cretino = 멍청한 놈. 거친 말이라 친한 사이에서만 쓴다.": "meritare = biror narsaga loyiq bo‘lmoq. cretino = tentak. Qo‘pol so‘z, faqat yaqin do‘stlar orasida ishlatiladi.",
+   "mi saluta = 나에게 인사해": "mi saluta = menga salom beryapti",
+   "niente + 명사 = ~은 없이, ~ 안 하기. promesso = 약속해요": "niente + ot = ~ yo‘q, ~siz. promesso = va’da beraman",
+   "non l'ho mai mangiato = 한 번도 안 먹어 봤다": "non l'ho mai mangiato = buni hech qachon yemaganman",
+   "problema = 문제(-a 로 끝나지만 남성)": "problema = muammo (-a bilan tugaydi, lekin erkak jinsida)",
+   "quelle due = 저 두 사람(여)": "quelle due = anavi ikkovi (ayol jinsi)",
+   "si beve = 마신다(일반). 이탈리아 사람은 카푸치노를 보통 아침에 마신다. 오후에 시켜도 실례는 아니다.": "si beve = ichiladi (umuman). Italiyaliklar kapuchinoni odatda ertalab ichishadi. Tushdan keyin buyurtma qilish ham odobsizlik emas.",
+   "siamo = 우리이다": "siamo = biz ~miz",
+   "simpatiche = 성격 좋은(여 복수)": "simpatiche = yoqimtoy, xushfe’l (ayol jinsi, ko‘plik)",
+   "umano = 인간적인, 사람다운. cretino = 바보. 거친 말이라 친한 사이에서만 쓴다.": "umano = insoniy, odamiy. cretino = ahmoq. Qo‘pol so‘z, faqat yaqin do‘stlar orasida ishlatiladi.",
+   "un disastro = 큰일, 엉망": "un disastro = falokat, rasvogarchilik",
+   "una ragazza = 젊은 여자(여). occhiali da sole = 선글라스": "una ragazza = yosh ayol, qiz (ayol jinsi). occhiali da sole = quyosh ko‘zoynagi",
+   "그런데 선글라스 낀 저 두 사람은 누구야?": "Aytgancha, quyosh ko‘zoynagi taqqan anavi ikkovi kim?",
+   "돈은 늘 문제야, 그치?": "Pul doim muammo, to‘g‘rimi?",
+   "로마에 처음 놀러 온 내가 역 앞에서 마중 나오기로 한 줄리아에게 전화한다. 줄리아는 안 보이고, 웬 선글라스 낀 여자가 자꾸 손을 흔든다": "Rimga birinchi marta kelgan men vokzal oldidan meni kutib olishi kerak bo‘lgan Juliaga qo‘ng‘iroq qilaman. Julia ko‘rinmaydi, quyosh ko‘zoynagi taqqan bir qiz esa hadeb qo‘l silkitadi",
+   "말고기는 처음이라": "Ot go‘shti birinchi marta",
+   "말고기요? 한 번도 안 먹어 봤어요… 오늘은 괜찮아요.": "Ot go‘shtimi? Hech qachon yemaganman... Bugun kechqurun yo‘q, rahmat.",
+   "뭐?! 하나만 가져왔어? 큰일 났네!": "Nima?! Faqat bittasini olib keldingmi? Bu falokat-ku!",
+   "선글라스 낀 여자가 있어.": "Quyosh ko‘zoynagi taqqan bir qiz bor.",
+   "세 시에? 여기선 카푸치노는 아침에 마셔.": "Soat uchdami? Bu yerda kapuchino ertalab ichiladi.",
+   "어머, 손님들은요? 여기 정신이 하나도 없네요.": "Voy Xudoyim, mijozlar-chi? Bu yer juda to‘polon ekan.",
+   "여자애들 성격 좋아?": "Qizlar xushfe’lmi?",
+   "역 앞의 선글라스 낀 두 사람": "Vokzal oldidagi quyosh ko‘zoynakli ikki qiz",
+   "역 앞의 선글라스 낀 여자": "Vokzal oldidagi quyosh ko‘zoynakli qiz",
+   "응, 나한테 인사하는데.": "Ha, menga salom beryapti.",
+   "응, 선글라스 낀 두 사람이 바로 우리야!": "Ha, ko‘zoynakli ikkovi — bu bizmiz!",
+   "이사 온 지 일주일, 오후 세 시에 아래층 바에 처음 들어가 바리스타 마르코와 인사한다": "Ko‘chib kelganimga bir hafta bo‘ldi, tushdan keyin soat uchda pastki qavatdagi barga birinchi marta kirib, barista Marko bilan tanishaman",
+   "좋아요. 그리고 저녁 먹고 담배도 안 피울게요, 약속해요!": "Ajoyib. Kechki ovqatdan keyin sigaret ham yo‘q, va’da beraman!"
   },
   "vi": {
    "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 euro 20 xu. Khi nói giá tiền, người ta thường bỏ centesimi (xu). Số nhiều của euro cũng là euro.",
@@ -770,7 +1757,41 @@
    "레몬? 왜?": "Quả chanh á? Sao vậy?",
    "미안. 말하지 마. 레몬만 그릴게.": "Xin lỗi nhé. Các cậu đừng nói chuyện. Tớ chỉ vẽ mấy quả chanh thôi.",
    "봐, 레몬 그릴게. 미안!": "Đây, tớ sẽ vẽ quả chanh. Xin lỗi nhé!",
-   "이건 재밌어! 젊은 군인 이야기야.": "Cái này hay lắm! Kể về một người lính trẻ."
+   "이건 재밌어! 젊은 군인 이야기야.": "Cái này hay lắm! Kể về một người lính trẻ.",
+   "R1 「역 앞의 선글라스 낀 여자」의 복수판. 이번엔 나와 루카가 같이 로마에 도착했고, 마중 나온 줄리아와 키아라가 안 보인다": "Phiên bản số nhiều của R1 “Cô gái đeo kính râm trước nhà ga”. Lần này tôi và Luca cùng đến Rome, còn Giulia và Chiara ra đón thì chẳng thấy đâu",
+   "brutto fallo = 심한 반칙. idiota = 바보. 거친 말이라 친한 사이에서만 쓴다.": "brutto fallo = pha phạm lỗi thô bạo. idiota = đồ ngốc. Từ thô tục, chỉ dùng giữa bạn bè thân.",
+   "casino = 난리, 소란. 거친 말이라 친한 사이에서만 쓴다. 점잖은 말은 confusione.": "casino = sự náo loạn, ồn ào. Từ thô tục, chỉ dùng giữa bạn bè thân. Từ lịch sự là confusione.",
+   "confusione = 혼란, 어수선함": "confusione = sự lộn xộn, hỗn loạn",
+   "fare schifo = 별로다, 구리다. 거친 말이라 친한 사이에서만 쓴다.": "fare schifo = dở tệ, chán ngắt. Từ thô tục, chỉ dùng giữa bạn bè thân.",
+   "maledetto = 망할, 저주받은. 거친 말이라 친한 사이에서만 쓴다.": "maledetto = chết tiệt, bị nguyền rủa. Từ thô tục, chỉ dùng giữa bạn bè thân.",
+   "meritare = ~받을 자격이 있다. cretino = 멍청한 놈. 거친 말이라 친한 사이에서만 쓴다.": "meritare = xứng đáng với ~. cretino = thằng ngu. Từ thô tục, chỉ dùng giữa bạn bè thân.",
+   "mi saluta = 나에게 인사해": "mi saluta = đang chào tôi",
+   "niente + 명사 = ~은 없이, ~ 안 하기. promesso = 약속해요": "niente + danh từ = không ~, không có ~. promesso = xin hứa",
+   "non l'ho mai mangiato = 한 번도 안 먹어 봤다": "non l'ho mai mangiato = chưa ăn bao giờ",
+   "problema = 문제(-a 로 끝나지만 남성)": "problema = vấn đề (kết thúc bằng -a nhưng là giống đực)",
+   "quelle due = 저 두 사람(여)": "quelle due = hai người kia (giống cái)",
+   "si beve = 마신다(일반). 이탈리아 사람은 카푸치노를 보통 아침에 마신다. 오후에 시켜도 실례는 아니다.": "si beve = người ta uống (nói chung). Người Ý thường uống cappuccino vào buổi sáng. Gọi vào buổi chiều cũng không phải là bất lịch sự.",
+   "siamo = 우리이다": "siamo = chúng tôi/chúng ta là",
+   "simpatiche = 성격 좋은(여 복수)": "simpatiche = dễ mến, tốt tính (giống cái số nhiều)",
+   "umano = 인간적인, 사람다운. cretino = 바보. 거친 말이라 친한 사이에서만 쓴다.": "umano = có tình người, nhân văn. cretino = đồ ngốc. Từ thô tục, chỉ dùng giữa bạn bè thân.",
+   "un disastro = 큰일, 엉망": "un disastro = thảm họa, rối tung",
+   "una ragazza = 젊은 여자(여). occhiali da sole = 선글라스": "una ragazza = một cô gái trẻ (giống cái). occhiali da sole = kính râm",
+   "그런데 선글라스 낀 저 두 사람은 누구야?": "Mà hai người đeo kính râm kia là ai thế?",
+   "돈은 늘 문제야, 그치?": "Tiền lúc nào cũng là vấn đề, nhỉ?",
+   "로마에 처음 놀러 온 내가 역 앞에서 마중 나오기로 한 줄리아에게 전화한다. 줄리아는 안 보이고, 웬 선글라스 낀 여자가 자꾸 손을 흔든다": "Lần đầu đến Rome chơi, tôi đứng trước nhà ga gọi cho Giulia, người đã hẹn ra đón. Chẳng thấy Giulia đâu, chỉ có một cô gái đeo kính râm cứ vẫy tay mãi",
+   "말고기는 처음이라": "Lần đầu gặp món thịt ngựa",
+   "말고기요? 한 번도 안 먹어 봤어요… 오늘은 괜찮아요.": "Thịt ngựa ạ? Tôi chưa ăn bao giờ... Tối nay thì thôi ạ, cảm ơn.",
+   "뭐?! 하나만 가져왔어? 큰일 났네!": "Cái gì?! Cậu chỉ mang có một cái thôi à? Thảm họa rồi!",
+   "선글라스 낀 여자가 있어.": "Có một cô gái đeo kính râm.",
+   "세 시에? 여기선 카푸치노는 아침에 마셔.": "Ba giờ chiều á? Ở đây người ta uống cappuccino vào buổi sáng.",
+   "어머, 손님들은요? 여기 정신이 하나도 없네요.": "Ôi trời, thế còn khách thì sao ạ? Ở đây lộn xộn quá.",
+   "여자애들 성격 좋아?": "Mấy cô gái ấy có dễ mến không?",
+   "역 앞의 선글라스 낀 두 사람": "Hai cô gái đeo kính râm trước nhà ga",
+   "역 앞의 선글라스 낀 여자": "Cô gái đeo kính râm trước nhà ga",
+   "응, 나한테 인사하는데.": "Ừ, cô ấy đang chào tớ.",
+   "응, 선글라스 낀 두 사람이 바로 우리야!": "Ừ, hai người đeo kính râm chính là bọn tớ đây!",
+   "이사 온 지 일주일, 오후 세 시에 아래층 바에 처음 들어가 바리스타 마르코와 인사한다": "Chuyển nhà được một tuần, ba giờ chiều tôi lần đầu bước vào quán bar tầng dưới và làm quen với anh Marco, nhân viên pha chế",
+   "좋아요. 그리고 저녁 먹고 담배도 안 피울게요, 약속해요!": "Tuyệt vời. Và sau bữa tối không thuốc lá, xin hứa!"
   },
   "zh-Hant": {
    "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1歐元20分。說價錢時通常會省略 centesimi(分)。euro 的複數也是 euro。",
@@ -791,7 +1812,41 @@
    "레몬? 왜?": "檸檬?為什麼?",
    "미안. 말하지 마. 레몬만 그릴게.": "抱歉。你們別說話。我只畫檸檬。",
    "봐, 레몬 그릴게. 미안!": "你看,我來畫檸檬。抱歉!",
-   "이건 재밌어! 젊은 군인 이야기야.": "這個很好看!是講一個年輕士兵的故事。"
+   "이건 재밌어! 젊은 군인 이야기야.": "這個很好看!是講一個年輕士兵的故事。",
+   "R1 「역 앞의 선글라스 낀 여자」의 복수판. 이번엔 나와 루카가 같이 로마에 도착했고, 마중 나온 줄리아와 키아라가 안 보인다": "R1「車站前戴墨鏡的女生」的複數版。這次我和 Luca 一起抵達羅馬，卻看不到來接我們的 Giulia 和 Chiara",
+   "brutto fallo = 심한 반칙. idiota = 바보. 거친 말이라 친한 사이에서만 쓴다.": "brutto fallo = 惡劣的犯規。idiota = 白痴。粗俗的說法，只在熟人之間使用。",
+   "casino = 난리, 소란. 거친 말이라 친한 사이에서만 쓴다. 점잖은 말은 confusione.": "casino = 一團亂、吵鬧。粗俗的說法，只在熟人之間使用。文雅的說法是 confusione。",
+   "confusione = 혼란, 어수선함": "confusione = 混亂、亂糟糟",
+   "fare schifo = 별로다, 구리다. 거친 말이라 친한 사이에서만 쓴다.": "fare schifo = 很爛、很糟。粗俗的說法，只在熟人之間使用。",
+   "maledetto = 망할, 저주받은. 거친 말이라 친한 사이에서만 쓴다.": "maledetto = 該死的、被詛咒的。粗俗的說法，只在熟人之間使用。",
+   "meritare = ~받을 자격이 있다. cretino = 멍청한 놈. 거친 말이라 친한 사이에서만 쓴다.": "meritare = 值得、配得上～。cretino = 蠢蛋。粗俗的說法，只在熟人之間使用。",
+   "mi saluta = 나에게 인사해": "mi saluta = 在跟我打招呼",
+   "niente + 명사 = ~은 없이, ~ 안 하기. promesso = 약속해요": "niente + 名詞 = 沒有～、不～。promesso = 我保證",
+   "non l'ho mai mangiato = 한 번도 안 먹어 봤다": "non l'ho mai mangiato = 從來沒吃過",
+   "problema = 문제(-a 로 끝나지만 남성)": "problema = 問題（以 -a 結尾，但是陽性）",
+   "quelle due = 저 두 사람(여)": "quelle due = 那兩個人（陰性）",
+   "si beve = 마신다(일반). 이탈리아 사람은 카푸치노를 보통 아침에 마신다. 오후에 시켜도 실례는 아니다.": "si beve = 喝（泛指一般人）。義大利人通常在早上喝卡布奇諾。下午點也不算失禮。",
+   "siamo = 우리이다": "siamo = 我們是",
+   "simpatiche = 성격 좋은(여 복수)": "simpatiche = 個性好的、親切的（陰性複數）",
+   "umano = 인간적인, 사람다운. cretino = 바보. 거친 말이라 친한 사이에서만 쓴다.": "umano = 有人情味的、人性的。cretino = 笨蛋。粗俗的說法，只在熟人之間使用。",
+   "un disastro = 큰일, 엉망": "un disastro = 大麻煩、一團糟",
+   "una ragazza = 젊은 여자(여). occhiali da sole = 선글라스": "una ragazza = 年輕女生（陰性）。occhiali da sole = 墨鏡",
+   "그런데 선글라스 낀 저 두 사람은 누구야?": "不過，那兩個戴墨鏡的是誰啊？",
+   "돈은 늘 문제야, 그치?": "錢永遠是個問題，對吧？",
+   "로마에 처음 놀러 온 내가 역 앞에서 마중 나오기로 한 줄리아에게 전화한다. 줄리아는 안 보이고, 웬 선글라스 낀 여자가 자꾸 손을 흔든다": "第一次來羅馬玩的我，在車站前打電話給說好要來接我的 Giulia。看不到 Giulia，卻有個戴墨鏡的女生一直揮手",
+   "말고기는 처음이라": "第一次遇到馬肉",
+   "말고기요? 한 번도 안 먹어 봤어요… 오늘은 괜찮아요.": "馬肉嗎？我從來沒吃過……今晚先不用了，謝謝。",
+   "뭐?! 하나만 가져왔어? 큰일 났네!": "什麼？！你只帶了一個？這下慘了！",
+   "선글라스 낀 여자가 있어.": "有個戴墨鏡的女生。",
+   "세 시에? 여기선 카푸치노는 아침에 마셔.": "三點？在這裡，卡布奇諾是早上喝的。",
+   "어머, 손님들은요? 여기 정신이 하나도 없네요.": "天啊，那客人們呢？這裡真是一團亂呢。",
+   "여자애들 성격 좋아?": "那些女生個性好嗎？",
+   "역 앞의 선글라스 낀 두 사람": "車站前戴墨鏡的兩個人",
+   "역 앞의 선글라스 낀 여자": "車站前戴墨鏡的女生",
+   "응, 나한테 인사하는데.": "對啊，她在跟我打招呼。",
+   "응, 선글라스 낀 두 사람이 바로 우리야!": "對，戴墨鏡的那兩個就是我們啦！",
+   "이사 온 지 일주일, 오후 세 시에 아래층 바에 처음 들어가 바리스타 마르코와 인사한다": "搬來一個星期，下午三點，我第一次走進樓下的咖啡吧，和咖啡師 Marco 打招呼認識",
+   "좋아요. 그리고 저녁 먹고 담배도 안 피울게요, 약속해요!": "太好了。而且晚餐後不抽菸，我保證！"
   }
  }
 }

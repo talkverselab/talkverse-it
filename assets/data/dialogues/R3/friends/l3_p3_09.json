@@ -204,7 +204,7 @@
    "it": "No! Brutto fallo! Quell'arbitro è un idiota!",
    "rd": "노! 브루또 팔로! 꿸라르비트로 에 운 이디오따!",
    "ko": "아니! 심한 반칙이잖아! 저 심판 바보 아냐!",
-   "note": "brutto fallo = 심한 반칙",
+   "note": "brutto fallo = 심한 반칙. idiota = 바보. 거친 말이라 친한 사이에서만 쓴다.",
    "emotion": "shout",
    "lemmas": [
     [
@@ -280,7 +280,7 @@
    "it": "Maledetto fallo! Senza di lui sarà un inferno.",
    "rd": "말레데또 팔로! 쎈짜 디 루이 싸라 운 인페르노.",
    "ko": "망할 반칙! 걔 없으면 지옥이겠네.",
-   "note": "maledetto = 망할, 저주받은",
+   "note": "maledetto = 망할, 저주받은. 거친 말이라 친한 사이에서만 쓴다.",
    "emotion": "annoyed",
    "lemmas": [
     [
