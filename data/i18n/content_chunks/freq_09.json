@@ -17,7 +17,7 @@
 },
 {
 "ko": "cuoco\t요리사",
-"it": "cook"
+"it": "cook (person), chef"
 },
 {
 "ko": "casco\t헬멧",
@@ -37,7 +37,7 @@
 },
 {
 "ko": "spento\t꺼진",
-"it": "off"
+"it": "switched off, out"
 },
 {
 "ko": "motorino\t스쿠터",
@@ -53,11 +53,11 @@
 },
 {
 "ko": "ingannare\t속이다",
-"it": "deceive"
+"it": "to deceive"
 },
 {
 "ko": "proporre\t제안하다",
-"it": "propose"
+"it": "to propose"
 },
 {
 "ko": "testimonianza\t증언",
@@ -85,7 +85,7 @@
 },
 {
 "ko": "scarico\t배수 · 방전된",
-"it": "drain, flat (battery)"
+"it": "drain · flat (battery)"
 },
 {
 "ko": "secco\t마른",
@@ -125,11 +125,11 @@
 },
 {
 "ko": "orologio\t시계",
-"it": "clock"
+"it": "clock, watch"
 },
 {
 "ko": "manicomio\t정신병원",
-"it": "asylum"
+"it": "mental hospital, asylum"
 },
 {
 "ko": "saggio\t지혜로운",
@@ -137,15 +137,15 @@
 },
 {
 "ko": "consumare\t소비하다",
-"it": "consume"
+"it": "to consume"
 },
 {
 "ko": "registrare\t녹음하다",
-"it": "record"
+"it": "to record"
 },
 {
 "ko": "sopravvivere\t살아남다",
-"it": "survive"
+"it": "to survive"
 },
 {
 "ko": "evidente\t명백한",
@@ -169,7 +169,7 @@
 },
 {
 "ko": "tossire\t기침하다",
-"it": "cough"
+"it": "to cough"
 },
 {
 "ko": "cerimonia\t의식",
@@ -181,15 +181,15 @@
 },
 {
 "ko": "sostituire\t대체하다",
-"it": "replace"
+"it": "to replace"
 },
 {
 "ko": "provvedere\t챙기다 · 마련하다",
-"it": "provide, see to"
+"it": "to provide · to see to"
 },
 {
 "ko": "versare\t붓다 · 쏟다",
-"it": "pour, spill"
+"it": "to pour · to spill"
 },
 {
 "ko": "pittore\t화가",
@@ -201,19 +201,19 @@
 },
 {
 "ko": "pretendere\t요구하다 · 바라다",
-"it": "demand, expect"
+"it": "to demand · to expect"
 },
 {
 "ko": "possedere\t소유하다",
-"it": "possess"
+"it": "to possess"
 },
 {
 "ko": "divorzio\t이혼",
 "it": "divorce"
 },
 {
-"ko": "interrompere\t방해하다",
-"it": "interrupt"
+"ko": "interrompere\t중단시키다",
+"it": "to interrupt"
 },
 {
 "ko": "progresso\t진보",
@@ -233,7 +233,7 @@
 },
 {
 "ko": "richiamare\t다시 전화하다 · 다시 부르다",
-"it": "call back"
+"it": "to call back"
 },
 {
 "ko": "cappotto\t코트",
@@ -253,11 +253,11 @@
 },
 {
 "ko": "spedire\t보내다",
-"it": "send"
+"it": "to send"
 },
 {
 "ko": "chiarire\t명확히 하다",
-"it": "clarify"
+"it": "to clarify"
 },
 {
 "ko": "ignorante\t무지한",
@@ -265,7 +265,7 @@
 },
 {
 "ko": "migliorare\t개선하다",
-"it": "improve"
+"it": "to improve"
 },
 {
 "ko": "dignità\t존엄",
@@ -313,11 +313,11 @@
 },
 {
 "ko": "avanzare\t전진하다",
-"it": "advance"
+"it": "to advance"
 },
 {
 "ko": "estraneo\t낯선",
-"it": "foreign"
+"it": "unfamiliar, unknown"
 },
 {
 "ko": "avventura\t모험",
@@ -325,15 +325,15 @@
 },
 {
 "ko": "piantare\t심다 · 차 버리다",
-"it": "plant, dump"
+"it": "to plant · to dump (someone)"
 },
 {
 "ko": "osare\t감히 ~하다",
-"it": "dare"
+"it": "to dare"
 },
 {
 "ko": "scambiare\t교환하다",
-"it": "exchange"
+"it": "to exchange"
 },
 {
 "ko": "professione\t직업",
@@ -349,7 +349,7 @@
 },
 {
 "ko": "vomitare\t토하다",
-"it": "vomit"
+"it": "to vomit"
 },
 {
 "ko": "canale\t운하",
@@ -373,7 +373,7 @@
 },
 {
 "ko": "multa\t벌금",
-"it": "fine"
+"it": "fine (penalty)"
 },
 {
 "ko": "autista\t운전사",
@@ -381,7 +381,7 @@
 },
 {
 "ko": "ridacchiare\t킥킥 웃다",
-"it": "giggle"
+"it": "to giggle"
 },
 {
 "ko": "divertimento\t재미",
@@ -401,7 +401,7 @@
 },
 {
 "ko": "malato\t아픈 · 환자",
-"it": "sick"
+"it": "sick · sick person"
 },
 {
 "ko": "corona\t왕관",
@@ -421,7 +421,7 @@
 },
 {
 "ko": "assaggiare\t맛보다",
-"it": "taste"
+"it": "to taste"
 },
 {
 "ko": "visione\t시야",
@@ -437,7 +437,7 @@
 },
 {
 "ko": "destro\t오른쪽의",
-"it": "right"
+"it": "right (side), right-hand"
 },
 {
 "ko": "mammina\t엄마(다정하게)",
@@ -449,7 +449,7 @@
 },
 {
 "ko": "favorire\t돕다",
-"it": "favor"
+"it": "to favor, help"
 },
 {
 "ko": "senato\t상원",
@@ -473,7 +473,7 @@
 },
 {
 "ko": "arabo\t아랍의 · 아랍어",
-"it": "Arab, Arabic"
+"it": "Arab · Arabic"
 },
 {
 "ko": "positivo\t긍정적인",
@@ -493,7 +493,7 @@
 },
 {
 "ko": "presso\t~곁에",
-"it": "at"
+"it": "near, at"
 },
 {
 "ko": "sede\t본부",
@@ -517,15 +517,15 @@
 },
 {
 "ko": "scivolare\t미끄러지다",
-"it": "slip"
+"it": "to slip"
 },
 {
 "ko": "soddisfare\t만족시키다",
-"it": "satisfy"
+"it": "to satisfy"
 },
 {
 "ko": "cogliere\t따다",
-"it": "pick"
+"it": "to pick"
 },
 {
 "ko": "circostanza\t상황",
@@ -553,7 +553,7 @@
 },
 {
 "ko": "percorrere\t가로지르다",
-"it": "travel along"
+"it": "to travel along"
 },
 {
 "ko": "finto\t가짜의 · 만든",
@@ -577,11 +577,11 @@
 },
 {
 "ko": "definire\t정의하다",
-"it": "define"
+"it": "to define"
 },
 {
 "ko": "sfuggire\t도망치다",
-"it": "escape"
+"it": "to escape"
 },
 {
 "ko": "domestico\t가정의",
@@ -613,7 +613,7 @@
 },
 {
 "ko": "testamento\t유언",
-"it": "will"
+"it": "will (legal document)"
 },
 {
 "ko": "sordo\t귀먹은",
@@ -645,11 +645,11 @@
 },
 {
 "ko": "dannare\t저주하다",
-"it": "damn"
+"it": "to damn"
 },
 {
 "ko": "condividere\t공유하다",
-"it": "share"
+"it": "to share"
 },
 {
 "ko": "tappeto\t카펫",
@@ -665,7 +665,7 @@
 },
 {
 "ko": "tratto\t구간 · 선",
-"it": "stretch, line"
+"it": "stretch · line"
 },
 {
 "ko": "miele\t꿀",
@@ -677,7 +677,7 @@
 },
 {
 "ko": "gradire\t좋아하다",
-"it": "like"
+"it": "to like, appreciate"
 },
 {
 "ko": "statua\t조각상",
@@ -697,7 +697,7 @@
 },
 {
 "ko": "ricoverare\t입원시키다",
-"it": "hospitalize"
+"it": "to hospitalize"
 },
 {
 "ko": "mela\t사과(과일)",
@@ -709,7 +709,7 @@
 },
 {
 "ko": "annunciare\t발표하다",
-"it": "announce"
+"it": "to announce"
 },
 {
 "ko": "pagamento\t지불",
@@ -729,7 +729,7 @@
 },
 {
 "ko": "lanciare\t던지다",
-"it": "throw"
+"it": "to throw"
 },
 {
 "ko": "angolo\t모퉁이",
@@ -761,15 +761,15 @@
 },
 {
 "ko": "canna\t막대 · 낚싯대",
-"it": "cane, rod"
+"it": "cane · rod"
 },
 {
 "ko": "ignorare\t무시하다",
-"it": "ignore"
+"it": "to ignore"
 },
 {
 "ko": "destinare\t배정하다",
-"it": "assign"
+"it": "to assign"
 },
 {
 "ko": "limone\t레몬",
@@ -777,11 +777,11 @@
 },
 {
 "ko": "barare\t속임수를 쓰다(게임)",
-"it": "cheat"
+"it": "to cheat"
 },
 {
 "ko": "infilare\t끼우다",
-"it": "insert"
+"it": "to insert"
 },
 {
 "ko": "becco\t부리",
@@ -797,15 +797,15 @@
 },
 {
 "ko": "soccorso\t구조 · 도움",
-"it": "rescue, aid"
+"it": "rescue · aid"
 },
 {
 "ko": "petrolio\t석유",
-"it": "oil"
+"it": "petroleum, oil"
 },
 {
 "ko": "spezzare\t부러뜨리다",
-"it": "break"
+"it": "to break"
 },
 {
 "ko": "anziano\t나이 든",
@@ -821,7 +821,7 @@
 },
 {
 "ko": "lottare\t싸우다",
-"it": "fight"
+"it": "to fight"
 },
 {
 "ko": "garanzia\t보증",
@@ -845,7 +845,7 @@
 },
 {
 "ko": "rifare\t다시 하다",
-"it": "redo"
+"it": "to redo"
 },
 {
 "ko": "rapido\t빠른",
@@ -853,7 +853,7 @@
 },
 {
 "ko": "affittare\t세놓다 · 세내다",
-"it": "rent"
+"it": "to rent"
 },
 {
 "ko": "sinceramente\t진심으로",
@@ -861,7 +861,7 @@
 },
 {
 "ko": "imporre\t강요하다",
-"it": "impose"
+"it": "to impose"
 },
 {
 "ko": "tramonto\t일몰",
@@ -873,7 +873,7 @@
 },
 {
 "ko": "fornire\t제공하다",
-"it": "provide"
+"it": "to provide"
 },
 {
 "ko": "est\t동쪽",
@@ -881,7 +881,7 @@
 },
 {
 "ko": "impiccare\t교수형에 처하다",
-"it": "hang"
+"it": "to hang"
 },
 {
 "ko": "Russia\t러시아",
@@ -901,7 +901,7 @@
 },
 {
 "ko": "impiegare\t고용하다",
-"it": "employ"
+"it": "to employ"
 },
 {
 "ko": "pazzesco\t미친 듯한",
@@ -917,7 +917,7 @@
 },
 {
 "ko": "esercitare\t연습하다 · 훈련하다",
-"it": "practise"
+"it": "to practise"
 },
 {
 "ko": "latte\t우유",

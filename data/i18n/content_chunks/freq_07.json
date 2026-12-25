@@ -5,11 +5,11 @@
 },
 {
 "ko": "costume\t의상 · 수영복 · 풍습",
-"it": "costume, swimsuit, custom"
+"it": "costume · swimsuit · custom"
 },
 {
 "ko": "donare\t기부하다",
-"it": "donate"
+"it": "to donate"
 },
 {
 "ko": "tragedia\t비극",
@@ -21,15 +21,15 @@
 },
 {
 "ko": "onorare\t존경하다",
-"it": "honor"
+"it": "to honor"
 },
 {
 "ko": "malinconico\t우울한",
-"it": "melancholy"
+"it": "melancholic"
 },
 {
 "ko": "riservare\t남겨 두다 · 예약하다",
-"it": "reserve"
+"it": "to reserve"
 },
 {
 "ko": "dono\t선물",
@@ -49,7 +49,7 @@
 },
 {
 "ko": "provocare\t도발하다",
-"it": "provoke"
+"it": "to provoke"
 },
 {
 "ko": "rivoluzione\t혁명",
@@ -57,7 +57,7 @@
 },
 {
 "ko": "fissare\t응시하다",
-"it": "stare"
+"it": "to stare"
 },
 {
 "ko": "conoscenza\t지식",
@@ -65,11 +65,11 @@
 },
 {
 "ko": "pesare\t무게가 나가다 · 재다",
-"it": "weigh"
+"it": "to weigh"
 },
 {
 "ko": "sequestrare\t납치하다 · 압수하다",
-"it": "kidnap, seize"
+"it": "to kidnap · to seize"
 },
 {
 "ko": "benzina\t휘발유",
@@ -77,7 +77,7 @@
 },
 {
 "ko": "cifra\t숫자 · 금액",
-"it": "figure, amount"
+"it": "figure · amount"
 },
 {
 "ko": "romanzo\t소설",
@@ -89,15 +89,15 @@
 },
 {
 "ko": "bordo\t가장자리 · 배 안(a bordo)",
-"it": "edge, board"
+"it": "edge · on board (a bordo)"
 },
 {
 "ko": "sostenere\t지지하다 · 주장하다",
-"it": "support, claim"
+"it": "to support · to claim"
 },
 {
 "ko": "condannare\t선고하다",
-"it": "condemn"
+"it": "to condemn"
 },
 {
 "ko": "generoso\t너그러운",
@@ -117,10 +117,10 @@
 },
 {
 "ko": "volgere\t돌리다",
-"it": "turn"
+"it": "to turn"
 },
 {
-"ko": "clinico\t임상의",
+"ko": "clinico\t임상적인",
 "it": "clinical"
 },
 {
@@ -133,15 +133,15 @@
 },
 {
 "ko": "risultare\t~로 드러나다",
-"it": "turn out"
+"it": "to turn out"
 },
 {
 "ko": "concedere\t허락하다",
-"it": "grant"
+"it": "to grant"
 },
 {
 "ko": "cedere\t양보하다",
-"it": "yield"
+"it": "to yield"
 },
 {
 "ko": "specchio\t거울",
@@ -157,11 +157,11 @@
 },
 {
 "ko": "aggiungere\t더하다",
-"it": "add"
+"it": "to add"
 },
 {
-"ko": "allontanare\t멀리하다",
-"it": "move away"
+"ko": "allontanare\t멀리 떼어 놓다",
+"it": "to move (something) away, send away"
 },
 {
 "ko": "chiacchiere\t수다",
@@ -188,8 +188,8 @@
 "it": "Germany"
 },
 {
-"ko": "beccare\t쪼다 · 딱 걸리다",
-"it": "peck, catch"
+"ko": "beccare\t쪼다 · 붙잡다(현장에서)",
+"it": "to peck · to catch"
 },
 {
 "ko": "promesso\t약속된",
@@ -217,7 +217,7 @@
 },
 {
 "ko": "procurare\t마련하다",
-"it": "obtain"
+"it": "to obtain"
 },
 {
 "ko": "maniera\t방식",
@@ -233,11 +233,11 @@
 },
 {
 "ko": "avvisare\t미리 알리다",
-"it": "let know, warn"
+"it": "to let know, warn"
 },
 {
 "ko": "furbo\t꾀 많은 · 영리한",
-"it": "cunning, smart"
+"it": "cunning · smart"
 },
 {
 "ko": "indirizzo\t주소",
@@ -265,7 +265,7 @@
 },
 {
 "ko": "denunciare\t신고하다 · 고발하다",
-"it": "report (to the police)"
+"it": "to report (to the police)"
 },
 {
 "ko": "follia\t미친 짓",
@@ -297,7 +297,7 @@
 },
 {
 "ko": "trasformare\t변형시키다",
-"it": "transform"
+"it": "to transform"
 },
 {
 "ko": "scrittore\t작가",
@@ -325,7 +325,7 @@
 },
 {
 "ko": "rivolgere\t향하게 하다 · 말을 걸다(rivolgersi)",
-"it": "turn to, address"
+"it": "to turn to · to address"
 },
 {
 "ko": "confusione\t혼란",
@@ -333,7 +333,7 @@
 },
 {
 "ko": "somigliare\t닮다",
-"it": "resemble"
+"it": "to resemble"
 },
 {
 "ko": "ascolto\t청취",
@@ -349,7 +349,7 @@
 },
 {
 "ko": "pallone\t축구공 · 큰 공",
-"it": "ball, football"
+"it": "ball · football"
 },
 {
 "ko": "modello\t모델",
@@ -361,11 +361,11 @@
 },
 {
 "ko": "risparmiare\t아끼다 · 절약하다",
-"it": "save"
+"it": "to save (money) · to spare"
 },
 {
 "ko": "rappresentare\t나타내다",
-"it": "represent"
+"it": "to represent"
 },
 {
 "ko": "carrozza\t마차",
@@ -377,11 +377,11 @@
 },
 {
 "ko": "spendere\t쓰다(돈을)",
-"it": "spend"
+"it": "to spend"
 },
 {
 "ko": "socio\t회원 · 동업자",
-"it": "member, partner"
+"it": "member · partner"
 },
 {
 "ko": "passaporto\t여권",
@@ -393,7 +393,7 @@
 },
 {
 "ko": "staccare\t떼다",
-"it": "detach"
+"it": "to detach"
 },
 {
 "ko": "misura\t치수 · 정도 · 조치",
@@ -421,7 +421,7 @@
 },
 {
 "ko": "portiere\t문지기 · 골키퍼",
-"it": "doorman, goalkeeper"
+"it": "doorman · goalkeeper"
 },
 {
 "ko": "azzurro\t하늘색의",
@@ -429,11 +429,11 @@
 },
 {
 "ko": "dirigere\t이끌다 · 지휘하다",
-"it": "direct, manage"
+"it": "to direct · to manage"
 },
 {
 "ko": "migliaio\t천 개",
-"it": "thousand"
+"it": "about a thousand"
 },
 {
 "ko": "ruolo\t역할",
@@ -457,7 +457,7 @@
 },
 {
 "ko": "coinvolgere\t연루시키다",
-"it": "involve"
+"it": "to involve"
 },
 {
 "ko": "crimine\t범죄",
@@ -469,7 +469,7 @@
 },
 {
 "ko": "scattare\t튀어 오르다",
-"it": "snap"
+"it": "to snap"
 },
 {
 "ko": "metodo\t방법",
@@ -489,11 +489,11 @@
 },
 {
 "ko": "cancellare\t지우다",
-"it": "erase"
+"it": "to erase"
 },
 {
 "ko": "cugina\t사촌(여)",
-"it": "cousin"
+"it": "(female) cousin"
 },
 {
 "ko": "direttamente\t직접",
@@ -509,7 +509,7 @@
 },
 {
 "ko": "aumentare\t늘리다",
-"it": "increase"
+"it": "to increase"
 },
 {
 "ko": "curiosità\t호기심",
@@ -533,7 +533,7 @@
 },
 {
 "ko": "scatto\t찰칵 소리 · 돌진",
-"it": "click, dash"
+"it": "click · dash"
 },
 {
 "ko": "notaio\t공증인",
@@ -549,19 +549,19 @@
 },
 {
 "ko": "trucco\t화장 · 속임수",
-"it": "makeup, trick"
+"it": "makeup · trick"
 },
 {
 "ko": "canticchiare\t흥얼거리다",
-"it": "hum"
+"it": "to hum"
 },
 {
 "ko": "visitare\t방문하다",
-"it": "visit"
+"it": "to visit"
 },
 {
 "ko": "soffiare\t불다",
-"it": "blow"
+"it": "to blow"
 },
 {
 "ko": "servo\t하인",
@@ -573,7 +573,7 @@
 },
 {
 "ko": "borghese\t중산층의 · 부르주아",
-"it": "middle-class, bourgeois"
+"it": "middle-class · bourgeois"
 },
 {
 "ko": "nonostante\t~에도 불구하고",
@@ -597,7 +597,7 @@
 },
 {
 "ko": "petto\t가슴(몸통)",
-"it": "chest"
+"it": "chest (body)"
 },
 {
 "ko": "pressione\t압력",
@@ -621,7 +621,7 @@
 },
 {
 "ko": "salita\t오르막",
-"it": "uphill"
+"it": "climb, uphill slope"
 },
 {
 "ko": "disastro\t재앙",
@@ -629,11 +629,11 @@
 },
 {
 "ko": "stabilire\t정하다",
-"it": "establish"
+"it": "to establish"
 },
 {
 "ko": "peccare\t죄짓다",
-"it": "sin"
+"it": "to sin"
 },
 {
 "ko": "fisso\t고정된",
@@ -645,7 +645,7 @@
 },
 {
 "ko": "dubitare\t의심하다",
-"it": "doubt"
+"it": "to doubt"
 },
 {
 "ko": "pochino\t아주 조금",
@@ -705,7 +705,7 @@
 },
 {
 "ko": "scusa\t변명 · 미안해",
-"it": "excuse, sorry"
+"it": "excuse · sorry"
 },
 {
 "ko": "dodici\t열둘",
@@ -725,7 +725,7 @@
 },
 {
 "ko": "negare\t부인하다",
-"it": "deny"
+"it": "to deny"
 },
 {
 "ko": "Africa\t아프리카",
@@ -741,7 +741,7 @@
 },
 {
 "ko": "faro\t등대 · 전조등",
-"it": "lighthouse, headlight"
+"it": "lighthouse · headlight"
 },
 {
 "ko": "veleno\t독",
@@ -749,11 +749,11 @@
 },
 {
 "ko": "frenare\t브레이크를 밟다",
-"it": "brake"
+"it": "to brake"
 },
 {
 "ko": "sorridere\t미소 짓다",
-"it": "smile"
+"it": "to smile"
 },
 {
 "ko": "esperto\t전문가",
@@ -769,7 +769,7 @@
 },
 {
 "ko": "procedere\t진행하다",
-"it": "proceed"
+"it": "to proceed"
 },
 {
 "ko": "moneta\t동전",
@@ -785,19 +785,19 @@
 },
 {
 "ko": "reagire\t반응하다",
-"it": "react"
+"it": "to react"
 },
 {
 "ko": "godere\t즐기다",
-"it": "enjoy"
+"it": "to enjoy"
 },
 {
 "ko": "rete\t그물 · 망",
-"it": "net, network"
+"it": "net · network"
 },
 {
 "ko": "punire\t벌하다",
-"it": "punish"
+"it": "to punish"
 },
 {
 "ko": "busta\t봉투",
@@ -817,7 +817,7 @@
 },
 {
 "ko": "indovinare\t맞히다",
-"it": "guess"
+"it": "to guess"
 },
 {
 "ko": "turco\t튀르키예의 · 튀르키예어",
@@ -837,7 +837,7 @@
 },
 {
 "ko": "lacrima\t눈물",
-"it": "tear"
+"it": "tear (from the eye)"
 },
 {
 "ko": "eccezionale\t뛰어난",
@@ -849,11 +849,11 @@
 },
 {
 "ko": "agitare\t흔들다 · 초조하게 하다",
-"it": "shake, upset"
+"it": "to shake · to upset"
 },
 {
 "ko": "occorrere\t필요하다",
-"it": "need"
+"it": "to be needed, be necessary"
 },
 {
 "ko": "elegante\t우아한",
@@ -861,7 +861,7 @@
 },
 {
 "ko": "tema\t주제 · 작문",
-"it": "theme, essay"
+"it": "theme · essay"
 },
 {
 "ko": "invito\t초대",
@@ -877,7 +877,7 @@
 },
 {
 "ko": "produrre\t생산하다",
-"it": "produce"
+"it": "to produce"
 },
 {
 "ko": "quinto\t다섯 번째의",
@@ -921,15 +921,15 @@
 },
 {
 "ko": "apparire\t나타나다",
-"it": "appear"
+"it": "to appear"
 },
 {
 "ko": "riso\t쌀 · 웃음",
-"it": "rice, laughter"
+"it": "rice · laughter"
 },
 {
 "ko": "gemere\t신음하다",
-"it": "groan"
+"it": "to groan"
 },
 {
 "ko": "giudizio\t판단",
@@ -937,7 +937,7 @@
 },
 {
 "ko": "sbattere\t부딪치다 · 쾅 닫다",
-"it": "slam, bang"
+"it": "to bump · to slam (a door)"
 },
 {
 "ko": "personalmente\t직접",
@@ -969,7 +969,7 @@
 },
 {
 "ko": "frequentare\t자주 다니다",
-"it": "attend"
+"it": "to attend"
 },
 {
 "ko": "legno\t나무(재료)",
@@ -989,7 +989,7 @@
 },
 {
 "ko": "fingere\t가장하다",
-"it": "pretend"
+"it": "to pretend"
 },
 {
 "ko": "prete\t신부(성당)",

@@ -5,7 +5,7 @@
 },
 {
 "ko": "essere\t~이다",
-"it": "be"
+"it": "to be"
 },
 {
 "ko": "di\t~의(소유·소속)",
@@ -17,19 +17,19 @@
 },
 {
 "ko": "uno\t하나 · 어떤(부정관사)",
-"it": "one, a"
+"it": "one · a"
 },
 {
 "ko": "che\t~라는 것 · 무엇",
-"it": "that, what"
+"it": "that · what"
 },
 {
 "ko": "a\t~에 · ~로",
-"it": "at, to"
+"it": "at · to"
 },
 {
 "ko": "avere\t가지다",
-"it": "have"
+"it": "to have"
 },
 {
 "ko": "e\t그리고",
@@ -37,7 +37,7 @@
 },
 {
 "ko": "fare\t하다",
-"it": "do"
+"it": "to do"
 },
 {
 "ko": "in\t~안에",
@@ -61,7 +61,7 @@
 },
 {
 "ko": "andare\t가다",
-"it": "go"
+"it": "to go"
 },
 {
 "ko": "da\t~로부터",
@@ -69,7 +69,7 @@
 },
 {
 "ko": "dire\t말하다(~라고)",
-"it": "say"
+"it": "to say"
 },
 {
 "ko": "io\t나",
@@ -84,16 +84,16 @@
 "it": "no"
 },
 {
-"ko": "ti\t너에게",
-"it": "you"
+"ko": "ti\t너를 · 너에게",
+"it": "you (object)"
 },
 {
 "ko": "volere\t원하다",
-"it": "want"
+"it": "to want"
 },
 {
 "ko": "si\t자기 자신(재귀) · 사람들은",
-"it": "oneself"
+"it": "oneself · people, one"
 },
 {
 "ko": "con\t~와 함께",
@@ -105,27 +105,27 @@
 },
 {
 "ko": "come\t~처럼 · 어떻게",
-"it": "like, how"
+"it": "like · how"
 },
 {
 "ko": "cosa\t것 · 무엇",
-"it": "thing"
+"it": "thing · what"
 },
 {
 "ko": "tutto\t모든 것 · 모두",
-"it": "all, everything"
+"it": "all · everything"
 },
 {
 "ko": "sapere\t알다(사실 · 방법)",
-"it": "know (a fact), know how"
+"it": "to know (a fact), know how"
 },
 {
 "ko": "stare\t있다 · 지내다",
-"it": "stay, be"
+"it": "to stay · to be"
 },
 {
 "ko": "dovere\t해야 하다",
-"it": "must"
+"it": "to have to, must"
 },
 {
 "ko": "se\t만약 ~라면",
@@ -133,7 +133,7 @@
 },
 {
 "ko": "potere\t~할 수 있다",
-"it": "can"
+"it": "to be able to, can"
 },
 {
 "ko": "sì\t네",
@@ -145,7 +145,7 @@
 },
 {
 "ko": "vedere\t보다(눈에 보이다)",
-"it": "see"
+"it": "to see"
 },
 {
 "ko": "tu\t너",
@@ -153,7 +153,7 @@
 },
 {
 "ko": "perché\t왜 · ~때문에",
-"it": "why, because"
+"it": "why · because"
 },
 {
 "ko": "me\t나(강조할 때)",
@@ -169,7 +169,7 @@
 },
 {
 "ko": "venire\t오다",
-"it": "come"
+"it": "to come"
 },
 {
 "ko": "qui\t여기",
@@ -189,7 +189,7 @@
 },
 {
 "ko": "suo\t그의 · 그녀의",
-"it": "his, her"
+"it": "his · her"
 },
 {
 "ko": "anche\t또한",
@@ -213,11 +213,11 @@
 },
 {
 "ko": "signore\t아저씨 · ~씨(남자)",
-"it": "sir, Mr."
+"it": "sir · Mr."
 },
 {
 "ko": "lo\t그것을 · 그를",
-"it": "it, him"
+"it": "it · him"
 },
 {
 "ko": "dove\t어디",
@@ -229,7 +229,7 @@
 },
 {
 "ko": "dare\t주다",
-"it": "give"
+"it": "to give"
 },
 {
 "ko": "niente\t아무것도",
@@ -253,23 +253,23 @@
 },
 {
 "ko": "capire\t이해하다",
-"it": "understand"
+"it": "to understand"
 },
 {
 "ko": "parlare\t말하다(이야기하다)",
-"it": "speak, talk"
+"it": "to speak, talk"
 },
 {
 "ko": "sentire\t듣다 · 느끼다",
-"it": "hear, feel"
+"it": "to hear · to feel"
 },
 {
 "ko": "pensare\t생각하다",
-"it": "think"
+"it": "to think"
 },
 {
 "ko": "molto\t매우 · 많이",
-"it": "very, much"
+"it": "very · much"
 },
 {
 "ko": "lui\t그",
@@ -277,11 +277,11 @@
 },
 {
 "ko": "prendere\t잡다 · 가져가다 · 타다",
-"it": "take"
+"it": "to take"
 },
 {
 "ko": "mai\t결코 · 한 번도",
-"it": "never, ever"
+"it": "never · ever"
 },
 {
 "ko": "noi\t우리",
@@ -293,7 +293,7 @@
 },
 {
 "ko": "piacere\t기쁨 · 만나서 반가워요",
-"it": "pleasure"
+"it": "pleasure · nice to meet you"
 },
 {
 "ko": "sempre\t항상",
@@ -301,7 +301,7 @@
 },
 {
 "ko": "guardare\t보다(바라보다)",
-"it": "look at, watch"
+"it": "to look at, watch"
 },
 {
 "ko": "due\t둘",
@@ -321,15 +321,15 @@
 },
 {
 "ko": "lasciare\t두고 가다 · 놓아두다",
-"it": "leave, let"
+"it": "to leave · to let"
 },
 {
 "ko": "scusare\t용서하다 · 실례합니다(scusi)",
-"it": "excuse"
+"it": "to excuse · excuse me (scusi)"
 },
 {
 "ko": "portare\t가져가다 · 데려가다",
-"it": "bring, carry"
+"it": "to bring · to carry"
 },
 {
 "ko": "vi\t너희를 · 너희에게",
@@ -345,7 +345,7 @@
 },
 {
 "ko": "mettere\t놓다",
-"it": "put"
+"it": "to put"
 },
 {
 "ko": "ah\t아",
@@ -365,11 +365,11 @@
 },
 {
 "ko": "trovare\t찾아내다",
-"it": "find"
+"it": "to find"
 },
 {
 "ko": "certo\t확실한 · 물론",
-"it": "certain, of course"
+"it": "certain · of course"
 },
 {
 "ko": "figlio\t아들",
@@ -385,7 +385,7 @@
 },
 {
 "ko": "ancora\t아직 · 또",
-"it": "still, again"
+"it": "still · again"
 },
 {
 "ko": "adesso\t지금",
@@ -393,7 +393,7 @@
 },
 {
 "ko": "via\t길 · 저리(가 버려)",
-"it": "street, away"
+"it": "street · away"
 },
 {
 "ko": "nostro\t우리의",
@@ -405,7 +405,7 @@
 },
 {
 "ko": "credere\t믿다 · ~라고 생각하다",
-"it": "believe"
+"it": "to believe · to think"
 },
 {
 "ko": "qua\t여기",
@@ -425,7 +425,7 @@
 },
 {
 "ko": "aspettare\t기다리다",
-"it": "wait"
+"it": "to wait"
 },
 {
 "ko": "giorno\t날",
@@ -437,11 +437,11 @@
 },
 {
 "ko": "chiamare\t부르다",
-"it": "call"
+"it": "to call"
 },
 {
 "ko": "tornare\t돌아오다",
-"it": "return"
+"it": "to return"
 },
 {
 "ko": "anno\t해(년)",
@@ -460,7 +460,7 @@
 "it": "oh"
 },
 {
-"ko": "li\t그들을 · 거기",
+"ko": "li\t그들을 · 그것들을",
 "it": "them"
 },
 {
@@ -469,15 +469,15 @@
 },
 {
 "ko": "morire\t죽다",
-"it": "die"
+"it": "to die"
 },
 {
 "ko": "arrivare\t도착하다",
-"it": "arrive"
+"it": "to arrive"
 },
 {
 "ko": "conoscere\t알다(사람 · 장소)",
-"it": "know (a person, a place)"
+"it": "to know (a person, a place)"
 },
 {
 "ko": "donna\t여자",
@@ -485,11 +485,11 @@
 },
 {
 "ko": "tempo\t시간 · 날씨",
-"it": "time, weather"
+"it": "time · weather"
 },
 {
 "ko": "male\t나쁘게 · 아픔",
-"it": "badly"
+"it": "badly · pain"
 },
 {
 "ko": "vita\t삶",
@@ -501,7 +501,7 @@
 },
 {
 "ko": "proprio\t바로 · 정말로",
-"it": "really, just"
+"it": "just, exactly · really"
 },
 {
 "ko": "però\t그러나",
@@ -509,7 +509,7 @@
 },
 {
 "ko": "chiedere\t묻다 · 부탁하다",
-"it": "ask"
+"it": "to ask"
 },
 {
 "ko": "qualcosa\t무언가",
@@ -517,15 +517,15 @@
 },
 {
 "ko": "pregare\t기도하다 · 부탁하다",
-"it": "pray, beg"
+"it": "to pray · to beg"
 },
 {
 "ko": "bravo\t잘하는 · 훌륭한",
-"it": "good, skilled"
+"it": "good · skilled"
 },
 {
 "ko": "ce\t우리에게(ci 의 바뀐 꼴) · 거기에",
-"it": "us, there"
+"it": "us · there"
 },
 {
 "ko": "mamma\t엄마",
@@ -553,7 +553,7 @@
 },
 {
 "ko": "cercare\t찾아보다",
-"it": "look for"
+"it": "to look for"
 },
 {
 "ko": "grande\t큰",
@@ -565,7 +565,7 @@
 },
 {
 "ko": "finire\t끝내다",
-"it": "finish"
+"it": "to finish"
 },
 {
 "ko": "meglio\t더 낫게",
@@ -573,11 +573,11 @@
 },
 {
 "ko": "sembrare\t~처럼 보이다",
-"it": "seem"
+"it": "to seem"
 },
 {
 "ko": "bastare\t충분하다",
-"it": "suffice"
+"it": "to suffice"
 },
 {
 "ko": "bambino\t아이",
@@ -601,7 +601,7 @@
 },
 {
 "ko": "perdere\t잃다",
-"it": "lose"
+"it": "to lose"
 },
 {
 "ko": "troppo\t너무",
@@ -617,11 +617,11 @@
 },
 {
 "ko": "lavoro\t일 · 직장",
-"it": "work, job"
+"it": "work · job"
 },
 {
 "ko": "tenere\t잡고 있다",
-"it": "hold"
+"it": "to hold"
 },
 {
 "ko": "pure\t~도 · 역시",
@@ -665,7 +665,7 @@
 },
 {
 "ko": "mangiare\t먹다",
-"it": "eat"
+"it": "to eat"
 },
 {
 "ko": "madre\t어머니",
@@ -673,7 +673,7 @@
 },
 {
 "ko": "tra\t~사이에 · ~뒤에(시간)",
-"it": "between, in (time)"
+"it": "between · in (time)"
 },
 {
 "ko": "lì\t저기",
@@ -685,7 +685,7 @@
 },
 {
 "ko": "bere\t마시다",
-"it": "drink"
+"it": "to drink"
 },
 {
 "ko": "domani\t내일",
@@ -717,7 +717,7 @@
 },
 {
 "ko": "caro\t사랑하는 · 비싼",
-"it": "dear, expensive"
+"it": "dear · expensive"
 },
 {
 "ko": "persona\t사람",
@@ -725,11 +725,11 @@
 },
 {
 "ko": "succedere\t일어나다",
-"it": "happen"
+"it": "to happen"
 },
 {
 "ko": "provare\t해 보다 · 느끼다",
-"it": "try, feel"
+"it": "to try · to feel"
 },
 {
 "ko": "poco\t조금 · 적게",
@@ -737,11 +737,11 @@
 },
 {
 "ko": "passare\t지나가다 · 보내다(시간)",
-"it": "pass, spend (time)"
+"it": "to pass · to spend (time)"
 },
 {
 "ko": "leggere\t읽다",
-"it": "read"
+"it": "to read"
 },
 {
 "ko": "ogni\t모든",
@@ -749,7 +749,7 @@
 },
 {
 "ko": "entrare\t들어가다",
-"it": "enter"
+"it": "to enter"
 },
 {
 "ko": "bisogno\t필요",
@@ -773,15 +773,15 @@
 },
 {
 "ko": "invece\t~대신에 · 반면에",
-"it": "instead"
+"it": "instead · on the other hand"
 },
 {
 "ko": "dormire\t자다",
-"it": "sleep"
+"it": "to sleep"
 },
 {
 "ko": "servire\t필요하다 · 시중들다",
-"it": "be needed, serve"
+"it": "to be needed · to serve"
 },
 {
 "ko": "sicuro\t확실한",
@@ -797,11 +797,11 @@
 },
 {
 "ko": "forza\t힘 · 힘내!",
-"it": "strength, come on!"
+"it": "strength · come on!"
 },
 {
 "ko": "ricordare\t기억하다",
-"it": "remember"
+"it": "to remember"
 },
 {
 "ko": "dentro\t안에",
@@ -809,7 +809,7 @@
 },
 {
 "ko": "avanti\t앞으로 · 들어오세요",
-"it": "forward, come in"
+"it": "forward · come in"
 },
 {
 "ko": "nome\t이름",
@@ -821,11 +821,11 @@
 },
 {
 "ko": "presto\t일찍 · 곧",
-"it": "early, soon"
+"it": "early · soon"
 },
 {
 "ko": "ridere\t웃다",
-"it": "laugh"
+"it": "to laugh"
 },
 {
 "ko": "ehi\t이봐",
@@ -833,11 +833,11 @@
 },
 {
 "ko": "secondo\t~에 따르면 · 두 번째",
-"it": "according to, second"
+"it": "according to · second"
 },
 {
 "ko": "pagare\t지불하다",
-"it": "pay"
+"it": "to pay"
 },
 {
 "ko": "favore\t호의",
@@ -845,7 +845,7 @@
 },
 {
 "ko": "riuscire\t해내다 · 성공하다",
-"it": "manage, succeed"
+"it": "to manage · to succeed"
 },
 {
 "ko": "gente\t사람들",
@@ -853,11 +853,11 @@
 },
 {
 "ko": "lavorare\t일하다",
-"it": "work"
+"it": "to work"
 },
 {
 "ko": "scrivere\t쓰다(글을)",
-"it": "write"
+"it": "to write"
 },
 {
 "ko": "beh\t뭐 · 글쎄",
@@ -865,11 +865,11 @@
 },
 {
 "ko": "ragione\t이유 · 옳음",
-"it": "reason, right"
+"it": "reason · right"
 },
 {
 "ko": "dispiacere\t유감이다 · 미안하다",
-"it": "be sorry"
+"it": "to be sorry"
 },
 {
 "ko": "piccolo\t작은",
@@ -877,7 +877,7 @@
 },
 {
 "ko": "uccidere\t죽이다",
-"it": "kill"
+"it": "to kill"
 },
 {
 "ko": "voce\t목소리",
@@ -885,7 +885,7 @@
 },
 {
 "ko": "uscire\t나가다",
-"it": "go out"
+"it": "to go out"
 },
 {
 "ko": "parola\t단어",
@@ -893,7 +893,7 @@
 },
 {
 "ko": "amare\t사랑하다",
-"it": "love"
+"it": "to love"
 },
 {
 "ko": "sotto\t~아래에",
@@ -901,11 +901,11 @@
 },
 {
 "ko": "cui\t~하는 그 사람 · 그것(관계대명사)",
-"it": "whom, which"
+"it": "whom · which"
 },
 {
 "ko": "diventare\t되다",
-"it": "become"
+"it": "to become"
 },
 {
 "ko": "morto\t죽은",
@@ -913,11 +913,11 @@
 },
 {
 "ko": "permettere\t허락하다",
-"it": "allow"
+"it": "to allow"
 },
 {
 "ko": "aiutare\t돕다",
-"it": "help"
+"it": "to help"
 },
 {
 "ko": "fratello\t남자 형제(오빠 · 형 · 남동생)",
@@ -937,7 +937,7 @@
 },
 {
 "ko": "aprire\t열다",
-"it": "open"
+"it": "to open"
 },
 {
 "ko": "problema\t문제",
@@ -949,7 +949,7 @@
 },
 {
 "ko": "chiudere\t닫다",
-"it": "close"
+"it": "to close"
 },
 {
 "ko": "quindi\t그러므로",
@@ -961,11 +961,11 @@
 },
 {
 "ko": "giusto\t옳은 · 맞는",
-"it": "right, correct"
+"it": "right · correct"
 },
 {
 "ko": "piano\t천천히 · 계획 · 층",
-"it": "slowly, plan, floor"
+"it": "slowly · plan · floor"
 },
 {
 "ko": "mezzo\t절반 · 반의",
@@ -977,11 +977,11 @@
 },
 {
 "ko": "fermare\t멈추다",
-"it": "stop"
+"it": "to stop"
 },
 {
 "ko": "storia\t이야기 · 역사",
-"it": "story, history"
+"it": "story · history"
 },
 {
 "ko": "fino\t~까지",
@@ -989,7 +989,7 @@
 },
 {
 "ko": "restare\t머물다",
-"it": "stay"
+"it": "to stay"
 },
 {
 "ko": "vecchio\t늙은 · 오래된",
@@ -997,6 +997,6 @@
 },
 {
 "ko": "cambiare\t바꾸다",
-"it": "change"
+"it": "to change"
 }
 ]

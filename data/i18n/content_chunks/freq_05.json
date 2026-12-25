@@ -1,7 +1,7 @@
 [
 {
 "ko": "militare\t군인 · 군대의",
-"it": "soldier, military"
+"it": "soldier · military"
 },
 {
 "ko": "domattina\t내일 아침",
@@ -41,11 +41,11 @@
 },
 {
 "ko": "buio\t어두운 · 어둠",
-"it": "dark"
+"it": "dark · darkness"
 },
 {
 "ko": "riposare\t쉬다",
-"it": "rest"
+"it": "to rest"
 },
 {
 "ko": "cervello\t뇌",
@@ -73,7 +73,7 @@
 },
 {
 "ko": "sala\t큰 방 · 홀",
-"it": "hall, room"
+"it": "hall · room"
 },
 {
 "ko": "America\t미국",
@@ -93,11 +93,11 @@
 },
 {
 "ko": "regalare\t선물하다",
-"it": "give gift"
+"it": "to give as a gift"
 },
 {
 "ko": "convincere\t설득하다",
-"it": "convince"
+"it": "to convince"
 },
 {
 "ko": "giovanotto\t젊은이",
@@ -149,7 +149,7 @@
 },
 {
 "ko": "rivedere\t다시 보다",
-"it": "see again"
+"it": "to see again"
 },
 {
 "ko": "pietà\t동정",
@@ -157,19 +157,19 @@
 },
 {
 "ko": "affatto\t전혀 (~아니다)",
-"it": "at all"
+"it": "not at all"
 },
 {
 "ko": "ritornare\t돌아오다",
-"it": "return"
+"it": "to return"
 },
 {
 "ko": "scomparire\t사라지다",
-"it": "disappear"
+"it": "to disappear"
 },
 {
 "ko": "scommettere\t내기하다",
-"it": "bet"
+"it": "to bet"
 },
 {
 "ko": "madama\t부인",
@@ -177,7 +177,7 @@
 },
 {
 "ko": "ottenere\t얻다",
-"it": "obtain"
+"it": "to obtain"
 },
 {
 "ko": "periodo\t기간",
@@ -189,7 +189,7 @@
 },
 {
 "ko": "lavare\t씻다",
-"it": "wash"
+"it": "to wash"
 },
 {
 "ko": "sveglio\t깨어 있는",
@@ -205,7 +205,7 @@
 },
 {
 "ko": "consegnare\t건네주다",
-"it": "deliver"
+"it": "to deliver"
 },
 {
 "ko": "stretto\t좁은",
@@ -217,7 +217,7 @@
 },
 {
 "ko": "mantenere\t유지하다",
-"it": "keep"
+"it": "to keep"
 },
 {
 "ko": "attore\t배우",
@@ -229,7 +229,7 @@
 },
 {
 "ko": "rientrare\t돌아오다",
-"it": "come back"
+"it": "to come back"
 },
 {
 "ko": "preciso\t정확한",
@@ -253,11 +253,11 @@
 },
 {
 "ko": "corsa\t달리기 · 경주",
-"it": "run, race"
+"it": "run · race"
 },
 {
 "ko": "fila\t줄 · 열",
-"it": "line, queue"
+"it": "line · queue"
 },
 {
 "ko": "poesia\t시",
@@ -277,11 +277,11 @@
 },
 {
 "ko": "accendere\t켜다",
-"it": "turn on"
+"it": "to turn on"
 },
 {
 "ko": "novità\t새 소식 · 새로운 것",
-"it": "news, novelty"
+"it": "news · novelty"
 },
 {
 "ko": "comandante\t지휘관",
@@ -305,7 +305,7 @@
 },
 {
 "ko": "considerare\t고려하다",
-"it": "consider"
+"it": "to consider"
 },
 {
 "ko": "naturale\t자연의",
@@ -317,11 +317,11 @@
 },
 {
 "ko": "maledetto\t저주받은 · 빌어먹을",
-"it": "cursed, damned"
+"it": "cursed · damned"
 },
 {
 "ko": "disturbare\t방해하다",
-"it": "disturb"
+"it": "to disturb"
 },
 {
 "ko": "immagine\t이미지",
@@ -329,7 +329,7 @@
 },
 {
 "ko": "commettere\t저지르다",
-"it": "commit"
+"it": "to commit"
 },
 {
 "ko": "compleanno\t생일",
@@ -337,7 +337,7 @@
 },
 {
 "ko": "pensione\t연금 · 작은 호텔",
-"it": "pension, guesthouse"
+"it": "pension · guesthouse"
 },
 {
 "ko": "programma\t프로그램",
@@ -349,7 +349,7 @@
 },
 {
 "ko": "spostare\t옮기다",
-"it": "move"
+"it": "to move"
 },
 {
 "ko": "aereo\t비행기",
@@ -361,7 +361,7 @@
 },
 {
 "ko": "bloccare\t막다",
-"it": "block"
+"it": "to block"
 },
 {
 "ko": "castello\t성(건물)",
@@ -377,7 +377,7 @@
 },
 {
 "ko": "compito\t숙제 · 임무",
-"it": "homework, task"
+"it": "homework · task"
 },
 {
 "ko": "onesto\t정직한",
@@ -401,11 +401,11 @@
 },
 {
 "ko": "ex\t전 애인 · 전 ~",
-"it": "ex, former"
+"it": "ex · former"
 },
 {
 "ko": "ridurre\t줄이다",
-"it": "reduce"
+"it": "to reduce"
 },
 {
 "ko": "paziente\t환자",
@@ -429,19 +429,19 @@
 },
 {
 "ko": "riportare\t도로 가져오다",
-"it": "bring back"
+"it": "to bring back"
 },
 {
 "ko": "banda\t악단 · 패거리",
-"it": "band, gang"
+"it": "band · gang"
 },
 {
 "ko": "ricominciare\t다시 시작하다",
-"it": "restart"
+"it": "to restart"
 },
 {
 "ko": "giurare\t맹세하다",
-"it": "swear"
+"it": "to swear"
 },
 {
 "ko": "ferro\t철 · 다리미",
@@ -453,7 +453,7 @@
 },
 {
 "ko": "mentire\t거짓말하다",
-"it": "lie"
+"it": "to lie, tell a lie"
 },
 {
 "ko": "sedia\t의자",
@@ -465,11 +465,11 @@
 },
 {
 "ko": "figliolo\t아들 · 얘야",
-"it": "son, my boy"
+"it": "son · my boy"
 },
 {
 "ko": "circa\t약 · 대략",
-"it": "about, approximately"
+"it": "about · approximately"
 },
 {
 "ko": "innamorato\t사랑에 빠진",
@@ -485,7 +485,7 @@
 },
 {
 "ko": "lotta\t싸움",
-"it": "fight"
+"it": "fight, struggle"
 },
 {
 "ko": "desiderio\t소망",
@@ -501,7 +501,7 @@
 },
 {
 "ko": "raccogliere\t줍다",
-"it": "pick up"
+"it": "to pick up"
 },
 {
 "ko": "camicia\t셔츠",
@@ -509,7 +509,7 @@
 },
 {
 "ko": "spingere\t밀다",
-"it": "push"
+"it": "to push"
 },
 {
 "ko": "pratico\t실용적인",
@@ -541,7 +541,7 @@
 },
 {
 "ko": "maledire\t저주하다",
-"it": "curse"
+"it": "to curse"
 },
 {
 "ko": "pietra\t돌",
@@ -549,7 +549,7 @@
 },
 {
 "ko": "cacciare\t사냥하다 · 쫓아내다",
-"it": "hunt, drive out"
+"it": "to hunt · to drive out"
 },
 {
 "ko": "relazione\t관계",
@@ -565,19 +565,19 @@
 },
 {
 "ko": "piovere\t비가 오다",
-"it": "rain"
+"it": "to rain"
 },
 {
 "ko": "guadagnare\t벌다",
-"it": "earn"
+"it": "to earn"
 },
 {
 "ko": "ferire\t다치게 하다",
-"it": "wound"
+"it": "to wound"
 },
 {
 "ko": "spiare\t염탐하다",
-"it": "spy"
+"it": "to spy"
 },
 {
 "ko": "camion\t트럭",
@@ -585,7 +585,7 @@
 },
 {
 "ko": "volontà\t의지",
-"it": "will"
+"it": "will, willpower"
 },
 {
 "ko": "giacca\t재킷",
@@ -641,7 +641,7 @@
 },
 {
 "ko": "opera\t작품 · 오페라",
-"it": "work, opera"
+"it": "work · opera"
 },
 {
 "ko": "ubriaco\t취한",
@@ -657,7 +657,7 @@
 },
 {
 "ko": "accusare\t비난하다 · 고발하다",
-"it": "accuse"
+"it": "to accuse"
 },
 {
 "ko": "lassù\t저 위에",
@@ -689,7 +689,7 @@
 },
 {
 "ko": "liberare\t풀어주다",
-"it": "free"
+"it": "to set free, release"
 },
 {
 "ko": "ragioniere\t회계사",
@@ -697,7 +697,7 @@
 },
 {
 "ko": "ritirare\t찾아오다 · 거두다",
-"it": "withdraw, collect"
+"it": "to collect · to withdraw"
 },
 {
 "ko": "spazio\t공간",
@@ -705,23 +705,23 @@
 },
 {
 "ko": "prestare\t빌려주다",
-"it": "lend"
+"it": "to lend"
 },
 {
 "ko": "rispettare\t존중하다",
-"it": "respect"
+"it": "to respect"
 },
 {
 "ko": "fuggire\t달아나다",
-"it": "flee"
+"it": "to flee"
 },
 {
 "ko": "confondere\t헷갈리다 · 혼동하다",
-"it": "confuse"
+"it": "to confuse"
 },
 {
 "ko": "avvertire\t알리다 · 경고하다",
-"it": "warn, notify"
+"it": "to warn · to notify"
 },
 {
 "ko": "evviva\t만세",
@@ -741,7 +741,7 @@
 },
 {
 "ko": "confessare\t고백하다",
-"it": "confess"
+"it": "to confess"
 },
 {
 "ko": "cameriere\t웨이터",
@@ -757,11 +757,11 @@
 },
 {
 "ko": "domandare\t묻다(질문하다)",
-"it": "ask"
+"it": "to ask"
 },
 {
 "ko": "razza\t품종 · 인종",
-"it": "breed, race"
+"it": "breed · race"
 },
 {
 "ko": "ponte\t다리(건너는)",
@@ -777,7 +777,7 @@
 },
 {
 "ko": "viaggiare\t여행하다",
-"it": "travel"
+"it": "to travel"
 },
 {
 "ko": "battaglia\t전투",
@@ -785,11 +785,11 @@
 },
 {
 "ko": "agire\t행동하다",
-"it": "act"
+"it": "to act"
 },
 {
 "ko": "appartenere\t속하다",
-"it": "belong"
+"it": "to belong"
 },
 {
 "ko": "pesante\t무거운",
@@ -801,7 +801,7 @@
 },
 {
 "ko": "notare\t알아차리다",
-"it": "notice"
+"it": "to notice"
 },
 {
 "ko": "titolo\t제목",
@@ -813,11 +813,11 @@
 },
 {
 "ko": "avvenire\t일어나다 · 미래",
-"it": "happen, future"
+"it": "to happen · future"
 },
 {
 "ko": "cavolo\t양배추 · 이런!",
-"it": "cabbage, darn!"
+"it": "cabbage · darn!"
 },
 {
 "ko": "filo\t실",
@@ -837,7 +837,7 @@
 },
 {
 "ko": "recitare\t연기하다 · 외워 말하다",
-"it": "act, recite"
+"it": "to act · to recite"
 },
 {
 "ko": "disposizione\t배치",
@@ -861,11 +861,11 @@
 },
 {
 "ko": "ammettere\t인정하다",
-"it": "admit"
+"it": "to admit"
 },
 {
 "ko": "abbassare\t낮추다",
-"it": "lower"
+"it": "to lower"
 },
 {
 "ko": "ahia\t아야",
@@ -881,11 +881,11 @@
 },
 {
 "ko": "comandare\t명령하다",
-"it": "command"
+"it": "to command"
 },
 {
 "ko": "superare\t넘다",
-"it": "overcome"
+"it": "to overcome"
 },
 {
 "ko": "meraviglia\t경이",
@@ -893,7 +893,7 @@
 },
 {
 "ko": "fianco\t옆구리 · 옆",
-"it": "side, hip"
+"it": "flank · side"
 },
 {
 "ko": "allegro\t즐거운",
@@ -905,7 +905,7 @@
 },
 {
 "ko": "calcio\t축구 · 발차기",
-"it": "soccer, kick"
+"it": "soccer · kick"
 },
 {
 "ko": "responsabile\t책임 있는",
@@ -913,7 +913,7 @@
 },
 {
 "ko": "comportare\t행동하다(comportarsi) · 뜻하다",
-"it": "behave, involve"
+"it": "to behave · to involve"
 },
 {
 "ko": "doppio\t두 배의",
@@ -921,7 +921,7 @@
 },
 {
 "ko": "minacciare\t위협하다",
-"it": "threaten"
+"it": "to threaten"
 },
 {
 "ko": "mercato\t시장(물건 파는 곳)",
@@ -937,7 +937,7 @@
 },
 {
 "ko": "coscienza\t양심 · 의식",
-"it": "conscience, consciousness"
+"it": "conscience · consciousness"
 },
 {
 "ko": "lista\t목록",
@@ -949,7 +949,7 @@
 },
 {
 "ko": "passeggiare\t산책하다",
-"it": "walk"
+"it": "to stroll, take a walk"
 },
 {
 "ko": "siccome\t~이므로",
@@ -961,7 +961,7 @@
 },
 {
 "ko": "rapinare\t강탈하다",
-"it": "rob"
+"it": "to rob"
 },
 {
 "ko": "bosco\t숲",
@@ -985,7 +985,7 @@
 },
 {
 "ko": "picchiare\t때리다",
-"it": "hit"
+"it": "to hit"
 },
 {
 "ko": "zero\t영",

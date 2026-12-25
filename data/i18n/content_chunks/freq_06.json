@@ -13,7 +13,7 @@
 },
 {
 "ko": "turno\t차례 · 근무 시간",
-"it": "turn, shift"
+"it": "turn · shift"
 },
 {
 "ko": "sorriso\t미소",
@@ -29,7 +29,7 @@
 },
 {
 "ko": "puzzare\t냄새나다",
-"it": "stink"
+"it": "to stink"
 },
 {
 "ko": "immediatamente\t즉시",
@@ -41,7 +41,7 @@
 },
 {
 "ko": "battuta\t우스갯소리 · 대사",
-"it": "joke, line"
+"it": "joke · line"
 },
 {
 "ko": "coppia\t커플",
@@ -77,7 +77,7 @@
 },
 {
 "ko": "marina\t해군 · 바닷가",
-"it": "navy, seaside"
+"it": "navy · seaside"
 },
 {
 "ko": "richiesta\t요청",
@@ -97,15 +97,15 @@
 },
 {
 "ko": "scordare\t잊다",
-"it": "forget"
+"it": "to forget"
 },
 {
 "ko": "festeggiare\t축하하다",
-"it": "celebrate"
+"it": "to celebrate"
 },
 {
 "ko": "chiamata\t전화 통화",
-"it": "call"
+"it": "phone call"
 },
 {
 "ko": "fatica\t수고 · 힘듦",
@@ -133,11 +133,11 @@
 },
 {
 "ko": "abituare\t익숙하게 하다",
-"it": "accustom"
+"it": "to accustom"
 },
 {
 "ko": "votare\t투표하다",
-"it": "vote"
+"it": "to vote"
 },
 {
 "ko": "base\t기초",
@@ -149,7 +149,7 @@
 },
 {
 "ko": "prevedere\t예측하다",
-"it": "predict"
+"it": "to predict"
 },
 {
 "ko": "mezzanotte\t자정",
@@ -169,11 +169,11 @@
 },
 {
 "ko": "giungere\t도착하다",
-"it": "arrive"
+"it": "to arrive"
 },
 {
 "ko": "occasione\t기회",
-"it": "chance"
+"it": "opportunity, chance"
 },
 {
 "ko": "pagina\t페이지",
@@ -193,7 +193,7 @@
 },
 {
 "ko": "discutere\t토론하다",
-"it": "discuss"
+"it": "to discuss"
 },
 {
 "ko": "maiale\t돼지",
@@ -213,7 +213,7 @@
 },
 {
 "ko": "informare\t알리다",
-"it": "inform"
+"it": "to inform"
 },
 {
 "ko": "scopo\t목적",
@@ -249,7 +249,7 @@
 },
 {
 "ko": "guarire\t낫다",
-"it": "heal"
+"it": "to heal"
 },
 {
 "ko": "profondo\t깊은",
@@ -265,7 +265,7 @@
 },
 {
 "ko": "entrata\t입구 · 수입",
-"it": "entrance"
+"it": "entrance · income"
 },
 {
 "ko": "ridicolo\t우스꽝스러운",
@@ -289,7 +289,7 @@
 },
 {
 "ko": "peggiore\t더 나쁜 · 가장 나쁜(il ~)",
-"it": "worse, worst"
+"it": "worse · worst"
 },
 {
 "ko": "coso\t그거(이름이 안 떠오를 때)",
@@ -321,7 +321,7 @@
 },
 {
 "ko": "tendere\t뻗다 · ~하는 편이다",
-"it": "stretch, tend"
+"it": "to stretch · to tend"
 },
 {
 "ko": "scemo\t바보 같은",
@@ -329,7 +329,7 @@
 },
 {
 "ko": "ragionare\t추론하다",
-"it": "reason"
+"it": "to reason"
 },
 {
 "ko": "schifoso\t역겨운",
@@ -337,7 +337,7 @@
 },
 {
 "ko": "stampa\t언론 · 인쇄",
-"it": "press, print"
+"it": "press · print"
 },
 {
 "ko": "boh\t몰라",
@@ -345,15 +345,15 @@
 },
 {
 "ko": "porre\t놓다",
-"it": "put"
+"it": "to put"
 },
 {
 "ko": "confermare\t확인하다",
-"it": "confirm"
+"it": "to confirm"
 },
 {
 "ko": "superiore\t위의 · 상급의",
-"it": "upper, superior"
+"it": "upper · superior"
 },
 {
 "ko": "doccia\t샤워",
@@ -361,7 +361,7 @@
 },
 {
 "ko": "rinunciare\t포기하다",
-"it": "give up"
+"it": "to give up"
 },
 {
 "ko": "collega\t직장 동료",
@@ -369,11 +369,11 @@
 },
 {
 "ko": "faccenda\t일 · 사정",
-"it": "matter, affair"
+"it": "matter · affair"
 },
 {
 "ko": "proteggere\t보호하다",
-"it": "protect"
+"it": "to protect"
 },
 {
 "ko": "partenza\t출발",
@@ -389,7 +389,7 @@
 },
 {
 "ko": "segnare\t표시하다",
-"it": "mark"
+"it": "to mark"
 },
 {
 "ko": "zucchero\t설탕",
@@ -397,7 +397,7 @@
 },
 {
 "ko": "canto\t노래",
-"it": "song"
+"it": "singing, song"
 },
 {
 "ko": "solito\t평소의 · 늘 그런",
@@ -437,7 +437,7 @@
 },
 {
 "ko": "avvicinare\t다가가게 하다 · 가까이 두다",
-"it": "bring closer"
+"it": "to bring closer"
 },
 {
 "ko": "appartamento\t아파트",
@@ -445,15 +445,15 @@
 },
 {
 "ko": "attraversare\t건너다",
-"it": "cross"
+"it": "to cross"
 },
 {
 "ko": "insistere\t고집하다",
-"it": "insist"
+"it": "to insist"
 },
 {
 "ko": "scoppiare\t터지다",
-"it": "burst"
+"it": "to burst"
 },
 {
 "ko": "movimento\t움직임",
@@ -461,11 +461,11 @@
 },
 {
 "ko": "addormentare\t재우다 · 잠들다(addormentarsi)",
-"it": "put to sleep, fall asleep"
+"it": "to put to sleep · to fall asleep"
 },
 {
 "ko": "sereno\t맑은 · 평온한",
-"it": "clear, serene"
+"it": "clear · serene"
 },
 {
 "ko": "fascista\t파시스트",
@@ -489,7 +489,7 @@
 },
 {
 "ko": "gara\t시합 · 경주",
-"it": "competition, race"
+"it": "competition · race"
 },
 {
 "ko": "bugiardo\t거짓말쟁이",
@@ -521,7 +521,7 @@
 },
 {
 "ko": "fantasia\t상상",
-"it": "fantasy"
+"it": "imagination, fantasy"
 },
 {
 "ko": "pancia\t배(몸)",
@@ -536,12 +536,12 @@
 "it": "detail"
 },
 {
-"ko": "neppure\t~도 아닌",
+"ko": "neppure\t~조차 않다",
 "it": "not even"
 },
 {
 "ko": "mobile\t가구 · 움직이는",
-"it": "piece of furniture, mobile"
+"it": "piece of furniture · mobile"
 },
 {
 "ko": "chiuso\t닫힌",
@@ -561,7 +561,7 @@
 },
 {
 "ko": "bimbo\t아이 · 아기",
-"it": "child, kid"
+"it": "child · kid"
 },
 {
 "ko": "cristiano\t기독교인",
@@ -569,7 +569,7 @@
 },
 {
 "ko": "dichiarare\t선언하다",
-"it": "declare"
+"it": "to declare"
 },
 {
 "ko": "sceriffo\t보안관",
@@ -589,7 +589,7 @@
 },
 {
 "ko": "termine\t끝 · 기한 · 용어",
-"it": "end, term"
+"it": "end · deadline · term"
 },
 {
 "ko": "indagine\t조사",
@@ -605,7 +605,7 @@
 },
 {
 "ko": "abbracciare\t껴안다",
-"it": "hug"
+"it": "to hug"
 },
 {
 "ko": "sforzo\t노력",
@@ -617,7 +617,7 @@
 },
 {
 "ko": "curare\t치료하다",
-"it": "treat"
+"it": "to treat (medically), cure"
 },
 {
 "ko": "ministero\t정부 부처",
@@ -645,7 +645,7 @@
 },
 {
 "ko": "squillare\t울리다",
-"it": "ring"
+"it": "to ring"
 },
 {
 "ko": "febbre\t열(몸의)",
@@ -653,27 +653,27 @@
 },
 {
 "ko": "pescare\t낚시하다",
-"it": "fish"
+"it": "to fish"
 },
 {
 "ko": "rapire\t납치하다",
-"it": "kidnap"
+"it": "to kidnap"
 },
 {
 "ko": "compiere\t완수하다",
-"it": "accomplish"
+"it": "to accomplish"
 },
 {
 "ko": "pari\t같은 · 짝수의",
-"it": "equal, even"
+"it": "equal · even"
 },
 {
 "ko": "leggero\t가벼운",
-"it": "light"
+"it": "light (not heavy)"
 },
 {
 "ko": "spegnere\t끄다",
-"it": "turn off"
+"it": "to turn off"
 },
 {
 "ko": "medio\t중간의",
@@ -681,11 +681,11 @@
 },
 {
 "ko": "completo\t완전한 · 꽉 찬",
-"it": "complete, full"
+"it": "complete · full"
 },
 {
 "ko": "restituire\t돌려주다",
-"it": "return"
+"it": "to give back, return"
 },
 {
 "ko": "vergine\t처녀",
@@ -701,7 +701,7 @@
 },
 {
 "ko": "impegnare\t몰두시키다",
-"it": "commit"
+"it": "to occupy, engage"
 },
 {
 "ko": "concerto\t콘서트",
@@ -729,7 +729,7 @@
 },
 {
 "ko": "affrontare\t맞서다",
-"it": "face"
+"it": "to face, confront"
 },
 {
 "ko": "intero\t전체의",
@@ -749,7 +749,7 @@
 },
 {
 "ko": "impedire\t막다",
-"it": "prevent"
+"it": "to prevent"
 },
 {
 "ko": "stop\t정지",
@@ -781,11 +781,11 @@
 },
 {
 "ko": "rimettere\t다시 놓다 · 되찾다(건강)",
-"it": "put back, recover"
+"it": "to put back · to recover"
 },
 {
 "ko": "ebreo\t유대인 · 유대인의",
-"it": "Jewish"
+"it": "Jew · Jewish"
 },
 {
 "ko": "svizzero\t스위스의",
@@ -793,7 +793,7 @@
 },
 {
 "ko": "riflettere\t숙고하다",
-"it": "reflect"
+"it": "to reflect"
 },
 {
 "ko": "costo\t비용",
@@ -813,7 +813,7 @@
 },
 {
 "ko": "licenziare\t해고하다",
-"it": "fire"
+"it": "to dismiss, fire (from a job)"
 },
 {
 "ko": "assurdo\t터무니없는",
@@ -821,7 +821,7 @@
 },
 {
 "ko": "schiena\t등",
-"it": "back"
+"it": "back (of the body)"
 },
 {
 "ko": "suora\t수녀",
@@ -837,7 +837,7 @@
 },
 {
 "ko": "comprendere\t이해하다",
-"it": "understand"
+"it": "to understand"
 },
 {
 "ko": "giapponese\t일본의 · 일본어",
@@ -849,7 +849,7 @@
 },
 {
 "ko": "disco\t음반 · 원반",
-"it": "disc"
+"it": "record (music) · disc"
 },
 {
 "ko": "tranne\t~를 제외하고",
@@ -865,7 +865,7 @@
 },
 {
 "ko": "assumere\t고용하다",
-"it": "hire"
+"it": "to hire"
 },
 {
 "ko": "suor\t수녀님(이름 앞)",
@@ -873,7 +873,7 @@
 },
 {
 "ko": "mollare\t놓다 · 그만두다",
-"it": "let go, quit"
+"it": "to let go · to quit"
 },
 {
 "ko": "regista\t감독(영화 · 연극)",
@@ -905,7 +905,7 @@
 },
 {
 "ko": "ritenere\t~라고 여기다",
-"it": "consider"
+"it": "to consider"
 },
 {
 "ko": "addirittura\t심지어",
@@ -925,11 +925,11 @@
 },
 {
 "ko": "dato\t자료 · 주어진",
-"it": "datum, given"
+"it": "datum · given"
 },
 {
 "ko": "resistere\t저항하다",
-"it": "resist"
+"it": "to resist"
 },
 {
 "ko": "mafia\t마피아",
@@ -937,7 +937,7 @@
 },
 {
 "ko": "approfittare\t이용하다(기회 · 사람)",
-"it": "take advantage"
+"it": "to take advantage"
 },
 {
 "ko": "persino\t심지어",
@@ -961,11 +961,11 @@
 },
 {
 "ko": "fallire\t실패하다",
-"it": "fail"
+"it": "to fail"
 },
 {
 "ko": "trasferire\t옮기다",
-"it": "transfer"
+"it": "to transfer"
 },
 {
 "ko": "confronto\t비교",
@@ -973,7 +973,7 @@
 },
 {
 "ko": "recuperare\t되찾다",
-"it": "recover"
+"it": "to recover"
 },
 {
 "ko": "cameriera\t여종업원",
@@ -981,22 +981,22 @@
 },
 {
 "ko": "fischiare\t휘파람 불다",
-"it": "whistle"
+"it": "to whistle"
 },
 {
 "ko": "disporre\t배치하다",
-"it": "arrange"
+"it": "to arrange"
 },
 {
 "ko": "convenire\t~하는 편이 낫다",
-"it": "be better to, suit"
+"it": "to be better to, suit"
 },
 {
 "ko": "violare\t위반하다",
-"it": "violate"
+"it": "to violate"
 },
 {
 "ko": "nominare\t지명하다",
-"it": "nominate"
+"it": "to nominate"
 }
 ]
