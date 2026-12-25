@@ -1,0 +1,797 @@
+{
+ "why": "2026-12-25 사용자 결정. 새 음성(레몬 두 편은 새 그림도)이 준비되면 원고에 합쳐 서버에 올린다. 그전에는 합치지 않는다.",
+ "episodes": {
+  "l2_p4_06": {
+   "meta": {},
+   "turns": {
+    "3": {
+     "old_it": "Questo è bello! Parla di un giovane soldato russo.",
+     "emotion": "cheerful",
+     "it": "Questo è bello! Parla di un giovane soldato.",
+     "rd": "꿰스또 에 벨로! 빠를라 디 운 조바네 쏠다또.",
+     "ko": "이건 재밌어! 젊은 군인 이야기야.",
+     "lemmas": [
+      [
+       "è",
+       "essere",
+       ""
+      ],
+      [
+       "bello",
+       "bello",
+       ""
+      ],
+      [
+       "parla",
+       "parlare",
+       ""
+      ],
+      [
+       "giovane",
+       "giovane",
+       ""
+      ],
+      [
+       "soldato",
+       "soldato",
+       ""
+      ]
+     ]
+    },
+    "4": {
+     "old_it": "E contro chi combatte? Contro i tedeschi?",
+     "emotion": "neutral",
+     "it": "E contro chi combatte? Contro i cattivi?",
+     "rd": "에 꼰트로 끼 꼼바떼? 꼰트로 이 까띠비?",
+     "ko": "누구랑 싸우는데? 나쁜 놈들이랑?",
+     "note": "combattere contro = ~에 맞서 싸우다. i cattivi = 나쁜 사람들, 악당",
+     "lemmas": [
+      [
+       "combatte",
+       "combattere",
+       ""
+      ],
+      [
+       "cattivi",
+       "cattivo",
+       ""
+      ]
+     ]
+    }
+   }
+  },
+  "r1_life_a2": {
+   "meta": {
+    "title": "레몬 초상화"
+   },
+   "turns": {
+    "5": {
+     "old_it": "Ti piace la banana?",
+     "emotion": "excited",
+     "it": "Ti piace il limone?",
+     "rd": "띠 삐아체 일 리모네?",
+     "ko": "레몬 좋아해?",
+     "lemmas": [
+      [
+       "piace",
+       "piacere",
+       ""
+      ],
+      [
+       "limone",
+       "limone",
+       ""
+      ]
+     ]
+    },
+    "6": {
+     "old_it": "La banana? Perché?",
+     "emotion": "shout",
+     "it": "Il limone? Perché?",
+     "rd": "일 리모네? 뻬르께?",
+     "ko": "레몬? 왜?",
+     "note": "il limone = 레몬(남)",
+     "lemmas": [
+      [
+       "limone",
+       "limone",
+       ""
+      ],
+      [
+       "perché",
+       "perché",
+       ""
+      ]
+     ]
+    },
+    "7": {
+     "old_it": "Ecco, farò la banana. Scusa!",
+     "emotion": "cheerful",
+     "it": "Ecco, farò il limone. Scusa!",
+     "rd": "에꼬, 파로 일 리모네. 스꾸자!",
+     "ko": "봐, 레몬 그릴게. 미안!",
+     "lemmas": [
+      [
+       "ecco",
+       "ecco",
+       ""
+      ],
+      [
+       "farò",
+       "fare",
+       ""
+      ],
+      [
+       "limone",
+       "limone",
+       ""
+      ],
+      [
+       "scusa",
+       "scusa",
+       ""
+      ]
+     ]
+    }
+   }
+  },
+  "r3_life_a2": {
+   "meta": {
+    "title": "레몬 초상화 두 장",
+    "emoji": "🍋",
+    "scene": "R1 「레몬 초상화」의 복수판. 평일 오후 키아라의 작은 화실. 미대생 키아라가 나와 루카를 함께 그려 주겠다며 불렀다",
+    "goal": "그래머2: R1 같은 문장을 복수로 — siete arrivati · vi aspetto · siamo pronti/sono pronta · ci disegni · non parlate · due limoni · li porterò · vorremmo (새 단어 0) · 표현 Ehi · Ecco · Scusa"
+   },
+   "turns": {
+    "3": {
+     "old_it": "Vi aspetto. Sono pronta. Ecco le banane.",
+     "emotion": "gentle",
+     "it": "Vi aspetto. Sono pronta. Ecco i limoni.",
+     "rd": "비 아스뻬또. 쏘노 프론따. 에꼬 이 리모니.",
+     "ko": "너희 기다려. 나 준비됐어. 여기 레몬.",
+     "lemmas": [
+      [
+       "aspetto",
+       "aspettare",
+       ""
+      ],
+      [
+       "sono",
+       "essere",
+       ""
+      ],
+      [
+       "pronta",
+       "pronto",
+       ""
+      ],
+      [
+       "ecco",
+       "ecco",
+       ""
+      ],
+      [
+       "limoni",
+       "limone",
+       ""
+      ]
+     ]
+    },
+    "4": {
+     "old_it": "Mi piacciono le banane!",
+     "emotion": "cheerful",
+     "it": "Mi piacciono i limoni!",
+     "rd": "미 삐아쵸노 이 리모니!",
+     "ko": "나 레몬 좋아해!",
+     "lemmas": [
+      [
+       "piacciono",
+       "piacere",
+       ""
+      ],
+      [
+       "limoni",
+       "limone",
+       ""
+      ]
+     ]
+    },
+    "5": {
+     "old_it": "A me pure. Prendo due banane.",
+     "emotion": "excited",
+     "it": "A me pure. Prendo due limoni.",
+     "rd": "아 메 뿌레. 프렌도 두에 리모니.",
+     "ko": "나도. 레몬 두 개 가져.",
+     "lemmas": [
+      [
+       "pure",
+       "pure",
+       ""
+      ],
+      [
+       "prendo",
+       "prendere",
+       ""
+      ],
+      [
+       "limoni",
+       "limone",
+       ""
+      ]
+     ]
+    },
+    "6": {
+     "old_it": "Le banane gialle sono belle!",
+     "emotion": "shout",
+     "it": "I limoni gialli sono belli!",
+     "rd": "이 리모니 쟐리 쏘노 벨리!",
+     "ko": "노란 레몬이 진짜 예뻐!",
+     "note": "i = 정관사 남성 복수",
+     "lemmas": [
+      [
+       "limoni",
+       "limone",
+       ""
+      ],
+      [
+       "gialli",
+       "giallo",
+       ""
+      ],
+      [
+       "sono",
+       "essere",
+       ""
+      ],
+      [
+       "belli",
+       "bello",
+       ""
+      ]
+     ]
+    },
+    "7": {
+     "old_it": "Scusa. Non parlate. Disegno solo le banane.",
+     "emotion": "cheerful",
+     "it": "Scusa. Non parlate. Disegno solo i limoni.",
+     "rd": "스꾸자. 논 빠를라떼. 디제뇨 쏠로 이 리모니.",
+     "ko": "미안. 말하지 마. 레몬만 그릴게.",
+     "lemmas": [
+      [
+       "scusa",
+       "scusa",
+       ""
+      ],
+      [
+       "non",
+       "non",
+       ""
+      ],
+      [
+       "parlate",
+       "parlare",
+       ""
+      ],
+      [
+       "disegno",
+       "disegnare",
+       ""
+      ],
+      [
+       "solo",
+       "solo",
+       ""
+      ],
+      [
+       "limoni",
+       "limone",
+       ""
+      ]
+     ]
+    }
+   }
+  },
+  "tv_02": {
+   "meta": {},
+   "turns": {
+    "14": {
+     "old_it": "Le nove e mezza? Per me sono le otto e mezza. Apro tra un quarto d'ora.",
+     "emotion": "neutral",
+     "it": "Le nove e mezza? Il mio orologio dice le otto e mezza. Apro tra un quarto d'ora.",
+     "rd": "레 노베 에 메짜? 일 미오 오롤로조 디체 레 오또 에 메짜. 아프로 트라 운 꽈르또 도라.",
+     "ko": "아홉 시 반? 내 시계는 여덟 시 반인데. 십오 분 뒤에 열 거야.",
+     "note": "il mio orologio dice… = 내 시계로는 ~시야. tra un quarto d'ora = 15분 뒤에.",
+     "lemmas": [
+      [
+       "nove",
+       "nove",
+       ""
+      ],
+      [
+       "mezza",
+       "mezzo",
+       ""
+      ],
+      [
+       "orologio",
+       "orologio",
+       ""
+      ],
+      [
+       "dice",
+       "dire",
+       ""
+      ],
+      [
+       "otto",
+       "otto",
+       ""
+      ],
+      [
+       "apro",
+       "aprire",
+       ""
+      ],
+      [
+       "quarto",
+       "quarto",
+       ""
+      ],
+      [
+       "ora",
+       "ora",
+       ""
+      ]
+     ]
+    }
+   }
+  },
+  "tv_04": {
+   "meta": {},
+   "turns": {
+    "2": {
+     "old_it": "Un euro e venti centesimi.",
+     "emotion": "neutral",
+     "it": "Un euro e venti.",
+     "rd": "운 에우로 에 벤띠.",
+     "ko": "1유로 20이요.",
+     "note": "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.",
+     "lemmas": [
+      [
+       "euro",
+       "euro",
+       ""
+      ],
+      [
+       "venti",
+       "venti",
+       ""
+      ]
+     ]
+    }
+   }
+  }
+ },
+ "tr": {
+  "de": {
+   "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 Euro 20 Cent. Beim Nennen von Preisen lässt man centesimi (Cent) meist weg. euro bleibt auch im Plural euro.",
+   "1유로 20이요.": "Ein Euro zwanzig.",
+   "R1 「레몬 초상화」의 복수판. 평일 오후 키아라의 작은 화실. 미대생 키아라가 나와 루카를 함께 그려 주겠다며 불렀다": "Pluralversion von R1 „Zitronenporträt“. Ein Nachmittag unter der Woche in Chiaras kleinem Atelier. Die Kunststudentin Chiara hat Luca und mich eingeladen, um uns zusammen zu zeichnen",
+   "combattere contro = ~에 맞서 싸우다. i cattivi = 나쁜 사람들, 악당": "combattere contro = gegen … kämpfen. i cattivi = die Bösen, die Schurken",
+   "i = 정관사 남성 복수": "i = bestimmter Artikel, maskulin Plural",
+   "il limone = 레몬(남)": "il limone = die Zitrone (im Italienischen maskulin)",
+   "il mio orologio dice… = 내 시계로는 ~시야. tra un quarto d'ora = 15분 뒤에.": "il mio orologio dice… = auf meiner Uhr ist es … tra un quarto d'ora = in einer Viertelstunde.",
+   "나 레몬 좋아해!": "Ich mag Zitronen!",
+   "나도. 레몬 두 개 가져.": "Ich auch. Ich nehme zwei Zitronen.",
+   "너희 기다려. 나 준비됐어. 여기 레몬.": "Ich warte auf euch. Ich bin fertig. Hier sind die Zitronen.",
+   "노란 레몬이 진짜 예뻐!": "Die gelben Zitronen sind schön!",
+   "누구랑 싸우는데? 나쁜 놈들이랑?": "Und gegen wen kämpft er? Gegen die Bösen?",
+   "레몬 좋아해?": "Magst du Zitrone?",
+   "레몬 초상화": "Zitronenporträt",
+   "레몬 초상화 두 장": "Zwei Zitronenporträts",
+   "레몬? 왜?": "Die Zitrone? Warum?",
+   "미안. 말하지 마. 레몬만 그릴게.": "Sorry. Redet nicht. Ich zeichne nur die Zitronen.",
+   "봐, 레몬 그릴게. 미안!": "Schau, ich zeichne die Zitrone. Sorry!",
+   "이건 재밌어! 젊은 군인 이야기야.": "Der hier ist schön! Er handelt von einem jungen Soldaten."
+  },
+  "en": {
+   "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 euro 20 cents. When saying prices, centesimi (cents) is usually left out. The plural of euro is also euro.",
+   "1유로 20이요.": "One euro twenty.",
+   "R1 「레몬 초상화」의 복수판. 평일 오후 키아라의 작은 화실. 미대생 키아라가 나와 루카를 함께 그려 주겠다며 불렀다": "Plural version of R1 “Lemon Portrait”. A weekday afternoon in Chiara's small studio. Chiara, an art student, has invited Luca and me over to draw us together",
+   "combattere contro = ~에 맞서 싸우다. i cattivi = 나쁜 사람들, 악당": "combattere contro = to fight against. i cattivi = the bad guys, villains",
+   "i = 정관사 남성 복수": "i = masculine plural definite article",
+   "il limone = 레몬(남)": "il limone = lemon (masc.)",
+   "il mio orologio dice… = 내 시계로는 ~시야. tra un quarto d'ora = 15분 뒤에.": "il mio orologio dice… = my watch says… tra un quarto d'ora = in 15 minutes.",
+   "나 레몬 좋아해!": "I like lemons!",
+   "나도. 레몬 두 개 가져.": "Me too. I'm taking two lemons.",
+   "너희 기다려. 나 준비됐어. 여기 레몬.": "I'm waiting for you guys. I'm ready. Here are the lemons.",
+   "노란 레몬이 진짜 예뻐!": "The yellow lemons are beautiful!",
+   "누구랑 싸우는데? 나쁜 놈들이랑?": "And who does he fight against? The bad guys?",
+   "레몬 좋아해?": "Do you like lemon?",
+   "레몬 초상화": "Lemon Portrait",
+   "레몬 초상화 두 장": "Two Lemon Portraits",
+   "레몬? 왜?": "The lemon? Why?",
+   "미안. 말하지 마. 레몬만 그릴게.": "Sorry. Don't talk. I'm only drawing the lemons.",
+   "봐, 레몬 그릴게. 미안!": "Look, I'll draw the lemon. Sorry!",
+   "이건 재밌어! 젊은 군인 이야기야.": "This one's good! It's about a young soldier."
+  },
+  "es": {
+   "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 euro con 20 céntimos. Al decir precios se suele omitir centesimi (céntimos). El plural de euro también es euro.",
+   "1유로 20이요.": "Un euro con veinte.",
+   "R1 「레몬 초상화」의 복수판. 평일 오후 키아라의 작은 화실. 미대생 키아라가 나와 루카를 함께 그려 주겠다며 불렀다": "Versión en plural de R1 «Retrato con limón». Una tarde entre semana en el pequeño estudio de Chiara. Chiara, estudiante de Bellas Artes, nos ha invitado a Luca y a mí para dibujarnos juntos",
+   "combattere contro = ~에 맞서 싸우다. i cattivi = 나쁜 사람들, 악당": "combattere contro = luchar contra. i cattivi = los malos, los villanos",
+   "i = 정관사 남성 복수": "i = artículo definido masculino plural",
+   "il limone = 레몬(남)": "il limone = el limón (masc.)",
+   "il mio orologio dice… = 내 시계로는 ~시야. tra un quarto d'ora = 15분 뒤에.": "il mio orologio dice… = mi reloj marca… tra un quarto d'ora = dentro de un cuarto de hora.",
+   "나 레몬 좋아해!": "¡Me gustan los limones!",
+   "나도. 레몬 두 개 가져.": "A mí también. Me llevo dos limones.",
+   "너희 기다려. 나 준비됐어. 여기 레몬.": "Os espero. Estoy lista. Aquí están los limones.",
+   "노란 레몬이 진짜 예뻐!": "¡Los limones amarillos son preciosos!",
+   "누구랑 싸우는데? 나쁜 놈들이랑?": "¿Y contra quién lucha? ¿Contra los malos?",
+   "레몬 좋아해?": "¿Te gusta el limón?",
+   "레몬 초상화": "Retrato con limón",
+   "레몬 초상화 두 장": "Dos retratos con limón",
+   "레몬? 왜?": "¿El limón? ¿Por qué?",
+   "미안. 말하지 마. 레몬만 그릴게.": "Perdón. No habléis. Solo dibujo los limones.",
+   "봐, 레몬 그릴게. 미안!": "Mira, dibujaré el limón. ¡Perdón!",
+   "이건 재밌어! 젊은 군인 이야기야.": "¡Este es bueno! Trata de un joven soldado."
+  },
+  "fil": {
+   "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 euro at 20 sentimo. Kapag nagsasabi ng presyo, karaniwang inaalis ang centesimi (sentimo). euro pa rin ang pangmaramihan ng euro.",
+   "1유로 20이요.": "Isang euro at bente po.",
+   "R1 「레몬 초상화」의 복수판. 평일 오후 키아라의 작은 화실. 미대생 키아라가 나와 루카를 함께 그려 주겠다며 불렀다": "Bersyong pangmaramihan ng R1 “Larawan ng Limon”. Isang hapon na may pasok, sa maliit na studio ni Chiara. Inimbitahan kami ni Luca ni Chiara, isang estudyante ng sining, para iguhit kaming magkasama",
+   "combattere contro = ~에 맞서 싸우다. i cattivi = 나쁜 사람들, 악당": "combattere contro = lumaban sa. i cattivi = ang masasama, mga kontrabida",
+   "i = 정관사 남성 복수": "i = pantukoy na tiyak, panlalaki, pangmaramihan",
+   "il limone = 레몬(남)": "il limone = limon (panlalaki)",
+   "il mio orologio dice… = 내 시계로는 ~시야. tra un quarto d'ora = 15분 뒤에.": "il mio orologio dice… = sa relo ko, … na. tra un quarto d'ora = pagkalipas ng 15 minuto.",
+   "나 레몬 좋아해!": "Gusto ko ng limon!",
+   "나도. 레몬 두 개 가져.": "Ako rin. Kukuha ako ng dalawang limon.",
+   "너희 기다려. 나 준비됐어. 여기 레몬.": "Hinihintay ko kayo. Handa na ako. Heto ang mga limon.",
+   "노란 레몬이 진짜 예뻐!": "Ang ganda ng mga dilaw na limon!",
+   "누구랑 싸우는데? 나쁜 놈들이랑?": "E sino ang kalaban niya? Ang masasama?",
+   "레몬 좋아해?": "Gusto mo ba ng limon?",
+   "레몬 초상화": "Larawan ng Limon",
+   "레몬 초상화 두 장": "Dalawang Larawan ng Limon",
+   "레몬? 왜?": "Ang limon? Bakit?",
+   "미안. 말하지 마. 레몬만 그릴게.": "Sorry. Huwag kayong magsalita. Mga limon lang ang iguguhit ko.",
+   "봐, 레몬 그릴게. 미안!": "Tingnan mo, iguguhit ko ang limon. Sorry!",
+   "이건 재밌어! 젊은 군인 이야기야.": "Maganda ito! Tungkol ito sa isang batang sundalo."
+  },
+  "fr": {
+   "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 euro 20 centimes. Quand on dit un prix, on omet généralement centesimi (centimes). Le pluriel de euro est aussi euro.",
+   "1유로 20이요.": "Un euro vingt.",
+   "R1 「레몬 초상화」의 복수판. 평일 오후 키아라의 작은 화실. 미대생 키아라가 나와 루카를 함께 그려 주겠다며 불렀다": "Version au pluriel de R1 « Portrait au citron ». Un après-midi de semaine dans le petit atelier de Chiara. Chiara, étudiante en art, nous a invités, Luca et moi, pour nous dessiner ensemble",
+   "combattere contro = ~에 맞서 싸우다. i cattivi = 나쁜 사람들, 악당": "combattere contro = se battre contre. i cattivi = les méchants",
+   "i = 정관사 남성 복수": "i = article défini masculin pluriel",
+   "il limone = 레몬(남)": "il limone = le citron (masc.)",
+   "il mio orologio dice… = 내 시계로는 ~시야. tra un quarto d'ora = 15분 뒤에.": "il mio orologio dice… = à ma montre, il est… tra un quarto d'ora = dans un quart d'heure.",
+   "나 레몬 좋아해!": "J'aime les citrons !",
+   "나도. 레몬 두 개 가져.": "Moi aussi. Je prends deux citrons.",
+   "너희 기다려. 나 준비됐어. 여기 레몬.": "Je vous attends. Je suis prête. Voilà les citrons.",
+   "노란 레몬이 진짜 예뻐!": "Les citrons jaunes sont beaux !",
+   "누구랑 싸우는데? 나쁜 놈들이랑?": "Et il se bat contre qui ? Contre les méchants ?",
+   "레몬 좋아해?": "Tu aimes le citron ?",
+   "레몬 초상화": "Portrait au citron",
+   "레몬 초상화 두 장": "Deux portraits au citron",
+   "레몬? 왜?": "Le citron ? Pourquoi ?",
+   "미안. 말하지 마. 레몬만 그릴게.": "Pardon. Ne parlez pas. Je dessine seulement les citrons.",
+   "봐, 레몬 그릴게. 미안!": "Voilà, je vais faire le citron. Pardon !",
+   "이건 재밌어! 젊은 군인 이야기야.": "Celui-ci est bien ! Ça parle d'un jeune soldat."
+  },
+  "hi": {
+   "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 यूरो 20 सेंट। दाम बताते समय आम तौर पर centesimi (सेंट) नहीं बोला जाता। euro का बहुवचन भी euro ही है।",
+   "1유로 20이요.": "एक यूरो बीस।",
+   "R1 「레몬 초상화」의 복수판. 평일 오후 키아라의 작은 화실. 미대생 키아라가 나와 루카를 함께 그려 주겠다며 불렀다": "R1 “नींबू वाला पोर्ट्रेट” का बहुवचन संस्करण। कामकाजी दिन की दोपहर, कियारा का छोटा-सा स्टूडियो। कला की छात्रा कियारा ने मुझे और लूका को साथ में चित्र बनाने के लिए बुलाया है",
+   "combattere contro = ~에 맞서 싸우다. i cattivi = 나쁜 사람들, 악당": "combattere contro = के ख़िलाफ़ लड़ना। i cattivi = बुरे लोग, खलनायक",
+   "i = 정관사 남성 복수": "i = निश्चित उपपद, पुल्लिंग बहुवचन",
+   "il limone = 레몬(남)": "il limone = नींबू (पुल्लिंग)",
+   "il mio orologio dice… = 내 시계로는 ~시야. tra un quarto d'ora = 15분 뒤에.": "il mio orologio dice… = मेरी घड़ी में … बजे हैं। tra un quarto d'ora = 15 मिनट में।",
+   "나 레몬 좋아해!": "मुझे नींबू पसंद हैं!",
+   "나도. 레몬 두 개 가져.": "मुझे भी। मैं दो नींबू ले रहा हूँ।",
+   "너희 기다려. 나 준비됐어. 여기 레몬.": "मैं तुम लोगों का इंतज़ार कर रही हूँ। मैं तैयार हूँ। ये रहे नींबू।",
+   "노란 레몬이 진짜 예뻐!": "पीले नींबू कितने सुंदर हैं!",
+   "누구랑 싸우는데? 나쁜 놈들이랑?": "और वह किससे लड़ता है? बुरे लोगों से?",
+   "레몬 좋아해?": "तुम्हें नींबू पसंद है?",
+   "레몬 초상화": "नींबू वाला पोर्ट्रेट",
+   "레몬 초상화 두 장": "नींबू वाले दो पोर्ट्रेट",
+   "레몬? 왜?": "नींबू? क्यों?",
+   "미안. 말하지 마. 레몬만 그릴게.": "सॉरी। बात मत करो। मैं सिर्फ़ नींबू बना रही हूँ।",
+   "봐, 레몬 그릴게. 미안!": "देखो, मैं नींबू बनाऊँगी। सॉरी!",
+   "이건 재밌어! 젊은 군인 이야기야.": "यह वाली अच्छी है! यह एक जवान सैनिक की कहानी है।"
+  },
+  "id": {
+   "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 euro 20 sen. Saat menyebut harga, centesimi (sen) biasanya dihilangkan. Bentuk jamak euro juga euro.",
+   "1유로 20이요.": "Satu euro dua puluh.",
+   "R1 「레몬 초상화」의 복수판. 평일 오후 키아라의 작은 화실. 미대생 키아라가 나와 루카를 함께 그려 주겠다며 불렀다": "Versi jamak dari R1 “Potret Lemon”. Suatu sore di hari kerja, di studio kecil Chiara. Chiara, mahasiswi seni, mengundang aku dan Luca untuk digambar bersama",
+   "combattere contro = ~에 맞서 싸우다. i cattivi = 나쁜 사람들, 악당": "combattere contro = bertarung melawan. i cattivi = orang-orang jahat, penjahat",
+   "i = 정관사 남성 복수": "i = artikel takrif maskulin jamak",
+   "il limone = 레몬(남)": "il limone = lemon (maskulin)",
+   "il mio orologio dice… = 내 시계로는 ~시야. tra un quarto d'ora = 15분 뒤에.": "il mio orologio dice… = di jamku sekarang pukul… tra un quarto d'ora = 15 menit lagi.",
+   "나 레몬 좋아해!": "Aku suka lemon!",
+   "나도. 레몬 두 개 가져.": "Aku juga. Aku ambil dua lemon.",
+   "너희 기다려. 나 준비됐어. 여기 레몬.": "Aku tunggu kalian. Aku sudah siap. Ini lemonnya.",
+   "노란 레몬이 진짜 예뻐!": "Lemon kuningnya cantik!",
+   "누구랑 싸우는데? 나쁜 놈들이랑?": "Terus dia melawan siapa? Melawan orang-orang jahat?",
+   "레몬 좋아해?": "Kamu suka lemon?",
+   "레몬 초상화": "Potret Lemon",
+   "레몬 초상화 두 장": "Dua Potret Lemon",
+   "레몬? 왜?": "Lemon? Kenapa?",
+   "미안. 말하지 마. 레몬만 그릴게.": "Maaf. Jangan bicara. Aku cuma menggambar lemonnya.",
+   "봐, 레몬 그릴게. 미안!": "Lihat, aku akan gambar lemonnya. Maaf!",
+   "이건 재밌어! 젊은 군인 이야기야.": "Yang ini bagus! Ceritanya tentang seorang prajurit muda."
+  },
+  "ja": {
+   "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1ユーロ20セント。値段を言うときは、ふつう centesimi(セント)を省く。euro は複数形も euro。",
+   "1유로 20이요.": "1ユーロ20です。",
+   "R1 「레몬 초상화」의 복수판. 평일 오후 키아라의 작은 화실. 미대생 키아라가 나와 루카를 함께 그려 주겠다며 불렀다": "R1「レモンの肖像画」の複数形バージョン。平日の午後、キアラの小さなアトリエ。美大生のキアラが、私とルカを一緒に描いてあげると言って呼んでくれた",
+   "combattere contro = ~에 맞서 싸우다. i cattivi = 나쁜 사람들, 악당": "combattere contro = ~と戦う、~に立ち向かう。i cattivi = 悪い人たち、悪党",
+   "i = 정관사 남성 복수": "i = 定冠詞・男性複数",
+   "il limone = 레몬(남)": "il limone = レモン(男性名詞)",
+   "il mio orologio dice… = 내 시계로는 ~시야. tra un quarto d'ora = 15분 뒤에.": "il mio orologio dice… = 私の時計では~時だ。tra un quarto d'ora = 15分後に。",
+   "나 레몬 좋아해!": "レモン好き!",
+   "나도. 레몬 두 개 가져.": "私も。レモン2個もらうね。",
+   "너희 기다려. 나 준비됐어. 여기 레몬.": "みんなを待ってるよ。私は準備できた。はい、レモン。",
+   "노란 레몬이 진짜 예뻐!": "黄色いレモン、すごくきれい!",
+   "누구랑 싸우는데? 나쁜 놈들이랑?": "で、誰と戦うの? 悪いやつら?",
+   "레몬 좋아해?": "レモン好き?",
+   "레몬 초상화": "レモンの肖像画",
+   "레몬 초상화 두 장": "レモンの肖像画 2枚",
+   "레몬? 왜?": "レモン? なんで?",
+   "미안. 말하지 마. 레몬만 그릴게.": "ごめん。しゃべらないで。レモンだけ描くね。",
+   "봐, 레몬 그릴게. 미안!": "ほら、レモンを描くよ。ごめん!",
+   "이건 재밌어! 젊은 군인 이야기야.": "これ、おもしろいよ! 若い兵士の話なんだ。"
+  },
+  "kk": {
+   "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 еуро 20 цент. Баға айтқанда centesimi (цент) сөзі әдетте айтылмайды. euro сөзінің көпше түрі де euro.",
+   "1유로 20이요.": "Бір еуро жиырма.",
+   "R1 「레몬 초상화」의 복수판. 평일 오후 키아라의 작은 화실. 미대생 키아라가 나와 루카를 함께 그려 주겠다며 불렀다": "R1 «Лимонды портрет» әңгімесінің көпше нұсқасы. Жұмыс күнгі түстен кейін, Кьяраның шағын шеберханасы. Өнер факультетінің студенті Кьяра Лука екеумізді бірге салып бермек болып шақырды",
+   "combattere contro = ~에 맞서 싸우다. i cattivi = 나쁜 사람들, 악당": "combattere contro = біреуге қарсы күресу. i cattivi = жаман адамдар, зұлымдар",
+   "i = 정관사 남성 복수": "i = белгілі артикль, мужской род, көпше түрі",
+   "il limone = 레몬(남)": "il limone = лимон (мужской род)",
+   "il mio orologio dice… = 내 시계로는 ~시야. tra un quarto d'ora = 15분 뒤에.": "il mio orologio dice… = менің сағатым бойынша … болды. tra un quarto d'ora = 15 минуттан кейін.",
+   "나 레몬 좋아해!": "Маған лимон ұнайды!",
+   "나도. 레몬 두 개 가져.": "Маған да. Мен екі лимон аламын.",
+   "너희 기다려. 나 준비됐어. 여기 레몬.": "Сендерді күтіп тұрмын. Мен дайынмын. Міне, лимондар.",
+   "노란 레몬이 진짜 예뻐!": "Сары лимондар әдемі екен!",
+   "누구랑 싸우는데? 나쁜 놈들이랑?": "Ал ол кімге қарсы күреседі? Жамандарға қарсы ма?",
+   "레몬 좋아해?": "Саған лимон ұнай ма?",
+   "레몬 초상화": "Лимонды портрет",
+   "레몬 초상화 두 장": "Екі лимонды портрет",
+   "레몬? 왜?": "Лимон ба? Неге?",
+   "미안. 말하지 마. 레몬만 그릴게.": "Кешіріңдер. Сөйлемеңдерші. Мен тек лимондарды саламын.",
+   "봐, 레몬 그릴게. 미안!": "Міне, лимонды саламын. Кешір!",
+   "이건 재밌어! 젊은 군인 이야기야.": "Мынау жақсы! Жас сарбаз туралы."
+  },
+  "km": {
+   "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 អឺរ៉ូ 20 សេន។ ពេលនិយាយតម្លៃ គេច្រើនលុប centesimi (សេន) ចោល។ ពហុវចនៈរបស់ euro ក៏ euro ដែរ។",
+   "1유로 20이요.": "មួយអឺរ៉ូម្ភៃ។",
+   "R1 「레몬 초상화」의 복수판. 평일 오후 키아라의 작은 화실. 미대생 키아라가 나와 루카를 함께 그려 주겠다며 불렀다": "កំណែពហុវចនៈនៃ R1 «រូបគំនូរក្រូចឆ្មា»។ រសៀលថ្ងៃធ្វើការ នៅស្ទូឌីយោតូចរបស់ គីយ៉ារ៉ា។ គីយ៉ារ៉ា ជានិស្សិតសិល្បៈ បានហៅខ្ញុំនិងលូកាមក ដើម្បីគូររូបយើងជាមួយគ្នា",
+   "combattere contro = ~에 맞서 싸우다. i cattivi = 나쁜 사람들, 악당": "combattere contro = ប្រយុទ្ធប្រឆាំងនឹង។ i cattivi = មនុស្សអាក្រក់ ជនទុច្ចរិត",
+   "i = 정관사 남성 복수": "i = គុណនាមកំណត់ ភេទប្រុស ពហុវចនៈ",
+   "il limone = 레몬(남)": "il limone = ក្រូចឆ្មា (ភេទប្រុស)",
+   "il mio orologio dice… = 내 시계로는 ~시야. tra un quarto d'ora = 15분 뒤에.": "il mio orologio dice… = នាឡិកាខ្ញុំបង្ហាញម៉ោង… tra un quarto d'ora = 15 នាទីទៀត។",
+   "나 레몬 좋아해!": "ខ្ញុំចូលចិត្តក្រូចឆ្មា!",
+   "나도. 레몬 두 개 가져.": "ខ្ញុំក៏ចូលចិត្តដែរ។ ខ្ញុំយកក្រូចឆ្មាពីរ។",
+   "너희 기다려. 나 준비됐어. 여기 레몬.": "ខ្ញុំចាំពួកឯង។ ខ្ញុំរួចរាល់ហើយ។ នេះក្រូចឆ្មា។",
+   "노란 레몬이 진짜 예뻐!": "ក្រូចឆ្មាពណ៌លឿងស្អាតណាស់!",
+   "누구랑 싸우는데? 나쁜 놈들이랑?": "ចុះគេប្រយុទ្ធនឹងអ្នកណា? នឹងមនុស្សអាក្រក់មែនទេ?",
+   "레몬 좋아해?": "ឯងចូលចិត្តក្រូចឆ្មាទេ?",
+   "레몬 초상화": "រូបគំនូរក្រូចឆ្មា",
+   "레몬 초상화 두 장": "រូបគំនូរក្រូចឆ្មាពីរផ្ទាំង",
+   "레몬? 왜?": "ក្រូចឆ្មា? ហេតុអី?",
+   "미안. 말하지 마. 레몬만 그릴게.": "សុំទោស។ កុំនិយាយ។ ខ្ញុំគូរតែក្រូចឆ្មាទេ។",
+   "봐, 레몬 그릴게. 미안!": "មើល ខ្ញុំនឹងគូរក្រូចឆ្មា។ សុំទោស!",
+   "이건 재밌어! 젊은 군인 이야기야.": "រឿងនេះល្អ! វានិយាយពីទាហានវ័យក្មេងម្នាក់។"
+  },
+  "lo": {
+   "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 ເອີໂຣ 20 ເຊັນ. ເວລາບອກລາຄາ ມັກຈະຕັດ centesimi (ເຊັນ) ອອກ. ພະຫູພົດຂອງ euro ກໍແມ່ນ euro.",
+   "1유로 20이요.": "ໜຶ່ງເອີໂຣຊາວ.",
+   "R1 「레몬 초상화」의 복수판. 평일 오후 키아라의 작은 화실. 미대생 키아라가 나와 루카를 함께 그려 주겠다며 불렀다": "ສະບັບພະຫູພົດຂອງ R1 “ຮູບແຕ້ມໝາກນາວ”. ຕອນບ່າຍວັນທຳມະດາ ຢູ່ຫ້ອງແຕ້ມຮູບນ້ອຍໆຂອງກີອາຣາ. ກີອາຣາ ນັກສຶກສາສິລະປະ ຊວນຂ້ອຍກັບລູກາມາ ເພື່ອແຕ້ມຮູບພວກເຮົານຳກັນ",
+   "combattere contro = ~에 맞서 싸우다. i cattivi = 나쁜 사람들, 악당": "combattere contro = ຕໍ່ສູ້ກັບ. i cattivi = ຄົນບໍ່ດີ, ຕົວຮ້າຍ",
+   "i = 정관사 남성 복수": "i = ຄຳນຳໜ້ານາມຊີ້ສະເພາະ ເພດຊາຍ ພະຫູພົດ",
+   "il limone = 레몬(남)": "il limone = ໝາກນາວ (ເພດຊາຍ)",
+   "il mio orologio dice… = 내 시계로는 ~시야. tra un quarto d'ora = 15분 뒤에.": "il mio orologio dice… = ໂມງຂອງຂ້ອຍບອກເວລາ… tra un quarto d'ora = ອີກ 15 ນາທີ.",
+   "나 레몬 좋아해!": "ຂ້ອຍມັກໝາກນາວ!",
+   "나도. 레몬 두 개 가져.": "ຂ້ອຍກໍມັກ. ຂ້ອຍເອົາໝາກນາວສອງໜ່ວຍ.",
+   "너희 기다려. 나 준비됐어. 여기 레몬.": "ຂ້ອຍຖ້າພວກເຈົ້າຢູ່. ຂ້ອຍພ້ອມແລ້ວ. ນີ້ເດີ້ໝາກນາວ.",
+   "노란 레몬이 진짜 예뻐!": "ໝາກນາວສີເຫຼືອງງາມຫຼາຍ!",
+   "누구랑 싸우는데? 나쁜 놈들이랑?": "ແລ້ວລາວສູ້ກັບໃຜ? ສູ້ກັບພວກຄົນບໍ່ດີບໍ?",
+   "레몬 좋아해?": "ເຈົ້າມັກໝາກນາວບໍ?",
+   "레몬 초상화": "ຮູບແຕ້ມໝາກນາວ",
+   "레몬 초상화 두 장": "ຮູບແຕ້ມໝາກນາວສອງແຜ່ນ",
+   "레몬? 왜?": "ໝາກນາວຫວາ? ເປັນຫຍັງ?",
+   "미안. 말하지 마. 레몬만 그릴게.": "ຂໍໂທດ. ຢ່າເວົ້າເດີ້. ຂ້ອຍແຕ້ມແຕ່ໝາກນາວ.",
+   "봐, 레몬 그릴게. 미안!": "ເບິ່ງແມ້, ຂ້ອຍຊິແຕ້ມໝາກນາວ. ຂໍໂທດ!",
+   "이건 재밌어! 젊은 군인 이야기야.": "ເລື່ອງນີ້ດີ! ກ່ຽວກັບທະຫານໜຸ່ມຄົນໜຶ່ງ."
+  },
+  "mn": {
+   "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 евро 20 цент. Үнэ хэлэхдээ centesimi (цент) гэдгийг ихэвчлэн орхидог. euro-гийн олон тоо нь мөн euro.",
+   "1유로 20이요.": "Нэг евро хорь.",
+   "R1 「레몬 초상화」의 복수판. 평일 오후 키아라의 작은 화실. 미대생 키아라가 나와 루카를 함께 그려 주겠다며 불렀다": "R1 “Нимбэгтэй хөрөг”-ийн олон тооны хувилбар. Ажлын өдрийн үдээс хойш, Кьярагийн жижигхэн урлан. Урлагийн оюутан Кьяра Лука бид хоёрыг хамт зурж өгнө гээд урьсан",
+   "combattere contro = ~에 맞서 싸우다. i cattivi = 나쁜 사람들, 악당": "combattere contro = …-ын эсрэг тэмцэх. i cattivi = муу хүмүүс, хорон санаатнууд",
+   "i = 정관사 남성 복수": "i = тодорхой артикль, эр хүйс, олон тоо",
+   "il limone = 레몬(남)": "il limone = нимбэг (эр хүйс)",
+   "il mio orologio dice… = 내 시계로는 ~시야. tra un quarto d'ora = 15분 뒤에.": "il mio orologio dice… = миний цагаар … болж байна. tra un quarto d'ora = 15 минутын дараа.",
+   "나 레몬 좋아해!": "Би нимбэгэнд дуртай!",
+   "나도. 레몬 두 개 가져.": "Би ч бас. Би хоёр нимбэг авлаа.",
+   "너희 기다려. 나 준비됐어. 여기 레몬.": "Би та нарыг хүлээж байна. Би бэлэн. Нимбэгнүүд энэ байна.",
+   "노란 레몬이 진짜 예뻐!": "Шар нимбэгнүүд үнэхээр гоё юм!",
+   "누구랑 싸우는데? 나쁜 놈들이랑?": "Тэгээд хэнтэй тулалддаг юм? Муу хүмүүстэй юу?",
+   "레몬 좋아해?": "Чи нимбэгэнд дуртай юу?",
+   "레몬 초상화": "Нимбэгтэй хөрөг",
+   "레몬 초상화 두 장": "Нимбэгтэй хоёр хөрөг",
+   "레몬? 왜?": "Нимбэг үү? Яагаад?",
+   "미안. 말하지 마. 레몬만 그릴게.": "Уучлаарай. Битгий ярьцгаа. Би зөвхөн нимбэгнүүдийг зурна.",
+   "봐, 레몬 그릴게. 미안!": "Хараач, би нимбэгийг зурна. Уучлаарай!",
+   "이건 재밌어! 젊은 군인 이야기야.": "Энэ гоё шүү! Залуу цэргийн тухай."
+  },
+  "ms": {
+   "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 euro 20 sen. Apabila menyebut harga, centesimi (sen) biasanya digugurkan. Bentuk jamak euro juga euro.",
+   "1유로 20이요.": "Satu euro dua puluh.",
+   "R1 「레몬 초상화」의 복수판. 평일 오후 키아라의 작은 화실. 미대생 키아라가 나와 루카를 함께 그려 주겠다며 불렀다": "Versi jamak R1 “Potret Lemon”. Suatu petang hari bekerja di studio kecil Chiara. Chiara, pelajar seni, menjemput aku dan Luca untuk dilukis bersama",
+   "combattere contro = ~에 맞서 싸우다. i cattivi = 나쁜 사람들, 악당": "combattere contro = berlawan dengan. i cattivi = orang jahat, penjahat",
+   "i = 정관사 남성 복수": "i = artikel tentu maskulin jamak",
+   "il limone = 레몬(남)": "il limone = lemon (maskulin)",
+   "il mio orologio dice… = 내 시계로는 ~시야. tra un quarto d'ora = 15분 뒤에.": "il mio orologio dice… = jam aku menunjukkan pukul… tra un quarto d'ora = 15 minit lagi.",
+   "나 레몬 좋아해!": "Aku suka lemon!",
+   "나도. 레몬 두 개 가져.": "Aku pun. Aku ambil dua biji lemon.",
+   "너희 기다려. 나 준비됐어. 여기 레몬.": "Aku tunggu korang. Aku dah siap. Ini lemonnya.",
+   "노란 레몬이 진짜 예뻐!": "Lemon kuning ni cantiklah!",
+   "누구랑 싸우는데? 나쁜 놈들이랑?": "Habis, dia lawan siapa? Lawan orang jahat?",
+   "레몬 좋아해?": "Kau suka lemon?",
+   "레몬 초상화": "Potret Lemon",
+   "레몬 초상화 두 장": "Dua Potret Lemon",
+   "레몬? 왜?": "Lemon? Kenapa?",
+   "미안. 말하지 마. 레몬만 그릴게.": "Maaf. Jangan bercakap. Aku lukis lemon saja.",
+   "봐, 레몬 그릴게. 미안!": "Tengok, aku akan lukis lemon. Maaf!",
+   "이건 재밌어! 젊은 군인 이야기야.": "Yang ini best! Kisah seorang askar muda."
+  },
+  "my": {
+   "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 ယူရို 20 ဆင့်။ ဈေးနှုန်းပြောတဲ့အခါ centesimi (ဆင့်) ကို များသောအားဖြင့် ချန်ထားတယ်။ euro ရဲ့ အများကိန်းကလည်း euro ပဲ။",
+   "1유로 20이요.": "တစ်ယူရို နှစ်ဆယ်ပါ။",
+   "R1 「레몬 초상화」의 복수판. 평일 오후 키아라의 작은 화실. 미대생 키아라가 나와 루카를 함께 그려 주겠다며 불렀다": "R1 “သံပုရာသီး ပုံတူပန်းချီ” ရဲ့ အများကိန်းဗားရှင်း။ ကြားရက်နေ့လယ်ခင်း၊ ကီယာရာရဲ့ ပန်းချီခန်းလေး။ ပန်းချီကျောင်းသူ ကီယာရာက ငါနဲ့ လူကာကို အတူတူ ဆွဲပေးမယ်ဆိုပြီး ခေါ်ထားတယ်",
+   "combattere contro = ~에 맞서 싸우다. i cattivi = 나쁜 사람들, 악당": "combattere contro = …ကို ဆန့်ကျင်တိုက်ခိုက်သည်။ i cattivi = လူဆိုးများ၊ ဗီလိန်များ",
+   "i = 정관사 남성 복수": "i = အတိအကျပြ အာတီကယ်၊ ပုလ္လိင် အများကိန်း",
+   "il limone = 레몬(남)": "il limone = သံပုရာသီး (ပုလ္လိင်)",
+   "il mio orologio dice… = 내 시계로는 ~시야. tra un quarto d'ora = 15분 뒤에.": "il mio orologio dice… = ငါ့နာရီမှာတော့ … နာရီ ရှိပြီ။ tra un quarto d'ora = နောက် 15 မိနစ်မှာ။",
+   "나 레몬 좋아해!": "ငါ သံပုရာသီး ကြိုက်တယ်!",
+   "나도. 레몬 두 개 가져.": "ငါရောပဲ။ သံပုရာသီး နှစ်လုံး ယူမယ်။",
+   "너희 기다려. 나 준비됐어. 여기 레몬.": "နင်တို့ကို စောင့်နေတယ်။ ငါ အဆင်သင့်ပဲ။ ဒီမှာ သံပုရာသီးတွေ။",
+   "노란 레몬이 진짜 예뻐!": "အဝါရောင် သံပုရာသီးတွေ လှလိုက်တာ!",
+   "누구랑 싸우는데? 나쁜 놈들이랑?": "ဒါဆို သူက ဘယ်သူနဲ့ တိုက်တာလဲ။ လူဆိုးတွေနဲ့လား။",
+   "레몬 좋아해?": "သံပုရာသီး ကြိုက်လား။",
+   "레몬 초상화": "သံပုရာသီး ပုံတူပန်းချီ",
+   "레몬 초상화 두 장": "သံပုရာသီး ပုံတူပန်းချီ နှစ်ချပ်",
+   "레몬? 왜?": "သံပုရာသီးလား။ ဘာလို့လဲ။",
+   "미안. 말하지 마. 레몬만 그릴게.": "ဆောရီး။ စကားမပြောကြနဲ့။ သံပုရာသီးတွေပဲ ဆွဲမယ်။",
+   "봐, 레몬 그릴게. 미안!": "ကြည့်၊ သံပုရာသီး ဆွဲမယ်။ ဆောရီး!",
+   "이건 재밌어! 젊은 군인 이야기야.": "ဒါက ကောင်းတယ်! စစ်သားလူငယ်လေးတစ်ယောက်အကြောင်း။"
+  },
+  "nl": {
+   "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 euro 20 cent. Bij het noemen van prijzen laat je centesimi (cent) meestal weg. Het meervoud van euro is ook euro.",
+   "1유로 20이요.": "Eén euro twintig.",
+   "R1 「레몬 초상화」의 복수판. 평일 오후 키아라의 작은 화실. 미대생 키아라가 나와 루카를 함께 그려 주겠다며 불렀다": "Meervoudsversie van R1 ‘Citroenportret’. Een doordeweekse middag in het kleine atelier van Chiara. Chiara, student aan de kunstacademie, heeft Luca en mij uitgenodigd om ons samen te tekenen",
+   "combattere contro = ~에 맞서 싸우다. i cattivi = 나쁜 사람들, 악당": "combattere contro = vechten tegen. i cattivi = de slechteriken, schurken",
+   "i = 정관사 남성 복수": "i = bepaald lidwoord, mannelijk meervoud",
+   "il limone = 레몬(남)": "il limone = de citroen (mannelijk)",
+   "il mio orologio dice… = 내 시계로는 ~시야. tra un quarto d'ora = 15분 뒤에.": "il mio orologio dice… = op mijn horloge is het… tra un quarto d'ora = over een kwartier.",
+   "나 레몬 좋아해!": "Ik hou van citroenen!",
+   "나도. 레몬 두 개 가져.": "Ik ook. Ik neem twee citroenen.",
+   "너희 기다려. 나 준비됐어. 여기 레몬.": "Ik wacht op jullie. Ik ben klaar. Hier zijn de citroenen.",
+   "노란 레몬이 진짜 예뻐!": "De gele citroenen zijn mooi!",
+   "누구랑 싸우는데? 나쁜 놈들이랑?": "En tegen wie vecht hij? Tegen de slechteriken?",
+   "레몬 좋아해?": "Hou je van citroen?",
+   "레몬 초상화": "Citroenportret",
+   "레몬 초상화 두 장": "Twee citroenportretten",
+   "레몬? 왜?": "De citroen? Waarom?",
+   "미안. 말하지 마. 레몬만 그릴게.": "Sorry. Niet praten. Ik teken alleen de citroenen.",
+   "봐, 레몬 그릴게. 미안!": "Kijk, ik ga de citroen tekenen. Sorry!",
+   "이건 재밌어! 젊은 군인 이야기야.": "Deze is leuk! Hij gaat over een jonge soldaat."
+  },
+  "pt": {
+   "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 euro e 20 centavos. Ao dizer preços, geralmente se omite centesimi (centavos). O plural de euro também é euro.",
+   "1유로 20이요.": "Um euro e vinte.",
+   "R1 「레몬 초상화」의 복수판. 평일 오후 키아라의 작은 화실. 미대생 키아라가 나와 루카를 함께 그려 주겠다며 불렀다": "Versão no plural de R1 “Retrato com limão”. Uma tarde de dia de semana no pequeno ateliê da Chiara. Chiara, estudante de artes, convidou o Luca e eu para nos desenhar juntos",
+   "combattere contro = ~에 맞서 싸우다. i cattivi = 나쁜 사람들, 악당": "combattere contro = lutar contra. i cattivi = os maus, os vilões",
+   "i = 정관사 남성 복수": "i = artigo definido masculino plural",
+   "il limone = 레몬(남)": "il limone = o limão (masc.)",
+   "il mio orologio dice… = 내 시계로는 ~시야. tra un quarto d'ora = 15분 뒤에.": "il mio orologio dice… = no meu relógio são… tra un quarto d'ora = daqui a 15 minutos.",
+   "나 레몬 좋아해!": "Eu gosto de limões!",
+   "나도. 레몬 두 개 가져.": "Eu também. Vou pegar dois limões.",
+   "너희 기다려. 나 준비됐어. 여기 레몬.": "Estou esperando vocês. Estou pronta. Aqui estão os limões.",
+   "노란 레몬이 진짜 예뻐!": "Os limões amarelos são lindos!",
+   "누구랑 싸우는데? 나쁜 놈들이랑?": "E ele luta contra quem? Contra os vilões?",
+   "레몬 좋아해?": "Você gosta de limão?",
+   "레몬 초상화": "Retrato com limão",
+   "레몬 초상화 두 장": "Dois retratos com limão",
+   "레몬? 왜?": "O limão? Por quê?",
+   "미안. 말하지 마. 레몬만 그릴게.": "Desculpa. Não falem. Só vou desenhar os limões.",
+   "봐, 레몬 그릴게. 미안!": "Olha, vou desenhar o limão. Desculpa!",
+   "이건 재밌어! 젊은 군인 이야기야.": "Este é legal! É sobre um jovem soldado."
+  },
+  "th": {
+   "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 ยูโร 20 เซนต์ เวลาบอกราคามักจะละ centesimi (เซนต์) ส่วน euro รูปพหูพจน์ก็ยังเป็น euro",
+   "1유로 20이요.": "หนึ่งยูโรยี่สิบครับ",
+   "R1 「레몬 초상화」의 복수판. 평일 오후 키아라의 작은 화실. 미대생 키아라가 나와 루카를 함께 그려 주겠다며 불렀다": "ฉบับพหูพจน์ของ R1 “ภาพเหมือนกับเลมอน” บ่ายวันธรรมดาที่สตูดิโอเล็ก ๆ ของเคียร่า เคียร่าซึ่งเป็นนักศึกษาศิลปะชวนฉันกับลูก้ามาเพื่อวาดรูปเราสองคนด้วยกัน",
+   "combattere contro = ~에 맞서 싸우다. i cattivi = 나쁜 사람들, 악당": "combattere contro = ต่อสู้กับ i cattivi = คนเลว, เหล่าวายร้าย",
+   "i = 정관사 남성 복수": "i = คำนำหน้านามชี้เฉพาะ เพศชาย พหูพจน์",
+   "il limone = 레몬(남)": "il limone = เลมอน (เพศชาย)",
+   "il mio orologio dice… = 내 시계로는 ~시야. tra un quarto d'ora = 15분 뒤에.": "il mio orologio dice… = นาฬิกาฉันบอกเวลา… tra un quarto d'ora = อีก 15 นาที",
+   "나 레몬 좋아해!": "ฉันชอบเลมอน!",
+   "나도. 레몬 두 개 가져.": "ฉันก็ชอบ ฉันเอาเลมอนสองลูกนะ",
+   "너희 기다려. 나 준비됐어. 여기 레몬.": "ฉันรอพวกเธออยู่นะ ฉันพร้อมแล้ว นี่เลมอน",
+   "노란 레몬이 진짜 예뻐!": "เลมอนสีเหลืองสวยจัง!",
+   "누구랑 싸우는데? 나쁜 놈들이랑?": "แล้วเขาสู้กับใครล่ะ สู้กับพวกคนเลวเหรอ",
+   "레몬 좋아해?": "เธอชอบเลมอนไหม",
+   "레몬 초상화": "ภาพเหมือนกับเลมอน",
+   "레몬 초상화 두 장": "ภาพเหมือนกับเลมอนสองภาพ",
+   "레몬? 왜?": "เลมอนเหรอ ทำไมล่ะ",
+   "미안. 말하지 마. 레몬만 그릴게.": "ขอโทษนะ อย่าเพิ่งพูดกัน ฉันจะวาดแค่เลมอน",
+   "봐, 레몬 그릴게. 미안!": "ดูนะ ฉันจะวาดเลมอน ขอโทษที!",
+   "이건 재밌어! 젊은 군인 이야기야.": "เรื่องนี้ดีนะ! เป็นเรื่องของทหารหนุ่มคนหนึ่ง"
+  },
+  "uz": {
+   "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 yevro 20 sent. Narx aytilganda centesimi (sent) odatda tushirib qoldiriladi. euro soʻzining koʻpligi ham euro.",
+   "1유로 20이요.": "Bir yevro yigirma.",
+   "R1 「레몬 초상화」의 복수판. 평일 오후 키아라의 작은 화실. 미대생 키아라가 나와 루카를 함께 그려 주겠다며 불렀다": "R1 “Limonli portret”ning koʻplikdagi varianti. Ish kunining tushdan keyingi payti, Kyaraning kichkina ustaxonasi. Sanʼat talabasi Kyara Luka ikkimizni birga chizib bermoqchi boʻlib chaqirdi",
+   "combattere contro = ~에 맞서 싸우다. i cattivi = 나쁜 사람들, 악당": "combattere contro = …ga qarshi kurashmoq. i cattivi = yomon odamlar, yovuzlar",
+   "i = 정관사 남성 복수": "i = aniq artikl, erkak jinsi, koʻplik",
+   "il limone = 레몬(남)": "il limone = limon (erkak jinsi)",
+   "il mio orologio dice… = 내 시계로는 ~시야. tra un quarto d'ora = 15분 뒤에.": "il mio orologio dice… = mening soatimda … boʻldi. tra un quarto d'ora = 15 daqiqadan keyin.",
+   "나 레몬 좋아해!": "Menga limon yoqadi!",
+   "나도. 레몬 두 개 가져.": "Menga ham. Men ikkita limon olaman.",
+   "너희 기다려. 나 준비됐어. 여기 레몬.": "Sizlarni kutyapman. Men tayyorman. Mana limonlar.",
+   "노란 레몬이 진짜 예뻐!": "Sariq limonlar chiroyli ekan!",
+   "누구랑 싸우는데? 나쁜 놈들이랑?": "Xoʻsh, u kimga qarshi kurashadi? Yomonlarga qarshimi?",
+   "레몬 좋아해?": "Senga limon yoqadimi?",
+   "레몬 초상화": "Limonli portret",
+   "레몬 초상화 두 장": "Ikkita limonli portret",
+   "레몬? 왜?": "Limonmi? Nega?",
+   "미안. 말하지 마. 레몬만 그릴게.": "Kechiringlar. Gapirmanglar. Men faqat limonlarni chizaman.",
+   "봐, 레몬 그릴게. 미안!": "Mana, limonni chizaman. Kechir!",
+   "이건 재밌어! 젊은 군인 이야기야.": "Bunisi zoʻr! Yosh askar haqida."
+  },
+  "vi": {
+   "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1 euro 20 xu. Khi nói giá tiền, người ta thường bỏ centesimi (xu). Số nhiều của euro cũng là euro.",
+   "1유로 20이요.": "Một euro hai mươi ạ.",
+   "R1 「레몬 초상화」의 복수판. 평일 오후 키아라의 작은 화실. 미대생 키아라가 나와 루카를 함께 그려 주겠다며 불렀다": "Phiên bản số nhiều của R1 “Chân dung với chanh vàng”. Một buổi chiều ngày thường ở xưởng vẽ nhỏ của Chiara. Chiara, sinh viên mỹ thuật, mời tôi và Luca đến để vẽ hai đứa cùng nhau",
+   "combattere contro = ~에 맞서 싸우다. i cattivi = 나쁜 사람들, 악당": "combattere contro = chiến đấu chống lại. i cattivi = những kẻ xấu, bọn ác",
+   "i = 정관사 남성 복수": "i = mạo từ xác định giống đực số nhiều",
+   "il limone = 레몬(남)": "il limone = quả chanh vàng (giống đực)",
+   "il mio orologio dice… = 내 시계로는 ~시야. tra un quarto d'ora = 15분 뒤에.": "il mio orologio dice… = đồng hồ của tôi chỉ… tra un quarto d'ora = 15 phút nữa.",
+   "나 레몬 좋아해!": "Tớ thích chanh vàng!",
+   "나도. 레몬 두 개 가져.": "Tớ cũng thế. Tớ lấy hai quả chanh nhé.",
+   "너희 기다려. 나 준비됐어. 여기 레몬.": "Tớ đợi các cậu đấy. Tớ sẵn sàng rồi. Chanh đây.",
+   "노란 레몬이 진짜 예뻐!": "Mấy quả chanh vàng đẹp quá!",
+   "누구랑 싸우는데? 나쁜 놈들이랑?": "Thế anh ấy chiến đấu với ai? Với bọn xấu à?",
+   "레몬 좋아해?": "Cậu có thích chanh vàng không?",
+   "레몬 초상화": "Chân dung với chanh vàng",
+   "레몬 초상화 두 장": "Hai bức chân dung với chanh vàng",
+   "레몬? 왜?": "Quả chanh á? Sao vậy?",
+   "미안. 말하지 마. 레몬만 그릴게.": "Xin lỗi nhé. Các cậu đừng nói chuyện. Tớ chỉ vẽ mấy quả chanh thôi.",
+   "봐, 레몬 그릴게. 미안!": "Đây, tớ sẽ vẽ quả chanh. Xin lỗi nhé!",
+   "이건 재밌어! 젊은 군인 이야기야.": "Cái này hay lắm! Kể về một người lính trẻ."
+  },
+  "zh-Hant": {
+   "1유로 20센트. 값을 말할 때는 보통 centesimi(센트)를 뺀다. euro는 복수도 euro.": "1歐元20分。說價錢時通常會省略 centesimi(分)。euro 的複數也是 euro。",
+   "1유로 20이요.": "一歐元二十分。",
+   "R1 「레몬 초상화」의 복수판. 평일 오후 키아라의 작은 화실. 미대생 키아라가 나와 루카를 함께 그려 주겠다며 불렀다": "R1〈檸檬肖像畫〉的複數版。平日下午,在琪亞拉的小畫室。美術系學生琪亞拉說要把我和盧卡畫在一起,邀我們過來",
+   "combattere contro = ~에 맞서 싸우다. i cattivi = 나쁜 사람들, 악당": "combattere contro = 對抗~、與~戰鬥。i cattivi = 壞人們、反派",
+   "i = 정관사 남성 복수": "i = 定冠詞,陽性複數",
+   "il limone = 레몬(남)": "il limone = 檸檬(陽性)",
+   "il mio orologio dice… = 내 시계로는 ~시야. tra un quarto d'ora = 15분 뒤에.": "il mio orologio dice… = 我的錶顯示是~。tra un quarto d'ora = 15分鐘後。",
+   "나 레몬 좋아해!": "我喜歡檸檬!",
+   "나도. 레몬 두 개 가져.": "我也是。我拿兩顆檸檬。",
+   "너희 기다려. 나 준비됐어. 여기 레몬.": "我等你們。我準備好了。檸檬在這裡。",
+   "노란 레몬이 진짜 예뻐!": "黃色的檸檬好漂亮!",
+   "누구랑 싸우는데? 나쁜 놈들이랑?": "那他跟誰戰鬥?跟壞人嗎?",
+   "레몬 좋아해?": "你喜歡檸檬嗎?",
+   "레몬 초상화": "檸檬肖像畫",
+   "레몬 초상화 두 장": "兩幅檸檬肖像畫",
+   "레몬? 왜?": "檸檬?為什麼?",
+   "미안. 말하지 마. 레몬만 그릴게.": "抱歉。你們別說話。我只畫檸檬。",
+   "봐, 레몬 그릴게. 미안!": "你看,我來畫檸檬。抱歉!",
+   "이건 재밌어! 젊은 군인 이야기야.": "這個很好看!是講一個年輕士兵的故事。"
+  }
+ }
+}
