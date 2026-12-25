@@ -1,5 +1,9 @@
 [
 {
+"ko": "조건은 이래요. 하루 네 시간, 일주일에 닷새.",
+"it": "Le condizioni sono queste: quattro ore, cinque giorni su sette."
+},
+{
 "ko": "condizioni = 조건",
 "it": "Le condizioni sono queste: quattro ore, cinque giorni su sette."
 },
@@ -978,9 +982,5 @@
 {
 "ko": "네 엄마가 아직 갖고 있으면 좋겠어.",
 "it": "Speriamo che tua mamma ce l'abbia ancora."
-},
-{
-"ko": "ce lo = 그것을",
-"it": "Dai, ce lo mangiamo subito! Aspetta, c'è anche la maglia!"
 }
 ]

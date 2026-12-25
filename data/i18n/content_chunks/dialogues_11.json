@@ -1,5 +1,9 @@
 [
 {
+"ko": "키아라, 도와줘. 다들 줄 선물을 사야 돼.",
+"it": "Chiara, aiutami. Devo comprare regali per tutti."
+},
+{
 "ko": "다들? 몇 명인데?",
 "it": "Per tutti? Quante persone?"
 },
@@ -976,10 +980,6 @@
 },
 {
 "ko": "아 그래? 못 봤는데.",
-"it": "Ah sì? Non li ho visti."
-},
-{
-"ko": "li = 그것들을",
 "it": "Ah sì? Non li ho visti."
 }
 ]

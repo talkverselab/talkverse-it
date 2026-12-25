@@ -1,5 +1,9 @@
 [
 {
+"ko": "li = 그것들을",
+"it": "Ah sì? Non li ho visti."
+},
+{
 "ko": "근데 읽었잖아! 확인했어.",
 "it": "Ma li hai letti! L'ho controllato."
 },
@@ -974,9 +978,5 @@
 {
 "ko": "그럼, 커피 한 잔 할까?",
 "it": "Allora, beviamo un caffè?"
-},
-{
-"ko": "così presto = 이렇게 일찍",
-"it": "Cosa? Così presto?"
 }
 ]

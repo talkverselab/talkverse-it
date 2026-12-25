@@ -1,5 +1,9 @@
 [
 {
+"ko": "vi porterò = 너희를 데려갈게",
+"it": "Allora vi porterò in centro."
+},
+{
 "ko": "그럼 너희 시내로 데려갈게.",
 "it": "Allora vi porterò in centro."
 },
@@ -977,9 +981,5 @@
 {
 "ko": "cosa ti preparo = 뭐 줄까",
 "it": "Allora benvenuto in zona. Cosa ti preparo?"
-},
-{
-"ko": "커피 주세요. 아, 아니다, 카푸치노요.",
-"it": "Un caffè, per favore. Anzi, no, un cappuccino."
 }
 ]

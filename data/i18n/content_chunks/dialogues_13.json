@@ -1,5 +1,9 @@
 [
 {
+"ko": "così presto = 이렇게 일찍",
+"it": "Cosa? Così presto?"
+},
+{
 "ko": "뭐? 이렇게 빨리?",
 "it": "Cosa? Così presto?"
 },
@@ -978,8 +982,5 @@
 {
 "ko": "altrimenti = 안 그러면",
 "it": "Piacere, Aldo. Le offro un caffè, altrimenti non dormo!"
-},
-{
-"ko": "혼자 춤추는 집주인"
 }
 ]

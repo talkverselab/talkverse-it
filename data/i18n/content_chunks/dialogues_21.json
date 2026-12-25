@@ -1,5 +1,9 @@
 [
 {
+"ko": "커피 주세요. 아, 아니다, 카푸치노요.",
+"it": "Un caffè, per favore. Anzi, no, un cappuccino."
+},
+{
 "ko": "열한 시에? 여기선 카푸치노는 아침에 마셔.",
 "it": "Alle undici? Qui il cappuccino si beve la mattina."
 },
@@ -978,9 +982,5 @@
 {
 "ko": "le dovrò = 당신께 빚질 거다(미래)",
 "it": "Ah, allora a fine estate le dovrò dei soldi io."
-},
-{
-"ko": "조건은 이래요. 하루 네 시간, 일주일에 닷새.",
-"it": "Le condizioni sono queste: quattro ore, cinque giorni su sette."
 }
 ]

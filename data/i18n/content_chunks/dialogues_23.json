@@ -1,5 +1,9 @@
 [
 {
+"ko": "ce lo = 그것을",
+"it": "Dai, ce lo mangiamo subito! Aspetta, c'è anche la maglia!"
+},
+{
 "ko": "자, 지금 먹자! 잠깐, 셔츠도 있어!",
 "it": "Dai, ce lo mangiamo subito! Aspetta, c'è anche la maglia!"
 },
@@ -975,10 +979,6 @@
 },
 {
 "ko": "costa = 비용이 들다",
-"it": "Bene. Quanto costa la vita qui secondo Lei?"
-},
-{
-"ko": "좋습니다. 여기 생활비가 얼마나 드나요?",
 "it": "Bene. Quanto costa la vita qui secondo Lei?"
 }
 ]

@@ -1,0 +1,16 @@
+<!-- Gemini 모델: 모드 선택 도구 열기, 현재 자동 모드 모드 사용 중 Gemini
+자동 모드 -->
+1. 줄별 검수 및 수정 (고칠 것이 없는 줄은 생략)
+4번: Tre, quattro, cinque, sei... e poi boh, non me lo ricordo! — non ricordo만 쓰면 타동사 목적어가 빠져 어색하고, 구어에서는 non me lo ricordo가 자연스럽습니다.
+5번: Tre, quattro, cinque, sei... Dai, controlla sul telefono! — guarda sul telefono도 통하지만, 번호·정보 확인 맥락에서는 controlla sul telefono가 더 자연스럽습니다.
+12번: Cinque, quattro... Dammi, lo finisco io! — finisco io만 쓰면 번호를 마저 적는다는 대상(lo)이 생략되어 어색합니다.
+13번: Perfetto, è completo! Stasera ti faccio uno squillo. — 끝자리를 말하지 않아 실제로는 아홉 자리만 나온 상태라 dieci cifre라고 하면 앞뒤가 어긋납니다.
+2. 앞뒤 흐름 검토
+첫 번호가 끊긴 까닭: 4번에서 기억이 안 난다고 끊는 것 자체는 자연스럽지만, 2~3번에서 이미 zero zero zero를 말했는데 6번에서 il mio telefono è scarico라고 하면 "방금 자기 번호를 어떻게 불렀지?"라는 작은 구멍이 생깁니다(머리속으로 외우던 번호를 불렀다고 보면 넘길 수는 있음).
+휴대폰이 꺼진 것: 5번에서 guarda sul telefono를 권하고 6번에서 배터리가 없다고 막는 흐름은 무난합니다.
+냅킨이 없어지는 반전: 8번에서 바리스타가 준 tovagliolino를 14~15번에서 치워 버리는 반전은 로마 카페 상황과 잘 맞습니다. 다만 12번에서 키아라가 마저 적었다고 했으니, 13번 직전이나 14번 앞에 scrivo·finito 같은 짧은 동작 연결이 있으면 냅킨의 존재감이 더 살아납니다.
+000 시작 번호: 이탈리아 실제 모바일/고정번호 체계와 다른 가상의 번호라는 점은 분명하지만, 청취용 학습 대사로는 의도가 통합니다.
+3. 왕초보용 쉬운 낱말 대안
+Volentieri (2번) → Va bene! 또는 Certo!
+tovagliolino (8·14번) → tovagliolo (일상에서 더 흔히 쓰이는 기본형)
+uno squillo (13번) → una chiamata (짧게 울리는 뉘앙스를 살리려면 uno squillo를 유지해도 되지만, 왕초보 기준으론 una chiamata가 직관적입니다.)

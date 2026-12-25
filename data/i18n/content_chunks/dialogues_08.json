@@ -1,5 +1,9 @@
 [
 {
+"ko": "il signore = 아저씨, 남자 손님",
+"it": "Ok. Il signore là vuole un caffè."
+},
+{
 "ko": "fallo tu = 네가 해",
 "it": "E allora? Fallo tu!"
 },
@@ -975,10 +979,6 @@
 },
 {
 "ko": "은행장이 그 여자를 배신했다면?",
-"it": "E se il direttore l'ha tradita?"
-},
-{
-"ko": "tradire = 배신하다",
 "it": "E se il direttore l'ha tradita?"
 }
 ]
