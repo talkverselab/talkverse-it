@@ -469,7 +469,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
           Text('${_i + 1} / ${_turns.length}',
               style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.tintaLight)),
           const SizedBox(height: 24),
-          Text(t.ko ?? '',
+          Text(tr(t.ko ?? ''),
               textAlign: TextAlign.center,
               style: const TextStyle(fontSize: 24, height: 1.4, fontWeight: FontWeight.w800, color: AppColors.tinta)),
           const SizedBox(height: 14),
@@ -544,7 +544,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
                         color: r.pass ? AppColors.oliva : AppColors.rojo),
                     title: Text(r.turn.es, style: const TextStyle(fontWeight: FontWeight.w700)),
                     subtitle: Text(
-                        trf('{0}\n인식: {1}', [r.turn.ko ?? '', r.heard.isEmpty ? '(없음)' : r.heard]),
+                        trf('{0}\n인식: {1}', [tr(r.turn.ko ?? ''), r.heard.isEmpty ? '—' : r.heard]),
                         style: const TextStyle(fontSize: 12, height: 1.4)),
                     isThreeLine: true,
                     trailing: IconButton(

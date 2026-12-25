@@ -110,7 +110,7 @@ class _EpisodeTile extends StatelessWidget {
         onTap: onTap,
         leading: Text(meta.emoji, style: const TextStyle(fontSize: 26)),
         title: Text(
-          '${meta.id.toUpperCase()} · ${meta.title}',
+          '${meta.id.toUpperCase()} · ${tr(meta.title)}',
           style: const TextStyle(fontWeight: FontWeight.w700),
         ),
         subtitle: Column(

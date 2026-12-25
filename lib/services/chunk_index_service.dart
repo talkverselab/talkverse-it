@@ -1,17 +1,21 @@
+import 'package:flutter/foundation.dart' show visibleForTesting;
+
 import '../embed.dart';
 import '../screens/episode_screen.dart';
 import '../screens/grammar_lesson_screen.dart';
 import 'speak_match.dart';
 import '../core/l10n.dart';
+import '../core/ui_lang.dart';
 
 /// 검색 대상 문장 — 회화 턴 + 문법 예문.
 class IndexedSentence {
   final String tl; // 대상어
   final String rd; // 한글 독음
-  final String ko; // 뜻
+  final String ko; // 뜻(화면 언어)
+  final String rawKo; // 한국어 원문 뜻 — 한글로 찾을 때 쓴다
   final String source; // '회화 · 제목' | '문법 · 강의'
   final String gender; // TTS 음성
-  const IndexedSentence(this.tl, this.rd, this.ko, this.source, this.gender);
+  const IndexedSentence(this.tl, this.rd, this.ko, this.source, this.gender, {this.rawKo = ''});
 }
 
 /// 청크 = 단어 1개 또는 이어진 단어 2~3개. 검색어가 들어간 청크별로 문장을 모은다.
@@ -29,27 +33,38 @@ class ChunkIndexService {
   final List<IndexedSentence> _all = [];
   final Map<String, Set<int>> _index = {}; // 정규화 청크 → 문장 번호
   final Map<String, Map<String, int>> _surface = {}; // 정규화 청크 → 원형 빈도
-  bool _loaded = false;
+  String? _stamp; // 뜻을 읽어 둔 화면 언어 — 바뀌면 다시 만든다
 
   List<IndexedSentence> get all => _all;
 
+  /// 시험용 — DB 없이 문장만 넣는다.
+  @visibleForTesting
+  void addForTest(IndexedSentence s) => _add(s);
+
   Future<void> ensureLoaded() async {
-    if (_loaded) return;
+    final stamp = UiLang.stamp;
+    if (_stamp == stamp) return;
     await EpisodeCatalog.instance.ensureLoaded();
     final titles = {
-      for (final m in EpisodeCatalog.instance.all) '${m.level}/${m.id}': m.title,
+      for (final m in EpisodeCatalog.instance.all) '${m.level}/${m.id}': tr(m.title),
     };
     final turns = await appDb.select(appDb.turns).get();
+    final lessons = await GrammarLesson.loadAll();
+    if (_stamp == stamp) return; // 기다리는 사이 다른 쪽에서 다 만들었다
+    _all.clear();
+    _index.clear();
+    _surface.clear();
     for (final t in turns) {
       _add(IndexedSentence(
         t.es,
         t.rd ?? '',
-        t.ko ?? '',
+        tr(t.ko ?? ''),
         trf('회화 · {0}', [titles['${t.level}/${t.episodeId}'] ?? t.level]),
         EpisodeCatalog.instance.speaker(t.level, t.speaker).gender,
+        rawKo: t.ko ?? '',
       ));
     }
-    for (final l in await GrammarLesson.loadAll()) {
+    for (final l in lessons) {
       for (final p in l.patterns) {
         for (final ex in (p['examples'] as List? ?? const []).whereType<Map>()) {
           final tl = '${ex['tl'] ?? ''}';
@@ -59,7 +74,7 @@ class ChunkIndexService {
         }
       }
     }
-    _loaded = true;
+    _stamp = stamp;
   }
 
   static final _wordRe = RegExp(r"[\p{L}\p{M}\p{N}'’-]+", unicode: true);
@@ -115,12 +130,20 @@ class ChunkIndexService {
     if (_hasHangul(q)) {
       final hits = [
         for (final s in _all)
-          if (s.ko.contains(q) || s.rd.contains(q)) s,
+          if (s.ko.contains(q) || s.rawKo.contains(q) || s.rd.contains(q)) s,
       ];
       return hits.isEmpty ? const [] : [ChunkHit(q, hits)];
     }
+    // 다른 화면 언어 학습자는 자기 말로 적는다 → 화면에 보이는 뜻에서도 찾는다(12-26).
+    final lq = q.toLowerCase();
+    final inMeaning = [
+      if (UiLang.code != 'ko' && (lq.length > 1 || lq.codeUnitAt(0) > 0x2E7F))
+        for (final s in _all)
+          if (s.ko.toLowerCase().contains(lq)) s,
+    ];
+    final meaning = [if (inMeaning.isNotEmpty) ChunkHit(q, inMeaning)];
     final nq = _norm(q);
-    if (nq.isEmpty) return const [];
+    if (nq.isEmpty) return meaning;
     final keys = _index.keys.where((k) => k.contains(nq)).toList()
       ..sort((a, b) {
         final ea = a == nq ? 0 : (a.startsWith(nq) ? 1 : 2);
@@ -129,9 +152,12 @@ class ChunkIndexService {
         final c = _index[b]!.length.compareTo(_index[a]!.length);
         return c != 0 ? c : a.length.compareTo(b.length);
       });
+    final exact = _index.containsKey(nq); // 이탈리아어에 꼭 맞는 말이 있으면 그것이 먼저
     return [
+      if (!exact) ...meaning,
       for (final k in keys.take(40))
         ChunkHit(_display(k), [for (final i in _index[k]!) _all[i]]),
+      if (exact) ...meaning,
     ];
   }
 }

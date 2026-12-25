@@ -234,13 +234,13 @@ class _SentenceFlashcardScreenState extends State<SentenceFlashcardScreen> {
                         ],
                         if (_flipped) ...[
                           const SizedBox(height: 14),
-                          Text(t.ko ?? '',
+                          Text(tr(t.ko ?? ''),
                               style: const TextStyle(
                                   fontSize: 16, color: AppColors.tintaLight)),
                         ],
                       ] else ...[
                         // 한국어 앞면
-                        Text(t.ko ?? '',
+                        Text(tr(t.ko ?? ''),
                             style: const TextStyle(
                                 fontSize: 24,
                                 height: 1.4,
@@ -257,7 +257,7 @@ class _SentenceFlashcardScreenState extends State<SentenceFlashcardScreen> {
                         const SizedBox(height: 18),
                         const BandDivider(height: 4),
                         const SizedBox(height: 10),
-                        Text('✎ ${t.note}',
+                        Text('✎ ${tr(t.note!)}',
                             style: const TextStyle(
                                 fontSize: 13, color: AppColors.tintaLight)),
                       ],
