@@ -67,7 +67,7 @@
    "lemmas": [
     [
      "faccia",
-     "fare",
+     "faccia",
      ""
     ],
     [
@@ -100,7 +100,7 @@
    "lemmas": [
     [
      "lunghissima",
-     "lungho",
+     "lungo",
      ""
     ],
     [
@@ -138,7 +138,7 @@
    "lemmas": [
     [
      "siediti",
-     "siedito",
+     "sedere",
      ""
     ],
     [
@@ -323,17 +323,12 @@
     ],
     [
      "dovrò",
-     "dovrò",
+     "dovere",
      ""
     ],
     [
      "ricominciare",
      "ricominciare",
-     ""
-    ],
-    [
-     "capo",
-     "capo",
      ""
     ]
    ],
@@ -404,7 +399,7 @@
     ],
     [
      "alzo",
-     "alzore",
+     "alzare",
      ""
     ]
    ],
@@ -422,12 +417,12 @@
    "lemmas": [
     [
      "capisco",
-     "capiscare",
+     "capire",
      ""
     ],
     [
      "anch",
-     "anch",
+     "anche",
      ""
     ],
     [
@@ -437,7 +432,7 @@
     ],
     [
      "apro",
-     "aprere",
+     "aprire",
      ""
     ]
    ],

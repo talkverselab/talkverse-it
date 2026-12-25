@@ -352,11 +352,6 @@
      ""
     ],
     [
-     "compreso",
-     "comprendere",
-     ""
-    ],
-    [
      "prezzo",
      "prezzo",
      ""
@@ -374,11 +369,6 @@
    "note": "salvo = ~만 빼고",
    "emotion": "amused",
    "lemmas": [
-    [
-     "compreso",
-     "comprendere",
-     ""
-    ],
     [
      "salvo",
      "salvo",
@@ -483,7 +473,7 @@
    "lemmas": [
     [
      "aspetti",
-     "aspetto",
+     "aspettare",
      ""
     ],
     [

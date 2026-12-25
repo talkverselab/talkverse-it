@@ -261,11 +261,6 @@
    "emotion": "excited",
    "lemmas": [
     [
-     "franco",
-     "franco",
-     ""
-    ],
-    [
      "qui",
      "qui",
      ""
@@ -310,7 +305,7 @@
     ],
     [
      "vado",
-     "vado",
+     "andare",
      ""
     ],
     [
@@ -341,12 +336,12 @@
     ],
     [
      "dica",
-     "dicare",
+     "dire",
      ""
     ],
     [
      "mando",
-     "mandere",
+     "mandare",
      ""
     ]
    ],

@@ -68,11 +68,7 @@
    ],
    "new": [],
    "lemmas": [
-    [
-     "arrivo",
-     "arrivo",
-     ""
-    ],
+    ["arrivo", "arrivare", ""],
     [
      "poco",
      "poco",
@@ -169,11 +165,7 @@
      "essere",
      ""
     ],
-    [
-     "metro",
-     "metro",
-     ""
-    ]
+    ["metro", "metropolitana", ""]
    ],
    "ui": "bubble",
    "at": "20:16",
@@ -250,7 +242,7 @@
     ],
     [
      "sbagliato",
-     "sbagliato",
+     "sbagliare",
      ""
     ]
    ],

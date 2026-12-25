@@ -77,7 +77,7 @@
     ],
     [
      "chiederti",
-     "chiederti",
+     "chiedere",
      ""
     ],
     [
@@ -209,7 +209,7 @@
     ],
     [
      "sarà",
-     "sarà",
+     "essere",
      ""
     ],
     [
@@ -242,7 +242,7 @@
     ],
     [
      "verresti",
-     "verresti",
+     "venire",
      ""
     ]
    ],
@@ -265,7 +265,7 @@
     ],
     [
      "stai",
-     "stai",
+     "stare",
      ""
     ],
     [
@@ -293,12 +293,12 @@
    "lemmas": [
     [
      "diciamo",
-     "dicare",
+     "dire",
      ""
     ],
     [
      "dici",
-     "dici",
+     "dire",
      ""
     ],
     [
@@ -522,7 +522,7 @@
     ],
     [
      "passo",
-     "passo",
+     "passare",
      ""
     ]
    ],
@@ -560,7 +560,7 @@
     ],
     [
      "sai",
-     "sai",
+     "sapere",
      ""
     ]
    ],

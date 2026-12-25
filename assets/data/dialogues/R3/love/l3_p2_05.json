@@ -87,12 +87,12 @@
     ],
     [
      "saresti",
-     "saresti",
+     "essere",
      ""
     ],
     [
      "venuta",
-     "venere",
+     "venire",
      ""
     ]
    ],
@@ -239,12 +239,7 @@
     ],
     [
      "ricominciamo",
-     "ricomincire",
-     ""
-    ],
-    [
-     "capo",
-     "capo",
+     "ricominciare",
      ""
     ]
    ],
@@ -260,11 +255,6 @@
    "note": "da dove eravamo = 우리가 있던 데서",
    "emotion": "gentle",
    "lemmas": [
-    [
-     "capo",
-     "capo",
-     ""
-    ],
     [
      "dove",
      "dove",
@@ -378,7 +368,7 @@
     ],
     [
      "sai",
-     "sai",
+     "sapere",
      ""
     ]
    ],
@@ -416,7 +406,7 @@
     ],
     [
      "sbrigati",
-     "sbrigato",
+     "sbrigare",
      ""
     ]
    ],
@@ -452,7 +442,7 @@
     ],
     [
      "sai",
-     "sai",
+     "sapere",
      ""
     ]
    ],

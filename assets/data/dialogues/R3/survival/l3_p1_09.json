@@ -118,7 +118,7 @@
    "lemmas": [
     [
      "buongiorno",
-     "buongiornare",
+     "buongiorno",
      ""
     ],
     [
@@ -247,7 +247,7 @@
     ],
     [
      "vivevamo",
-     "vivevamo",
+     "vivere",
      ""
     ],
     [
@@ -318,7 +318,7 @@
     ],
     [
      "facevo",
-     "facevo",
+     "fare",
      ""
     ],
     [
@@ -328,7 +328,7 @@
     ],
     [
      "avevo",
-     "avevo",
+     "avere",
      ""
     ],
     [
@@ -470,7 +470,7 @@
     ],
     [
      "sia",
-     "sia",
+     "essere",
      ""
     ],
     [
@@ -508,7 +508,7 @@
     ],
     [
      "tornerò",
-     "tornerò",
+     "tornare",
      ""
     ],
     [
@@ -539,11 +539,6 @@
    "note": "destino = 운명",
    "emotion": "teasing",
    "lemmas": [
-    [
-     "conto",
-     "conto",
-     ""
-    ],
     [
      "viene",
      "venire",

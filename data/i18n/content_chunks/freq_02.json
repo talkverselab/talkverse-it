@@ -100,8 +100,8 @@
 "it": "goodbye"
 },
 {
-"ko": "vicino\t가까운",
-"it": "near"
+"ko": "vicino\t가까운 · 이웃",
+"it": "near · neighbor"
 },
 {
 "ko": "don\t돈(신부 · 남자 존칭)",
@@ -252,8 +252,8 @@
 "it": "police"
 },
 {
-"ko": "mancare\t부족하다",
-"it": "to lack, be missing"
+"ko": "mancare\t부족하다 · 그립다(mi manchi)",
+"it": "to lack, be missing · to be missed (mi manchi = I miss you)"
 },
 {
 "ko": "gli\t그에게 · 그(남성 복수 관사)",
@@ -360,7 +360,7 @@
 "it": "to touch"
 },
 {
-"ko": "giocare\t놀다",
+"ko": "giocare\t놀다 · 경기하다",
 "it": "to play"
 },
 {
@@ -424,7 +424,7 @@
 "it": "lira"
 },
 {
-"ko": "numero\t숫자",
+"ko": "numero\t번호 · 숫자",
 "it": "number"
 },
 {

@@ -49,7 +49,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr,en
 48,suo,det,,그의 · 그녀의,,,R1,,his · her
 49,anche,adv,,또한,,,R1,,also
 50,così,adv,,그렇게,,,R1,,so
-51,solo,adv,,오직,,,R1,,only
+51,solo,adv,,오직 · 혼자,,,R1,,only · alone
 52,su,prep,,~위에,,,R1,,on
 53,chi,pron,,누구,,,R1,,who
 54,signore,noun,,아저씨 · ~씨(남자),,,R1,,sir · Mr.
@@ -61,7 +61,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr,en
 60,grazie,interj,,감사합니다,,,R1,,thanks
 61,bello,adj,,아름다운,,,R1,,beautiful
 62,allora,adv,,그러면,,,R2,,then
-63,ora,adv,,지금,,,R2,,now
+63,ora,adv,,지금 · 시간,,,R2,,"now · hour, time"
 64,capire,verb,,이해하다,,,R2,,to understand
 65,parlare,verb,,말하다(이야기하다),,,R2,,"to speak, talk"
 66,sentire,verb,,듣다 · 느끼다,,,R2,,to hear · to feel
@@ -72,7 +72,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr,en
 71,mai,adv,,결코 · 한 번도,,,R2,,never · ever
 72,noi,pron,,우리,,,R2,,we
 73,casa,noun,,집,,,R2,,house
-74,piacere,noun,,기쁨 · 만나서 반가워요,,,R2,,pleasure · nice to meet you
+74,piacere,noun,,마음에 들다 · 기쁨 · 만나서 반가워요,,,R2,,to be liked (mi piace = I like it) · pleasure · nice to meet you
 75,sempre,adv,,항상,,,R2,,always
 76,guardare,verb,,보다(바라보다),,,R2,,"to look at, watch"
 77,due,num,,둘,,,R2,,two
@@ -207,7 +207,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr,en
 207,presto,adv,,일찍 · 곧,,,R3,,early · soon
 208,ridere,verb,,웃다,,,R3,,to laugh
 209,ehi,interj,,이봐,,,R3,,hey
-210,secondo,prep,,~에 따르면 · 두 번째,,,R3,,according to · second
+210,secondo,prep,,~에 따르면 · 두 번째 · 초(시간),,,R3,,according to · second · second (unit of time)
 211,pagare,verb,,지불하다,,,R3,,to pay
 212,favore,noun,,호의,,,R4,,favor
 213,riuscire,verb,,해내다 · 성공하다,,,R4,,to manage · to succeed
@@ -274,7 +274,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr,en
 274,fermo,adj,,멈춘 · 가만히 있는,,,R4,,stopped · motionless
 275,telefono,noun,,전화,,,R4,,telephone
 276,arrivederci,interj,,안녕히 가세요 · 또 봐요,,,R4,,goodbye
-277,vicino,adj,,가까운,,,R4,,near
+277,vicino,adj,,가까운 · 이웃,,,R4,,near · neighbor
 278,don,noun,,돈(신부 · 남자 존칭),,,R4,,Don (title)
 279,ok,interj,,좋아,,,R4,,okay
 280,preoccupare,verb,,걱정시키다,,,R4,,to worry
@@ -312,7 +312,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr,en
 312,veramente,adv,,정말로,,,R4,,really
 313,quattro,num,,넷,,,R4,,four
 314,polizia,noun,,경찰,,,R4,,police
-315,mancare,verb,,부족하다,,,R4,,"to lack, be missing"
+315,mancare,verb,,부족하다 · 그립다(mi manchi),,,R4,,"to lack, be missing · to be missed (mi manchi = I miss you)"
 316,gli,det,,그에게 · 그(남성 복수 관사),,,R4,,to him · the
 317,ascoltare,verb,,듣다,,,R4,,to listen
 318,scappare,verb,,도망치다,,,R4,,to escape
@@ -339,7 +339,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr,en
 340,passo,noun,,걸음,,,R4,,step
 341,guerra,noun,,전쟁,,,R4,,war
 342,toccare,verb,,만지다,,,R4,,to touch
-343,giocare,verb,,놀다,,,R4,,to play
+343,giocare,verb,,놀다 · 경기하다,,,R4,,to play
 344,domanda,noun,,질문,,,R4,,question
 345,cane,noun,,개,,,R4,,dog
 346,sorella,noun,,여자 형제(언니 · 누나 · 여동생),,,R4,,sister
@@ -355,7 +355,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr,en
 358,libero,adj,,자유로운,,,R4,,free
 359,scherzare,verb,,농담하다,,,R4,,to joke
 360,lira,noun,,리라(옛 화폐),,,R4,,lira
-361,numero,noun,,숫자,,,R4,,number
+361,numero,noun,,번호 · 숫자,,,R4,,number
 362,ricordo,noun,,기억,,,R4,,memory
 363,scuola,noun,,학교,,,R4,,school
 364,capo,noun,,우두머리 · 상사,,,R4,,boss
@@ -623,7 +623,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr,en
 641,stamattina,adv,,오늘 아침,,,R4,,this morning
 642,eccellenza,noun,,각하,,,R4,,excellency
 643,salute,noun,,건강 · 건배!,,,R4,,health · cheers!
-644,dolce,adj,,달콤한,,,R4,,sweet
+644,dolce,adj,,달콤한 · 디저트,,,R4,,sweet · dessert
 645,genitore,noun,,부모(한쪽),,,R4,,parent
 647,Italia,noun,,이탈리아,,,R4,,Italy
 648,augurio,noun,,축하 인사 · 소원,,,R4,,wish · greeting

@@ -69,7 +69,8 @@ class _Chip extends StatelessWidget {
           Text(label, style: TextStyle(fontSize: compact ? 12 : 13.5, fontWeight: FontWeight.w800, color: on ? AppColors.sumi : AppColors.muted)),
           if (gloss != null && gloss!.isNotEmpty) ...[
             const SizedBox(width: 5),
-            Text(gloss!.split(RegExp(r'[,;·/]')).first.trim(), maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: compact ? 10 : 11, color: AppColors.sumiLight)),
+            // 뜻이 여럿이면 다 보인다 — 첫 뜻만 내면 문장과 다른 뜻이 나온다(terzo piano 에 「천천히」, 12-26)
+            Flexible(child: Text(gloss!, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: compact ? 10 : 11, color: AppColors.sumiLight))),
           ],
         ]),
       ),

@@ -200,8 +200,8 @@
 "it": "so"
 },
 {
-"ko": "solo\t오직",
-"it": "only"
+"ko": "solo\t오직 · 혼자",
+"it": "only · alone"
 },
 {
 "ko": "su\t~위에",
@@ -248,8 +248,8 @@
 "it": "then"
 },
 {
-"ko": "ora\t지금",
-"it": "now"
+"ko": "ora\t지금 · 시간",
+"it": "now · hour, time"
 },
 {
 "ko": "capire\t이해하다",
@@ -292,8 +292,8 @@
 "it": "house"
 },
 {
-"ko": "piacere\t기쁨 · 만나서 반가워요",
-"it": "pleasure · nice to meet you"
+"ko": "piacere\t마음에 들다 · 기쁨 · 만나서 반가워요",
+"it": "to be liked (mi piace = I like it) · pleasure · nice to meet you"
 },
 {
 "ko": "sempre\t항상",
@@ -832,8 +832,8 @@
 "it": "hey"
 },
 {
-"ko": "secondo\t~에 따르면 · 두 번째",
-"it": "according to · second"
+"ko": "secondo\t~에 따르면 · 두 번째 · 초(시간)",
+"it": "according to · second · second (unit of time)"
 },
 {
 "ko": "pagare\t지불하다",

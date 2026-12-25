@@ -65,12 +65,12 @@
    "lemmas": [
     [
      "buongiorno",
-     "buongiornare",
+     "buongiorno",
      ""
     ],
     [
      "ho",
-     "ho",
+     "avere",
      ""
     ],
     [
@@ -379,7 +379,7 @@
     ],
     [
      "parto",
-     "parto",
+     "partire",
      ""
     ],
     [
@@ -523,7 +523,7 @@
     ],
     [
      "guardi",
-     "guardo",
+     "guardare",
      ""
     ]
    ],

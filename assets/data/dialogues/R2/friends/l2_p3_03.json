@@ -240,12 +240,12 @@
     ],
     [
      "eri",
-     "erre",
+     "essere",
      ""
     ],
     [
      "arrabbiato",
-     "arrabbiato",
+     "arrabbiare",
      ""
     ]
    ],
@@ -278,7 +278,7 @@
     ],
     [
      "studi",
-     "studio",
+     "studiare",
      ""
     ],
     [
@@ -366,11 +366,6 @@
    "emotion": "amused",
    "lemmas": [
     [
-     "pippo",
-     "pippo",
-     ""
-    ],
-    [
      "adesso",
      "adesso",
      ""
@@ -448,7 +443,7 @@
     ],
     [
      "dammi",
-     "dammi",
+     "dare",
      ""
     ],
     [
@@ -468,7 +463,7 @@
     ],
     [
      "scappi",
-     "scappo",
+     "scappare",
      ""
     ]
    ],
