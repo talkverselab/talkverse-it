@@ -1,21 +1,5 @@
 [
 {
-"ko": "disporre\t배치하다",
-"it": "arrange"
-},
-{
-"ko": "convenire\t~하는 편이 낫다",
-"it": "be better to, suit"
-},
-{
-"ko": "violare\t위반하다",
-"it": "violate"
-},
-{
-"ko": "nominare\t지명하다",
-"it": "nominate"
-},
-{
 "ko": "marcia\t행진",
 "it": "march"
 },
@@ -696,10 +680,6 @@
 "it": "fortune-teller"
 },
 {
-"ko": "deficiente\t멍청이 · 모자란",
-"it": "idiot"
-},
-{
 "ko": "senatore\t상원의원",
 "it": "senator"
 },
@@ -998,5 +978,25 @@
 {
 "ko": "finora\t지금까지",
 "it": "so far"
+},
+{
+"ko": "scientifico\t과학의",
+"it": "scientific"
+},
+{
+"ko": "candela\t촛불 · 양초",
+"it": "candle"
+},
+{
+"ko": "fingere\t가장하다",
+"it": "pretend"
+},
+{
+"ko": "prete\t신부(성당)",
+"it": "priest"
+},
+{
+"ko": "frutto\t열매 · 과일",
+"it": "fruit"
 }
 ]

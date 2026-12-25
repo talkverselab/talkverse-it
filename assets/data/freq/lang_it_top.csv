@@ -613,7 +613,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr,en
 631,spesso,adv,,자주,,,R4,,often
 632,purtroppo,adv,,불행히도,,,R4,,unfortunately
 633,addosso,adv,,몸에 · 위에,,,R4,,on
-634,danno,verb,,손해 · 피해,,,R4,,damage
+634,danno,noun,,손해 · 피해,,,R4,,damage
 635,mille,num,,천(1000),,,R4,,thousand
 636,squillo,noun,,벨 소리,,,R4,,ring
 637,presente,adj,,현재의 · 참석한,,,R4,,present
@@ -757,7 +757,6 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr,en
 793,pericolo,noun,,위험,,,R5,,danger
 794,dubbio,noun,,의심,,,R5,,doubt
 795,centro,noun,,중심,,,R5,,center
-796,cretino,noun,,바보 · 멍청이,,,R5,,idiot
 797,luna,noun,,달(하늘의),,,R5,,moon
 798,corto,adj,,짧은,,,R5,,short
 799,campanello,noun,,초인종,,,R5,,doorbell
@@ -1116,7 +1115,6 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr,en
 1193,mentire,verb,,거짓말하다,,,R5,,lie
 1194,sedia,noun,,의자,,,R5,,chair
 1196,differenza,noun,,차이,,,R5,,difference
-1197,imbecille,noun,,바보 · 멍청이,,,R5,,fool
 1198,figliolo,noun,,아들 · 얘야,,,R5,,"son, my boy"
 1199,circa,adv,,약 · 대략,,,R5,,"about, approximately"
 1200,innamorato,adj,,사랑에 빠진,,,R5,,in love
@@ -1132,7 +1130,6 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr,en
 1213,pratico,adj,,실용적인,,,R5,,practical
 1214,miliardo,num,,십억,,,R5,,billion
 1215,comando,noun,,명령,,,R5,,command
-1216,idiota,noun,,바보 · 멍청이,,,R5,,idiot
 1218,villaggio,noun,,마을,,,R5,,village
 1219,artista,noun,,예술가,,,R5,,artist
 1220,pasta,noun,,파스타,,,R5,,pasta
@@ -1419,7 +1416,6 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr,en
 1536,rapire,verb,,납치하다,,,R5,,kidnap
 1537,compiere,verb,,완수하다,,,R5,,accomplish
 1539,pari,adj,,같은 · 짝수의,,,R5,,"equal, even"
-1540,cesso,noun,,변기(속어),,,R5,,toilet (slang)
 1541,leggero,adj,,가벼운,,,R5,,light
 1542,spegnere,verb,,끄다,,,R5,,turn off
 1544,medio,adj,,중간의,,,R5,,middle
@@ -1673,7 +1669,6 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr,en
 1836,odore,noun,,냄새,,,R5,,smell
 1837,Torino,noun,,토리노,,,R5,,Turin
 1838,indovino,noun,,점쟁이,,,R5,,fortune-teller
-1839,deficiente,adj,,멍청이 · 모자란,,,R5,,idiot
 1840,senatore,noun,,상원의원,,,R5,,senator
 1843,suono,noun,,소리,,,R5,,sound
 1844,stagione,noun,,계절,,,R5,,season
@@ -1684,7 +1679,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr,en
 1850,dodici,num,,열둘,,,R5,,twelve
 1851,questura,noun,,경찰청,,,R5,,police headquarters
 1852,parco,noun,,공원,,,R5,,park
-1853,scritta,verb,,글씨(벽 · 간판의),,,R5,,"writing, sign"
+1853,scritta,noun,,글씨(벽 · 간판의),,,R5,,"writing, sign"
 1855,negare,verb,,부인하다,,,R5,,deny
 1856,Africa,noun,,아프리카,,,R5,,Africa
 1857,soddisfazione,noun,,만족,,,R5,,satisfaction
@@ -1787,7 +1782,6 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr,en
 1974,abbaiare,verb,,짖다,,,R5,,bark
 1975,banco,noun,,책상(교실) · 카운터,,,R5,,"desk, counter"
 1976,sincero,adj,,진실한,,,R5,,sincere
-1977,carogna,noun,,비열한 사람,,,R5,,scoundrel
 1978,trappola,noun,,덫,,,R5,,trap
 1980,violento,adj,,폭력적인,,,R5,,violent
 1981,vestito,noun,,옷 · 원피스,,,R5,,"dress, clothes"
@@ -1929,7 +1923,6 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr,en
 2141,affetto,noun,,애정,,,,,affection
 2142,discussione,noun,,토론,,,,,discussion
 2143,rilassare,verb,,긴장을 풀다,,,,,relax
-2144,sbirro,noun,,경찰(속어),,,,,cop (slang)
 2145,ridare,verb,,돌려주다,,,,,give back
 2147,pasto,noun,,식사,,,,,meal
 2148,degno,adj,,가치 있는,,,,,worthy

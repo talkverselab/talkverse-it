@@ -32,10 +32,6 @@
 "it": "center"
 },
 {
-"ko": "cretino\t바보 · 멍청이",
-"it": "idiot"
-},
-{
 "ko": "luna\t달(하늘의)",
 "it": "moon"
 },
@@ -998,5 +994,9 @@
 {
 "ko": "contatto\t접촉",
 "it": "contact"
+},
+{
+"ko": "pulire\t청소하다",
+"it": "clean"
 }
 ]

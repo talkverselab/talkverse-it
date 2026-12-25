@@ -1,17 +1,5 @@
 [
 {
-"ko": "zero\t영",
-"it": "zero"
-},
-{
-"ko": "fucile\t총",
-"it": "rifle"
-},
-{
-"ko": "trenta\t서른",
-"it": "thirty"
-},
-{
 "ko": "taglio\t자르기",
 "it": "cut"
 },
@@ -680,10 +668,6 @@
 "it": "equal, even"
 },
 {
-"ko": "cesso\t변기(속어)",
-"it": "toilet (slang)"
-},
-{
 "ko": "leggero\t가벼운",
 "it": "light"
 },
@@ -998,5 +982,21 @@
 {
 "ko": "fischiare\t휘파람 불다",
 "it": "whistle"
+},
+{
+"ko": "disporre\t배치하다",
+"it": "arrange"
+},
+{
+"ko": "convenire\t~하는 편이 낫다",
+"it": "be better to, suit"
+},
+{
+"ko": "violare\t위반하다",
+"it": "violate"
+},
+{
+"ko": "nominare\t지명하다",
+"it": "nominate"
 }
 ]

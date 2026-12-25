@@ -1,25 +1,5 @@
 [
 {
-"ko": "scientifico\t과학의",
-"it": "scientific"
-},
-{
-"ko": "candela\t촛불 · 양초",
-"it": "candle"
-},
-{
-"ko": "fingere\t가장하다",
-"it": "pretend"
-},
-{
-"ko": "prete\t신부(성당)",
-"it": "priest"
-},
-{
-"ko": "frutto\t열매 · 과일",
-"it": "fruit"
-},
-{
 "ko": "patente\t운전면허증",
 "it": "driving licence"
 },
@@ -150,10 +130,6 @@
 {
 "ko": "sincero\t진실한",
 "it": "sincere"
-},
-{
-"ko": "carogna\t비열한 사람",
-"it": "scoundrel"
 },
 {
 "ko": "trappola\t덫",
@@ -720,10 +696,6 @@
 "it": "relax"
 },
 {
-"ko": "sbirro\t경찰(속어)",
-"it": "cop (slang)"
-},
-{
 "ko": "ridare\t돌려주다",
 "it": "give back"
 },
@@ -998,5 +970,33 @@
 {
 "ko": "crema\t크림",
 "it": "cream"
+},
+{
+"ko": "timido\t수줍은",
+"it": "shy"
+},
+{
+"ko": "terminare\t끝내다",
+"it": "finish"
+},
+{
+"ko": "tentativo\t시도",
+"it": "attempt"
+},
+{
+"ko": "sinistro\t왼쪽의 · 불길한",
+"it": "left, sinister"
+},
+{
+"ko": "indicare\t가리키다",
+"it": "point"
+},
+{
+"ko": "montare\t올라타다 · 조립하다",
+"it": "mount, assemble"
+},
+{
+"ko": "coincidenza\t우연",
+"it": "coincidence"
 }
 ]

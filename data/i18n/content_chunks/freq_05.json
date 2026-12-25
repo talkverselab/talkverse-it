@@ -1,9 +1,5 @@
 [
 {
-"ko": "pulire\t청소하다",
-"it": "clean"
-},
-{
 "ko": "militare\t군인 · 군대의",
 "it": "soldier, military"
 },
@@ -468,10 +464,6 @@
 "it": "difference"
 },
 {
-"ko": "imbecille\t바보 · 멍청이",
-"it": "fool"
-},
-{
 "ko": "figliolo\t아들 · 얘야",
 "it": "son, my boy"
 },
@@ -530,10 +522,6 @@
 {
 "ko": "comando\t명령",
 "it": "command"
-},
-{
-"ko": "idiota\t바보 · 멍청이",
-"it": "idiot"
 },
 {
 "ko": "villaggio\t마을",
@@ -998,5 +986,17 @@
 {
 "ko": "picchiare\t때리다",
 "it": "hit"
+},
+{
+"ko": "zero\t영",
+"it": "zero"
+},
+{
+"ko": "fucile\t총",
+"it": "rifle"
+},
+{
+"ko": "trenta\t서른",
+"it": "thirty"
 }
 ]
