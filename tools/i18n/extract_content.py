@@ -8,6 +8,7 @@
 · 항목 = {"ko": 한국어, "it": 같은 칸의 이탈리아어(있으면 — 번역할 때 뜻을 잡는 데 쓴다)}.
 · 번역 원고 data/i18n/content_tr/<코드>/<묶음>.json {한국어: 번역} → tools/i18n/pack_content.py 가 서버 묶음으로.
 """
+import csv
 import glob
 import json
 import re
@@ -19,7 +20,7 @@ HAN = re.compile('[가-힣]')
 LAT = re.compile('[a-zA-Zà-ùÀ-Ù]')
 SKIP = {'rd', 'rd_f', 'lemmas', 'lemmas_f', 'id', 'it', 'it_f', 'goal', 'purpose', 'domain'}  # goal·purpose·domain 은 화면에 안 나오는 제작 메모
 CTX = ('it', 'tl', 'tx', 'word', 'text', 'answer', 'q')
-AREAS = ['sentences', 'grammar', 'vocab', 'dialogues']
+AREAS = ['sentences', 'grammar', 'vocab', 'dialogues', 'freq']  # freq = 단어장 뜻(열쇠 「낱말<탭>한국어 뜻」, 앱의 UiLang.trWord)
 N = 250
 
 
@@ -55,6 +56,9 @@ def main():
             if Path(p).name == '_meta.json':
                 continue
             walk(json.loads(Path(p).read_text(encoding='utf-8')), out)
+        if a == 'freq':
+            with (DATA / 'freq/lang_it_top.csv').open(encoding='utf-8') as f:
+                out = [(f"{r['word']}\t{r['ko']}", r['en']) for r in csv.DictReader(f)]
         rows = []
         for ko, it in out:
             if ko in seen:

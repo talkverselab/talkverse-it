@@ -2,12 +2,18 @@ import '../services/script_sync.dart';
 import 'dart:convert';
 import 'dart:math';
 
+import 'package:drift/drift.dart' show ComparableExpr, OrderingTerm;
 import 'package:flutter/material.dart';
 
+import '../core/cliff.dart';
 import '../core/theme.dart';
+import '../embed.dart' show appDb;
+import '../services/art_service.dart';
+import '../services/content_sync.dart' show artProvider;
 import '../services/ko_reading.dart';
 import '../services/memorized_store.dart';
 import '../services/tts_service.dart';
+import '../services/word_gloss.dart';
 import '../core/platform.dart';
 import '../core/l10n.dart';
 
@@ -21,10 +27,12 @@ class _Word {
 }
 
 /// 단어 플래시카드 — 한국어·그림을 보고 대상어를 떠올린다.
+/// 주제별 단어가 비어 있으면 단어장(DB `words`, 2,000위까지)을 구간 L0~L3 으로 나눠 쓴다(12-26). [only] 가 있으면 그 낱말만(한 단원).
 /// "외웠어요"는 단어 메뉴의 외운 단어 체크(MemorizedStore)와 같은 기록을 쓴다.
 class WordFlashcardScreen extends StatefulWidget {
   final String asset;
-  const WordFlashcardScreen({super.key, this.asset = 'assets/data/vocab/travel_words.json'});
+  final Set<String>? only;
+  const WordFlashcardScreen({super.key, this.asset = 'assets/data/vocab/travel_words.json', this.only});
 
   @override
   State<WordFlashcardScreen> createState() => _WordFlashcardScreenState();
@@ -48,6 +56,31 @@ class _WordFlashcardScreenState extends State<WordFlashcardScreen> {
 
   Future<void> _load() async {
     await MemorizedStore.load();
+    if (widget.only == null) await _loadTopics();
+    if (_all.isEmpty) await _loadFreq();
+    if (widget.only != null && _all.every((w) => MemorizedStore.contains(w.tx))) _hideMemorized = false; // 다 외운 단원은 복습으로
+    _rebuild();
+    if (mounted) setState(() => _loading = false);
+  }
+
+  Future<void> _loadFreq() async {
+    try {
+      await WordGloss.load();
+      final rows = await (appDb.select(appDb.words)
+            ..where((w) => w.rank.isBetweenValues(1, 2 * kWordCap))
+            ..orderBy([(w) => OrderingTerm.asc(w.rank)]))
+          .get();
+      for (final r in rows) {
+        final region = regionOfRank(r.rank);
+        if (widget.only == null ? region == null : !widget.only!.contains(r.word)) continue;
+        final label = region == null ? '' : cliffLabel(region);
+        if (label.isNotEmpty && !_themes.contains(label)) _themes.add(label);
+        _all.add(_Word(WordGloss.of(r.word, r.meaningKo), r.word, '', '', label));
+      }
+    } catch (_) {}
+  }
+
+  Future<void> _loadTopics() async {
     try {
       final d = json.decode(await ScriptSync.instance.loadAsset(widget.asset)) as Map<String, dynamic>;
       for (final t in (d['themes'] as List? ?? const []).whereType<Map>()) {
@@ -62,8 +95,6 @@ class _WordFlashcardScreenState extends State<WordFlashcardScreen> {
         }
       }
     } catch (_) {}
-    _rebuild();
-    if (mounted) setState(() => _loading = false);
   }
 
   void _rebuild() {
@@ -111,7 +142,7 @@ class _WordFlashcardScreenState extends State<WordFlashcardScreen> {
                   child: Text(tr('아직 단어가 없습니다.'), style: TextStyle(color: AppColors.tintaLight)))
               : Column(
                   children: [
-                    SizedBox(
+                    if (_themes.length > 1) SizedBox(
                       height: 46,
                       child: ListView(
                         scrollDirection: Axis.horizontal,
@@ -176,7 +207,18 @@ class _WordFlashcardScreenState extends State<WordFlashcardScreen> {
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    if (w.ic.isNotEmpty) Text(w.ic, style: const TextStyle(fontSize: 64)),
+                    if (w.ic.isNotEmpty)
+                      Text(w.ic, style: const TextStyle(fontSize: 64))
+                    else
+                      Flexible(
+                        child: FutureBuilder<String?>(
+                          key: ValueKey('card-art-${w.tx}'),
+                          future: ArtService.instance.urlFor(w.tx),
+                          builder: (context, s) => s.data == null
+                              ? const SizedBox.shrink()
+                              : Image(image: artProvider(s.data!), width: 190, height: 190, fit: BoxFit.contain, errorBuilder: (_, _, _) => const SizedBox.shrink()),
+                        ),
+                      ),
                     const SizedBox(height: 12),
                     Text(w.ko,
                         textAlign: TextAlign.center,

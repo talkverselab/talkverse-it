@@ -1,1 +1,2241 @@
-rank,word,pos,gender,ko,freq,cum_pct,region,cefr
+rank,word,pos,gender,ko,freq,cum_pct,region,cefr,en
+1,il,det,,그(남성 정관사),,,R1,,the
+2,essere,verb,,~이다,,,R1,,be
+3,di,prep,,~의(소유·소속),,,R1,,of
+4,non,adv,,~아니다(부정),,,R1,,not
+5,uno,num,,하나 · 어떤(부정관사),,,R1,,"one, a"
+6,che,conj,,~라는 것 · 무엇,,,R1,,"that, what"
+7,a,prep,,~에 · ~로,,,R1,,"at, to"
+8,avere,verb,,가지다,,,R1,,have
+9,e,conj,,그리고,,,R1,,and
+10,fare,verb,,하다,,,R1,,do
+11,in,prep,,~안에,,,R1,,in
+12,mi,pron,,나를 · 나에게,,,R1,,me
+13,per,prep,,~을 위해,,,R1,,for
+14,ma,conj,,그러나,,,R1,,but
+15,ci,pron,,우리를 · 우리에게 · 거기에,,,R1,,"us, there"
+16,andare,verb,,가다,,,R1,,go
+17,da,prep,,~로부터,,,R1,,from
+18,dire,verb,,말하다(~라고),,,R1,,say
+19,io,pron,,나,,,R1,,I
+20,questo,pron,,이것 · 이,,,R1,,this
+21,no,interj,,아니요,,,R1,,no
+22,ti,pron,,너에게,,,R1,,you
+23,volere,verb,,원하다,,,R1,,want
+24,si,pron,,자기 자신(재귀) · 사람들은,,,R1,,oneself
+25,con,prep,,~와 함께,,,R1,,with
+26,mio,det,,나의,,,R1,,my
+27,come,adv,,~처럼 · 어떻게,,,R1,,"like, how"
+28,cosa,noun,,것 · 무엇,,,R1,,thing
+29,tutto,pron,,모든 것 · 모두,,,R1,,"all, everything"
+30,sapere,verb,,알다(사실 · 방법),,,R1,,"know (a fact), know how"
+31,stare,verb,,있다 · 지내다,,,R1,,"stay, be"
+32,dovere,verb,,해야 하다,,,R1,,must
+33,se,conj,,만약 ~라면,,,R1,,if
+34,potere,verb,,~할 수 있다,,,R1,,can
+35,sì,interj,,네,,,R1,,yes
+36,quello,pron,,저것 · 저,,,R1,,that
+37,vedere,verb,,보다(눈에 보이다),,,R1,,see
+38,tu,pron,,너,,,R1,,you
+39,perché,adv,,왜 · ~때문에,,,R1,,"why, because"
+40,me,pron,,나(강조할 때),,,R1,,me
+41,bene,adv,,잘,,,R1,,well
+42,più,adv,,더,,,R1,,more
+43,venire,verb,,오다,,,R1,,come
+44,qui,adv,,여기,,,R1,,here
+45,lei,pron,,그녀,,,R1,,she
+46,te,pron,,너(강조할 때),,,R1,,you
+47,tuo,det,,너의,,,R1,,your
+48,suo,det,,그의 · 그녀의,,,R1,,"his, her"
+49,anche,adv,,또한,,,R1,,also
+50,così,adv,,그렇게,,,R1,,so
+51,solo,adv,,오직,,,R1,,only
+52,su,prep,,~위에,,,R1,,on
+53,chi,pron,,누구,,,R1,,who
+54,signore,noun,,아저씨 · ~씨(남자),,,R1,,"sir, Mr."
+55,lo,pron,,그것을 · 그를,,,R1,,"it, him"
+56,dove,adv,,어디,,,R1,,where
+57,quando,adv,,언제,,,R1,,when
+58,dare,verb,,주다,,,R1,,give
+59,niente,pron,,아무것도,,,R1,,nothing
+60,grazie,interj,,감사합니다,,,R1,,thanks
+61,bello,adj,,아름다운,,,R1,,beautiful
+62,allora,adv,,그러면,,,R2,,then
+63,ora,adv,,지금,,,R2,,now
+64,capire,verb,,이해하다,,,R2,,understand
+65,parlare,verb,,말하다(이야기하다),,,R2,,"speak, talk"
+66,sentire,verb,,듣다 · 느끼다,,,R2,,"hear, feel"
+67,pensare,verb,,생각하다,,,R2,,think
+68,molto,adv,,매우 · 많이,,,R2,,"very, much"
+69,lui,pron,,그,,,R2,,he
+70,prendere,verb,,잡다 · 가져가다 · 타다,,,R2,,take
+71,mai,adv,,결코 · 한 번도,,,R2,,"never, ever"
+72,noi,pron,,우리,,,R2,,we
+73,casa,noun,,집,,,R2,,house
+74,piacere,noun,,기쁨 · 만나서 반가워요,,,R2,,pleasure
+75,sempre,adv,,항상,,,R2,,always
+76,guardare,verb,,보다(바라보다),,,R2,,"look at, watch"
+77,due,num,,둘,,,R2,,two
+78,poi,adv,,그 다음에,,,R2,,then
+79,o,conj,,또는,,,R2,,or
+80,eh,interj,,응? · 그렇지,,,R2,,eh
+81,lasciare,verb,,두고 가다 · 놓아두다,,,R2,,"leave, let"
+82,scusare,verb,,용서하다 · 실례합니다(scusi),,,R2,,excuse
+83,portare,verb,,가져가다 · 데려가다,,,R2,,"bring, carry"
+84,vi,pron,,너희를 · 너희에게,,,R2,,you (plural)
+85,ciao,interj,,안녕(만날 때 · 헤어질 때),,,R2,,"hi, bye"
+86,voi,pron,,너희,,,R2,,you
+87,mettere,verb,,놓다,,,R2,,put
+88,ah,interj,,아,,,R2,,ah
+89,altro,adj,,다른,,,R2,,other
+90,prima,adv,,먼저,,,R2,,before
+91,tanto,adv,,그렇게 많이,,,R2,,so much
+92,trovare,verb,,찾아내다,,,R3,,find
+93,certo,adj,,확실한 · 물론,,,R3,,"certain, of course"
+94,figlio,noun,,아들,,,R3,,son
+95,vero,adj,,진짜의 · 사실인,,,R3,,true
+96,ragazzo,noun,,소년 · 남자아이,,,R3,,boy
+97,ancora,adv,,아직 · 또,,,R3,,"still, again"
+98,adesso,adv,,지금,,,R3,,now
+99,via,noun,,길 · 저리(가 버려),,,R3,,"street, away"
+100,nostro,det,,우리의,,,R3,,our
+101,po',adv,,조금(un po'),,,R3,,a bit
+102,credere,verb,,믿다 · ~라고 생각하다,,,R3,,believe
+103,qua,adv,,여기,,,R3,,here
+104,volta,noun,,번(횟수),,,R3,,"time (once, twice)"
+105,ecco,adv,,여기 있다,,,R3,,here is
+106,quanto,adv,,얼마나,,,R3,,how much
+107,aspettare,verb,,기다리다,,,R3,,wait
+108,giorno,noun,,날,,,R3,,day
+109,padre,noun,,아버지,,,R3,,father
+110,chiamare,verb,,부르다,,,R3,,call
+111,tornare,verb,,돌아오다,,,R3,,return
+112,anno,noun,,해(년),,,R3,,year
+113,uomo,noun,,남자,,,R3,,man
+114,nessuno,pron,,아무도,,,R3,,nobody
+115,oh,interj,,오,,,R3,,oh
+116,li,pron,,그들을 · 거기,,,R3,,them
+117,già,adv,,이미,,,R3,,already
+118,morire,verb,,죽다,,,R3,,die
+119,arrivare,verb,,도착하다,,,R3,,arrive
+120,conoscere,verb,,알다(사람 · 장소),,,R3,,"know (a person, a place)"
+121,donna,noun,,여자,,,R3,,woman
+122,tempo,noun,,시간 · 날씨,,,R3,,"time, weather"
+123,male,adv,,나쁘게 · 아픔,,,R3,,badly
+124,vita,noun,,삶,,,R3,,life
+125,amico,noun,,친구,,,R3,,friend
+126,proprio,adv,,바로 · 정말로,,,R3,,"really, just"
+127,però,conj,,그러나,,,R3,,however
+128,chiedere,verb,,묻다 · 부탁하다,,,R3,,ask
+129,qualcosa,pron,,무언가,,,R3,,something
+130,pregare,verb,,기도하다 · 부탁하다,,,R3,,"pray, beg"
+131,bravo,adj,,잘하는 · 훌륭한,,,R3,,"good, skilled"
+132,ce,pron,,우리에게(ci 의 바뀐 꼴) · 거기에,,,R3,,"us, there"
+133,mamma,noun,,엄마,,,R3,,mother
+134,loro,pron,,그들,,,R3,,they
+135,forse,adv,,아마,,,R3,,maybe
+136,vostro,det,,너희의,,,R3,,your
+137,buono,adj,,좋은 · 맛있는,,,R3,,good
+138,dopo,prep,,~후에,,,R3,,after
+139,cercare,verb,,찾아보다,,,R3,,look for
+140,grande,adj,,큰,,,R3,,big
+141,senza,prep,,~없이,,,R3,,without
+143,finire,verb,,끝내다,,,R3,,finish
+144,meglio,adv,,더 낫게,,,R3,,better
+145,sembrare,verb,,~처럼 보이다,,,R3,,seem
+146,bastare,verb,,충분하다,,,R3,,suffice
+147,bambino,noun,,아이,,,R3,,child
+148,mano,noun,,손,,,R3,,hand
+149,posto,noun,,자리,,,R3,,place
+150,parte,noun,,부분,,,R3,,part
+151,musica,noun,,음악,,,R3,,music
+152,perdere,verb,,잃다,,,R3,,lose
+153,troppo,adv,,너무,,,R3,,too much
+154,fuori,adv,,밖에,,,R3,,outside
+155,subito,adv,,즉시,,,R3,,immediately
+156,lavoro,noun,,일 · 직장,,,R3,,"work, job"
+157,tenere,verb,,잡고 있다,,,R3,,hold
+158,pure,adv,,~도 · 역시,,,R3,,also
+159,pronto,adj,,준비된,,,R3,,ready
+160,papà,noun,,아빠,,,R3,,dad
+161,stesso,adj,,같은,,,R3,,same
+162,momento,noun,,순간,,,R3,,moment
+163,buongiorno,interj,,안녕하세요(아침 · 낮),,,R3,,good morning
+164,quale,pron,,어느,,,R3,,which
+165,tre,num,,셋,,,R3,,three
+166,soldo,noun,,돈,,,R3,,money
+167,oggi,adv,,오늘,,,R3,,today
+168,mangiare,verb,,먹다,,,R3,,eat
+169,madre,noun,,어머니,,,R3,,mother
+170,tra,prep,,~사이에 · ~뒤에(시간),,,R3,,"between, in (time)"
+171,lì,adv,,저기,,,R3,,there
+172,moglie,noun,,아내,,,R3,,wife
+173,bere,verb,,마시다,,,R3,,drink
+174,domani,adv,,내일,,,R3,,tomorrow
+175,nuovo,adj,,새로운,,,R3,,new
+176,dio,noun,,신,,,R3,,god
+177,amore,noun,,사랑,,,R3,,love
+178,insieme,adv,,함께,,,R3,,together
+179,paura,noun,,두려움,,,R3,,fear
+180,qualcuno,pron,,누군가,,,R3,,someone
+181,caro,adj,,사랑하는 · 비싼,,,R3,,"dear, expensive"
+182,persona,noun,,사람,,,R3,,person
+183,succedere,verb,,일어나다,,,R3,,happen
+184,provare,verb,,해 보다 · 느끼다,,,R3,,"try, feel"
+185,poco,adv,,조금 · 적게,,,R3,,little
+186,passare,verb,,지나가다 · 보내다(시간),,,R3,,"pass, spend (time)"
+187,leggere,verb,,읽다,,,R3,,read
+188,ogni,det,,모든,,,R3,,every
+189,entrare,verb,,들어가다,,,R3,,enter
+190,bisogno,noun,,필요,,,R3,,need
+191,successo,noun,,성공,,,R3,,success
+192,là,adv,,저기,,,R3,,there
+193,qualche,det,,몇몇의 · 어떤,,,R3,,some
+194,dottore,noun,,의사 · 선생님(호칭),,,R3,,doctor
+195,invece,adv,,~대신에 · 반면에,,,R3,,instead
+196,dormire,verb,,자다,,,R3,,sleep
+197,servire,verb,,필요하다 · 시중들다,,,R3,,"be needed, serve"
+198,sicuro,adj,,확실한,,,R3,,sure
+199,davvero,adv,,정말,,,R3,,really
+200,notte,noun,,밤,,,R3,,night
+201,forza,noun,,힘 · 힘내!,,,R3,,"strength, come on!"
+202,ricordare,verb,,기억하다,,,R3,,remember
+203,dentro,adv,,안에,,,R3,,inside
+204,avanti,adv,,앞으로 · 들어오세요,,,R3,,"forward, come in"
+205,nome,noun,,이름,,,R3,,name
+206,testa,noun,,머리,,,R3,,head
+207,presto,adv,,일찍 · 곧,,,R3,,"early, soon"
+208,ridere,verb,,웃다,,,R3,,laugh
+209,ehi,interj,,이봐,,,R3,,hey
+210,secondo,prep,,~에 따르면 · 두 번째,,,R3,,"according to, second"
+211,pagare,verb,,지불하다,,,R3,,pay
+212,favore,noun,,호의,,,R4,,favor
+213,riuscire,verb,,해내다 · 성공하다,,,R4,,"manage, succeed"
+214,gente,noun,,사람들,,,R4,,people
+215,lavorare,verb,,일하다,,,R4,,work
+216,scrivere,verb,,쓰다(글을),,,R4,,write
+217,beh,interj,,뭐 · 글쎄,,,R4,,well
+218,ragione,noun,,이유 · 옳음,,,R4,,"reason, right"
+219,dispiacere,verb,,유감이다 · 미안하다,,,R4,,be sorry
+220,piccolo,adj,,작은,,,R4,,small
+221,uccidere,verb,,죽이다,,,R4,,kill
+222,voce,noun,,목소리,,,R4,,voice
+223,uscire,verb,,나가다,,,R4,,go out
+224,parola,noun,,단어,,,R4,,word
+225,amare,verb,,사랑하다,,,R4,,love
+226,sotto,prep,,~아래에,,,R4,,under
+227,cui,pron,,~하는 그 사람 · 그것(관계대명사),,,R4,,"whom, which"
+228,diventare,verb,,되다,,,R4,,become
+229,morto,adj,,죽은,,,R4,,dead
+230,permettere,verb,,허락하다,,,R4,,allow
+231,aiutare,verb,,돕다,,,R4,,help
+232,fratello,noun,,남자 형제(오빠 · 형 · 남동생),,,R4,,brother
+233,marito,noun,,남편,,,R4,,husband
+234,mondo,noun,,세계,,,R4,,world
+235,neanche,adv,,~조차 않다,,,R4,,not even
+236,aprire,verb,,열다,,,R4,,open
+237,problema,noun,,문제,,,R4,,problem
+238,famiglia,noun,,가족,,,R4,,family
+239,chiudere,verb,,닫다,,,R4,,close
+240,quindi,conj,,그러므로,,,R4,,therefore
+241,macchina,noun,,자동차,,,R4,,car
+242,giusto,adj,,옳은 · 맞는,,,R4,,"right, correct"
+243,piano,noun,,천천히 · 계획 · 층,,,R4,,"slowly, plan, floor"
+244,mezzo,noun,,절반 · 반의,,,R4,,half
+245,modo,noun,,방법,,,R4,,way
+246,fermare,verb,,멈추다,,,R4,,stop
+247,storia,noun,,이야기 · 역사,,,R4,,"story, history"
+248,fino,prep,,~까지,,,R4,,until
+249,restare,verb,,머물다,,,R4,,stay
+250,vecchio,adj,,늙은 · 오래된,,,R4,,old
+251,cambiare,verb,,바꾸다,,,R4,,change
+252,rimanere,verb,,남다,,,R4,,stay
+253,signorino,noun,,도련님(옛말),,,R4,,young master (dated)
+254,vivere,verb,,살다(삶),,,R4,,live
+255,mese,noun,,달(한 달),,,R4,,month
+256,meno,adv,,덜 · 더 적게,,,R4,,less
+257,occhio,noun,,눈(얼굴),,,R4,,eye
+258,sera,noun,,저녁,,,R4,,evening
+259,primo,adj,,첫 번째의,,,R4,,first
+260,mandare,verb,,보내다,,,R4,,send
+261,vivo,adj,,살아 있는,,,R4,,alive
+262,Roma,noun,,로마,,,R4,,Rome
+263,tranquillo,adj,,조용한 · 차분한,,,R4,,calm
+264,caso,noun,,경우,,,R4,,case
+265,sbagliare,verb,,실수하다,,,R4,,mistake
+266,bisognare,verb,,~해야 하다,,,R4,,need
+267,zio,noun,,삼촌,,,R4,,uncle
+268,piangere,verb,,울다,,,R4,,cry
+269,aiuto,noun,,도움,,,R4,,help
+270,ammazzare,verb,,죽이다,,,R4,,kill
+271,comunque,adv,,어쨌든,,,R4,,anyway
+272,stasera,adv,,오늘 저녁,,,R4,,"this evening, tonight"
+273,partire,verb,,출발하다 · 떠나다,,,R4,,"leave, depart"
+274,fermo,adj,,멈춘 · 가만히 있는,,,R4,,still
+275,telefono,noun,,전화,,,R4,,telephone
+276,arrivederci,interj,,안녕히 가세요 · 또 봐요,,,R4,,goodbye
+277,vicino,adj,,가까운,,,R4,,near
+278,don,noun,,돈(신부 · 남자 존칭),,,R4,,Don (title)
+279,ok,interj,,좋아,,,R4,,okay
+280,preoccupare,verb,,걱정시키다,,,R4,,worry
+281,cuore,noun,,심장,,,R4,,heart
+282,nulla,pron,,아무것도,,,R4,,nothing
+283,felice,adj,,행복한,,,R4,,happy
+284,sperare,verb,,바라다,,,R4,,hope
+285,sposare,verb,,결혼하다,,,R4,,marry
+286,giù,adv,,아래로,,,R4,,down
+287,fine,noun,,끝,,,R4,,end
+288,continuare,verb,,계속하다,,,R4,,continue
+289,verso,prep,,~쪽으로,,,R4,,toward
+290,parere,noun,,의견 · ~처럼 보이다,,,R4,,"opinion, seem"
+291,colpa,noun,,잘못,,,R4,,fault
+292,strada,noun,,길 · 도로,,,R4,,road
+293,cominciare,verb,,시작하다,,,R4,,begin
+294,appena,adv,,막,,,R4,,just
+295,giro,noun,,한 바퀴,,,R4,,tour
+296,chiaro,adj,,분명한 · 밝은,,,R4,,"clear, light"
+297,decidere,verb,,결정하다,,,R4,,decide
+298,magari,adv,,아마도 · 그랬으면,,,R4,,"maybe, I wish"
+299,conto,noun,,계산서 · 계좌,,,R4,,"bill, account"
+300,importante,adj,,중요한,,,R4,,important
+301,tardi,adv,,늦게,,,R4,,late
+302,colore,noun,,색,,,R4,,color
+303,almeno,adv,,적어도,,,R4,,at least
+304,rispondere,verb,,대답하다,,,R4,,answer
+305,buonasera,interj,,안녕하세요(저녁),,,R4,,good evening
+306,terra,noun,,땅,,,R4,,earth
+307,attento,adj,,조심하는,,,R4,,careful
+308,fortuna,noun,,행운,,,R4,,luck
+309,forte,adj,,강한 · 세게,,,R4,,strong
+310,piede,noun,,발,,,R4,,foot
+311,verità,noun,,진실,,,R4,,truth
+312,veramente,adv,,정말로,,,R4,,really
+313,quattro,num,,넷,,,R4,,four
+314,polizia,noun,,경찰,,,R4,,police
+315,mancare,verb,,부족하다,,,R4,,lack
+316,gli,det,,그에게 · 그(남성 복수 관사),,,R4,,"to him, the"
+317,ascoltare,verb,,듣다,,,R4,,listen
+318,scappare,verb,,도망치다,,,R4,,escape
+319,mare,noun,,바다,,,R4,,sea
+320,professore,noun,,교수,,,R4,,professor
+321,giovane,adj,,젊은,,,R4,,young
+322,povero,adj,,가난한 · 불쌍한,,,R4,,poor
+323,quasi,adv,,거의,,,R4,,almost
+324,brutto,adj,,못생긴,,,R4,,ugly
+325,contento,adj,,만족한,,,R4,,happy
+326,inglese,adj,,영국의 · 영어,,,R4,,English
+327,paese,noun,,나라 · 마을,,,R4,,"country, village"
+328,roba,noun,,물건 · 것들,,,R4,,stuff
+329,strano,adj,,이상한,,,R4,,strange
+330,salvo,prep,,~을 제외하고,,,R4,,except
+331,nonno,noun,,할아버지,,,R4,,grandfather
+332,possibile,adj,,가능한,,,R4,,possible
+333,pazzo,adj,,미친,,,R4,,crazy
+334,smettere,verb,,그만두다,,,R4,,stop
+335,ciò,pron,,그것,,,R4,,that
+336,punto,noun,,점,,,R4,,point
+338,re,noun,,왕,,,R4,,king
+339,nemmeno,adv,,~조차 않다,,,R4,,not even
+340,passo,noun,,걸음,,,R4,,step
+341,guerra,noun,,전쟁,,,R4,,war
+342,toccare,verb,,만지다,,,R4,,touch
+343,giocare,verb,,놀다,,,R4,,play
+344,domanda,noun,,질문,,,R4,,question
+345,cane,noun,,개,,,R4,,dog
+346,sorella,noun,,여자 형제(언니 · 누나 · 여동생),,,R4,,sister
+347,dimenticare,verb,,잊다,,,R4,,forget
+349,sedere,verb,,앉다,,,R4,,sit
+350,cantare,verb,,노래하다,,,R4,,sing
+351,contro,prep,,~에 반대하여,,,R4,,against
+352,muovere,verb,,움직이다,,,R4,,move
+353,città,noun,,도시,,,R4,,city
+354,ieri,adv,,어제,,,R4,,yesterday
+355,idea,noun,,생각,,,R4,,idea
+357,capitare,verb,,우연히 일어나다,,,R4,,happen
+358,libero,adj,,자유로운,,,R4,,free
+359,scherzare,verb,,농담하다,,,R4,,joke
+360,lira,noun,,리라(옛 화폐),,,R4,,lira
+361,numero,noun,,숫자,,,R4,,number
+362,ricordo,noun,,기억,,,R4,,memory
+363,scuola,noun,,학교,,,R4,,school
+364,capo,noun,,우두머리 · 상사,,,R4,,boss
+365,cinque,num,,다섯,,,R4,,five
+366,davanti,prep,,앞에,,,R4,,in front
+367,colpo,noun,,타격,,,R4,,blow
+368,tipo,noun,,종류,,,R4,,type
+369,vestire,verb,,옷을 입히다 · 입다,,,R4,,dress
+370,settimana,noun,,주(주간),,,R4,,week
+371,fra,prep,,~사이에 · ~뒤에(시간),,,R4,,"between, in (time)"
+372,vincere,verb,,이기다,,,R4,,win
+373,resto,noun,,나머지,,,R4,,rest
+375,dietro,prep,,뒤에,,,R4,,behind
+376,pieno,adj,,가득 찬,,,R4,,full
+377,zitto,adj,,조용한,,,R4,,quiet
+378,milione,num,,백만,,,R4,,million
+379,santo,noun,,성인 · 거룩한,,,R4,,"saint, holy"
+380,mica,adv,,전혀(부정 강조),,,R4,,at all
+381,correre,verb,,달리다,,,R4,,run
+382,italiano,adj,,이탈리아의 · 이탈리아어,,,R4,,Italian
+383,migliore,adj,,더 좋은 · 가장 좋은(il ~),,,R4,,"better, best"
+384,caffè,noun,,커피,,,R4,,coffee
+385,né,conj,,~도 아니다,,,R4,,nor
+386,nascere,verb,,태어나다,,,R4,,be born
+387,lungo,adj,,긴,,,R4,,long
+388,mentre,conj,,~하는 동안 · 반면에,,,R4,,while
+389,rumore,noun,,소음,,,R4,,noise
+390,pezzo,noun,,조각,,,R4,,piece
+391,comprare,verb,,사다,,,R4,,buy
+392,cioè,adv,,즉,,,R4,,that is
+393,importare,verb,,중요하다 · 상관있다,,,R4,,matter
+394,trattare,verb,,다루다,,,R4,,treat
+395,minuto,noun,,분,,,R4,,minute
+396,rompere,verb,,부수다,,,R4,,break
+397,lontano,adj,,먼,,,R4,,far
+398,suonare,verb,,연주하다 · 울리다,,,R4,,"play (music), ring"
+399,senso,noun,,의미,,,R4,,sense
+400,alto,adj,,높은 · 키가 큰,,,R4,,"tall, high"
+401,spiegare,verb,,설명하다,,,R4,,explain
+402,porto,noun,,항구,,,R4,,port
+403,camera,noun,,방(침실 · 객실),,,R4,,"room, bedroom"
+404,fregare,verb,,속이다 · 훔치다(속어),,,R4,,"cheat, steal (slang)"
+405,buonanotte,interj,,안녕히 주무세요,,,R4,,good night
+406,ormai,adv,,이제는,,,R4,,by now
+407,commissario,noun,,경찰 수사 책임자 · 경감,,,R4,,police commissioner
+408,cavallo,noun,,말,,,R4,,horse
+409,anzi,adv,,오히려,,,R4,,on the contrary
+410,scendere,verb,,내려가다,,,R4,,go down
+411,coraggio,noun,,용기,,,R4,,courage
+412,film,noun,,영화,,,R4,,movie
+413,sposo,noun,,신랑 · 배우자,,,R4,,groom
+414,buttare,verb,,던지다,,,R4,,throw
+415,ve,pron,,너희에게(vi 의 바뀐 꼴),,,R4,,you (plural)
+416,gioco,noun,,놀이,,,R4,,game
+417,sangue,noun,,피,,,R4,,blood
+418,televisione,noun,,텔레비전,,,R4,,television
+419,tesoro,noun,,보물 · 자기야,,,R4,,"treasure, darling"
+420,insomma,adv,,요컨대,,,R4,,in short
+421,stanza,noun,,방(일반),,,R4,,room
+422,prossimo,adj,,다음의,,,R4,,next
+423,significare,verb,,의미하다,,,R4,,mean
+424,difficile,adj,,어려운,,,R4,,difficult
+425,scoprire,verb,,발견하다,,,R4,,discover
+426,matto,adj,,미친,,,R4,,crazy
+427,passato,noun,,과거 · 지난,,,R4,,past
+428,bianco,adj,,흰,,,R4,,white
+429,attimo,noun,,순간,,,R4,,moment
+430,viaggio,noun,,여행,,,R4,,trip
+431,legge,noun,,법,,,R4,,law
+432,usare,verb,,사용하다,,,R4,,use
+433,tirare,verb,,당기다,,,R4,,pull
+434,diverso,adj,,다른,,,R4,,different
+435,arrivo,noun,,도착,,,R4,,arrival
+436,libro,noun,,책,,,R4,,book
+437,lettera,noun,,편지,,,R4,,letter
+438,festa,noun,,파티,,,R4,,party
+439,luce,noun,,빛,,,R4,,light
+440,preparare,verb,,준비하다,,,R4,,prepare
+442,rendere,verb,,~하게 만들다 · 돌려주다,,,R4,,"make, give back"
+443,principe,noun,,왕자,,,R4,,prince
+444,voglia,noun,,~하고 싶은 마음,,,R4,,desire
+445,affare,noun,,거래 · 일,,,R4,,"deal, business"
+446,bagno,noun,,욕실,,,R4,,bathroom
+447,preferire,verb,,선호하다,,,R4,,prefer
+448,gridare,verb,,소리치다,,,R4,,shout
+449,facile,adj,,쉬운,,,R4,,easy
+450,dieci,num,,열(10),,,R4,,ten
+451,alzare,verb,,올리다,,,R4,,raise
+452,raccontare,verb,,이야기하다,,,R4,,tell
+453,svegliare,verb,,깨우다,,,R4,,wake up
+454,sparare,verb,,쏘다,,,R4,,shoot
+455,nero,adj,,검은,,,R4,,black
+456,indietro,adv,,뒤로,,,R4,,back
+459,girare,verb,,돌다 · 돌아다니다,,,R4,,"turn, go around"
+460,sogno,noun,,꿈,,,R4,,dream
+462,notizia,noun,,소식,,,R4,,news
+463,oddio,interj,,세상에(감탄),,,R4,,oh my god
+464,silenzio,noun,,침묵,,,R4,,silence
+465,serio,adj,,진지한,,,R4,,serious
+466,chiave,noun,,열쇠,,,R4,,key
+467,matrimonio,noun,,결혼,,,R4,,marriage
+468,seguire,verb,,따르다,,,R4,,follow
+469,finalmente,adv,,마침내,,,R4,,finally
+470,ordine,noun,,순서 · 명령 · 주문,,,R4,,order
+471,freddo,adj,,추운 · 차가운,,,R4,,cold
+472,fame,noun,,배고픔,,,R4,,hunger
+473,avvocato,noun,,변호사,,,R4,,lawyer
+474,camminare,verb,,걷다,,,R4,,walk
+475,foto,noun,,사진,,,R4,,photo
+477,francese,adj,,프랑스의 · 프랑스어,,,R4,,French
+478,soltanto,adv,,단지,,,R4,,only
+479,fuoco,noun,,불,,,R4,,fire
+480,accettare,verb,,받아들이다,,,R4,,accept
+481,perfetto,adj,,완벽한,,,R4,,perfect
+482,rubare,verb,,훔치다,,,R4,,steal
+483,fondo,noun,,바닥,,,R4,,bottom
+484,cadere,verb,,떨어지다,,,R4,,fall
+485,papa,noun,,교황,,,R4,,pope
+486,mattina,noun,,아침,,,R4,,morning
+487,sopra,prep,,위에,,,R4,,above
+488,ballare,verb,,춤추다,,,R4,,dance
+489,accomodare,verb,,편히 앉다(accomodarsi),,,R4,,make oneself comfortable
+490,abbastanza,adv,,꽤 · 충분히,,,R4,,"quite, enough"
+491,calma,noun,,침착,,,R4,,calm
+492,gentile,adj,,친절한,,,R4,,kind
+494,presidente,noun,,대통령,,,R4,,president
+495,corpo,noun,,몸,,,R4,,body
+496,immaginare,verb,,상상하다,,,R4,,imagine
+497,promettere,verb,,약속하다,,,R4,,promise
+498,figurare,verb,,나타나다 · 천만에요(si figuri),,,R4,,"appear, don't mention it"
+499,peccato,noun,,죄 · 아깝다!,,,R4,,"sin, what a pity"
+501,medico,noun,,의사(직업),,,R4,,"doctor, physician"
+502,cena,noun,,저녁 식사,,,R4,,dinner
+505,sole,noun,,태양,,,R4,,sun
+506,carino,adj,,귀여운,,,R4,,cute
+507,segreto,noun,,비밀,,,R4,,secret
+508,chiesa,noun,,교회,,,R4,,church
+509,tedesco,adj,,독일의 · 독일어,,,R4,,German
+510,incontrare,verb,,만나다,,,R4,,meet
+511,rovinare,verb,,망치다,,,R4,,ruin
+512,scegliere,verb,,고르다,,,R4,,choose
+513,riconoscere,verb,,알아보다,,,R4,,recognize
+514,vendere,verb,,팔다,,,R4,,sell
+515,nascondere,verb,,숨기다,,,R4,,hide
+516,treno,noun,,기차,,,R4,,train
+517,carta,noun,,종이 · 카드,,,R4,,"paper, card"
+518,bocca,noun,,입,,,R4,,mouth
+519,dolore,noun,,통증,,,R4,,pain
+520,telefonare,verb,,전화하다,,,R4,,phone
+521,servizio,noun,,서비스,,,R4,,service
+522,generale,adj,,일반적인 · 장군,,,R4,,general
+523,cellulare,noun,,휴대폰,,,R4,,phone
+524,valere,verb,,가치가 있다,,,R4,,be worth
+525,esistere,verb,,존재하다,,,R4,,exist
+526,euro,noun,,유로,,,R4,,euro
+527,porco,noun,,돼지,,,R4,,pig
+528,salire,verb,,올라가다,,,R4,,go up
+529,interessare,verb,,관심을 끌다,,,R4,,interest
+530,ringraziare,verb,,감사하다,,,R4,,thank
+531,gamba,noun,,다리(몸),,,R4,,leg
+532,caldo,adj,,더운 · 뜨거운,,,R4,,hot
+533,acqua,noun,,물,,,R4,,water
+534,alcuno,det,,어떤 · 몇몇의,,,R4,,"some, any"
+535,regalo,noun,,선물,,,R4,,gift
+536,attenzione,noun,,주의,,,R4,,attention
+537,infatti,adv,,사실 · 정말로,,,R4,,in fact
+538,firmare,verb,,서명하다,,,R4,,sign
+539,padrone,noun,,주인,,,R4,,owner
+540,raccomandare,verb,,추천하다 · 당부하다,,,R4,,"recommend, urge"
+541,san,det,,성(聖) — 성인 이름 앞,,,R4,,Saint (before a name)
+542,pubblico,noun,,대중,,,R4,,public
+543,sorprendere,verb,,놀라게 하다,,,R4,,surprise
+544,accompagnare,verb,,동행하다,,,R4,,accompany
+545,perdonare,verb,,용서하다,,,R4,,forgive
+546,ultimo,adj,,마지막의,,,R4,,last
+547,funzionare,verb,,작동하다,,,R4,,work
+548,salvare,verb,,구하다,,,R4,,save
+549,guardia,noun,,경비원,,,R4,,guard
+550,guidare,verb,,운전하다,,,R4,,drive
+551,maestro,noun,,선생님(초등) · 거장,,,R4,,"teacher, maestro"
+552,massimo,adj,,최대의,,,R4,,maximum
+553,iniziare,verb,,시작하다,,,R4,,start
+554,presentare,verb,,소개하다,,,R4,,introduce
+555,ricevere,verb,,받다,,,R4,,receive
+556,altrimenti,adv,,그렇지 않으면,,,R4,,otherwise
+557,situazione,noun,,상황,,,R4,,situation
+558,palla,noun,,공(작은),,,R4,,ball
+559,vento,noun,,바람,,,R4,,wind
+560,americano,adj,,미국의,,,R4,,American
+561,rosso,adj,,빨간,,,R4,,red
+562,stupido,adj,,멍청한,,,R4,,stupid
+563,soldato,noun,,군인,,,R4,,soldier
+564,vino,noun,,와인,,,R4,,wine
+565,campo,noun,,들판 · 경기장,,,R4,,field
+566,braccio,noun,,팔,,,R4,,arm
+567,giornale,noun,,신문,,,R4,,newspaper
+568,contare,verb,,세다,,,R4,,count
+569,schifo,noun,,역겨움,,,R4,,disgust
+570,offrire,verb,,제공하다,,,R4,,offer
+571,togliere,verb,,빼다,,,R4,,remove
+572,giornata,noun,,하루,,,R4,,day
+573,costare,verb,,비용이 들다,,,R4,,cost
+574,desiderare,verb,,바라다,,,R4,,desire
+575,fiore,noun,,꽃,,,R4,,flower
+576,controllare,verb,,확인하다,,,R4,,check
+577,fretta,noun,,서두름,,,R4,,hurry
+578,addio,noun,,안녕(영영 헤어질 때),,,R4,,farewell
+580,okay,interj,,좋아,,,R4,,okay
+581,inutile,adj,,쓸모없는,,,R4,,useless
+582,ne,pron,,그것에 대해 · 그중에서,,,R4,,"of it, of them"
+583,aspetto,noun,,겉모습 · 측면,,,R4,,"appearance, aspect"
+584,cucinare,verb,,요리하다,,,R4,,cook
+585,Parigi,noun,,파리,,,R4,,Paris
+586,semplice,adj,,단순한 · 쉬운,,,R4,,simple
+587,pistola,noun,,권총,,,R4,,pistol
+588,menta,noun,,민트,,,R4,,mint
+589,imparare,verb,,배우다,,,R4,,learn
+590,ladro,noun,,도둑,,,R4,,thief
+591,motivo,noun,,이유,,,R4,,reason
+592,calmo,adj,,침착한,,,R4,,calm
+593,vabbè,interj,,"뭐, 됐어",,,R4,,oh well
+594,direttore,noun,,책임자 · 지배인,,,R4,,"director, manager"
+595,grosso,adj,,큰 · 굵은,,,R4,,"big, thick"
+596,peggio,adv,,더 나쁘게,,,R4,,worse
+597,cattivo,adj,,나쁜,,,R4,,bad
+598,Milano,noun,,밀라노,,,R4,,Milan
+600,normale,adj,,정상적인,,,R4,,normal
+601,partito,noun,,정당,,,R4,,(political) party
+602,grave,adj,,심각한,,,R4,,serious
+603,sacco,noun,,자루,,,R4,,sack
+604,chissà,adv,,글쎄 · 누가 알까,,,R4,,who knows
+605,radio,noun,,라디오,,,R4,,radio
+606,cliente,noun,,고객,,,R4,,customer
+608,crescere,verb,,자라다,,,R4,,grow
+609,terzo,adj,,세 번째의,,,R4,,third
+610,capello,noun,,머리카락,,,R4,,hair
+611,stanotte,adv,,오늘 밤 · 간밤,,,R4,,"tonight, last night"
+612,guaio,noun,,곤경,,,R4,,trouble
+613,cielo,noun,,하늘,,,R4,,sky
+614,canzone,noun,,노래,,,R4,,song
+616,sette,num,,일곱,,,R4,,seven
+618,pericoloso,adj,,위험한,,,R4,,dangerous
+619,bacio,noun,,키스,,,R4,,kiss
+620,occupare,verb,,차지하다,,,R4,,occupy
+621,odiare,verb,,미워하다,,,R4,,hate
+622,ricco,adj,,부유한,,,R4,,rich
+623,finché,conj,,~할 때까지,,,R4,,until
+624,studiare,verb,,공부하다,,,R4,,study
+625,diritto,noun,,권리 · 법,,,R4,,"right, law"
+626,uguale,adj,,같은,,,R4,,equal
+627,soprattutto,adv,,특히,,,R4,,especially
+628,giudice,noun,,판사,,,R4,,judge
+629,rispetto,noun,,존중,,,R4,,respect
+630,dollaro,noun,,달러,,,R4,,dollar
+631,spesso,adv,,자주,,,R4,,often
+632,purtroppo,adv,,불행히도,,,R4,,unfortunately
+633,addosso,adv,,몸에 · 위에,,,R4,,on
+634,danno,verb,,손해 · 피해,,,R4,,damage
+635,mille,num,,천(1000),,,R4,,thousand
+636,squillo,noun,,벨 소리,,,R4,,ring
+637,presente,adj,,현재의 · 참석한,,,R4,,present
+638,compagno,noun,,동료 · 짝,,,R4,,"companion, partner"
+639,fidare,verb,,믿다,,,R4,,trust
+640,innamorare,verb,,사랑에 빠지다,,,R4,,fall in love
+641,stamattina,adv,,오늘 아침,,,R4,,this morning
+642,eccellenza,noun,,각하,,,R4,,excellency
+643,salute,noun,,건강 · 건배!,,,R4,,"health, cheers!"
+644,dolce,adj,,달콤한,,,R4,,sweet
+645,genitore,noun,,부모(한쪽),,,R4,,parent
+647,Italia,noun,,이탈리아,,,R4,,Italy
+648,augurio,noun,,축하 인사 · 소원,,,R4,,"wish, greeting"
+649,impazzire,verb,,미치다,,,R4,,go mad
+650,consigliare,verb,,조언하다,,,R4,,advise
+651,banca,noun,,은행,,,R4,,bank
+652,politico,adj,,정치의 · 정치인,,,R4,,political
+653,sbrigare,verb,,서두르다,,,R4,,hurry
+654,esempio,noun,,예,,,R4,,example
+655,denaro,noun,,돈,,,R4,,money
+656,popolo,noun,,국민 · 민중,,,R4,,people
+657,dunque,conj,,그러므로,,,R4,,therefore
+658,biglietto,noun,,표,,,R4,,ticket
+659,intendere,verb,,의도하다 · 뜻하다,,,R4,,"intend, mean"
+660,qualsiasi,det,,어떤 ~든,,,R4,,any
+661,meraviglioso,adj,,멋진,,,R4,,wonderful
+662,studio,noun,,공부 · 서재,,,R5,,study
+664,esatto,adj,,정확한,,,R5,,exact
+665,questione,noun,,문제,,,R5,,issue
+666,complimento,noun,,칭찬,,,R5,,compliment
+667,conte,noun,,백작,,,R5,,count (nobleman)
+668,diavolo,noun,,악마,,,R5,,devil
+669,pensiero,noun,,생각,,,R5,,thought
+670,finestra,noun,,창문,,,R5,,window
+672,rapporto,noun,,관계,,,R5,,relationship
+673,durare,verb,,지속되다,,,R5,,last
+675,bruciare,verb,,타다,,,R5,,burn
+676,futuro,noun,,미래,,,R5,,future
+678,segno,noun,,표시,,,R5,,sign
+679,Napoli,noun,,나폴리,,,R5,,Naples
+680,soffrire,verb,,괴로워하다,,,R5,,suffer
+682,otto,num,,여덟,,,R5,,eight
+683,nemico,noun,,적,,,R5,,enemy
+684,cambio,noun,,교환 · 변화,,,R5,,"change, exchange"
+685,lingua,noun,,언어 · 혀,,,R5,,"language, tongue"
+686,triste,adj,,슬픈,,,R5,,sad
+687,destra,noun,,오른쪽,,,R5,,right (side)
+688,stella,noun,,별,,,R5,,star
+689,valigia,noun,,여행 가방,,,R5,,suitcase
+690,piuttosto,adv,,오히려,,,R5,,rather
+691,pesce,noun,,물고기,,,R5,,fish
+692,cinema,noun,,영화관,,,R5,,cinema
+693,riprendere,verb,,다시 시작하다 · 되찾다,,,R5,,"resume, take back"
+694,ritardo,noun,,지연,,,R5,,delay
+695,divertire,verb,,즐겁게 하다,,,R5,,amuse
+696,salutare,verb,,인사하다,,,R5,,greet
+697,Natale,noun,,크리스마스,,,R5,,Christmas
+699,veloce,adj,,빠른,,,R5,,fast
+700,intanto,adv,,그동안,,,R5,,meanwhile
+701,impossibile,adj,,불가능한,,,R5,,impossible
+702,ufficio,noun,,사무실,,,R5,,office
+704,poliziotto,noun,,경찰관,,,R5,,policeman
+705,maresciallo,noun,,원사,,,R5,,marshal
+706,stanco,adj,,피곤한,,,R5,,tired
+707,russo,adj,,러시아의 · 러시아어,,,R5,,Russian
+708,simpatico,adj,,호감 가는 · 재미있는,,,R5,,"nice, likeable"
+709,genere,noun,,종류,,,R5,,kind
+710,saluto,noun,,인사,,,R5,,greeting
+711,invitare,verb,,초대하다,,,R5,,invite
+712,durante,prep,,~동안,,,R5,,during
+713,compagnia,noun,,일행 · 함께 있음,,,R5,,company
+715,saltare,verb,,뛰다,,,R5,,jump
+716,regina,noun,,여왕,,,R5,,queen
+717,temere,verb,,두려워하다,,,R5,,fear
+718,proposito,noun,,의도,,,R5,,purpose
+719,ottimo,adj,,훌륭한,,,R5,,excellent
+720,sinistra,noun,,왼쪽,,,R5,,left (side)
+721,arma,noun,,무기,,,R5,,weapon
+722,muro,noun,,벽,,,R5,,wall
+723,arrestare,verb,,체포하다,,,R5,,arrest
+724,bar,noun,,바(커피도 마시는 곳),,,R5,,"bar, café"
+725,rosa,adj,,분홍색의 · 장미,,,R5,,"pink, rose"
+726,scarpa,noun,,신발,,,R5,,shoe
+727,arrabbiare,verb,,화나다,,,R5,,get angry
+728,documento,noun,,문서,,,R5,,document
+729,causa,noun,,원인,,,R5,,cause
+730,sigaretta,noun,,담배,,,R5,,cigarette
+731,fronte,noun,,이마 · 앞면,,,R5,,"forehead, front"
+732,colonnello,noun,,대령,,,R5,,colonel
+733,spalla,noun,,어깨,,,R5,,shoulder
+734,discorso,noun,,연설,,,R5,,speech
+735,angelo,noun,,천사,,,R5,,angel
+736,villa,noun,,저택,,,R5,,villa
+737,sparire,verb,,사라지다,,,R5,,disappear
+738,assolutamente,adv,,절대적으로,,,R5,,absolutely
+740,paio,noun,,한 쌍,,,R5,,pair
+742,raggiungere,verb,,도달하다,,,R5,,reach
+743,domenica,noun,,일요일,,,R5,,Sunday
+744,cura,noun,,돌봄 · 치료,,,R5,,"care, treatment"
+745,sognare,verb,,꿈꾸다,,,R5,,dream
+746,nipote,noun,,조카 · 손주,,,R5,,"nephew, niece, grandchild"
+747,galera,noun,,감옥,,,R5,,prison
+748,messaggio,noun,,메시지,,,R5,,message
+750,palazzo,noun,,건물 · 저택,,,R5,,"building, palace"
+751,corso,noun,,강좌 · 큰길,,,R5,,"course, avenue"
+752,pazienza,noun,,인내,,,R5,,patience
+753,scelta,noun,,선택,,,R5,,choice
+754,oppure,conj,,또는 · 아니면,,,R5,,or else
+755,vuoto,adj,,빈,,,R5,,empty
+757,realtà,noun,,현실,,,R5,,reality
+759,nave,noun,,배(큰 배),,,R5,,ship
+760,piazza,noun,,광장,,,R5,,square
+761,capace,adj,,유능한,,,R5,,capable
+762,errore,noun,,오류,,,R5,,mistake
+763,sottovoce,adv,,낮은 목소리로,,,R5,,softly
+764,terribile,adj,,끔찍한,,,R5,,terrible
+765,calmare,verb,,진정시키다,,,R5,,calm
+766,nudo,adj,,벌거벗은,,,R5,,naked
+769,umano,adj,,사람의 · 인간적인,,,R5,,human
+770,controllo,noun,,통제,,,R5,,control
+771,corno,noun,,뿔,,,R5,,horn
+772,visita,noun,,방문,,,R5,,visit
+773,tavolo,noun,,테이블,,,R5,,table
+774,scena,noun,,장면,,,R5,,scene
+775,risposta,noun,,대답,,,R5,,answer
+776,ripetere,verb,,반복하다,,,R5,,repeat
+777,onore,noun,,명예,,,R5,,honor
+778,miracolo,noun,,기적,,,R5,,miracle
+779,oltre,prep,,~너머,,,R5,,beyond
+780,gioia,noun,,기쁨,,,R5,,joy
+781,personale,adj,,개인의,,,R5,,personal
+783,pranzo,noun,,점심 식사,,,R5,,lunch
+784,abitare,verb,,살다(거주하다),,,R5,,"live, reside"
+785,appunto,adv,,바로 그거야 · 메모,,,R5,,"exactly, note"
+786,romano,adj,,로마의 · 로마 사람,,,R5,,Roman
+787,speciale,adj,,특별한,,,R5,,special
+789,armare,verb,,무장하다,,,R5,,arm
+790,pane,noun,,빵,,,R5,,bread
+791,fidanzato,noun,,약혼자,,,R5,,fiance
+792,falso,adj,,가짜의 · 거짓의,,,R5,,"false, fake"
+793,pericolo,noun,,위험,,,R5,,danger
+794,dubbio,noun,,의심,,,R5,,doubt
+795,centro,noun,,중심,,,R5,,center
+796,cretino,noun,,바보 · 멍청이,,,R5,,idiot
+797,luna,noun,,달(하늘의),,,R5,,moon
+798,corto,adj,,짧은,,,R5,,short
+799,campanello,noun,,초인종,,,R5,,doorbell
+800,barca,noun,,배(작은 배),,,R5,,boat
+801,accadere,verb,,일어나다,,,R5,,happen
+802,luogo,noun,,장소,,,R5,,place
+803,libertà,noun,,자유,,,R5,,freedom
+804,abbandonare,verb,,버리다,,,R5,,abandon
+805,pena,noun,,벌 · 괴로움,,,R5,,"penalty, sorrow"
+807,bellezza,noun,,아름다움,,,R5,,beauty
+808,uscita,noun,,출구,,,R5,,exit
+809,prezzo,noun,,가격,,,R5,,price
+810,necessario,adj,,필요한,,,R5,,necessary
+811,incredibile,adj,,믿기 힘든,,,R5,,incredible
+812,combinare,verb,,꾸미다 · 저지르다,,,R5,,"arrange, be up to"
+813,accidente,noun,,뜻밖의 사고 · 이런!,,,R5,,accident
+814,distruggere,verb,,파괴하다,,,R5,,destroy
+815,laggiù,adv,,저기 아래,,,R5,,down there
+816,mostro,noun,,괴물,,,R5,,monster
+817,maggiore,adj,,더 큰 · 나이가 더 많은,,,R5,,"greater, older"
+818,comodo,adj,,편안한,,,R5,,comfortable
+819,barone,noun,,남작,,,R5,,baron
+821,appuntamento,noun,,약속,,,R5,,appointment
+822,attaccare,verb,,공격하다,,,R5,,attack
+823,difendere,verb,,방어하다,,,R5,,defend
+824,urlare,verb,,소리지르다,,,R5,,scream
+825,casino,noun,,난장판(속어),,,R5,,mess (slang)
+826,cugino,noun,,사촌,,,R5,,cousin
+827,qualunque,det,,어떤 ~든,,,R5,,"any, whatever"
+828,stavolta,adv,,이번에는,,,R5,,this time
+830,carico,noun,,짐 · 화물,,,R5,,"load, cargo"
+831,spettacolo,noun,,공연,,,R5,,show
+832,incontro,noun,,만남,,,R5,,meeting
+833,gatto,noun,,고양이,,,R5,,cat
+834,disgraziato,noun,,불운한 사람,,,R5,,wretch
+835,serata,noun,,저녁 시간,,,R5,,evening
+836,creare,verb,,만들다(창조하다),,,R5,,create
+837,vacanza,noun,,휴가,,,R5,,vacation
+838,volare,verb,,날다,,,R5,,fly
+839,linea,noun,,선,,,R5,,line
+840,motore,noun,,엔진,,,R5,,engine
+841,dipendere,verb,,달려 있다,,,R5,,depend
+842,naturalmente,adv,,당연히,,,R5,,naturally
+843,spirito,noun,,정신 · 재치,,,R5,,"spirit, wit"
+844,colpire,verb,,치다,,,R5,,hit
+845,accorgere,verb,,깨닫다,,,R5,,notice
+846,assassino,noun,,살인자,,,R5,,murderer
+847,disturbo,noun,,방해,,,R5,,disturbance
+848,animale,noun,,동물,,,R5,,animal
+849,metro,noun,,미터,,,R5,,meter
+850,stancare,verb,,지치게 하다,,,R5,,tire
+851,interessante,adj,,흥미로운,,,R5,,interesting
+852,esattamente,adv,,정확히,,,R5,,exactly
+853,società,noun,,사회 · 회사,,,R5,,"society, company"
+854,intorno,adv,,주위에,,,R5,,around
+856,rischio,noun,,위험,,,R5,,risk
+857,eppure,conj,,그런데도,,,R5,,yet
+858,fumare,verb,,담배 피우다,,,R5,,smoke
+859,perciò,conj,,그래서,,,R5,,therefore
+860,bicchiere,noun,,유리잔 · 컵,,,R5,,glass (to drink from)
+861,prova,noun,,시험 · 증거 · 연습,,,R5,,"test, proof"
+862,bestia,noun,,짐승,,,R5,,beast
+863,benvenuto,noun,,환영합니다,,,R5,,welcome
+864,età,noun,,나이,,,R5,,age
+865,simile,adj,,비슷한,,,R5,,similar
+867,ospite,noun,,손님,,,R5,,guest
+868,metà,noun,,절반(반쪽),,,R5,,half
+869,levare,verb,,떼다 · 벗다,,,R5,,"take off, remove"
+870,speranza,noun,,희망,,,R5,,hope
+871,teatro,noun,,극장,,,R5,,theater
+873,fede,noun,,믿음,,,R5,,faith
+874,comune,adj,,공통의 · 시(행정),,,R5,,"common, municipality"
+875,bomba,noun,,폭탄,,,R5,,bomb
+876,gruppo,noun,,그룹,,,R5,,group
+877,basso,adj,,낮은 · 키가 작은,,,R5,,"low, short"
+878,negozio,noun,,가게,,,R5,,shop
+879,classe,noun,,반 · 교실,,,R5,,class
+880,respirare,verb,,숨쉬다,,,R5,,breathe
+881,esagerare,verb,,지나치게 하다 · 과장하다,,,R5,,"exaggerate, overdo"
+882,zona,noun,,지역,,,R5,,area
+883,maestà,noun,,폐하,,,R5,,majesty
+884,sospirare,verb,,한숨쉬다,,,R5,,sigh
+885,grazia,noun,,우아함 · 은총,,,R5,,grace
+886,riguardare,verb,,관련되다,,,R5,,concern
+887,legare,verb,,묶다,,,R5,,tie
+888,fidanzare,verb,,약혼하다,,,R5,,get engaged
+889,babbo,noun,,아빠(토스카나 말),,,R5,,dad (Tuscan)
+890,leone,noun,,사자,,,R5,,lion
+891,tagliare,verb,,자르다,,,R5,,cut
+892,ritorno,noun,,귀환,,,R5,,return
+893,coprire,verb,,덮다,,,R5,,cover
+896,rischiare,verb,,위험을 무릅쓰다,,,R5,,risk
+897,famoso,adj,,유명한,,,R5,,famous
+898,condizione,noun,,조건,,,R5,,condition
+899,aria,noun,,공기,,,R5,,air
+900,preoccupato,adj,,걱정하는,,,R5,,worried
+901,contrario,adj,,반대의,,,R5,,"opposite, contrary"
+902,parente,noun,,친척,,,R5,,relative
+903,regolare,adj,,규칙적인,,,R5,,regular
+904,forma,noun,,모양,,,R5,,shape
+905,agente,noun,,요원,,,R5,,agent
+906,lezione,noun,,수업,,,R5,,lesson
+908,sistemare,verb,,정리하다,,,R5,,arrange
+909,testimone,noun,,증인,,,R5,,witness
+910,processo,noun,,재판 · 과정,,,R5,,"trial, process"
+911,prigione,noun,,감옥,,,R5,,prison
+912,bussare,verb,,두드리다,,,R5,,knock
+913,cadavere,noun,,시체,,,R5,,corpse
+915,carità,noun,,자선,,,R5,,charity
+916,grado,noun,,정도,,,R5,,degree
+917,ritrovare,verb,,다시 찾다,,,R5,,find again
+918,sparo,noun,,총성,,,R5,,gunshot
+919,fiducia,noun,,신뢰,,,R5,,trust
+920,ognuno,pron,,각자,,,R5,,everyone
+921,fresco,adj,,신선한,,,R5,,fresh
+922,taxi,noun,,택시,,,R5,,taxi
+924,sindaco,noun,,시장(도시 대표),,,R5,,mayor
+925,incidente,noun,,사고(교통사고 등),,,R5,,"accident, crash"
+927,locale,adj,,지역의,,,R5,,local
+928,giustizia,noun,,정의,,,R5,,justice
+929,specie,noun,,종류 · 종(생물),,,R5,,"kind, species"
+931,sporco,adj,,더러운,,,R5,,dirty
+932,passaggio,noun,,통과 · 태워 주기,,,R5,,"passage, lift (ride)"
+934,squadra,noun,,팀,,,R5,,team
+935,albergo,noun,,호텔,,,R5,,hotel
+936,sistema,noun,,시스템,,,R5,,system
+937,spaventare,verb,,겁주다,,,R5,,scare
+938,litigare,verb,,다투다,,,R5,,quarrel
+939,montagna,noun,,산,,,R5,,mountain
+940,quarto,num,,네 번째의 · 4분의 1,,,R5,,"fourth, quarter"
+941,giornalista,noun,,기자,,,R5,,journalist
+942,Francia,noun,,프랑스,,,R5,,France
+943,borsa,noun,,가방,,,R5,,bag
+944,risolvere,verb,,해결하다,,,R5,,solve
+945,insegnare,verb,,가르치다,,,R5,,teach
+946,pomeriggio,noun,,오후,,,R5,,afternoon
+948,ehm,interj,,음,,,R5,,um
+949,vergogna,noun,,부끄러움,,,R5,,shame
+950,destino,noun,,운명,,,R5,,destiny
+951,costringere,verb,,강요하다,,,R5,,force
+952,pelle,noun,,피부,,,R5,,skin
+953,posizione,noun,,위치,,,R5,,position
+954,carabiniere,noun,,카라비니에레(군 경찰),,,R5,,carabiniere (military police)
+955,scala,noun,,계단 · 사다리,,,R5,,"stairs, ladder"
+956,mostrare,verb,,보여주다,,,R5,,show
+957,effetto,noun,,효과,,,R5,,effect
+958,tiro,noun,,사격,,,R5,,shot
+959,intenzione,noun,,의도,,,R5,,intention
+961,costruire,verb,,짓다,,,R5,,build
+962,spesa,noun,,장보기 · 지출,,,R5,,"shopping, expense"
+963,collegare,verb,,연결하다,,,R5,,connect
+964,auto,noun,,자동차,,,R5,,car
+965,miseria,noun,,가난 · 비참함,,,R5,,"poverty, misery"
+966,tentare,verb,,시도하다,,,R5,,try
+967,divertente,adj,,재미있는,,,R5,,fun
+968,vittima,noun,,희생자,,,R5,,victim
+969,femmina,noun,,여자 · 암컷,,,R5,,female
+970,carne,noun,,고기,,,R5,,meat
+971,innocente,adj,,결백한,,,R5,,innocent
+972,geloso,adj,,질투하는,,,R5,,jealous
+973,duro,adj,,단단한 · 힘든,,,R5,,hard
+974,tale,adj,,그러한,,,R5,,such
+975,evitare,verb,,피하다,,,R5,,avoid
+976,ristorante,noun,,식당,,,R5,,restaurant
+977,possibilità,noun,,가능성,,,R5,,possibility
+979,tradire,verb,,배신하다,,,R5,,betray
+980,dividere,verb,,나누다,,,R5,,divide
+981,certamente,adv,,물론 · 확실히,,,R5,,certainly
+982,battere,verb,,치다 · 이기다,,,R5,,beat
+983,ospedale,noun,,병원,,,R5,,hospital
+984,straniero,noun,,외국인,,,R5,,foreigner
+985,scorso,adj,,지난,,,R5,,last
+986,attendere,verb,,기다리다,,,R5,,wait
+987,combattere,verb,,싸우다,,,R5,,fight
+988,accanto,adv,,옆에,,,R5,,beside
+989,adorare,verb,,무척 좋아하다,,,R5,,adore
+991,nervoso,adj,,긴장한,,,R5,,nervous
+992,brusio,noun,,웅성거림,,,R5,,"murmur, buzz"
+993,malattia,noun,,병(아픈 것),,,R5,,illness
+994,drogare,verb,,마약을 하다,,,R5,,drug
+995,caccia,noun,,사냥,,,R5,,hunt
+996,cento,num,,백(100),,,R5,,hundred
+997,convinto,adj,,확신하는,,,R5,,convinced
+999,stazione,noun,,역,,,R5,,station
+1000,intelligente,adj,,똑똑한,,,R5,,intelligent
+1001,progetto,noun,,프로젝트,,,R5,,project
+1003,maschio,noun,,남자 · 수컷,,,R5,,male
+1004,quadro,noun,,그림(액자),,,R5,,painting
+1005,nove,num,,아홉,,,R5,,nine
+1006,verde,adj,,초록색의,,,R5,,green
+1007,indistinto,adj,,불분명한,,,R5,,indistinct
+1008,vociare,noun,,왁자지껄한 소리,,,R5,,clamour
+1010,carcere,noun,,감옥,,,R5,,prison
+1011,manco,adv,,~조차 않다(편한 말),,,R5,,not even (informal)
+1012,unico,adj,,유일한,,,R5,,"only, unique"
+1013,sopportare,verb,,참다,,,R5,,endure
+1014,mestiere,noun,,직업,,,R5,,trade
+1015,dente,noun,,이,,,R5,,tooth
+1016,particolare,adj,,특별한 · 특정한,,,R5,,particular
+1017,inventare,verb,,발명하다,,,R5,,invent
+1018,dottoressa,noun,,여의사,,,R5,,doctor
+1019,meritare,verb,,~할 만하다 · 받을 만하다,,,R5,,deserve
+1020,merito,noun,,공로,,,R5,,merit
+1021,ballo,noun,,춤,,,R5,,dance
+1022,coro,noun,,합창,,,R5,,chorus
+1023,entro,prep,,~이내에,,,R5,,within
+1025,ufficiale,adj,,공식적인,,,R5,,official
+1026,memoria,noun,,기억,,,R5,,memory
+1027,organizzare,verb,,조직하다,,,R5,,organize
+1028,amante,noun,,애인,,,R5,,lover
+1029,botta,noun,,타격,,,R5,,blow
+1030,commendatore,noun,,기사 훈장을 받은 사람(칭호),,,R5,,Commendatore (honorary title)
+1031,rifiutare,verb,,거절하다,,,R5,,refuse
+1032,sennò,adv,,그렇지 않으면,,,R5,,otherwise
+1033,tenente,noun,,중위,,,R5,,lieutenant
+1034,naso,noun,,코,,,R5,,nose
+1035,voto,noun,,점수 · 투표,,,R5,,"grade, vote"
+1036,debito,noun,,빚,,,R5,,debt
+1037,assicurare,verb,,보장하다,,,R5,,assure
+1038,contessa,noun,,백작부인,,,R5,,countess
+1039,offendere,verb,,모욕하다,,,R5,,offend
+1040,interesse,noun,,관심,,,R5,,interest
+1041,chilometro,noun,,킬로미터,,,R5,,kilometer
+1042,buco,noun,,구멍,,,R5,,hole
+1043,ordinare,verb,,주문하다,,,R5,,order
+1044,ministro,noun,,장관,,,R5,,minister
+1045,vittoria,noun,,승리,,,R5,,victory
+1046,mannaggia,interj,,제기랄,,,R5,,damn
+1048,spiacere,verb,,유감이다 · 미안하다,,,R5,,be sorry
+1049,baciare,verb,,키스하다,,,R5,,kiss
+1050,dimostrare,verb,,증명하다,,,R5,,prove
+1051,puntare,verb,,겨누다 · 걸다(돈),,,R5,,"aim, bet"
+1052,aperto,adj,,열린,,,R5,,open
+1053,Londra,noun,,런던,,,R5,,London
+1054,volo,noun,,비행,,,R5,,flight
+1055,bottiglia,noun,,병(담는 것),,,R5,,bottle
+1056,straordinario,adj,,특별한,,,R5,,extraordinary
+1057,entrambi,det,,둘 다,,,R5,,both
+1058,cappello,noun,,모자,,,R5,,hat
+1060,nobile,adj,,귀족의 · 고귀한,,,R5,,noble
+1061,contatto,noun,,접촉,,,R5,,contact
+1062,pulire,verb,,청소하다,,,R5,,clean
+1063,militare,noun,,군인 · 군대의,,,R5,,"soldier, military"
+1064,domattina,adv,,내일 아침,,,R5,,tomorrow morning
+1065,natura,noun,,자연,,,R5,,nature
+1066,governo,noun,,정부,,,R5,,government
+1067,chiunque,pron,,누구든,,,R5,,anyone
+1068,completamente,adv,,완전히,,,R5,,completely
+1069,applauso,noun,,박수,,,R5,,applause
+1070,sale,noun,,소금,,,R5,,salt
+1071,utile,adj,,유용한,,,R5,,useful
+1072,clacson,noun,,경적,,,R5,,horn
+1073,buio,noun,,어두운 · 어둠,,,R5,,dark
+1074,riposare,verb,,쉬다,,,R5,,rest
+1075,cervello,noun,,뇌,,,R5,,brain
+1076,segnale,noun,,신호,,,R5,,signal
+1077,giardino,noun,,정원,,,R5,,garden
+1078,fantastico,adj,,환상적인,,,R5,,fantastic
+1079,decisione,noun,,결정,,,R5,,decision
+1080,cavaliere,noun,,기사(말 탄),,,R5,,knight
+1081,sala,noun,,큰 방 · 홀,,,R5,,"hall, room"
+1082,America,noun,,미국,,,R5,,America
+1083,soluzione,noun,,해결책,,,R5,,solution
+1084,sicuramente,adv,,분명히,,,R5,,surely
+1085,spagnolo,adj,,스페인의 · 스페인어,,,R5,,Spanish
+1086,regalare,verb,,선물하다,,,R5,,give gift
+1087,convincere,verb,,설득하다,,,R5,,convince
+1088,giovanotto,noun,,젊은이,,,R5,,young man
+1089,cinese,adj,,중국의 · 중국어,,,R5,,Chinese
+1090,anima,noun,,영혼,,,R5,,soul
+1091,bugia,noun,,거짓말,,,R5,,lie
+1092,sonno,noun,,잠,,,R5,,sleep
+1093,fastidio,noun,,성가심,,,R5,,annoyance
+1094,apposta,adv,,일부러,,,R5,,on purpose
+1095,riposo,noun,,휴식,,,R5,,rest
+1096,sciocchezza,noun,,어리석은 짓,,,R5,,nonsense
+1097,noto,adj,,알려진 · 유명한,,,R5,,well-known
+1098,nord,noun,,북쪽,,,R5,,north
+1099,scherzo,noun,,농담,,,R5,,joke
+1100,rivedere,verb,,다시 보다,,,R5,,see again
+1102,pietà,noun,,동정,,,R5,,pity
+1104,affatto,adv,,전혀 (~아니다),,,R5,,at all
+1105,ritornare,verb,,돌아오다,,,R5,,return
+1106,scomparire,verb,,사라지다,,,R5,,disappear
+1108,scommettere,verb,,내기하다,,,R5,,bet
+1109,madama,noun,,부인,,,R5,,madam
+1111,ottenere,verb,,얻다,,,R5,,obtain
+1112,periodo,noun,,기간,,,R5,,period
+1113,funerale,noun,,장례식,,,R5,,funeral
+1114,lavare,verb,,씻다,,,R5,,wash
+1116,sveglio,adj,,깨어 있는,,,R5,,awake
+1117,moto,noun,,오토바이,,,R5,,motorbike
+1119,esso,pron,,그것,,,R5,,it
+1120,consegnare,verb,,건네주다,,,R5,,deliver
+1121,stretto,adj,,좁은,,,R5,,narrow
+1122,fedele,adj,,충실한,,,R5,,loyal
+1123,mantenere,verb,,유지하다,,,R5,,keep
+1124,attore,noun,,배우,,,R5,,actor
+1125,sentimento,noun,,감정,,,R5,,feeling
+1126,rientrare,verb,,돌아오다,,,R5,,come back
+1127,preciso,adj,,정확한,,,R5,,precise
+1128,retta,noun,,귀 기울임(dare retta),,,R5,,heed (dare retta = listen to)
+1129,incinta,adj,,임신한,,,R5,,pregnant
+1130,peso,noun,,무게,,,R5,,weight
+1131,sicurezza,noun,,안전,,,R5,,safety
+1132,corsa,noun,,달리기 · 경주,,,R5,,"run, race"
+1133,fila,noun,,줄 · 열,,,R5,,"line, queue"
+1134,poesia,noun,,시,,,R5,,poem
+1136,colazione,noun,,아침 식사,,,R5,,breakfast
+1137,secolo,noun,,세기,,,R5,,century
+1138,spada,noun,,검,,,R5,,sword
+1139,accendere,verb,,켜다,,,R5,,turn on
+1140,novità,noun,,새 소식 · 새로운 것,,,R5,,"news, novelty"
+1141,comandante,noun,,지휘관,,,R5,,commander
+1142,omicidio,noun,,살인,,,R5,,murder
+1143,valore,noun,,가치,,,R5,,value
+1144,cieco,adj,,눈먼,,,R5,,blind
+1146,ispettore,noun,,수사관 · 검사관,,,R5,,inspector
+1147,considerare,verb,,고려하다,,,R5,,consider
+1148,naturale,adj,,자연의,,,R5,,natural
+1149,tavola,noun,,식탁,,,R5,,table
+1150,maledetto,adj,,저주받은 · 빌어먹을,,,R5,,"cursed, damned"
+1151,disturbare,verb,,방해하다,,,R5,,disturb
+1152,immagine,noun,,이미지,,,R5,,image
+1153,commettere,verb,,저지르다,,,R5,,commit
+1154,compleanno,noun,,생일,,,R5,,birthday
+1155,pensione,noun,,연금 · 작은 호텔,,,R5,,"pension, guesthouse"
+1156,programma,noun,,프로그램,,,R5,,program
+1157,informazione,noun,,정보,,,R5,,information
+1158,spostare,verb,,옮기다,,,R5,,move
+1159,aereo,noun,,비행기,,,R5,,airplane
+1163,cortesia,noun,,호의,,,R5,,courtesy
+1164,bloccare,verb,,막다,,,R5,,block
+1166,castello,noun,,성(건물),,,R5,,castle
+1167,albero,noun,,나무(살아 있는),,,R5,,tree
+1168,guida,noun,,안내 · 가이드 · 운전,,,R5,,"guide, driving"
+1170,compito,noun,,숙제 · 임무,,,R5,,"homework, task"
+1171,onesto,adj,,정직한,,,R5,,honest
+1172,magnifico,adj,,훌륭한,,,R5,,magnificent
+1173,risultato,noun,,결과,,,R5,,result
+1174,marchese,noun,,후작,,,R5,,marquis
+1175,fiume,noun,,강,,,R5,,river
+1176,ex,adj,,전 애인 · 전 ~,,,R5,,"ex, former"
+1177,ridurre,verb,,줄이다,,,R5,,reduce
+1178,paziente,noun,,환자,,,R5,,patient
+1179,collo,noun,,목,,,R5,,neck
+1180,blu,adj,,파란색의,,,R5,,blue
+1181,Venezia,noun,,베네치아,,,R5,,Venice
+1182,sé,pron,,자기 자신,,,R5,,oneself
+1183,riportare,verb,,도로 가져오다,,,R5,,bring back
+1186,banda,noun,,악단 · 패거리,,,R5,,"band, gang"
+1187,ricominciare,verb,,다시 시작하다,,,R5,,restart
+1190,giurare,verb,,맹세하다,,,R5,,swear
+1191,ferro,noun,,철 · 다리미,,,R5,,iron
+1192,sesso,noun,,성별,,,R5,,sex
+1193,mentire,verb,,거짓말하다,,,R5,,lie
+1194,sedia,noun,,의자,,,R5,,chair
+1196,differenza,noun,,차이,,,R5,,difference
+1197,imbecille,noun,,바보 · 멍청이,,,R5,,fool
+1198,figliolo,noun,,아들 · 얘야,,,R5,,"son, my boy"
+1199,circa,adv,,약 · 대략,,,R5,,"about, approximately"
+1200,innamorato,adj,,사랑에 빠진,,,R5,,in love
+1202,volentieri,adv,,기꺼이,,,R5,,gladly
+1204,colpevole,adj,,유죄의,,,R5,,guilty
+1205,lotta,noun,,싸움,,,R5,,fight
+1206,desiderio,noun,,소망,,,R5,,wish
+1208,sabato,noun,,토요일,,,R5,,Saturday
+1209,seguito,noun,,계속 · 뒤이음,,,R5,,continuation
+1210,raccogliere,verb,,줍다,,,R5,,pick up
+1211,camicia,noun,,셔츠,,,R5,,shirt
+1212,spingere,verb,,밀다,,,R5,,push
+1213,pratico,adj,,실용적인,,,R5,,practical
+1214,miliardo,num,,십억,,,R5,,billion
+1215,comando,noun,,명령,,,R5,,command
+1216,idiota,noun,,바보 · 멍청이,,,R5,,idiot
+1218,villaggio,noun,,마을,,,R5,,village
+1219,artista,noun,,예술가,,,R5,,artist
+1220,pasta,noun,,파스타,,,R5,,pasta
+1221,fumo,noun,,연기,,,R5,,smoke
+1222,maledire,verb,,저주하다,,,R5,,curse
+1224,pietra,noun,,돌,,,R5,,stone
+1225,cacciare,verb,,사냥하다 · 쫓아내다,,,R5,,"hunt, drive out"
+1226,relazione,noun,,관계,,,R5,,relation
+1227,ovunque,adv,,어디에서나,,,R5,,everywhere
+1228,fabbrica,noun,,공장,,,R5,,factory
+1229,piovere,verb,,비가 오다,,,R5,,rain
+1230,guadagnare,verb,,벌다,,,R5,,earn
+1231,ferire,verb,,다치게 하다,,,R5,,wound
+1232,spiare,verb,,염탐하다,,,R5,,spy
+1233,camion,noun,,트럭,,,R5,,truck
+1234,volontà,noun,,의지,,,R5,,will
+1237,giacca,noun,,재킷,,,R5,,jacket
+1238,napoletano,adj,,나폴리의,,,R5,,Neapolitan
+1239,creatura,noun,,생물,,,R5,,creature
+1240,sud,noun,,남쪽,,,R5,,south
+1241,ricerca,noun,,연구,,,R5,,research
+1242,benedetto,adj,,축복받은,,,R5,,blessed
+1243,atto,noun,,행위 · 막(연극),,,R5,,act
+1244,azione,noun,,행동,,,R5,,action
+1245,urgente,adj,,긴급한,,,R5,,urgent
+1246,passione,noun,,열정,,,R5,,passion
+1247,vigliacco,noun,,겁쟁이,,,R5,,coward
+1248,gusto,noun,,맛 · 취향,,,R5,,taste
+1249,felicità,noun,,행복,,,R5,,happiness
+1250,opera,noun,,작품 · 오페라,,,R5,,"work, opera"
+1251,ubriaco,adj,,취한,,,R5,,drunk
+1253,medicina,noun,,약 · 의학,,,R5,,medicine
+1254,probabilmente,adv,,아마,,,R5,,probably
+1255,accusare,verb,,비난하다 · 고발하다,,,R5,,accuse
+1256,lassù,adv,,저 위에,,,R5,,up there
+1257,paradiso,noun,,천국,,,R5,,paradise
+1258,cibo,noun,,음식,,,R5,,food
+1259,antico,adj,,고대의,,,R5,,ancient
+1260,Firenze,noun,,피렌체,,,R5,,Florence
+1261,fotografia,noun,,사진,,,R5,,photograph
+1262,dappertutto,adv,,도처에,,,R5,,everywhere
+1263,liberare,verb,,풀어주다,,,R5,,free
+1264,ragioniere,noun,,회계사,,,R5,,accountant
+1265,ritirare,verb,,찾아오다 · 거두다,,,R5,,"withdraw, collect"
+1266,spazio,noun,,공간,,,R5,,space
+1267,prestare,verb,,빌려주다,,,R5,,lend
+1268,rispettare,verb,,존중하다,,,R5,,respect
+1269,fuggire,verb,,달아나다,,,R5,,flee
+1270,confondere,verb,,헷갈리다 · 혼동하다,,,R5,,confuse
+1271,avvertire,verb,,알리다 · 경고하다,,,R5,,"warn, notify"
+1272,evviva,interj,,만세,,,R5,,hooray
+1274,tomba,noun,,무덤,,,R5,,grave
+1275,nozze,noun,,결혼식,,,R5,,wedding
+1276,responsabilità,noun,,책임,,,R5,,responsibility
+1277,confessare,verb,,고백하다,,,R5,,confess
+1278,cameriere,noun,,웨이터,,,R5,,waiter
+1279,siciliano,adj,,시칠리아의,,,R5,,Sicilian
+1280,violenza,noun,,폭력,,,R5,,violence
+1281,domandare,verb,,묻다(질문하다),,,R5,,ask
+1282,razza,noun,,품종 · 인종,,,R5,,"breed, race"
+1283,ponte,noun,,다리(건너는),,,R5,,bridge
+1284,carriera,noun,,경력,,,R5,,career
+1285,missione,noun,,임무,,,R5,,mission
+1286,viaggiare,verb,,여행하다,,,R5,,travel
+1287,battaglia,noun,,전투,,,R5,,battle
+1288,agire,verb,,행동하다,,,R5,,act
+1290,appartenere,verb,,속하다,,,R5,,belong
+1291,pesante,adj,,무거운,,,R5,,heavy
+1292,mah,interj,,글쎄(모르겠어),,,R5,,who knows
+1293,notare,verb,,알아차리다,,,R5,,notice
+1295,titolo,noun,,제목,,,R5,,title
+1297,mila,num,,천(둘부터 — duemila),,,R5,,thousand (plural)
+1298,avvenire,verb,,일어나다 · 미래,,,R5,,"happen, future"
+1299,cavolo,noun,,양배추 · 이런!,,,R5,,"cabbage, darn!"
+1300,filo,noun,,실,,,R5,,thread
+1301,coltello,noun,,칼,,,R5,,knife
+1303,lieto,adj,,기쁜,,,R5,,glad
+1304,birra,noun,,맥주,,,R5,,beer
+1305,recitare,verb,,연기하다 · 외워 말하다,,,R5,,"act, recite"
+1307,disposizione,noun,,배치,,,R5,,arrangement
+1308,debole,adj,,약한,,,R5,,weak
+1309,serie,noun,,시리즈,,,R5,,series
+1310,respiro,noun,,숨,,,R5,,breath
+1311,attraverso,prep,,~을 통해,,,R5,,through
+1312,ammettere,verb,,인정하다,,,R5,,admit
+1315,abbassare,verb,,낮추다,,,R5,,lower
+1316,ahia,interj,,아야,,,R5,,ouch
+1317,operaio,noun,,노동자,,,R5,,worker
+1318,egli,pron,,그,,,R5,,he
+1319,comandare,verb,,명령하다,,,R5,,command
+1320,superare,verb,,넘다,,,R5,,overcome
+1321,meraviglia,noun,,경이,,,R5,,wonder
+1322,fianco,noun,,옆구리 · 옆,,,R5,,"side, hip"
+1323,allegro,adj,,즐거운,,,R5,,cheerful
+1324,corrente,noun,,전류 · 흐름,,,R5,,current
+1325,calcio,noun,,축구 · 발차기,,,R5,,"soccer, kick"
+1326,responsabile,adj,,책임 있는,,,R5,,responsible
+1327,comportare,verb,,행동하다(comportarsi) · 뜻하다,,,R5,,"behave, involve"
+1329,doppio,adj,,두 배의,,,R5,,double
+1330,minacciare,verb,,위협하다,,,R5,,threaten
+1331,mercato,noun,,시장(물건 파는 곳),,,R5,,market
+1332,barba,noun,,수염,,,R5,,beard
+1333,Palermo,noun,,팔레르모,,,R5,,Palermo
+1334,coscienza,noun,,양심 · 의식,,,R5,,"conscience, consciousness"
+1335,lista,noun,,목록,,,R5,,list
+1337,tono,noun,,어조,,,R5,,tone
+1338,passeggiare,verb,,산책하다,,,R5,,walk
+1339,siccome,conj,,~이므로,,,R5,,since
+1340,fantasma,noun,,유령,,,R5,,ghost
+1341,rapinare,verb,,강탈하다,,,R5,,rob
+1342,bosco,noun,,숲,,,R5,,forest
+1343,crisi,noun,,위기,,,R5,,crisis
+1344,criminale,noun,,범죄자,,,R5,,criminal
+1346,tribunale,noun,,법원,,,R5,,court
+1347,uovo,noun,,달걀,,,R5,,egg
+1348,picchiare,verb,,때리다,,,R5,,hit
+1349,zero,num,,영,,,R5,,zero
+1350,fucile,noun,,총,,,R5,,rifle
+1351,trenta,num,,서른,,,R5,,thirty
+1352,taglio,noun,,자르기,,,R5,,cut
+1353,proposta,noun,,제안,,,R5,,proposal
+1354,chilo,noun,,킬로,,,R5,,kilo
+1355,turno,noun,,차례 · 근무 시간,,,R5,,"turn, shift"
+1356,sorriso,noun,,미소,,,R5,,smile
+1357,cardinale,noun,,추기경,,,R5,,cardinal
+1358,sguardo,noun,,시선,,,R5,,glance
+1359,puzzare,verb,,냄새나다,,,R5,,stink
+1361,immediatamente,adv,,즉시,,,R5,,immediately
+1362,presenza,noun,,존재,,,R5,,presence
+1365,battuta,noun,,우스갯소리 · 대사,,,R5,,"joke, line"
+1366,coppia,noun,,커플,,,R5,,couple
+1367,prigioniero,noun,,죄수,,,R5,,prisoner
+1369,duca,noun,,공작,,,R5,,duke
+1370,genio,noun,,천재,,,R5,,genius
+1371,romantico,adj,,로맨틱한,,,R5,,romantic
+1372,cittadino,noun,,시민,,,R5,,citizen
+1373,ovviamente,adv,,당연히,,,R5,,obviously
+1374,amicizia,noun,,우정,,,R5,,friendship
+1375,marina,noun,,해군 · 바닷가,,,R5,,"navy, seaside"
+1376,richiesta,noun,,요청,,,R5,,request
+1377,largo,adj,,넓은,,,R5,,wide
+1378,denuncia,noun,,신고 · 고발,,,R5,,report (to the police)
+1379,traditore,noun,,배신자,,,R5,,traitor
+1381,scordare,verb,,잊다,,,R5,,forget
+1382,festeggiare,verb,,축하하다,,,R5,,celebrate
+1383,chiamata,noun,,전화 통화,,,R5,,call
+1384,fatica,noun,,수고 · 힘듦,,,R5,,effort
+1385,ingegnere,noun,,엔지니어,,,R5,,engineer
+1386,premio,noun,,상,,,R5,,prize
+1388,ferito,adj,,부상당한,,,R5,,injured
+1389,cognato,noun,,매형 · 처남 · 시동생,,,R5,,brother-in-law
+1390,minimo,adj,,최소의,,,R5,,minimum
+1391,abituare,verb,,익숙하게 하다,,,R5,,accustom
+1392,votare,verb,,투표하다,,,R5,,vote
+1393,base,noun,,기초,,,R5,,base
+1394,terreno,noun,,땅,,,R5,,land
+1396,prevedere,verb,,예측하다,,,R5,,predict
+1397,mezzanotte,noun,,자정,,,R5,,midnight
+1398,lupo,noun,,늑대,,,R5,,wolf
+1399,regola,noun,,규칙,,,R5,,rule
+1400,occhiale,noun,,안경(보통 occhiali),,,R5,,glasses
+1401,giungere,verb,,도착하다,,,R5,,arrive
+1402,occasione,noun,,기회,,,R5,,chance
+1403,pagina,noun,,페이지,,,R5,,page
+1404,pizza,noun,,피자,,,R5,,pizza
+1405,uso,noun,,사용,,,R5,,use
+1406,sospetto,noun,,의심,,,R5,,suspicion
+1407,discutere,verb,,토론하다,,,R5,,discuss
+1408,maiale,noun,,돼지,,,R5,,pig
+1409,santità,noun,,성스러움,,,R5,,holiness
+1410,finale,adj,,마지막의,,,R5,,final
+1412,delinquente,noun,,범죄자,,,R5,,delinquent
+1413,informare,verb,,알리다,,,R5,,inform
+1414,scopo,noun,,목적,,,R5,,purpose
+1415,fischio,noun,,휘파람,,,R5,,whistle
+1416,gesto,noun,,몸짓,,,R5,,gesture
+1417,sano,adj,,건강한,,,R5,,healthy
+1418,disgrazia,noun,,불행,,,R5,,misfortune
+1419,traccia,noun,,흔적,,,R5,,trace
+1424,comunista,noun,,공산주의자,,,R5,,communist
+1425,breve,adj,,짧은(시간),,,R5,,"short, brief"
+1426,guarire,verb,,낫다,,,R5,,heal
+1427,profondo,adj,,깊은,,,R5,,deep
+1428,whisky,noun,,위스키,,,R5,,whisky
+1429,riunione,noun,,회의,,,R5,,meeting
+1430,entrata,noun,,입구 · 수입,,,R5,,entrance
+1431,ridicolo,adj,,우스꽝스러운,,,R5,,ridiculous
+1432,macché,interj,,무슨! 전혀 아니야,,,R5,,no way
+1433,tè,noun,,차,,,R5,,tea
+1434,croce,noun,,십자가,,,R5,,cross
+1435,morale,adj,,도덕적인,,,R5,,moral
+1436,peggiore,adj,,더 나쁜 · 가장 나쁜(il ~),,,R5,,"worse, worst"
+1437,coso,noun,,그거(이름이 안 떠오를 때),,,R5,,thingy
+1438,delitto,noun,,범죄,,,R5,,crime
+1439,impegno,noun,,약속 · 책임,,,R5,,commitment
+1441,contadino,noun,,농부,,,R5,,farmer
+1443,orribile,adj,,끔찍한,,,R5,,horrible
+1445,latino,noun,,라틴어 · 라틴의,,,R5,,Latin
+1446,spiaggia,noun,,해변,,,R5,,beach
+1447,tendere,verb,,뻗다 · ~하는 편이다,,,R5,,"stretch, tend"
+1448,scemo,adj,,바보 같은,,,R5,,foolish
+1449,ragionare,verb,,추론하다,,,R5,,reason
+1450,schifoso,adj,,역겨운,,,R5,,disgusting
+1451,stampa,noun,,언론 · 인쇄,,,R5,,"press, print"
+1452,boh,interj,,몰라,,,R5,,dunno
+1453,porre,verb,,놓다,,,R5,,put
+1454,confermare,verb,,확인하다,,,R5,,confirm
+1455,superiore,adj,,위의 · 상급의,,,R5,,"upper, superior"
+1456,doccia,noun,,샤워,,,R5,,shower
+1457,rinunciare,verb,,포기하다,,,R5,,give up
+1458,collega,noun,,직장 동료,,,R5,,colleague
+1459,faccenda,noun,,일 · 사정,,,R5,,"matter, affair"
+1460,proteggere,verb,,보호하다,,,R5,,protect
+1461,partenza,noun,,출발,,,R5,,departure
+1462,reale,adj,,실제의,,,R5,,real
+1463,campione,noun,,챔피언,,,R5,,champion
+1464,segnare,verb,,표시하다,,,R5,,mark
+1465,zucchero,noun,,설탕,,,R5,,sugar
+1466,canto,noun,,노래,,,R5,,song
+1467,solito,adj,,평소의 · 늘 그런,,,R5,,usual
+1468,quartiere,noun,,동네,,,R5,,neighborhood
+1470,articolo,noun,,기사 · 관사(문법),,,R5,,article
+1471,traffico,noun,,교통,,,R5,,traffic
+1472,poeta,noun,,시인,,,R5,,poet
+1473,potente,adj,,강력한,,,R5,,powerful
+1474,dritto,adj,,똑바로 · 곧은,,,R5,,straight
+1475,lato,noun,,옆,,,R5,,side
+1476,video,noun,,영상,,,R5,,video
+1477,avvicinare,verb,,다가가게 하다 · 가까이 두다,,,R5,,bring closer
+1478,appartamento,noun,,아파트,,,R5,,apartment
+1479,attraversare,verb,,건너다,,,R5,,cross
+1480,insistere,verb,,고집하다,,,R5,,insist
+1482,scoppiare,verb,,터지다,,,R5,,burst
+1483,movimento,noun,,움직임,,,R5,,movement
+1484,addormentare,verb,,재우다 · 잠들다(addormentarsi),,,R5,,"put to sleep, fall asleep"
+1485,sereno,adj,,맑은 · 평온한,,,R5,,"clear, serene"
+1486,fascista,noun,,파시스트,,,R5,,fascist
+1487,porta,noun,,문,,,R5,,door
+1488,monte,noun,,산,,,R5,,mountain
+1489,Sicilia,noun,,시칠리아,,,R5,,Sicily
+1490,scatola,noun,,상자,,,R5,,box
+1492,gara,noun,,시합 · 경주,,,R5,,"competition, race"
+1493,bugiardo,noun,,거짓말쟁이,,,R5,,liar
+1494,personaggio,noun,,인물,,,R5,,character
+1495,accordo,noun,,합의,,,R5,,agreement
+1496,reparto,noun,,부서,,,R5,,department
+1497,regno,noun,,왕국,,,R5,,kingdom
+1498,puro,adj,,순수한,,,R5,,pure
+1499,fetta,noun,,조각(얇게 썬),,,R5,,slice
+1500,fantasia,noun,,상상,,,R5,,fantasy
+1501,pancia,noun,,배(몸),,,R5,,belly
+1503,oggetto,noun,,물건,,,R5,,object
+1504,dettaglio,noun,,세부,,,R5,,detail
+1505,neppure,adv,,~도 아닌,,,R5,,not even
+1506,mobile,adj,,가구 · 움직이는,,,R5,,"piece of furniture, mobile"
+1507,chiuso,adj,,닫힌,,,R5,,closed
+1508,profumo,noun,,향수,,,R5,,perfume
+1509,frase,noun,,문장,,,R5,,sentence
+1510,studente,noun,,학생,,,R5,,student
+1511,bimbo,noun,,아이 · 아기,,,R5,,"child, kid"
+1512,cristiano,noun,,기독교인,,,R5,,Christian
+1513,dichiarare,verb,,선언하다,,,R5,,declare
+1514,sceriffo,noun,,보안관,,,R5,,sheriff
+1515,orecchia,noun,,귀,,,R5,,ear
+1516,torta,noun,,케이크,,,R5,,cake
+1517,pioggia,noun,,비,,,R5,,rain
+1518,termine,noun,,끝 · 기한 · 용어,,,R5,,"end, term"
+1519,indagine,noun,,조사,,,R5,,investigation
+1520,patto,noun,,협정,,,R5,,pact
+1521,hotel,noun,,호텔,,,R5,,hotel
+1522,abbracciare,verb,,껴안다,,,R5,,hug
+1523,sforzo,noun,,노력,,,R5,,effort
+1524,importanza,noun,,중요성,,,R5,,importance
+1525,curare,verb,,치료하다,,,R5,,treat
+1526,ministero,noun,,정부 부처,,,R5,,ministry
+1528,mascalzone,noun,,악당,,,R5,,scoundrel
+1529,spiritoso,adj,,재치 있는,,,R5,,witty
+1530,eroe,noun,,영웅,,,R5,,hero
+1531,gelato,noun,,아이스크림,,,R5,,ice cream
+1532,proprietario,noun,,주인,,,R5,,owner
+1533,squillare,verb,,울리다,,,R5,,ring
+1534,febbre,noun,,열(몸의),,,R5,,fever
+1535,pescare,verb,,낚시하다,,,R5,,fish
+1536,rapire,verb,,납치하다,,,R5,,kidnap
+1537,compiere,verb,,완수하다,,,R5,,accomplish
+1539,pari,adj,,같은 · 짝수의,,,R5,,"equal, even"
+1540,cesso,noun,,변기(속어),,,R5,,toilet (slang)
+1541,leggero,adj,,가벼운,,,R5,,light
+1542,spegnere,verb,,끄다,,,R5,,turn off
+1544,medio,adj,,중간의,,,R5,,middle
+1545,completo,adj,,완전한 · 꽉 찬,,,R5,,"complete, full"
+1548,restituire,verb,,돌려주다,,,R5,,return
+1550,vergine,noun,,처녀,,,R5,,virgin
+1551,attacco,noun,,공격,,,R5,,attack
+1553,esperienza,noun,,경험,,,R5,,experience
+1556,impegnare,verb,,몰두시키다,,,R5,,commit
+1557,concerto,noun,,콘서트,,,R5,,concert
+1558,civile,adj,,시민의 · 예의 바른,,,R5,,civil
+1559,classico,adj,,고전적인,,,R5,,classic
+1561,difficoltà,noun,,어려움,,,R5,,difficulty
+1564,mister,noun,,감독(운동 팀),,,R5,,coach
+1565,enorme,adj,,거대한,,,R5,,huge
+1566,affrontare,verb,,맞서다,,,R5,,face
+1567,intero,adj,,전체의,,,R5,,whole
+1568,accento,noun,,억양,,,R5,,accent
+1569,stomaco,noun,,위,,,R5,,stomach
+1571,eminenza,noun,,예하,,,R5,,eminence
+1572,impedire,verb,,막다,,,R5,,prevent
+1573,stop,noun,,정지,,,R5,,stop
+1575,vetro,noun,,유리,,,R5,,glass (material)
+1576,arresto,noun,,체포,,,R5,,arrest
+1577,splendido,adj,,훌륭한,,,R5,,splendid
+1578,centrale,adj,,중심의,,,R5,,central
+1579,esame,noun,,시험(학교 · 병원),,,R5,,exam
+1580,rotta,noun,,항로,,,R5,,route
+1581,rimettere,verb,,다시 놓다 · 되찾다(건강),,,R5,,"put back, recover"
+1582,ebreo,adj,,유대인 · 유대인의,,,R5,,Jewish
+1583,svizzero,adj,,스위스의,,,R5,,Swiss
+1585,riflettere,verb,,숙고하다,,,R5,,reflect
+1586,costo,noun,,비용,,,R5,,cost
+1587,limite,noun,,한계,,,R5,,limit
+1588,sacrificio,noun,,희생,,,R5,,sacrifice
+1589,repubblica,noun,,공화국,,,R5,,republic
+1590,licenziare,verb,,해고하다,,,R5,,fire
+1591,assurdo,adj,,터무니없는,,,R5,,absurd
+1592,schiena,noun,,등,,,R5,,back
+1593,suora,noun,,수녀,,,R5,,nun
+1595,sensazione,noun,,느낌,,,R5,,sensation
+1596,tizio,noun,,어떤 사람,,,R5,,guy
+1597,comprendere,verb,,이해하다,,,R5,,understand
+1598,giapponese,adj,,일본의 · 일본어,,,R5,,Japanese
+1599,riguardo,prep,,~에 관해,,,R5,,regarding
+1601,disco,noun,,음반 · 원반,,,R5,,disc
+1602,tranne,prep,,~를 제외하고,,,R5,,except
+1603,mutande,noun,,팬티,,,R5,,underwear
+1604,pantalone,noun,,바지(보통 pantaloni),,,R5,,trousers
+1605,assumere,verb,,고용하다,,,R5,,hire
+1607,suor,noun,,수녀님(이름 앞),,,R5,,Sister (before a name)
+1608,mollare,verb,,놓다 · 그만두다,,,R5,,"let go, quit"
+1609,regista,noun,,감독(영화 · 연극),,,R5,,(film) director
+1610,mattino,noun,,아침,,,R5,,morning
+1611,uccello,noun,,새,,,R5,,bird
+1612,copia,noun,,사본,,,R5,,copy
+1613,sergente,noun,,하사,,,R5,,sergeant
+1614,pecora,noun,,양,,,R5,,sheep
+1615,ragazzino,noun,,어린 소년,,,R5,,young boy
+1616,ritenere,verb,,~라고 여기다,,,R5,,consider
+1617,addirittura,adv,,심지어,,,R5,,even
+1618,semplicemente,adv,,단순히,,,R5,,simply
+1619,direzione,noun,,방향,,,R5,,direction
+1620,inizio,noun,,시작,,,R5,,start
+1621,dato,adj,,자료 · 주어진,,,R5,,"datum, given"
+1622,resistere,verb,,저항하다,,,R5,,resist
+1623,mafia,noun,,마피아,,,R5,,mafia
+1624,approfittare,verb,,이용하다(기회 · 사람),,,R5,,take advantage
+1625,persino,adv,,심지어,,,R5,,even
+1626,vedova,noun,,과부,,,R5,,widow
+1627,disperato,adj,,절망한,,,R5,,desperate
+1628,gola,noun,,목구멍,,,R5,,throat
+1629,segretario,noun,,비서 · 서기,,,R5,,secretary
+1630,fallire,verb,,실패하다,,,R5,,fail
+1631,trasferire,verb,,옮기다,,,R5,,transfer
+1632,confronto,noun,,비교,,,R5,,comparison
+1633,recuperare,verb,,되찾다,,,R5,,recover
+1634,cameriera,noun,,여종업원,,,R5,,waitress
+1635,fischiare,verb,,휘파람 불다,,,R5,,whistle
+1636,disporre,verb,,배치하다,,,R5,,arrange
+1637,convenire,verb,,~하는 편이 낫다,,,R5,,"be better to, suit"
+1638,violare,verb,,위반하다,,,R5,,violate
+1639,nominare,verb,,지명하다,,,R5,,nominate
+1640,marcia,noun,,행진,,,R5,,march
+1641,costume,noun,,의상 · 수영복 · 풍습,,,R5,,"costume, swimsuit, custom"
+1642,donare,verb,,기부하다,,,R5,,donate
+1643,tragedia,noun,,비극,,,R5,,tragedy
+1644,pulito,adj,,깨끗한,,,R5,,clean
+1645,onorare,verb,,존경하다,,,R5,,honor
+1647,malinconico,adj,,우울한,,,R5,,melancholy
+1648,riservare,verb,,남겨 두다 · 예약하다,,,R5,,reserve
+1649,dono,noun,,선물,,,R5,,gift
+1650,dialogo,noun,,대화,,,R5,,dialogue
+1651,tetto,noun,,지붕,,,R5,,roof
+1652,livello,noun,,수준,,,R5,,level
+1657,provocare,verb,,도발하다,,,R5,,provoke
+1658,rivoluzione,noun,,혁명,,,R5,,revolution
+1659,fissare,verb,,응시하다,,,R5,,stare
+1660,conoscenza,noun,,지식,,,R5,,knowledge
+1661,pesare,verb,,무게가 나가다 · 재다,,,R5,,weigh
+1662,sequestrare,verb,,납치하다 · 압수하다,,,R5,,"kidnap, seize"
+1663,benzina,noun,,휘발유,,,R5,,gasoline
+1664,cifra,noun,,숫자 · 금액,,,R5,,"figure, amount"
+1665,romanzo,noun,,소설,,,R5,,novel
+1666,vendetta,noun,,복수,,,R5,,revenge
+1667,bordo,noun,,가장자리 · 배 안(a bordo),,,R5,,"edge, board"
+1668,sostenere,verb,,지지하다 · 주장하다,,,R5,,"support, claim"
+1669,condannare,verb,,선고하다,,,R5,,condemn
+1670,generoso,adj,,너그러운,,,R5,,generous
+1672,continuo,adj,,계속되는,,,R5,,continuous
+1673,fisico,adj,,신체의,,,R5,,physical
+1674,bicicletta,noun,,자전거,,,R5,,bicycle
+1675,volgere,verb,,돌리다,,,R5,,turn
+1676,clinico,adj,,임상의,,,R5,,clinical
+1678,sacro,adj,,신성한,,,R5,,sacred
+1679,moderno,adj,,현대의,,,R5,,modern
+1680,risultare,verb,,~로 드러나다,,,R5,,turn out
+1681,concedere,verb,,허락하다,,,R5,,grant
+1683,cedere,verb,,양보하다,,,R5,,yield
+1684,specchio,noun,,거울,,,R5,,mirror
+1685,perfettamente,adv,,완벽하게,,,R5,,perfectly
+1686,grasso,adj,,뚱뚱한,,,R5,,fat
+1687,aggiungere,verb,,더하다,,,R5,,add
+1688,allontanare,verb,,멀리하다,,,R5,,move away
+1689,chiacchiere,noun,,수다,,,R5,,chatter
+1690,sociale,adj,,사회의,,,R5,,social
+1691,dialetto,noun,,방언,,,R5,,dialect
+1692,venti,num,,스물(20),,,R5,,twenty
+1693,padrona,noun,,여주인,,,R5,,(female) owner
+1694,Germania,noun,,독일,,,R5,,Germany
+1696,beccare,verb,,쪼다 · 딱 걸리다,,,R5,,"peck, catch"
+1697,promesso,adj,,약속된,,,R5,,promised
+1698,praticamente,adv,,사실상,,,R5,,practically
+1699,lago,noun,,호수,,,R5,,lake
+1701,furto,noun,,절도,,,R5,,theft
+1702,rabbia,noun,,분노,,,R5,,anger
+1703,pianta,noun,,식물,,,R5,,plant
+1704,procurare,verb,,마련하다,,,R5,,obtain
+1705,maniera,noun,,방식,,,R5,,way
+1706,Spagna,noun,,스페인,,,R5,,Spain
+1707,commissione,noun,,위원회,,,R5,,committee
+1708,avvisare,verb,,미리 알리다,,,R5,,"let know, warn"
+1709,furbo,adj,,꾀 많은 · 영리한,,,R5,,"cunning, smart"
+1711,indirizzo,noun,,주소,,,R5,,address
+1712,maggio,noun,,5월,,,R5,,May
+1713,privato,adj,,사적인,,,R5,,private
+1714,ginocchio,noun,,무릎,,,R5,,knee
+1716,cimitero,noun,,묘지,,,R5,,cemetery
+1718,sessuale,adj,,성적인,,,R5,,sexual
+1719,denunciare,verb,,신고하다 · 고발하다,,,R5,,report (to the police)
+1720,follia,noun,,미친 짓,,,R5,,madness
+1721,tensione,noun,,긴장,,,R5,,tension
+1722,neve,noun,,눈(하늘에서 내리는),,,R5,,snow
+1723,curioso,adj,,호기심 많은,,,R5,,curious
+1724,taglia,noun,,사이즈,,,R5,,size
+1725,deserto,noun,,사막,,,R5,,desert
+1726,carattere,noun,,성격,,,R5,,character
+1727,trasformare,verb,,변형시키다,,,R5,,transform
+1729,scrittore,noun,,작가,,,R5,,writer
+1732,catena,noun,,사슬,,,R5,,chain
+1733,scandalo,noun,,스캔들,,,R5,,scandal
+1734,perfino,adv,,심지어,,,R5,,even
+1735,Vaticano,noun,,바티칸,,,R5,,Vatican
+1736,dito,noun,,손가락,,,R5,,finger
+1737,rivolgere,verb,,향하게 하다 · 말을 걸다(rivolgersi),,,R5,,"turn to, address"
+1738,confusione,noun,,혼란,,,R5,,confusion
+1739,somigliare,verb,,닮다,,,R5,,resemble
+1740,ascolto,noun,,청취,,,R5,,listening
+1743,pollo,noun,,닭고기,,,R5,,chicken
+1744,solamente,adv,,오직,,,R5,,only
+1745,pallone,noun,,축구공 · 큰 공,,,R5,,"ball, football"
+1746,modello,noun,,모델,,,R5,,model
+1747,guadagno,noun,,이익,,,R5,,profit
+1748,risparmiare,verb,,아끼다 · 절약하다,,,R5,,save
+1749,rappresentare,verb,,나타내다,,,R5,,represent
+1750,carrozza,noun,,마차,,,R5,,carriage
+1751,reato,noun,,범죄,,,R5,,crime
+1752,spendere,verb,,쓰다(돈을),,,R5,,spend
+1753,socio,noun,,회원 · 동업자,,,R5,,"member, partner"
+1754,passaporto,noun,,여권,,,R5,,passport
+1755,ruota,noun,,바퀴,,,R5,,wheel
+1756,staccare,verb,,떼다,,,R5,,detach
+1758,misura,noun,,치수 · 정도 · 조치,,,R5,,"measure, size"
+1759,drammatico,adj,,극적인,,,R5,,dramatic
+1760,inoltre,adv,,게다가,,,R5,,moreover
+1762,moda,noun,,패션,,,R5,,fashion
+1763,cancello,noun,,대문,,,R5,,gate
+1764,qualità,noun,,품질,,,R5,,quality
+1766,portiere,noun,,문지기 · 골키퍼,,,R5,,"doorman, goalkeeper"
+1767,azzurro,adj,,하늘색의,,,R5,,light blue
+1768,dirigere,verb,,이끌다 · 지휘하다,,,R5,,"direct, manage"
+1770,migliaio,noun,,천 개,,,R5,,thousand
+1771,ruolo,noun,,역할,,,R5,,role
+1773,lunedì,noun,,월요일,,,R5,,Monday
+1774,piscina,noun,,수영장,,,R5,,pool
+1775,leva,noun,,지렛대,,,R5,,lever
+1776,computer,noun,,컴퓨터,,,R5,,computer
+1778,coinvolgere,verb,,연루시키다,,,R5,,involve
+1779,crimine,noun,,범죄,,,R5,,crime
+1780,stipendio,noun,,월급,,,R5,,salary
+1781,scattare,verb,,튀어 오르다,,,R5,,snap
+1782,metodo,noun,,방법,,,R5,,method
+1783,mistero,noun,,신비,,,R5,,mystery
+1784,prezioso,adj,,귀중한,,,R5,,precious
+1785,appetito,noun,,식욕,,,R5,,appetite
+1787,cancellare,verb,,지우다,,,R5,,erase
+1788,cugina,noun,,사촌(여),,,R5,,cousin
+1789,direttamente,adv,,직접,,,R5,,directly
+1790,cassetta,noun,,상자,,,R5,,box
+1791,monaco,noun,,수도사,,,R5,,monk
+1792,aumentare,verb,,늘리다,,,R5,,increase
+1793,curiosità,noun,,호기심,,,R5,,curiosity
+1794,rombo,noun,,굉음,,,R5,,rumble
+1795,fiamma,noun,,불꽃,,,R5,,flame
+1796,spiegazione,noun,,설명,,,R5,,explanation
+1797,altezza,noun,,높이,,,R5,,height
+1798,scatto,noun,,찰칵 소리 · 돌진,,,R5,,"click, dash"
+1800,notaio,noun,,공증인,,,R5,,notary
+1801,talento,noun,,재능,,,R5,,talent
+1802,fotografo,noun,,사진사,,,R5,,photographer
+1803,trucco,noun,,화장 · 속임수,,,R5,,"makeup, trick"
+1804,canticchiare,verb,,흥얼거리다,,,R5,,hum
+1806,visitare,verb,,방문하다,,,R5,,visit
+1807,soffiare,verb,,불다,,,R5,,blow
+1808,servo,noun,,하인,,,R5,,servant
+1809,disegno,noun,,그림,,,R5,,drawing
+1810,borghese,noun,,중산층의 · 부르주아,,,R5,,"middle-class, bourgeois"
+1811,nonostante,prep,,~에도 불구하고,,,R5,,despite
+1812,gas,noun,,가스,,,R5,,gas
+1813,patria,noun,,조국,,,R5,,homeland
+1814,pianoforte,noun,,피아노,,,R5,,piano
+1815,bagaglio,noun,,짐(여행),,,R5,,luggage
+1817,petto,noun,,가슴(몸통),,,R5,,chest
+1818,pressione,noun,,압력,,,R5,,pressure
+1819,indiano,adj,,인도의,,,R5,,Indian
+1820,gioiello,noun,,보석,,,R5,,jewel
+1821,cognome,noun,,성(이름 앞의),,,R5,,surname
+1822,tromba,noun,,트럼펫,,,R5,,trumpet
+1823,salita,noun,,오르막,,,R5,,uphill
+1824,disastro,noun,,재앙,,,R5,,disaster
+1825,stabilire,verb,,정하다,,,R5,,establish
+1826,peccare,verb,,죄짓다,,,R5,,sin
+1827,fisso,adj,,고정된,,,R5,,fixed
+1828,allarme,noun,,경보,,,R5,,alarm
+1829,dubitare,verb,,의심하다,,,R5,,doubt
+1830,pochino,adv,,아주 조금,,,R5,,a little bit
+1831,tecnico,adj,,기술의,,,R5,,technical
+1832,alt,interj,,정지!,,,R5,,halt
+1833,stile,noun,,스타일,,,R5,,style
+1835,oro,noun,,금,,,R5,,gold
+1836,odore,noun,,냄새,,,R5,,smell
+1837,Torino,noun,,토리노,,,R5,,Turin
+1838,indovino,noun,,점쟁이,,,R5,,fortune-teller
+1839,deficiente,adj,,멍청이 · 모자란,,,R5,,idiot
+1840,senatore,noun,,상원의원,,,R5,,senator
+1843,suono,noun,,소리,,,R5,,sound
+1844,stagione,noun,,계절,,,R5,,season
+1845,goccia,noun,,물방울,,,R5,,drop
+1846,maledizione,noun,,저주,,,R5,,curse
+1847,salto,noun,,점프,,,R5,,jump
+1848,scusa,noun,,변명 · 미안해,,,R5,,"excuse, sorry"
+1850,dodici,num,,열둘,,,R5,,twelve
+1851,questura,noun,,경찰청,,,R5,,police headquarters
+1852,parco,noun,,공원,,,R5,,park
+1853,scritta,verb,,글씨(벽 · 간판의),,,R5,,"writing, sign"
+1855,negare,verb,,부인하다,,,R5,,deny
+1856,Africa,noun,,아프리카,,,R5,,Africa
+1857,soddisfazione,noun,,만족,,,R5,,satisfaction
+1858,nazionale,adj,,국가의,,,R5,,national
+1859,faro,noun,,등대 · 전조등,,,R5,,"lighthouse, headlight"
+1860,veleno,noun,,독,,,R5,,poison
+1861,frenare,verb,,브레이크를 밟다,,,R5,,brake
+1863,sorridere,verb,,미소 짓다,,,R5,,smile
+1864,esperto,noun,,전문가,,,R5,,expert
+1866,scienza,noun,,과학,,,R5,,science
+1867,adatto,adj,,적합한,,,R5,,suitable
+1868,procedere,verb,,진행하다,,,R5,,proceed
+1869,moneta,noun,,동전,,,R5,,coin
+1870,biondo,adj,,금발의,,,R5,,blond
+1871,sofferenza,noun,,고통,,,R5,,suffering
+1872,reagire,verb,,반응하다,,,R5,,react
+1873,godere,verb,,즐기다,,,R5,,enjoy
+1875,rete,noun,,그물 · 망,,,R5,,"net, network"
+1878,punire,verb,,벌하다,,,R5,,punish
+1880,busta,noun,,봉투,,,R5,,envelope
+1881,anticipo,noun,,미리 냄 · 선금(in anticipo = 일찍),,,R5,,advance
+1882,venerdì,noun,,금요일,,,R5,,Friday
+1883,bandiera,noun,,깃발,,,R5,,flag
+1885,indovinare,verb,,맞히다,,,R5,,guess
+1886,turco,adj,,튀르키예의 · 튀르키예어,,,R5,,Turkish
+1887,poveraccio,noun,,불쌍한 사람,,,R5,,poor guy
+1888,principale,adj,,주요한,,,R5,,main
+1889,ebbene,interj,,"자, 그럼",,,R5,,well then
+1890,lacrima,noun,,눈물,,,R5,,tear
+1891,eccezionale,adj,,뛰어난,,,R5,,exceptional
+1892,brigadiere,noun,,경사(계급),,,R5,,sergeant (carabinieri)
+1893,agitare,verb,,흔들다 · 초조하게 하다,,,R5,,"shake, upset"
+1894,occorrere,verb,,필요하다,,,R5,,need
+1895,elegante,adj,,우아한,,,R5,,elegant
+1896,tema,noun,,주제 · 작문,,,R5,,"theme, essay"
+1897,invito,noun,,초대,,,R5,,invitation
+1898,ideale,adj,,이상적인,,,R5,,ideal
+1900,polvere,noun,,먼지,,,R5,,dust
+1902,produrre,verb,,생산하다,,,R5,,produce
+1903,quinto,num,,다섯 번째의,,,R5,,fifth
+1904,vacca,noun,,암소,,,R5,,cow
+1905,gratis,adv,,공짜로,,,R5,,free of charge
+1906,codice,noun,,코드 · 법전,,,R5,,code
+1907,carro,noun,,수레,,,R5,,cart
+1908,magistrato,noun,,판사,,,R5,,judge
+1909,collegio,noun,,기숙 학교,,,R5,,boarding school
+1910,sciocco,adj,,어리석은,,,R5,,foolish
+1911,poiché,conj,,~때문에,,,R5,,because
+1912,maschera,noun,,가면,,,R5,,mask
+1915,apparire,verb,,나타나다,,,R5,,appear
+1916,riso,noun,,쌀 · 웃음,,,R5,,"rice, laughter"
+1918,gemere,verb,,신음하다,,,R5,,groan
+1919,giudizio,noun,,판단,,,R5,,judgment
+1920,sbattere,verb,,부딪치다 · 쾅 닫다,,,R5,,"slam, bang"
+1922,personalmente,adv,,직접,,,R5,,personally
+1923,pelo,noun,,털,,,R5,,"hair, fur"
+1924,diretto,adj,,직접적인,,,R5,,direct
+1925,sufficiente,adj,,충분한,,,R5,,enough
+1927,ave,interj,,아베(라틴어 인사),,,R5,,hail
+1928,precedente,adj,,이전의,,,R5,,previous
+1929,foresta,noun,,숲,,,R5,,forest
+1930,frequentare,verb,,자주 다니다,,,R5,,attend
+1931,legno,noun,,나무(재료),,,R5,,wood
+1932,finora,adv,,지금까지,,,R5,,so far
+1933,scientifico,adj,,과학의,,,R5,,scientific
+1934,candela,noun,,촛불 · 양초,,,R5,,candle
+1935,fingere,verb,,가장하다,,,R5,,pretend
+1936,prete,noun,,신부(성당),,,R5,,priest
+1937,frutto,noun,,열매 · 과일,,,R5,,fruit
+1939,patente,noun,,운전면허증,,,R5,,driving licence
+1940,richiedere,verb,,요청하다,,,R5,,request
+1941,confine,noun,,경계 · 국경,,,R5,,border
+1944,coraggioso,adj,,용감한,,,R5,,brave
+1945,proprietà,noun,,재산,,,R5,,property
+1946,compra,noun,,구매,,,R5,,purchase
+1947,proibire,verb,,금지하다,,,R5,,forbid
+1948,affascinare,verb,,매혹하다,,,R5,,fascinate
+1949,penna,noun,,펜,,,R5,,pen
+1950,corridoio,noun,,복도,,,R5,,corridor
+1951,augurare,verb,,기원하다,,,R5,,wish
+1952,suicidio,noun,,자살,,,R5,,suicide
+1953,riparare,verb,,수리하다,,,R5,,repair
+1954,protezione,noun,,보호,,,R5,,protection
+1955,giovedì,noun,,목요일,,,R5,,Thursday
+1956,distanza,noun,,거리,,,R5,,distance
+1957,assai,adv,,아주 · 많이,,,R5,,"very, much"
+1958,campana,noun,,종(교회),,,R5,,bell
+1959,mezzogiorno,noun,,정오,,,R5,,noon
+1960,commedia,noun,,희극,,,R5,,comedy
+1962,cassaforte,noun,,금고,,,R5,,safe
+1963,dichiarazione,noun,,선언,,,R5,,declaration
+1964,cambiale,noun,,어음,,,R5,,promissory note
+1966,rimandare,verb,,미루다,,,R5,,postpone
+1967,partecipare,verb,,참가하다,,,R5,,participate
+1969,gomma,noun,,고무 · 지우개 · 타이어,,,R5,,"rubber, eraser, tyre"
+1970,brindisi,noun,,건배,,,R5,,toast
+1971,trarre,verb,,끌어내다,,,R5,,draw
+1972,ghiaccio,noun,,얼음,,,R5,,ice
+1973,mortale,adj,,치명적인,,,R5,,deadly
+1974,abbaiare,verb,,짖다,,,R5,,bark
+1975,banco,noun,,책상(교실) · 카운터,,,R5,,"desk, counter"
+1976,sincero,adj,,진실한,,,R5,,sincere
+1977,carogna,noun,,비열한 사람,,,R5,,scoundrel
+1978,trappola,noun,,덫,,,R5,,trap
+1980,violento,adj,,폭력적인,,,R5,,violent
+1981,vestito,noun,,옷 · 원피스,,,R5,,"dress, clothes"
+1982,assegno,noun,,수표,,,R5,,check
+1983,pipì,noun,,오줌,,,R5,,pee
+1984,centinaio,noun,,약 백,,,R5,,hundred
+1986,ditta,noun,,회사,,,R5,,company
+1987,piatto,noun,,접시 · 요리,,,R5,,"plate, dish"
+1990,comunicare,verb,,소통하다,,,R5,,communicate
+1991,monsignore,noun,,주교님,,,R5,,monsignor
+1993,giocatore,noun,,선수,,,R5,,player
+1994,tassa,noun,,세금,,,R5,,tax
+1995,sciopero,noun,,파업,,,R5,,strike
+1996,emozione,noun,,감정,,,R5,,emotion
+1997,impressione,noun,,인상,,,R5,,impression
+1998,blocco,noun,,막음 · 덩어리,,,R5,,block
+1999,concludere,verb,,끝내다,,,R5,,conclude
+2000,interrogare,verb,,심문하다,,,R5,,question
+2001,sorgere,verb,,떠오르다 · 생기다,,,,,"rise, arise"
+2002,procuratore,noun,,검사(법률),,,,,prosecutor
+2003,lontananza,noun,,먼 거리,,,,,distance
+2004,frutta,noun,,과일(통틀어),,,,,fruit
+2005,svelto,adj,,재빠른,,,,,quick
+2006,scimmia,noun,,원숭이,,,,,monkey
+2007,greco,adj,,그리스의 · 그리스어,,,,,Greek
+2009,baffo,noun,,콧수염,,,,,mustache
+2010,magico,adj,,마법의,,,,,magic
+2011,comunità,noun,,공동체,,,,,community
+2012,tremare,verb,,떨다,,,,,tremble
+2014,incomprensibile,adj,,이해할 수 없는,,,,,incomprehensible
+2015,torre,noun,,탑,,,,,tower
+2016,riferire,verb,,보고하다,,,,,report
+2017,vigile,noun,,시 경찰(교통 단속),,,,,municipal officer
+2018,legale,adj,,합법적인,,,,,legal
+2019,onorevole,adj,,의원님 · 존경할 만한,,,,,"honourable, MP"
+2020,tradimento,noun,,배신,,,,,betrayal
+2021,primavera,noun,,봄,,,,,spring
+2022,affidare,verb,,맡기다,,,,,entrust
+2023,unire,verb,,합치다,,,,,unite
+2024,cenare,verb,,저녁 먹다,,,,,dine
+2025,quindici,num,,열다섯,,,,,fifteen
+2026,assistere,verb,,돌보다 · 지켜보다,,,,,"assist, attend"
+2027,originale,adj,,원래의,,,,,original
+2029,labbro,noun,,입술,,,,,lip
+2030,giudicare,verb,,판단하다,,,,,judge
+2031,circondare,verb,,둘러싸다,,,,,surround
+2032,vietare,verb,,금지하다,,,,,ban
+2033,poverino,noun,,불쌍한 사람,,,,,poor thing
+2035,voltare,verb,,돌리다,,,,,turn
+2036,anello,noun,,반지,,,,,ring
+2038,operare,verb,,수술하다 · 활동하다,,,,,operate
+2039,baronessa,noun,,여남작,,,,,baroness
+2040,conseguenza,noun,,결과,,,,,consequence
+2041,materiale,noun,,재료,,,,,material
+2042,lamentare,verb,,불평하다,,,,,complain
+2043,infelice,adj,,불행한,,,,,unhappy
+2044,pista,noun,,트랙,,,,,track
+2046,selvaggio,adj,,야생의,,,,,wild
+2047,incubo,noun,,악몽,,,,,nightmare
+2048,riempire,verb,,채우다,,,,,fill
+2049,abito,noun,,옷(정장),,,,,"suit, dress"
+2050,pomodoro,noun,,토마토,,,,,tomato
+2051,seccare,verb,,말리다 · 귀찮게 하다,,,,,"dry, annoy"
+2052,preghiera,noun,,기도,,,,,prayer
+2053,cabina,noun,,작은 칸(탈의실 · 전화),,,,,"cabin, booth"
+2054,delicato,adj,,섬세한,,,,,delicate
+2055,conquistare,verb,,정복하다,,,,,conquer
+2056,brindare,verb,,건배하다,,,,,toast
+2057,cantante,noun,,가수,,,,,singer
+2058,formaggio,noun,,치즈,,,,,cheese
+2059,familiare,adj,,가족의 · 익숙한,,,,,"family, familiar"
+2060,spaghetti,noun,,스파게티,,,,,spaghetti
+2062,privare,verb,,빼앗다,,,,,deprive
+2063,concetto,noun,,개념,,,,,concept
+2064,omaggio,noun,,경의,,,,,tribute
+2065,cinquanta,num,,쉰,,,,,fifty
+2066,pausa,noun,,휴식,,,,,break
+2067,rivelare,verb,,드러내다,,,,,reveal
+2069,congratulazione,noun,,축하,,,,,congratulation
+2070,club,noun,,클럽,,,,,club
+2071,opinione,noun,,의견,,,,,opinion
+2073,fico,noun,,무화과,,,,,fig
+2074,sospendere,verb,,중단하다,,,,,suspend
+2075,misterioso,adj,,신비한,,,,,mysterious
+2076,topo,noun,,쥐,,,,,mouse
+2077,pugno,noun,,주먹,,,,,fist
+2078,cavare,verb,,빼내다,,,,,extract
+2079,traduzione,noun,,번역,,,,,translation
+2080,assoluto,adj,,절대적인,,,,,absolute
+2081,osso,noun,,뼈,,,,,bone
+2082,onda,noun,,파도,,,,,wave
+2083,femminile,adj,,여성의,,,,,feminine
+2085,capitale,noun,,수도,,,,,capital
+2086,marinaio,noun,,선원,,,,,sailor
+2087,punizione,noun,,벌,,,,,punishment
+2088,osservare,verb,,관찰하다,,,,,observe
+2089,somma,noun,,합계,,,,,sum
+2090,segretaria,noun,,비서,,,,,secretary
+2091,professionista,noun,,전문가,,,,,professional
+2093,vantaggio,noun,,이점,,,,,advantage
+2094,licenza,noun,,허가,,,,,license
+2095,seno,noun,,가슴(여성의),,,,,breast
+2096,danza,noun,,춤,,,,,dance
+2097,ovvio,adj,,분명한,,,,,obvious
+2098,investire,verb,,투자하다 · 차로 치다,,,,,"invest, run over"
+2099,narratore,noun,,화자,,,,,narrator
+2100,argomento,noun,,주제,,,,,topic
+2101,mancanza,noun,,부족,,,,,lack
+2103,sconosciuto,noun,,낯선 사람,,,,,stranger
+2105,lavoratore,noun,,노동자,,,,,worker
+2106,pastore,noun,,목동 · 목사,,,,,"shepherd, pastor"
+2107,orario,noun,,시간표,,,,,schedule
+2108,inviare,verb,,보내다,,,,,send
+2109,interno,adj,,안쪽의,,,,,inner
+2110,strumento,noun,,도구,,,,,tool
+2111,talmente,adv,,너무나,,,,,so much
+2112,dedicare,verb,,바치다,,,,,dedicate
+2114,sospettare,verb,,의심하다,,,,,suspect
+2115,tosse,noun,,기침,,,,,cough
+2116,principio,noun,,원칙 · 시작,,,,,principle
+2117,cultura,noun,,문화,,,,,culture
+2119,complicare,verb,,복잡하게 하다,,,,,complicate
+2121,Berlino,noun,,베를린,,,,,Berlin
+2122,scorta,noun,,호위,,,,,escort
+2123,compagna,noun,,여자 동료 · 짝,,,,,"(female) companion, partner"
+2124,fenomeno,noun,,현상,,,,,phenomenon
+2125,ammirare,verb,,감탄하다,,,,,admire
+2127,spettare,verb,,~의 몫이다,,,,,be due
+2128,Bologna,noun,,볼로냐,,,,,Bologna
+2130,milanese,adj,,밀라노의,,,,,Milanese
+2131,schiavo,noun,,노예,,,,,slave
+2132,elemento,noun,,요소,,,,,element
+2133,foglio,noun,,종이 한 장,,,,,sheet of paper
+2134,garantire,verb,,보장하다,,,,,guarantee
+2135,questore,noun,,지방 경찰청장,,,,,chief of police
+2136,gemito,noun,,신음,,,,,groan
+2138,condanna,noun,,유죄 판결,,,,,sentence
+2139,prenotare,verb,,예약하다,,,,,book
+2141,affetto,noun,,애정,,,,,affection
+2142,discussione,noun,,토론,,,,,discussion
+2143,rilassare,verb,,긴장을 풀다,,,,,relax
+2144,sbirro,noun,,경찰(속어),,,,,cop (slang)
+2145,ridare,verb,,돌려주다,,,,,give back
+2147,pasto,noun,,식사,,,,,meal
+2148,degno,adj,,가치 있는,,,,,worthy
+2149,caricare,verb,,싣다,,,,,load
+2150,totale,adj,,전체의,,,,,total
+2151,volpe,noun,,여우,,,,,fox
+2152,confessione,noun,,고백,,,,,confession
+2153,nuotare,verb,,수영하다,,,,,swim
+2154,farcela,verb,,해내다,,,,,"make it, manage"
+2156,ritratto,noun,,초상화,,,,,portrait
+2157,conservare,verb,,보존하다,,,,,preserve
+2159,imitare,verb,,모방하다,,,,,imitate
+2162,pozzo,noun,,우물,,,,,well
+2163,vizio,noun,,악습,,,,,vice
+2164,accogliere,verb,,맞이하다,,,,,welcome
+2166,eseguire,verb,,수행하다,,,,,perform
+2167,strappare,verb,,찢다,,,,,tear
+2168,coniglio,noun,,토끼,,,,,rabbit
+2169,indagare,verb,,수사하다,,,,,investigate
+2170,eliminare,verb,,제거하다,,,,,eliminate
+2171,nano,noun,,난쟁이,,,,,dwarf
+2172,maestra,noun,,여자 선생님(초등),,,,,(female) teacher
+2173,pianeta,noun,,행성,,,,,planet
+2174,logico,adj,,논리적인,,,,,logical
+2175,sirena,noun,,사이렌 · 인어,,,,,"siren, mermaid"
+2176,coda,noun,,꼬리,,,,,tail
+2177,magazzino,noun,,창고,,,,,warehouse
+2178,economico,adj,,경제의,,,,,economic
+2179,antipatico,adj,,불쾌한,,,,,unpleasant
+2180,generazione,noun,,세대,,,,,generation
+2181,indossare,verb,,입다,,,,,wear
+2182,provincia,noun,,도(행정구역),,,,,province
+2185,elettrico,adj,,전기의,,,,,electric
+2186,pretore,noun,,지방 판사(옛 제도),,,,,magistrate (old)
+2188,seppellire,verb,,묻다(땅에),,,,,bury
+2189,condurre,verb,,이끌다,,,,,lead
+2190,confuso,adj,,혼란스러운,,,,,confused
+2191,assistente,noun,,조수,,,,,assistant
+2192,bastone,noun,,막대기 · 지팡이,,,,,stick
+2193,separare,verb,,분리하다,,,,,separate
+2194,bottone,noun,,단추,,,,,button
+2195,obbligare,verb,,강요하다,,,,,force
+2196,infermiera,noun,,간호사,,,,,nurse
+2197,gay,adj,,동성애자,,,,,gay
+2198,tigre,noun,,호랑이,,,,,tiger
+2199,stringere,verb,,꽉 쥐다,,,,,squeeze
+2200,intervenire,verb,,개입하다,,,,,intervene
+2201,freno,noun,,브레이크,,,,,brake
+2202,mondiale,adj,,세계의,,,,,world
+2204,serratura,noun,,자물쇠,,,,,lock
+2205,conversazione,noun,,대화,,,,,conversation
+2206,faccia,noun,,얼굴,,,,,face
+2207,ultimamente,adv,,최근에,,,,,lately
+2208,lentamente,adv,,천천히,,,,,slowly
+2209,poveretto,noun,,불쌍한 사람,,,,,poor man
+2210,pubblicità,noun,,광고,,,,,advertisement
+2211,ansimare,verb,,헐떡이다,,,,,pant
+2212,analisi,noun,,분석,,,,,analysis
+2214,difetto,noun,,결점,,,,,defect
+2216,reggere,verb,,받치다 · 버티다,,,,,"hold, bear"
+2217,realizzare,verb,,실현하다,,,,,achieve
+2218,vescovo,noun,,주교,,,,,bishop
+2219,vendita,noun,,판매,,,,,sale
+2220,confidenza,noun,,친밀함 · 비밀 이야기,,,,,"familiarity, confidence"
+2221,applaudere,verb,,박수치다,,,,,applaud
+2222,impronta,noun,,발자국 · 지문,,,,,"footprint, fingerprint"
+2223,portafoglio,noun,,지갑,,,,,wallet
+2224,coloro,pron,,~하는 사람들,,,,,those
+2225,crema,noun,,크림,,,,,cream
+2226,timido,adj,,수줍은,,,,,shy
+2227,terminare,verb,,끝내다,,,,,finish
+2228,tentativo,noun,,시도,,,,,attempt
+2229,sinistro,adj,,왼쪽의 · 불길한,,,,,"left, sinister"
+2230,indicare,verb,,가리키다,,,,,point
+2231,montare,verb,,올라타다 · 조립하다,,,,,"mount, assemble"
+2232,coincidenza,noun,,우연,,,,,coincidence
+2233,sasso,noun,,돌,,,,,stone
+2234,Europa,noun,,유럽,,,,,Europe
+2235,orgoglioso,adj,,자랑스러운,,,,,proud
+2236,cima,noun,,꼭대기,,,,,top
+2238,cuoco,noun,,요리사,,,,,cook
+2240,casco,noun,,헬멧,,,,,helmet
+2241,tempesta,noun,,폭풍,,,,,storm
+2242,turista,noun,,관광객,,,,,tourist
+2244,guanto,noun,,장갑,,,,,glove
+2245,spento,adj,,꺼진,,,,,off
+2246,motorino,noun,,스쿠터,,,,,scooter
+2250,pelliccia,noun,,모피,,,,,fur
+2251,colonna,noun,,기둥,,,,,column
+2252,ingannare,verb,,속이다,,,,,deceive
+2255,proporre,verb,,제안하다,,,,,propose
+2256,testimonianza,noun,,증언,,,,,testimony
+2257,religione,noun,,종교,,,,,religion
+2258,reazione,noun,,반응,,,,,reaction
+2259,internazionale,adj,,국제적인,,,,,international
+2260,museo,noun,,박물관,,,,,museum
+2261,buffone,noun,,광대,,,,,buffoon
+2262,scarico,noun,,배수 · 방전된,,,,,"drain, flat (battery)"
+2263,secco,adj,,마른,,,,,dry
+2264,cacciatore,noun,,사냥꾼,,,,,hunter
+2265,colui,pron,,그 사람,,,,,he who
+2266,gentiluomo,noun,,신사,,,,,gentleman
+2267,delizioso,adj,,맛있는,,,,,delicious
+2270,convento,noun,,수도원,,,,,convent
+2271,super,adj,,최고의,,,,,super
+2272,gol,noun,,골,,,,,goal
+2273,sport,noun,,스포츠,,,,,sport
+2274,orologio,noun,,시계,,,,,clock
+2275,manicomio,noun,,정신병원,,,,,asylum
+2276,saggio,adj,,지혜로운,,,,,wise
+2277,consumare,verb,,소비하다,,,,,consume
+2278,registrare,verb,,녹음하다,,,,,record
+2279,sopravvivere,verb,,살아남다,,,,,survive
+2280,evidente,adj,,명백한,,,,,obvious
+2281,tazza,noun,,컵,,,,,cup
+2282,sensibile,adj,,민감한,,,,,sensitive
+2283,funzione,noun,,기능,,,,,function
+2284,parecchio,adv,,꽤 많은,,,,,quite a lot
+2285,tossire,verb,,기침하다,,,,,cough
+2286,cerimonia,noun,,의식,,,,,ceremony
+2287,rintocco,noun,,종소리,,,,,chime
+2288,sostituire,verb,,대체하다,,,,,replace
+2289,provvedere,verb,,챙기다 · 마련하다,,,,,"provide, see to"
+2290,versare,verb,,붓다 · 쏟다,,,,,"pour, spill"
+2291,pittore,noun,,화가,,,,,painter
+2293,settembre,noun,,9월,,,,,September
+2296,pretendere,verb,,요구하다 · 바라다,,,,,"demand, expect"
+2297,possedere,verb,,소유하다,,,,,possess
+2298,divorzio,noun,,이혼,,,,,divorce
+2299,interrompere,verb,,방해하다,,,,,interrupt
+2300,progresso,noun,,진보,,,,,progress
+2301,perdita,noun,,손실,,,,,loss
+2302,gelosia,noun,,질투,,,,,jealousy
+2303,caserma,noun,,병영,,,,,barracks
+2305,richiamare,verb,,다시 전화하다 · 다시 부르다,,,,,call back
+2306,cappotto,noun,,코트,,,,,coat
+2307,stadio,noun,,경기장,,,,,stadium
+2308,cassetto,noun,,서랍,,,,,drawer
+2309,pilota,noun,,조종사,,,,,pilot
+2310,spedire,verb,,보내다,,,,,send
+2311,chiarire,verb,,명확히 하다,,,,,clarify
+2312,ignorante,adj,,무지한,,,,,ignorant
+2313,migliorare,verb,,개선하다,,,,,improve
+2314,dignità,noun,,존엄,,,,,dignity
+2315,undici,num,,열하나,,,,,eleven
+2317,cattolico,adj,,가톨릭의,,,,,Catholic
+2319,bè,interj,,뭐 · 글쎄,,,,,well
+2320,volgare,adj,,저속한,,,,,vulgar
+2321,portone,noun,,대문,,,,,gate
+2323,cortile,noun,,마당,,,,,courtyard
+2324,fegato,noun,,간,,,,,liver
+2325,contante,noun,,현금,,,,,cash
+2327,istante,noun,,순간,,,,,instant
+2328,facilmente,adv,,쉽게,,,,,easily
+2329,avanzare,verb,,전진하다,,,,,advance
+2330,estraneo,adj,,낯선,,,,,foreign
+2331,avventura,noun,,모험,,,,,adventure
+2332,piantare,verb,,심다 · 차 버리다,,,,,"plant, dump"
+2333,osare,verb,,감히 ~하다,,,,,dare
+2334,scambiare,verb,,교환하다,,,,,exchange
+2335,professione,noun,,직업,,,,,profession
+2336,telegramma,noun,,전보,,,,,telegram
+2337,anonimo,adj,,익명의,,,,,anonymous
+2338,vomitare,verb,,토하다,,,,,vomit
+2339,canale,noun,,운하,,,,,canal
+2340,volume,noun,,부피,,,,,volume
+2341,specialmente,adv,,특히,,,,,especially
+2342,sissignore,interj,,예 선생님,,,,,yes sir
+2344,elezione,noun,,선거,,,,,election
+2346,multa,noun,,벌금,,,,,fine
+2347,autista,noun,,운전사,,,,,driver
+2348,ridacchiare,verb,,킥킥 웃다,,,,,giggle
+2349,divertimento,noun,,재미,,,,,fun
+2350,consiglio,noun,,조언,,,,,advice
+2351,cantina,noun,,지하 창고 · 와인 창고,,,,,cellar
+2352,intimo,adj,,친밀한,,,,,intimate
+2353,malato,adj,,아픈 · 환자,,,,,sick
+2354,corona,noun,,왕관,,,,,crown
+2355,garage,noun,,차고,,,,,garage
+2356,tradizione,noun,,전통,,,,,tradition
+2357,marchesa,noun,,후작부인,,,,,marchioness
+2358,assaggiare,verb,,맛보다,,,,,taste
+2359,visione,noun,,시야,,,,,vision
+2360,ricchezza,noun,,부,,,,,wealth
+2361,buffo,adj,,우스운,,,,,funny
+2362,destro,adj,,오른쪽의,,,,,right
+2363,mammina,noun,,엄마(다정하게),,,,,mommy
+2364,chiaramente,adv,,분명하게,,,,,clearly
+2365,favorire,verb,,돕다,,,,,favor
+2366,senato,noun,,상원,,,,,senate
+2367,equivoco,noun,,오해,,,,,misunderstanding
+2369,popolare,adj,,대중적인,,,,,popular
+2370,evento,noun,,행사,,,,,event
+2371,meccanico,noun,,정비사,,,,,mechanic
+2372,arabo,adj,,아랍의 · 아랍어,,,,,"Arab, Arabic"
+2373,positivo,adj,,긍정적인,,,,,positive
+2374,olio,noun,,기름,,,,,oil
+2375,partita,noun,,경기,,,,,match
+2376,calabrese,adj,,칼라브리아의,,,,,Calabrian
+2377,presso,prep,,~곁에,,,,,at
+2378,sede,noun,,본부,,,,,headquarters
+2379,pulizia,noun,,청소,,,,,cleaning
+2381,velocità,noun,,속도,,,,,speed
+2382,straccio,noun,,걸레,,,,,rag
+2383,comportamento,noun,,행동,,,,,behavior
+2384,scivolare,verb,,미끄러지다,,,,,slip
+2385,soddisfare,verb,,만족시키다,,,,,satisfy
+2386,cogliere,verb,,따다,,,,,pick
+2387,circostanza,noun,,상황,,,,,circumstance
+2388,piacevole,adj,,즐거운,,,,,pleasant
+2389,miglio,noun,,마일,,,,,mile
+2390,altoparlante,noun,,스피커,,,,,loudspeaker
+2391,scopa,noun,,빗자루,,,,,broom
+2393,infame,adj,,비열한,,,,,vile
+2394,percorrere,verb,,가로지르다,,,,,travel along
+2395,finto,adj,,가짜의 · 만든,,,,,fake
+2396,giallo,adj,,노란,,,,,yellow
+2397,autorità,noun,,권위,,,,,authority
+2398,sorta,noun,,종류,,,,,"kind, sort"
+2399,raro,adj,,드문,,,,,rare
+2400,definire,verb,,정의하다,,,,,define
+2401,sfuggire,verb,,도망치다,,,,,escape
+2402,domestico,adj,,가정의,,,,,domestic
+2403,biblioteca,noun,,도서관,,,,,library
+2404,liceo,noun,,고등학교,,,,,high school
+2405,operazione,noun,,수술 · 작업,,,,,operation
+2406,disordine,noun,,무질서,,,,,disorder
+2407,tuttavia,adv,,그렇지만,,,,,however
+2408,ohi,interj,,아야,,,,,ouch
+2409,testamento,noun,,유언,,,,,will
+2410,sordo,adj,,귀먹은,,,,,deaf
+2412,protesta,noun,,항의,,,,,protest
+2415,alba,noun,,새벽,,,,,dawn
+2417,rifugio,noun,,피난처,,,,,shelter
+2418,sentenza,noun,,판결,,,,,verdict
+2419,ambiente,noun,,환경,,,,,environment
+2420,Pasqua,noun,,부활절,,,,,Easter
+2421,dannare,verb,,저주하다,,,,,damn
+2422,condividere,verb,,공유하다,,,,,share
+2423,tappeto,noun,,카펫,,,,,carpet
+2424,governatore,noun,,총독,,,,,governor
+2425,furgone,noun,,밴,,,,,van
+2426,tratto,noun,,구간 · 선,,,,,"stretch, line"
+2427,miele,noun,,꿀,,,,,honey
+2428,maglietta,noun,,티셔츠,,,,,t-shirt
+2430,gradire,verb,,좋아하다,,,,,like
+2432,statua,noun,,조각상,,,,,statue
+2433,giugno,noun,,6월,,,,,June
+2434,attività,noun,,활동,,,,,activity
+2435,arte,noun,,예술,,,,,art
+2436,ricoverare,verb,,입원시키다,,,,,hospitalize
+2437,mela,noun,,사과(과일),,,,,apple
+2438,estate,noun,,여름,,,,,summer
+2440,annunciare,verb,,발표하다,,,,,announce
+2442,pagamento,noun,,지불,,,,,payment
+2443,regione,noun,,지역,,,,,region
+2444,sospiro,noun,,한숨,,,,,sigh
+2445,gemello,noun,,쌍둥이,,,,,twin
+2446,lanciare,verb,,던지다,,,,,throw
+2447,angolo,noun,,모퉁이,,,,,corner
+2449,tocco,noun,,손길,,,,,touch
+2450,profondamente,adv,,깊이,,,,,deeply
+2451,risparmio,noun,,절약 · 저축,,,,,savings
+2452,Brasile,noun,,브라질,,,,,Brazil
+2454,fulmine,noun,,번개,,,,,lightning
+2455,barbiere,noun,,이발사,,,,,barber
+2456,canna,noun,,막대 · 낚싯대,,,,,"cane, rod"
+2457,ignorare,verb,,무시하다,,,,,ignore
+2458,destinare,verb,,배정하다,,,,,assign
+2459,limone,noun,,레몬,,,,,lemon
+2460,barare,verb,,속임수를 쓰다(게임),,,,,cheat
+2461,infilare,verb,,끼우다,,,,,insert
+2463,becco,noun,,부리,,,,,beak
+2464,interessato,adj,,관심 있는,,,,,interested
+2465,schiaffo,noun,,따귀,,,,,slap
+2466,soccorso,noun,,구조 · 도움,,,,,"rescue, aid"
+2468,petrolio,noun,,석유,,,,,oil
+2469,spezzare,verb,,부러뜨리다,,,,,break
+2470,anziano,adj,,나이 든,,,,,elderly
+2471,custode,noun,,관리인,,,,,caretaker
+2472,martedì,noun,,화요일,,,,,Tuesday
+2473,lottare,verb,,싸우다,,,,,fight
+2474,garanzia,noun,,보증,,,,,guarantee
+2475,certezza,noun,,확실성,,,,,certainty
+2476,abitante,noun,,주민,,,,,inhabitant
+2477,cambiamento,noun,,변화,,,,,change
+2478,religioso,adj,,종교의,,,,,religious
+2480,rifare,verb,,다시 하다,,,,,redo
+2481,rapido,adj,,빠른,,,,,fast
+2482,affittare,verb,,세놓다 · 세내다,,,,,rent
+2483,sinceramente,adv,,진심으로,,,,,sincerely
+2484,imporre,verb,,강요하다,,,,,impose
+2485,tramonto,noun,,일몰,,,,,sunset
+2488,laboratorio,noun,,실험실,,,,,laboratory
+2489,fornire,verb,,제공하다,,,,,provide
+2490,est,noun,,동쪽,,,,,east
+2492,impiccare,verb,,교수형에 처하다,,,,,hang
+2493,Russia,noun,,러시아,,,,,Russia
+2494,resistenza,noun,,저항,,,,,resistance
+2496,guerriero,noun,,전사,,,,,warrior
+2497,orrore,noun,,공포,,,,,horror
+2498,impiegare,verb,,고용하다,,,,,employ
+2499,pazzesco,adj,,미친 듯한,,,,,crazy
+2500,libretto,noun,,작은 책 · 수첩,,,,,booklet
+3001,Corea,noun,,한국,,,,,Korea
+3002,esercitare,verb,,연습하다 · 훈련하다,,,,,practise
+3003,latte,noun,,우유,,,,,milk
+3004,preferito,adj,,가장 좋아하는,,,,,favorite
+3005,Termini,noun,,테르미니(로마 중앙역),,,,,Termini station

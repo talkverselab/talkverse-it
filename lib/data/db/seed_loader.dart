@@ -12,6 +12,7 @@ class SeedLoader {
   /// 번들 `assets/data/version.json` 의 `db`(업데이트 번호)와 저장된 번호가 다르면 DB(단어·동사·회화 턴)를 전부 다시 채운다
   /// (일본어앱 2026-11-04 와 같음). 데이터를 바꿀 때는 이 번호만 올린다 — 옛 `db_seeded_v2` 키는 폐지(있으면 저장 번호 0 으로 보고 한 번 다시 채움).
   static const _kDbVersion = 'db_version';
+  static const _kWordsVersion = 'words_version';
   static const _kOldSeededKey = 'db_seeded_v2';
 
   final AppDatabase db;
@@ -21,10 +22,17 @@ class SeedLoader {
     final prefs = await Prefs.getInstance();
     final bundled = await bundledVersion();
     final stored = prefs.getInt(_kDbVersion) ?? 0; // 옛 키만 있던 설치 = 0 → 한 번 다시 채움
+    // 낱말표는 번호(`words`)가 따로다 — `db` 를 올리면 회화 턴과 함께 학습 기록까지 새로 시작되므로, 낱말만 바뀌면 낱말만 다시 채운다(12-26).
+    final words = await bundledVersion('words');
+    if (stored != bundled || prefs.getInt(_kWordsVersion) != words) {
+      await db.transaction(() async {
+        await db.delete(db.words).go();
+        await _seedWords();
+      });
+      await prefs.setInt(_kWordsVersion, words);
+    }
     if (stored == bundled) return;
 
-    await db.delete(db.words).go();
-    await _seedWords();
     await db.delete(db.verbs).go();
     await _seedVerbs();
     await _seedTurns();
@@ -33,11 +41,11 @@ class SeedLoader {
     if (prefs.containsKey(_kOldSeededKey)) await prefs.remove(_kOldSeededKey);
   }
 
-  /// 번들 DB 업데이트 번호(`assets/data/version.json` → `db`). 읽기 실패면 0.
-  static Future<int> bundledVersion() async {
+  /// 번들 업데이트 번호(`assets/data/version.json` → `db`·`words`). 읽기 실패면 0.
+  static Future<int> bundledVersion([String key = 'db']) async {
     try {
       final j = json.decode(await rootBundle.loadString(assetPath('assets/data/version.json'))) as Map<String, dynamic>;
-      return (j['db'] as num).toInt();
+      return (j[key] as num).toInt();
     } catch (_) {
       return 0;
     }

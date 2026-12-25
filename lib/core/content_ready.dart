@@ -6,7 +6,7 @@ import 'package:flutter/foundation.dart';
 import '../embed.dart';
 
 /// 내용이 있을 때만 메뉴를 보인다(2026-11-22 심사 정리 — 빈 화면·「준비 중」 자리표시는 미완성 앱으로 보인다).
-/// 지금 단어장(`words`)·주제별 단어·표현은 비어 있다(§11) → 「절벽 단어」「단어」「표현」「단어 카드」가 숨는다. 데이터가 생기면 저절로 보인다.
+/// 단어장(`words`)은 12-26 에 채움 → 「자주 쓰는 단어」「단어 카드」「단어 퀴즈」가 보인다. 주제별 단어·표현은 아직 비어 있어 숨는다.
 class ContentReady {
   ContentReady._();
   static const wordsAsset = 'assets/data/vocab/travel_words.json';

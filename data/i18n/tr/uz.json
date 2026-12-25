@@ -843,6 +843,19 @@
 "앱 열기": "Ilovani ochish",
 "그만 받고 앱 열기": "Yuklashni to‘xtatib, ilovani ochish",
 "탭하면 받을 그림을 확인합니다": "Qolgan rasmlarni ko‘rish uchun bosing",
-"남은 그림 {0}장 · 약 {1}MB": "{0} ta rasm qoldi · taxminan {1}MB"
+"남은 그림 {0}장 · 약 {1}MB": "{0} ta rasm qoldi · taxminan {1}MB",
+"이탈리아어로 맞는 것을 고르세요.": "Toʻgʻri italyancha soʻzni tanlang.",
+"단어 퀴즈": "So‘z viktorinasi",
+"핵심 → 중급까지 → 전체 · 4지선다 10문제": "Asosiy → o‘rta darajagacha → hammasi · 4 ta variantli 10 ta savol",
+"핵심": "Asosiy",
+"중급까지": "O‘rta darajagacha",
+"범위를 고르면 10문제가 나와요. 틀린 단어는 다음에 먼저 나와요.": "Oraliqni tanlasangiz, 10 ta savol chiqadi. Xato qilingan so‘zlar keyingi safar birinchi chiqadi.",
+"{0}위까지": "{0}-o‘ringacha",
+"{0}문제 중 {1}개 맞힘": "{0} ta savoldan {1} tasi to‘g‘ri",
+"틀린 단어 — 다음 복습에 먼저 나와요": "Xato qilingan so‘zlar — keyingi takrorlashda birinchi chiqadi",
+"한 번 더": "Yana bir marta",
+"나가기": "Chiqish",
+"다음 →": "Keyingi →",
+"그만두면 지금까지 푼 것은 저장되지 않아요. 나갈까요?": "Hozir chiqsangiz, shu paytgacha bergan javoblaringiz saqlanmaydi. Chiqasizmi?"
 }
 }

@@ -1,5 +1,7 @@
+import 'package:drift/drift.dart' show ComparableExpr;
 import 'package:flutter/foundation.dart';
 
+import '../core/cliff.dart';
 import '../core/l10n.dart';
 import '../core/prefs.dart';
 import '../embed.dart';
@@ -135,7 +137,7 @@ class Achieve {
     final speakAll = await _safe(() async => (await appDb.select(appDb.turns).get()).length, 0);
 
     // 절벽 단어 — 들어 본 낱말
-    final cliffAll = await _safe(() async => (await appDb.select(appDb.words).get()).length, 0);
+    final cliffAll = await _safe(() async => (await (appDb.select(appDb.words)..where((w) => w.rank.isBetweenValues(1, kWordCap))).get()).length, 0);
     final cliffSeen = (await marks('cliff_word')).length.clamp(0, cliffAll == 0 ? 99999 : cliffAll).toInt();
 
     final days = {...?p.getStringList(_kDays)};

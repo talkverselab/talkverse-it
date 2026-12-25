@@ -31,14 +31,14 @@ class ArtService {
 
   String _base = '';
   final Map<String, String> _byWord = {}; // word → key_512
-  final Map<int, String> _byRank = {}; // rank → key_512
     Future<void>? _loading;
   bool get isLoaded => _byWord.isNotEmpty;
 
-  /// 단어(표제어) 또는 빈도 순위로 512px 그림 주소. 없으면 null.
-  Future<String?> urlFor(String word, {int? rank}) async {
+  /// 단어(표제어)로 512px 그림 주소. 없으면 null. 순위로는 찾지 않는다 — 음식 그림과 순위 번호가 겹쳐 엉뚱한 그림이 붙는다(12-26).
+  /// 나라·도시·명절은 단어장에서 대문자(`Roma`)이고 그림 목록에서는 소문자라 소문자로도 찾는다.
+  Future<String?> urlFor(String word) async {
     await _ensure();
-    final key = _byWord[word] ?? (rank != null ? _byRank[rank] : null);
+    final key = _byWord[word] ?? _byWord[word.toLowerCase()];
     if (key == null || _base.isEmpty) return null;
     return _base.endsWith('/') ? '$_base$key' : '$_base/$key';
   }
@@ -113,8 +113,8 @@ class ArtService {
   }
 
   /// 로드 없이 즉시 조회(이미 받아 둔 경우만).
-  String? urlForSync(String word, {int? rank}) {
-    final key = _byWord[word] ?? (rank != null ? _byRank[rank] : null);
+  String? urlForSync(String word) {
+    final key = _byWord[word] ?? _byWord[word.toLowerCase()];
     if (key == null || _base.isEmpty) return null;
     return _base.endsWith('/') ? '$_base$key' : '$_base/$key';
   }
@@ -155,18 +155,12 @@ class ArtService {
       if (base.isEmpty || items.isEmpty) return false;
       _base = base;
       _byWord.clear();
-      _byRank.clear();
       for (final it in items) {
         final m = it as Map<String, dynamic>;
         final key = m['key_512'] as String? ?? m['key_1024'] as String?;
         if (key == null) continue;
         final w = m['word'] as String?;
         if (w != null && w.isNotEmpty) _byWord[w] = key;
-        final r = m['rank'];
-        final rank = r is int ? r : (r is String ? int.tryParse(r) : null);
-        if (rank != null) {
-          _byRank[rank] = key;
-        }
       }
       return _byWord.isNotEmpty;
     } catch (e) {

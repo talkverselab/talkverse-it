@@ -843,6 +843,19 @@
 "앱 열기": "Buksan ang app",
 "그만 받고 앱 열기": "Ihinto ang download at buksan ang app",
 "탭하면 받을 그림을 확인합니다": "I-tap para makita ang mga larawang hindi pa nada-download",
-"남은 그림 {0}장 · 약 {1}MB": "{0} larawan pa ang natitira · mga {1}MB"
+"남은 그림 {0}장 · 약 {1}MB": "{0} larawan pa ang natitira · mga {1}MB",
+"이탈리아어로 맞는 것을 고르세요.": "Piliin ang tamang Italyano.",
+"단어 퀴즈": "Quiz sa salita",
+"핵심 → 중급까지 → 전체 · 4지선다 10문제": "Pangunahin → hanggang intermediate → lahat · 10 tanong na may 4 na pagpipilian",
+"핵심": "Ubod",
+"중급까지": "Hanggang intermediate",
+"범위를 고르면 10문제가 나와요. 틀린 단어는 다음에 먼저 나와요.": "Pumili ng saklaw at lalabas ang 10 tanong. Mauuna sa susunod ang mga salitang nagkamali.",
+"{0}위까지": "Hanggang ika-{0}",
+"{0}문제 중 {1}개 맞힘": "{1} tama sa {0} tanong",
+"틀린 단어 — 다음 복습에 먼저 나와요": "Mga salitang nagkamali — mauuna sa susunod na review",
+"한 번 더": "Isa pa",
+"나가기": "Lumabas",
+"다음 →": "Susunod →",
+"그만두면 지금까지 푼 것은 저장되지 않아요. 나갈까요?": "Kapag huminto ka ngayon, hindi mase-save ang mga sagot mo hanggang dito. Aalis ka ba?"
 }
 }

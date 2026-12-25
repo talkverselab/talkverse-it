@@ -843,6 +843,19 @@
 "앱 열기": "Open the app",
 "그만 받고 앱 열기": "Stop downloading and open the app",
 "탭하면 받을 그림을 확인합니다": "Tap to see which images are left",
-"남은 그림 {0}장 · 약 {1}MB": "{0} images left · about {1} MB"
+"남은 그림 {0}장 · 약 {1}MB": "{0} images left · about {1} MB",
+"이탈리아어로 맞는 것을 고르세요.": "Choose the correct Italian.",
+"단어 퀴즈": "Word quiz",
+"핵심 → 중급까지 → 전체 · 4지선다 10문제": "Key → Up to intermediate → All · 10 four-choice questions",
+"핵심": "Key",
+"중급까지": "Up to intermediate",
+"범위를 고르면 10문제가 나와요. 틀린 단어는 다음에 먼저 나와요.": "Choose a range and you'll get 10 questions. Missed words come up first next time.",
+"{0}위까지": "Up to rank {0}",
+"{0}문제 중 {1}개 맞힘": "{1} of {0} correct",
+"틀린 단어 — 다음 복습에 먼저 나와요": "Missed words — these come up first in the next review",
+"한 번 더": "Once more",
+"나가기": "Exit",
+"다음 →": "Next →",
+"그만두면 지금까지 푼 것은 저장되지 않아요. 나갈까요?": "If you stop now, your answers so far won't be saved. Leave?"
 }
 }

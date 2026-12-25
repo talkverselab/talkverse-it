@@ -11,7 +11,9 @@ import '../services/art_service.dart';
 import '../services/content_sync.dart';
 import '../services/dialogue_service.dart';
 import '../services/tts_service.dart';
+import '../services/word_gloss.dart';
 import '../services/word_service.dart';
+import 'word_flashcard_screen.dart';
 
 /// 절벽 단어 — 빈도 1~2,000위를 절벽구간(R1~R5)별 **20어 단원**으로, 단어는 **네모 타일**로 보여 준다(일본어앱 2026-11-07 구조).
 /// 위 버튼 「절벽구간 단어만 / 회화 단어 포함」 — 포함이면 회화 레마 중 2,000위 밖이면서 단어장에 있는 말이 「회화」 구간으로 뒤에 붙는다.
@@ -64,13 +66,14 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
   }
 
   Future<void> _load() async {
+    await WordGloss.load();
     final rows = await (appDb.select(appDb.words)
           ..where((w) => w.rank.isBetweenValues(1, kWordCap))
           ..orderBy([(w) => OrderingTerm.asc(w.rank)]))
         .get();
     final words = [
       for (final r in rows)
-        _Word(rank: r.rank, word: r.word, region: regionOfRank(r.rank) ?? 'R5', ko: r.meaningKo ?? '', gender: r.gender),
+        _Word(rank: r.rank, word: r.word, region: regionOfRank(r.rank) ?? 'R5', ko: WordGloss.of(r.word, r.meaningKo), gender: r.gender),
     ];
     var conv = const <_Word>[];
     try {
@@ -259,6 +262,17 @@ class _UnitBlock extends StatelessWidget {
                 const SizedBox(width: 8),
                 Text(range, style: const TextStyle(color: AppColors.sumiLight, fontSize: 11)),
                 const Spacer(),
+                // 이 단원만 카드로 외우기(베트남어앱 단원 카드와 같음)
+                TextButton.icon(
+                  key: ValueKey('unit-cards-$index'),
+                  style: TextButton.styleFrom(visualDensity: VisualDensity.compact, padding: const EdgeInsets.symmetric(horizontal: 6), foregroundColor: AppColors.beni),
+                  onPressed: () => Navigator.of(context).push(MaterialPageRoute<void>(
+                    builder: (_) => WordFlashcardScreen(only: {for (final w in words) w.word}),
+                  )),
+                  icon: const Icon(Icons.style, size: 15),
+                  label: Text(tr('단어 카드'), style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800)),
+                ),
+                const SizedBox(width: 4),
                 if (region != null)
                   Container(
                     padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
@@ -313,7 +327,7 @@ class _WordTile extends StatelessWidget {
                   alignment: Alignment.centerLeft,
                   child: Text(conv ? tr('회화') : '#${w.rank}', style: TextStyle(fontSize: 9, color: color, fontWeight: FontWeight.w800)),
                 ),
-                Expanded(child: Center(child: _Thumb(word: w.word, rank: conv ? null : w.rank, size: art))),
+                Expanded(child: Center(child: _Thumb(word: w.word, size: art))),
                 FittedBox(
                   fit: BoxFit.scaleDown,
                   child: Text(w.word, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800, color: AppColors.sumi)),
@@ -332,16 +346,15 @@ class _WordTile extends StatelessWidget {
 /// 단어 그림(있으면). 없으면 빈 자리.
 class _Thumb extends StatefulWidget {
   final String word;
-  final int? rank;
   final double size;
-  const _Thumb({required this.word, required this.rank, required this.size});
+  const _Thumb({required this.word, required this.size});
 
   @override
   State<_Thumb> createState() => _ThumbState();
 }
 
 class _ThumbState extends State<_Thumb> {
-  late final Future<String?> _url = ArtService.instance.urlFor(widget.word, rank: widget.rank);
+  late final Future<String?> _url = ArtService.instance.urlFor(widget.word);
 
   @override
   Widget build(BuildContext context) => FutureBuilder<String?>(

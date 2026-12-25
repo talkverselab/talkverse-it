@@ -843,6 +843,19 @@
 "앱 열기": "App öffnen",
 "그만 받고 앱 열기": "Download beenden und App öffnen",
 "탭하면 받을 그림을 확인합니다": "Tippen, um die fehlenden Bilder zu sehen",
-"남은 그림 {0}장 · 약 {1}MB": "Noch {0} Bilder · ca. {1} MB"
+"남은 그림 {0}장 · 약 {1}MB": "Noch {0} Bilder · ca. {1} MB",
+"이탈리아어로 맞는 것을 고르세요.": "Wähle das richtige italienische Wort.",
+"단어 퀴즈": "Wörterquiz",
+"핵심 → 중급까지 → 전체 · 4지선다 10문제": "Kern → bis zur Mittelstufe → alles · 10 Fragen mit 4 Antworten",
+"핵심": "Kern",
+"중급까지": "Bis zur Mittelstufe",
+"범위를 고르면 10문제가 나와요. 틀린 단어는 다음에 먼저 나와요.": "Wähle einen Bereich, dann kommen 10 Fragen. Falsche Wörter kommen beim nächsten Mal zuerst.",
+"{0}위까지": "Bis Rang {0}",
+"{0}문제 중 {1}개 맞힘": "{1} von {0} Fragen richtig",
+"틀린 단어 — 다음 복습에 먼저 나와요": "Falsche Wörter — kommen bei der nächsten Wiederholung zuerst",
+"한 번 더": "Noch einmal",
+"나가기": "Beenden",
+"다음 →": "Weiter →",
+"그만두면 지금까지 푼 것은 저장되지 않아요. 나갈까요?": "Wenn du jetzt aufhörst, werden deine bisherigen Antworten nicht gespeichert. Verlassen?"
 }
 }

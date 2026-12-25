@@ -843,6 +843,19 @@
 "앱 열기": "Buka aplikasi",
 "그만 받고 앱 열기": "Hentikan unduhan dan buka aplikasi",
 "탭하면 받을 그림을 확인합니다": "Ketuk untuk melihat gambar yang belum diunduh",
-"남은 그림 {0}장 · 약 {1}MB": "Sisa {0} gambar · sekitar {1}MB"
+"남은 그림 {0}장 · 약 {1}MB": "Sisa {0} gambar · sekitar {1}MB",
+"이탈리아어로 맞는 것을 고르세요.": "Pilih bahasa Italia yang benar.",
+"단어 퀴즈": "Kuis kata",
+"핵심 → 중급까지 → 전체 · 4지선다 10문제": "Inti → sampai menengah → semua · 10 soal pilihan ganda",
+"핵심": "Inti",
+"중급까지": "Sampai menengah",
+"범위를 고르면 10문제가 나와요. 틀린 단어는 다음에 먼저 나와요.": "Pilih cakupan, lalu 10 soal muncul. Kata yang salah muncul lebih dulu di kesempatan berikutnya.",
+"{0}위까지": "Sampai peringkat {0}",
+"{0}문제 중 {1}개 맞힘": "Benar {1} dari {0} soal",
+"틀린 단어 — 다음 복습에 먼저 나와요": "Kata yang salah — muncul lebih dulu di ulangan berikutnya",
+"한 번 더": "Sekali lagi",
+"나가기": "Keluar",
+"다음 →": "Berikutnya →",
+"그만두면 지금까지 푼 것은 저장되지 않아요. 나갈까요?": "Jika berhenti sekarang, jawaban sejauh ini tidak akan tersimpan. Keluar?"
 }
 }

@@ -4,6 +4,7 @@ import '../core/cliff.dart';
 import '../core/l10n.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
+import '../embed.dart' show appDb;
 
 /// 앱 소개 — 이 앱의 뼈대인 **절벽구간**을 설명한다(일본어앱 2026-11-07 구조). 왼쪽 레일 맨 아래 또는 프로필 → 정보.
 /// 말뭉치 제공처·작품 이름은 적지 않는다(CLAUDE.md §4). 숫자 출처 CLAUDE.md §13, 값은 `core/cliff.dart`.
@@ -80,8 +81,28 @@ class _Para extends StatelessWidget {
 }
 
 /// 구간표 — L0~L3: 순위 범위 · 개수 · 누적 %. 막대는 구간 등폭 5칸.
-class _CliffTable extends StatelessWidget {
+class _CliffTable extends StatefulWidget {
   const _CliffTable();
+
+  @override
+  State<_CliffTable> createState() => _CliffTableState();
+}
+
+class _CliffTableState extends State<_CliffTable> {
+  List<int>? _counts; // 단어장에 실제로 있는 순위
+
+  @override
+  void initState() {
+    super.initState();
+    _count();
+  }
+
+  Future<void> _count() async {
+    try {
+      final rows = await appDb.select(appDb.words).get();
+      if (mounted && rows.isNotEmpty) setState(() => _counts = [for (final r in rows) r.rank]);
+    } catch (_) {/* 못 읽으면 순위 범위 그대로 */}
+  }
 
   static const _pct = [55, 60, 70, 80]; // 첫 값(옛 L0A 끝)은 표에 쓰지 않는다
   static const _colors = [AppColors.beni, AppColors.italia, AppColors.matcha, AppColors.muted];
@@ -89,14 +110,15 @@ class _CliffTable extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final unit = tr('어');
+    int n(int from, int to) => _counts == null ? to - from + 1 : _counts!.where((r) => r >= from && r <= to).length; // 뺀 낱말(이름·욕설)은 세지 않는다
     final rows = <(String, String, String, String)>[];
     var prev = 0;
     for (var i = 1; i < 4; i++) { // L0 = 옛 L0A + L0B(1~둘째 끝)
       final end = kWordCliffs[i];
-      rows.add((kCliffNames[i], '${prev + 1}-$end', '${end - prev}$unit', '${_pct[i]}%'));
+      rows.add((kCliffNames[i], '${prev + 1}-$end', '${n(prev + 1, end)}$unit', '${_pct[i]}%'));
       prev = end;
     }
-    rows.add((kCliffNames[4], '${prev + 1}-$kWordCap', '${kWordCap - prev}$unit', '≈$kWordCapPct%'));
+    rows.add((kCliffNames[4], '${prev + 1}-$kWordCap', '${n(prev + 1, kWordCap)}$unit', '≈$kWordCapPct%'));
     return Container(
       decoration: BoxDecoration(border: Border.all(color: AppColors.line), borderRadius: BorderRadius.circular(8)),
       child: Column(

@@ -6,8 +6,8 @@ import '../services/dialogue_service.dart';
 import '../services/tts_service.dart';
 import '../services/word_service.dart';
 
-/// 문장의 내용어(레마) 칩 — 단어장에 있는 말은 누르면 단어 시트, 없는 말은 회색(일본어앱 lemma_chips 를 옮김, 2026-11-04).
-/// 같은 기본형은 한 번만. 단어장이 비어 있으면(2026-11-04 현재) 전부 회색 + 「단어장에 없는 말」.
+/// 문장의 내용어(레마) 칩 — 단어장에 있는 말만, 누르면 단어 시트(일본어앱 lemma_chips 를 옮김, 2026-11-04).
+/// 같은 기본형은 한 번만.
 class LemmaChips extends StatelessWidget {
   final DialogueTurn turn;
   final bool compact;
@@ -25,17 +25,19 @@ class LemmaChips extends StatelessWidget {
         final found = snap.data ?? const <String, WordEntry>{};
         // 단어장에 든 말이 하나도 없으면 회색 칩을 늘어놓지 않고 감춘다(외부 리뷰 12-13 — 단어표를 넣기 전까지)
         if (found.isEmpty) return const SizedBox.shrink();
+        // 단어장에 없는 말은 칩으로 내지 않는다 — 기본형을 잘못 잡은 것이 섞여 있다(12-26)
+        final shown = [for (final l in lemmas) ?found[l.base.toLowerCase()]];
         return Wrap(
           spacing: 6,
           runSpacing: 6,
           crossAxisAlignment: WrapCrossAlignment.center,
           children: [
-            for (final l in lemmas)
+            for (final e in shown)
               _Chip(
-                label: l.base,
-                gloss: found[l.base]?.gloss,
+                label: e.word,
+                gloss: e.gloss,
                 compact: compact,
-                onTap: found[l.base] == null ? null : () => showWordSheet(context, found[l.base]!),
+                onTap: () => showWordSheet(context, e),
               ),
           ],
         );

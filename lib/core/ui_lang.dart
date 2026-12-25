@@ -196,6 +196,11 @@ class UiLang {
   /// 한국어 문구를 고른 화면 언어로. 표에 없으면 그대로.
   static String tr(String ko) => code == 'ko' ? ko : (_s[ko] ?? _c[ko] ?? _led(ko, _s, _c));
 
+  /// 단어장 낱말의 뜻 — 번역 묶음 열쇠는 「낱말<탭>한국어 뜻」(뜻이 같은 다른 낱말·화면 문구와 섞이지 않게).
+  /// 번역이 아직 없으면 영어 뜻 [en], 그것도 없으면 한국어.
+  static String trWord(String word, String ko, String? en) =>
+      code == 'ko' || ko.isEmpty ? ko : (_c['$word\t$ko'] ?? (en != null && en.isNotEmpty ? en : tr(ko)));
+
   // 「💡 메모」「☕ 제목」처럼 앞에 그림 글자·기호가 붙은 문구 — 앞을 떼고 뒤만 찾아 옮긴다. 없으면 그대로.
   static final _lead = RegExp(r'^([^\p{L}\p{N}]+)(\p{L}[\s\S]*)$', unicode: true);
   static String _led(String ko, Map<String, String> a, Map<String, String> b) {

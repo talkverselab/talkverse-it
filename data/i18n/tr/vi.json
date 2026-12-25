@@ -843,6 +843,19 @@
 "앱 열기": "Mở ứng dụng",
 "그만 받고 앱 열기": "Dừng tải và mở ứng dụng",
 "탭하면 받을 그림을 확인합니다": "Chạm để xem các hình chưa tải",
-"남은 그림 {0}장 · 약 {1}MB": "Còn {0} hình · khoảng {1} MB"
+"남은 그림 {0}장 · 약 {1}MB": "Còn {0} hình · khoảng {1} MB",
+"이탈리아어로 맞는 것을 고르세요.": "Chọn từ tiếng Ý đúng.",
+"단어 퀴즈": "Đố từ vựng",
+"핵심 → 중급까지 → 전체 · 4지선다 10문제": "Cốt lõi → Đến trung cấp → Toàn bộ · 10 câu trắc nghiệm 4 đáp án",
+"핵심": "Cốt lõi",
+"중급까지": "Đến trung cấp",
+"범위를 고르면 10문제가 나와요. 틀린 단어는 다음에 먼저 나와요.": "Chọn phạm vi sẽ có 10 câu hỏi. Từ sai sẽ xuất hiện trước ở lần sau.",
+"{0}위까지": "Đến hạng {0}",
+"{0}문제 중 {1}개 맞힘": "Đúng {1}/{0} câu",
+"틀린 단어 — 다음 복습에 먼저 나와요": "Từ sai — sẽ xuất hiện trước ở lần ôn sau",
+"한 번 더": "Thêm lần nữa",
+"나가기": "Thoát",
+"다음 →": "Tiếp →",
+"그만두면 지금까지 푼 것은 저장되지 않아요. 나갈까요?": "Nếu dừng bây giờ, các câu bạn đã làm sẽ không được lưu. Thoát nhé?"
 }
 }

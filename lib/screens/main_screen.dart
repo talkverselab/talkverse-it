@@ -26,6 +26,7 @@ import 'speaking_practice_screen.dart';
 import 'topic_vocab_screen.dart';
 import 'verb_screen.dart';
 import 'word_flashcard_screen.dart';
+import 'word_quiz_screen.dart';
 import 'word_freq_screen.dart';
 
 /// 메인 — 탭 4개: 배우기 · 복습 · 탐색 · 프로필 (일본어앱 main_screen 구조, 2026-11-03 이 앱 시안 it-01).
@@ -230,9 +231,12 @@ class HomeScreen extends StatelessWidget {
                       if (ContentReady.topicExpr.value)
                         _MenuItem(label: tr('표현'), sub: 'Espressione', badge: 'E', color: AppColors.rojoLight,
                             builder: (_) => TopicVocabScreen(title: tr('주제별 표현'), asset: ContentReady.exprAsset)),
-                      if (ContentReady.topicWords.value)
+                      if (ContentReady.topicWords.value || ContentReady.cliffWords.value)
                         _MenuItem(label: tr('단어 카드'), sub: 'Carte', badge: 'R', color: AppColors.gualdaDeep, full: true,
                             builder: (_) => const WordFlashcardScreen()),
+                      if (ContentReady.cliffWords.value)
+                        _MenuItem(label: tr('단어 퀴즈'), sub: 'Quiz', badge: '?', color: AppColors.oliva, full: true,
+                            builder: (_) => const WordQuizScreen()),
                     ];
                     if (items.isEmpty) return const SizedBox.shrink();
                     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [_section(tr('단어')), _MenuGrid(items: items)]);
@@ -453,17 +457,26 @@ class ReviewTab extends StatelessWidget {
               subtitle: tr('회화 문장 · 학습한 턴'),
               onTap: () => openFull(context, (_) => const SentenceFlashcardScreen()),
             ),
-            ValueListenableBuilder<bool>(
-              valueListenable: ContentReady.topicWords,
-              builder: (context, ready, _) => !ready
-                  ? const SizedBox.shrink()
-                  : _NavRow(
-                      badge: 'R',
-                      color: AppColors.gualdaDeep,
-                      title: tr('단어 카드'),
-                      subtitle: 'Carte',
-                      onTap: () => openFull(context, (_) => const WordFlashcardScreen()),
-                    ),
+            ListenableBuilder(
+              listenable: Listenable.merge([ContentReady.topicWords, ContentReady.cliffWords]),
+              builder: (context, _) => Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                if (ContentReady.topicWords.value || ContentReady.cliffWords.value)
+                  _NavRow(
+                    badge: 'R',
+                    color: AppColors.gualdaDeep,
+                    title: tr('단어 카드'),
+                    subtitle: 'Carte',
+                    onTap: () => openFull(context, (_) => const WordFlashcardScreen()),
+                  ),
+                if (ContentReady.cliffWords.value)
+                  _NavRow(
+                    badge: '?',
+                    color: AppColors.oliva,
+                    title: tr('단어 퀴즈'),
+                    subtitle: tr('핵심 → 중급까지 → 전체 · 4지선다 10문제'),
+                    onTap: () => openFull(context, (_) => const WordQuizScreen()),
+                  ),
+              ]),
             ),
             _NavRow(
               badge: '🎙',
