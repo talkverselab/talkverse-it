@@ -26,6 +26,7 @@ class _SyncScreenState extends State<SyncScreen> {
   bool _started = false;
   bool _listing = false; // 설정에서 열었을 때 그림 목록을 받는 중
   int _failed = 0;
+  int _run = 0; // 몇 번째 받기인가 — 멈춘 앞 받기가 늦게 끝나며 「받지 못함」을 띄우지 않게
   late (int, int) _size = _sync.estimate; // 받는 동안 줄어들지 않게 시작할 때 값
 
   bool get _settings => widget.next == null;
@@ -53,13 +54,14 @@ class _SyncScreenState extends State<SyncScreen> {
   }
 
   Future<void> _start() async {
+    final run = ++_run;
     setState(() {
       _started = true;
       _failed = 0;
       _size = _sync.estimate;
     });
     await _sync.download();
-    if (!mounted || _left || !_started) return;
+    if (!mounted || _left || run != _run) return;
     if (_sync.missing > 0) {
       setState(() => _failed = _sync.missing);
     } else {
@@ -70,6 +72,7 @@ class _SyncScreenState extends State<SyncScreen> {
   /// 설정에서 멈추기 — 남은 개수를 다시 보인다.
   void _stop() {
     _sync.cancel();
+    _run++;
     setState(() {
       _started = false;
       _failed = 0;

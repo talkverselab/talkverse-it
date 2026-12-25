@@ -70,6 +70,14 @@ void main() {
       await t.pump(const Duration(milliseconds: 500));
     }
 
+    // 기계가 바쁘면 고정 시간으로는 모자란다 — 될 때까지(최대 20초) 기다린다
+    Future<void> until(bool Function() ok) async {
+      for (var i = 0; i < 200 && !ok(); i++) {
+        await settle(100);
+      }
+      expect(ok(), isTrue);
+    }
+
     final sync = ContentSync.instance;
     expect(await t.runAsync(sync.init), isTrue); // 처음 = 물어야 한다
     await t.pumpWidget(const MaterialApp(home: SyncScreen(next: Text('HOME'))));
@@ -89,15 +97,15 @@ void main() {
     unawaited(nav.currentState!.push(MaterialPageRoute<void>(builder: (_) => const SyncScreen())));
     await settle();
     await t.runAsync(() => t.tap(find.text('지금 받기')));
-    await settle();
-    expect(images, 6); // 한 번에 여섯 장
+    await until(() => images == 6); // 한 번에 여섯 장
     await t.runAsync(() => t.tap(find.text('멈추기')));
     await settle();
     expect(find.text('지금 받기'), findsOneWidget);
     await t.runAsync(() => t.tap(find.text('닫기')));
     await settle();
     gate.complete();
-    await settle(600);
+    await until(() => !sync.progress.value.running);
+    await settle();
     expect(find.text('SET'), findsOneWidget);
     expect(images, 6, reason: '그만두면 더 받지 않는다');
     expect(sync.missing, total - 6);
@@ -108,17 +116,16 @@ void main() {
     await settle();
     expect(find.textContaining('그림 34장'), findsOneWidget);
     await t.runAsync(() => t.tap(find.text('지금 받기')));
-    await settle();
+    await until(() => images == 12);
     await t.runAsync(() => t.tap(find.text('멈추기')));
     await t.pump();
     await t.runAsync(() => t.tap(find.text('지금 받기')));
     await settle();
     gate.complete();
-    for (var i = 0; i < 20 && sync.missing > 0; i++) {
-      await settle(200);
-    }
-    await settle();
-    expect(sync.missing, 0);
+    await until(() {
+      expect(find.textContaining('받지 못했습니다'), findsNothing); // 멈춘 앞 받기 때문에 잘못 뜨지 않는다
+      return sync.missing == 0 && find.byType(SyncScreen).evaluate().isEmpty;
+    });
     expect(images, total);
     expect(find.text('SET'), findsOneWidget);
     expect(find.byType(SyncScreen), findsNothing);
