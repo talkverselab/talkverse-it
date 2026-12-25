@@ -1,0 +1,962 @@
+[
+{
+"ko": "timido\t수줍은",
+"it": "shy"
+},
+{
+"ko": "terminare\t끝내다",
+"it": "finish"
+},
+{
+"ko": "tentativo\t시도",
+"it": "attempt"
+},
+{
+"ko": "sinistro\t왼쪽의 · 불길한",
+"it": "left, sinister"
+},
+{
+"ko": "indicare\t가리키다",
+"it": "point"
+},
+{
+"ko": "montare\t올라타다 · 조립하다",
+"it": "mount, assemble"
+},
+{
+"ko": "coincidenza\t우연",
+"it": "coincidence"
+},
+{
+"ko": "sasso\t돌",
+"it": "stone"
+},
+{
+"ko": "Europa\t유럽",
+"it": "Europe"
+},
+{
+"ko": "orgoglioso\t자랑스러운",
+"it": "proud"
+},
+{
+"ko": "cima\t꼭대기",
+"it": "top"
+},
+{
+"ko": "cuoco\t요리사",
+"it": "cook"
+},
+{
+"ko": "casco\t헬멧",
+"it": "helmet"
+},
+{
+"ko": "tempesta\t폭풍",
+"it": "storm"
+},
+{
+"ko": "turista\t관광객",
+"it": "tourist"
+},
+{
+"ko": "guanto\t장갑",
+"it": "glove"
+},
+{
+"ko": "spento\t꺼진",
+"it": "off"
+},
+{
+"ko": "motorino\t스쿠터",
+"it": "scooter"
+},
+{
+"ko": "pelliccia\t모피",
+"it": "fur"
+},
+{
+"ko": "colonna\t기둥",
+"it": "column"
+},
+{
+"ko": "ingannare\t속이다",
+"it": "deceive"
+},
+{
+"ko": "proporre\t제안하다",
+"it": "propose"
+},
+{
+"ko": "testimonianza\t증언",
+"it": "testimony"
+},
+{
+"ko": "religione\t종교",
+"it": "religion"
+},
+{
+"ko": "reazione\t반응",
+"it": "reaction"
+},
+{
+"ko": "internazionale\t국제적인",
+"it": "international"
+},
+{
+"ko": "museo\t박물관",
+"it": "museum"
+},
+{
+"ko": "buffone\t광대",
+"it": "buffoon"
+},
+{
+"ko": "scarico\t배수 · 방전된",
+"it": "drain, flat (battery)"
+},
+{
+"ko": "secco\t마른",
+"it": "dry"
+},
+{
+"ko": "cacciatore\t사냥꾼",
+"it": "hunter"
+},
+{
+"ko": "colui\t그 사람",
+"it": "he who"
+},
+{
+"ko": "gentiluomo\t신사",
+"it": "gentleman"
+},
+{
+"ko": "delizioso\t맛있는",
+"it": "delicious"
+},
+{
+"ko": "convento\t수도원",
+"it": "convent"
+},
+{
+"ko": "super\t최고의",
+"it": "super"
+},
+{
+"ko": "gol\t골",
+"it": "goal"
+},
+{
+"ko": "sport\t스포츠",
+"it": "sport"
+},
+{
+"ko": "orologio\t시계",
+"it": "clock"
+},
+{
+"ko": "manicomio\t정신병원",
+"it": "asylum"
+},
+{
+"ko": "saggio\t지혜로운",
+"it": "wise"
+},
+{
+"ko": "consumare\t소비하다",
+"it": "consume"
+},
+{
+"ko": "registrare\t녹음하다",
+"it": "record"
+},
+{
+"ko": "sopravvivere\t살아남다",
+"it": "survive"
+},
+{
+"ko": "evidente\t명백한",
+"it": "obvious"
+},
+{
+"ko": "tazza\t컵",
+"it": "cup"
+},
+{
+"ko": "sensibile\t민감한",
+"it": "sensitive"
+},
+{
+"ko": "funzione\t기능",
+"it": "function"
+},
+{
+"ko": "parecchio\t꽤 많은",
+"it": "quite a lot"
+},
+{
+"ko": "tossire\t기침하다",
+"it": "cough"
+},
+{
+"ko": "cerimonia\t의식",
+"it": "ceremony"
+},
+{
+"ko": "rintocco\t종소리",
+"it": "chime"
+},
+{
+"ko": "sostituire\t대체하다",
+"it": "replace"
+},
+{
+"ko": "provvedere\t챙기다 · 마련하다",
+"it": "provide, see to"
+},
+{
+"ko": "versare\t붓다 · 쏟다",
+"it": "pour, spill"
+},
+{
+"ko": "pittore\t화가",
+"it": "painter"
+},
+{
+"ko": "settembre\t9월",
+"it": "September"
+},
+{
+"ko": "pretendere\t요구하다 · 바라다",
+"it": "demand, expect"
+},
+{
+"ko": "possedere\t소유하다",
+"it": "possess"
+},
+{
+"ko": "divorzio\t이혼",
+"it": "divorce"
+},
+{
+"ko": "interrompere\t방해하다",
+"it": "interrupt"
+},
+{
+"ko": "progresso\t진보",
+"it": "progress"
+},
+{
+"ko": "perdita\t손실",
+"it": "loss"
+},
+{
+"ko": "gelosia\t질투",
+"it": "jealousy"
+},
+{
+"ko": "caserma\t병영",
+"it": "barracks"
+},
+{
+"ko": "richiamare\t다시 전화하다 · 다시 부르다",
+"it": "call back"
+},
+{
+"ko": "cappotto\t코트",
+"it": "coat"
+},
+{
+"ko": "stadio\t경기장",
+"it": "stadium"
+},
+{
+"ko": "cassetto\t서랍",
+"it": "drawer"
+},
+{
+"ko": "pilota\t조종사",
+"it": "pilot"
+},
+{
+"ko": "spedire\t보내다",
+"it": "send"
+},
+{
+"ko": "chiarire\t명확히 하다",
+"it": "clarify"
+},
+{
+"ko": "ignorante\t무지한",
+"it": "ignorant"
+},
+{
+"ko": "migliorare\t개선하다",
+"it": "improve"
+},
+{
+"ko": "dignità\t존엄",
+"it": "dignity"
+},
+{
+"ko": "undici\t열하나",
+"it": "eleven"
+},
+{
+"ko": "cattolico\t가톨릭의",
+"it": "Catholic"
+},
+{
+"ko": "bè\t뭐 · 글쎄",
+"it": "well"
+},
+{
+"ko": "volgare\t저속한",
+"it": "vulgar"
+},
+{
+"ko": "portone\t대문",
+"it": "gate"
+},
+{
+"ko": "cortile\t마당",
+"it": "courtyard"
+},
+{
+"ko": "fegato\t간",
+"it": "liver"
+},
+{
+"ko": "contante\t현금",
+"it": "cash"
+},
+{
+"ko": "istante\t순간",
+"it": "instant"
+},
+{
+"ko": "facilmente\t쉽게",
+"it": "easily"
+},
+{
+"ko": "avanzare\t전진하다",
+"it": "advance"
+},
+{
+"ko": "estraneo\t낯선",
+"it": "foreign"
+},
+{
+"ko": "avventura\t모험",
+"it": "adventure"
+},
+{
+"ko": "piantare\t심다 · 차 버리다",
+"it": "plant, dump"
+},
+{
+"ko": "osare\t감히 ~하다",
+"it": "dare"
+},
+{
+"ko": "scambiare\t교환하다",
+"it": "exchange"
+},
+{
+"ko": "professione\t직업",
+"it": "profession"
+},
+{
+"ko": "telegramma\t전보",
+"it": "telegram"
+},
+{
+"ko": "anonimo\t익명의",
+"it": "anonymous"
+},
+{
+"ko": "vomitare\t토하다",
+"it": "vomit"
+},
+{
+"ko": "canale\t운하",
+"it": "canal"
+},
+{
+"ko": "volume\t부피",
+"it": "volume"
+},
+{
+"ko": "specialmente\t특히",
+"it": "especially"
+},
+{
+"ko": "sissignore\t예 선생님",
+"it": "yes sir"
+},
+{
+"ko": "elezione\t선거",
+"it": "election"
+},
+{
+"ko": "multa\t벌금",
+"it": "fine"
+},
+{
+"ko": "autista\t운전사",
+"it": "driver"
+},
+{
+"ko": "ridacchiare\t킥킥 웃다",
+"it": "giggle"
+},
+{
+"ko": "divertimento\t재미",
+"it": "fun"
+},
+{
+"ko": "consiglio\t조언",
+"it": "advice"
+},
+{
+"ko": "cantina\t지하 창고 · 와인 창고",
+"it": "cellar"
+},
+{
+"ko": "intimo\t친밀한",
+"it": "intimate"
+},
+{
+"ko": "malato\t아픈 · 환자",
+"it": "sick"
+},
+{
+"ko": "corona\t왕관",
+"it": "crown"
+},
+{
+"ko": "garage\t차고",
+"it": "garage"
+},
+{
+"ko": "tradizione\t전통",
+"it": "tradition"
+},
+{
+"ko": "marchesa\t후작부인",
+"it": "marchioness"
+},
+{
+"ko": "assaggiare\t맛보다",
+"it": "taste"
+},
+{
+"ko": "visione\t시야",
+"it": "vision"
+},
+{
+"ko": "ricchezza\t부",
+"it": "wealth"
+},
+{
+"ko": "buffo\t우스운",
+"it": "funny"
+},
+{
+"ko": "destro\t오른쪽의",
+"it": "right"
+},
+{
+"ko": "mammina\t엄마(다정하게)",
+"it": "mommy"
+},
+{
+"ko": "chiaramente\t분명하게",
+"it": "clearly"
+},
+{
+"ko": "favorire\t돕다",
+"it": "favor"
+},
+{
+"ko": "senato\t상원",
+"it": "senate"
+},
+{
+"ko": "equivoco\t오해",
+"it": "misunderstanding"
+},
+{
+"ko": "popolare\t대중적인",
+"it": "popular"
+},
+{
+"ko": "evento\t행사",
+"it": "event"
+},
+{
+"ko": "meccanico\t정비사",
+"it": "mechanic"
+},
+{
+"ko": "arabo\t아랍의 · 아랍어",
+"it": "Arab, Arabic"
+},
+{
+"ko": "positivo\t긍정적인",
+"it": "positive"
+},
+{
+"ko": "olio\t기름",
+"it": "oil"
+},
+{
+"ko": "partita\t경기",
+"it": "match"
+},
+{
+"ko": "calabrese\t칼라브리아의",
+"it": "Calabrian"
+},
+{
+"ko": "presso\t~곁에",
+"it": "at"
+},
+{
+"ko": "sede\t본부",
+"it": "headquarters"
+},
+{
+"ko": "pulizia\t청소",
+"it": "cleaning"
+},
+{
+"ko": "velocità\t속도",
+"it": "speed"
+},
+{
+"ko": "straccio\t걸레",
+"it": "rag"
+},
+{
+"ko": "comportamento\t행동",
+"it": "behavior"
+},
+{
+"ko": "scivolare\t미끄러지다",
+"it": "slip"
+},
+{
+"ko": "soddisfare\t만족시키다",
+"it": "satisfy"
+},
+{
+"ko": "cogliere\t따다",
+"it": "pick"
+},
+{
+"ko": "circostanza\t상황",
+"it": "circumstance"
+},
+{
+"ko": "piacevole\t즐거운",
+"it": "pleasant"
+},
+{
+"ko": "miglio\t마일",
+"it": "mile"
+},
+{
+"ko": "altoparlante\t스피커",
+"it": "loudspeaker"
+},
+{
+"ko": "scopa\t빗자루",
+"it": "broom"
+},
+{
+"ko": "infame\t비열한",
+"it": "vile"
+},
+{
+"ko": "percorrere\t가로지르다",
+"it": "travel along"
+},
+{
+"ko": "finto\t가짜의 · 만든",
+"it": "fake"
+},
+{
+"ko": "giallo\t노란",
+"it": "yellow"
+},
+{
+"ko": "autorità\t권위",
+"it": "authority"
+},
+{
+"ko": "sorta\t종류",
+"it": "kind, sort"
+},
+{
+"ko": "raro\t드문",
+"it": "rare"
+},
+{
+"ko": "definire\t정의하다",
+"it": "define"
+},
+{
+"ko": "sfuggire\t도망치다",
+"it": "escape"
+},
+{
+"ko": "domestico\t가정의",
+"it": "domestic"
+},
+{
+"ko": "biblioteca\t도서관",
+"it": "library"
+},
+{
+"ko": "liceo\t고등학교",
+"it": "high school"
+},
+{
+"ko": "operazione\t수술 · 작업",
+"it": "operation"
+},
+{
+"ko": "disordine\t무질서",
+"it": "disorder"
+},
+{
+"ko": "tuttavia\t그렇지만",
+"it": "however"
+},
+{
+"ko": "ohi\t아야",
+"it": "ouch"
+},
+{
+"ko": "testamento\t유언",
+"it": "will"
+},
+{
+"ko": "sordo\t귀먹은",
+"it": "deaf"
+},
+{
+"ko": "protesta\t항의",
+"it": "protest"
+},
+{
+"ko": "alba\t새벽",
+"it": "dawn"
+},
+{
+"ko": "rifugio\t피난처",
+"it": "shelter"
+},
+{
+"ko": "sentenza\t판결",
+"it": "verdict"
+},
+{
+"ko": "ambiente\t환경",
+"it": "environment"
+},
+{
+"ko": "Pasqua\t부활절",
+"it": "Easter"
+},
+{
+"ko": "dannare\t저주하다",
+"it": "damn"
+},
+{
+"ko": "condividere\t공유하다",
+"it": "share"
+},
+{
+"ko": "tappeto\t카펫",
+"it": "carpet"
+},
+{
+"ko": "governatore\t총독",
+"it": "governor"
+},
+{
+"ko": "furgone\t밴",
+"it": "van"
+},
+{
+"ko": "tratto\t구간 · 선",
+"it": "stretch, line"
+},
+{
+"ko": "miele\t꿀",
+"it": "honey"
+},
+{
+"ko": "maglietta\t티셔츠",
+"it": "t-shirt"
+},
+{
+"ko": "gradire\t좋아하다",
+"it": "like"
+},
+{
+"ko": "statua\t조각상",
+"it": "statue"
+},
+{
+"ko": "giugno\t6월",
+"it": "June"
+},
+{
+"ko": "attività\t활동",
+"it": "activity"
+},
+{
+"ko": "arte\t예술",
+"it": "art"
+},
+{
+"ko": "ricoverare\t입원시키다",
+"it": "hospitalize"
+},
+{
+"ko": "mela\t사과(과일)",
+"it": "apple"
+},
+{
+"ko": "estate\t여름",
+"it": "summer"
+},
+{
+"ko": "annunciare\t발표하다",
+"it": "announce"
+},
+{
+"ko": "pagamento\t지불",
+"it": "payment"
+},
+{
+"ko": "regione\t지역",
+"it": "region"
+},
+{
+"ko": "sospiro\t한숨",
+"it": "sigh"
+},
+{
+"ko": "gemello\t쌍둥이",
+"it": "twin"
+},
+{
+"ko": "lanciare\t던지다",
+"it": "throw"
+},
+{
+"ko": "angolo\t모퉁이",
+"it": "corner"
+},
+{
+"ko": "tocco\t손길",
+"it": "touch"
+},
+{
+"ko": "profondamente\t깊이",
+"it": "deeply"
+},
+{
+"ko": "risparmio\t절약 · 저축",
+"it": "savings"
+},
+{
+"ko": "Brasile\t브라질",
+"it": "Brazil"
+},
+{
+"ko": "fulmine\t번개",
+"it": "lightning"
+},
+{
+"ko": "barbiere\t이발사",
+"it": "barber"
+},
+{
+"ko": "canna\t막대 · 낚싯대",
+"it": "cane, rod"
+},
+{
+"ko": "ignorare\t무시하다",
+"it": "ignore"
+},
+{
+"ko": "destinare\t배정하다",
+"it": "assign"
+},
+{
+"ko": "limone\t레몬",
+"it": "lemon"
+},
+{
+"ko": "barare\t속임수를 쓰다(게임)",
+"it": "cheat"
+},
+{
+"ko": "infilare\t끼우다",
+"it": "insert"
+},
+{
+"ko": "becco\t부리",
+"it": "beak"
+},
+{
+"ko": "interessato\t관심 있는",
+"it": "interested"
+},
+{
+"ko": "schiaffo\t따귀",
+"it": "slap"
+},
+{
+"ko": "soccorso\t구조 · 도움",
+"it": "rescue, aid"
+},
+{
+"ko": "petrolio\t석유",
+"it": "oil"
+},
+{
+"ko": "spezzare\t부러뜨리다",
+"it": "break"
+},
+{
+"ko": "anziano\t나이 든",
+"it": "elderly"
+},
+{
+"ko": "custode\t관리인",
+"it": "caretaker"
+},
+{
+"ko": "martedì\t화요일",
+"it": "Tuesday"
+},
+{
+"ko": "lottare\t싸우다",
+"it": "fight"
+},
+{
+"ko": "garanzia\t보증",
+"it": "guarantee"
+},
+{
+"ko": "certezza\t확실성",
+"it": "certainty"
+},
+{
+"ko": "abitante\t주민",
+"it": "inhabitant"
+},
+{
+"ko": "cambiamento\t변화",
+"it": "change"
+},
+{
+"ko": "religioso\t종교의",
+"it": "religious"
+},
+{
+"ko": "rifare\t다시 하다",
+"it": "redo"
+},
+{
+"ko": "rapido\t빠른",
+"it": "fast"
+},
+{
+"ko": "affittare\t세놓다 · 세내다",
+"it": "rent"
+},
+{
+"ko": "sinceramente\t진심으로",
+"it": "sincerely"
+},
+{
+"ko": "imporre\t강요하다",
+"it": "impose"
+},
+{
+"ko": "tramonto\t일몰",
+"it": "sunset"
+},
+{
+"ko": "laboratorio\t실험실",
+"it": "laboratory"
+},
+{
+"ko": "fornire\t제공하다",
+"it": "provide"
+},
+{
+"ko": "est\t동쪽",
+"it": "east"
+},
+{
+"ko": "impiccare\t교수형에 처하다",
+"it": "hang"
+},
+{
+"ko": "Russia\t러시아",
+"it": "Russia"
+},
+{
+"ko": "resistenza\t저항",
+"it": "resistance"
+},
+{
+"ko": "guerriero\t전사",
+"it": "warrior"
+},
+{
+"ko": "orrore\t공포",
+"it": "horror"
+},
+{
+"ko": "impiegare\t고용하다",
+"it": "employ"
+},
+{
+"ko": "pazzesco\t미친 듯한",
+"it": "crazy"
+},
+{
+"ko": "libretto\t작은 책 · 수첩",
+"it": "booklet"
+},
+{
+"ko": "Corea\t한국",
+"it": "Korea"
+},
+{
+"ko": "esercitare\t연습하다 · 훈련하다",
+"it": "practise"
+},
+{
+"ko": "latte\t우유",
+"it": "milk"
+},
+{
+"ko": "preferito\t가장 좋아하는",
+"it": "favorite"
+},
+{
+"ko": "Termini\t테르미니(로마 중앙역)",
+"it": "Termini station"
+}
+]

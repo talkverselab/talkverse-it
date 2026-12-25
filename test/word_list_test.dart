@@ -53,6 +53,12 @@ void main() {
     expect(WordGloss.of('luna', '달(하늘의)'), 'moon');
   });
 
+  test('뜻이 하나라도 겹치면 퀴즈 보기로 같이 내지 않는다', () {
+    expect(senses('찾다 · 구하다').intersection(senses('찾다')), {'찾다'});
+    expect(senses('〜にする · 返す').intersection(senses('帰る、返す')), {'返す'});
+    expect(senses('달(한 달)').intersection(senses('달(하늘의)')), isEmpty);
+  });
+
   test('낱말 번호만 바뀌면 낱말만 다시 채우고 학습 기록은 남는다', () async {
     final turn = await appDb.into(appDb.turns).insert(TurnsCompanion.insert(level: 'L1', num: 1, speaker: 'A', es: 'Ciao'));
     await appDb.into(appDb.userProgress).insert(UserProgressCompanion.insert(turnId: Value(turn), learned: const Value(true)));

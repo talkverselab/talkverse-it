@@ -38,6 +38,9 @@ List<QuizStep> get kQuizSteps => [
   QuizStep(tr('전체'), kWordCap),
 ];
 
+/// 「찾다 · 구하다」 → {찾다, 구하다}. 하나라도 겹치는 낱말은 보기로 같이 내지 않는다(둘 다 맞는 답이 된다).
+Set<String> senses(String gloss) => {for (final s in gloss.toLowerCase().split(RegExp(r'[·,、]'))) if (s.trim().isNotEmpty) s.trim()};
+
 class WordQuizScreen extends StatefulWidget {
   final int? seed;
   const WordQuizScreen({super.key, this.seed});
@@ -92,9 +95,10 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
     for (var k = 0; k < picked.length; k++) {
       final w = picked[k];
       final toIt = k.isOdd;
+      final mine = senses(w.ko);
       final others = ({
         for (final o in pool)
-          if (o.it != w.it && o.ko != w.ko) toIt ? o.it : o.ko
+          if (o.it != w.it && !senses(o.ko).any(mine.contains)) toIt ? o.it : o.ko
       }.toList()
             ..shuffle(_rnd))
           .take(3);

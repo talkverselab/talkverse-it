@@ -1,0 +1,1002 @@
+[
+{
+"ko": "il\t그(남성 정관사)",
+"it": "the"
+},
+{
+"ko": "essere\t~이다",
+"it": "be"
+},
+{
+"ko": "di\t~의(소유·소속)",
+"it": "of"
+},
+{
+"ko": "non\t~아니다(부정)",
+"it": "not"
+},
+{
+"ko": "uno\t하나 · 어떤(부정관사)",
+"it": "one, a"
+},
+{
+"ko": "che\t~라는 것 · 무엇",
+"it": "that, what"
+},
+{
+"ko": "a\t~에 · ~로",
+"it": "at, to"
+},
+{
+"ko": "avere\t가지다",
+"it": "have"
+},
+{
+"ko": "e\t그리고",
+"it": "and"
+},
+{
+"ko": "fare\t하다",
+"it": "do"
+},
+{
+"ko": "in\t~안에",
+"it": "in"
+},
+{
+"ko": "mi\t나를 · 나에게",
+"it": "me"
+},
+{
+"ko": "per\t~을 위해",
+"it": "for"
+},
+{
+"ko": "ma\t그러나",
+"it": "but"
+},
+{
+"ko": "ci\t우리를 · 우리에게 · 거기에",
+"it": "us, there"
+},
+{
+"ko": "andare\t가다",
+"it": "go"
+},
+{
+"ko": "da\t~로부터",
+"it": "from"
+},
+{
+"ko": "dire\t말하다(~라고)",
+"it": "say"
+},
+{
+"ko": "io\t나",
+"it": "I"
+},
+{
+"ko": "questo\t이것 · 이",
+"it": "this"
+},
+{
+"ko": "no\t아니요",
+"it": "no"
+},
+{
+"ko": "ti\t너에게",
+"it": "you"
+},
+{
+"ko": "volere\t원하다",
+"it": "want"
+},
+{
+"ko": "si\t자기 자신(재귀) · 사람들은",
+"it": "oneself"
+},
+{
+"ko": "con\t~와 함께",
+"it": "with"
+},
+{
+"ko": "mio\t나의",
+"it": "my"
+},
+{
+"ko": "come\t~처럼 · 어떻게",
+"it": "like, how"
+},
+{
+"ko": "cosa\t것 · 무엇",
+"it": "thing"
+},
+{
+"ko": "tutto\t모든 것 · 모두",
+"it": "all, everything"
+},
+{
+"ko": "sapere\t알다(사실 · 방법)",
+"it": "know (a fact), know how"
+},
+{
+"ko": "stare\t있다 · 지내다",
+"it": "stay, be"
+},
+{
+"ko": "dovere\t해야 하다",
+"it": "must"
+},
+{
+"ko": "se\t만약 ~라면",
+"it": "if"
+},
+{
+"ko": "potere\t~할 수 있다",
+"it": "can"
+},
+{
+"ko": "sì\t네",
+"it": "yes"
+},
+{
+"ko": "quello\t저것 · 저",
+"it": "that"
+},
+{
+"ko": "vedere\t보다(눈에 보이다)",
+"it": "see"
+},
+{
+"ko": "tu\t너",
+"it": "you"
+},
+{
+"ko": "perché\t왜 · ~때문에",
+"it": "why, because"
+},
+{
+"ko": "me\t나(강조할 때)",
+"it": "me"
+},
+{
+"ko": "bene\t잘",
+"it": "well"
+},
+{
+"ko": "più\t더",
+"it": "more"
+},
+{
+"ko": "venire\t오다",
+"it": "come"
+},
+{
+"ko": "qui\t여기",
+"it": "here"
+},
+{
+"ko": "lei\t그녀",
+"it": "she"
+},
+{
+"ko": "te\t너(강조할 때)",
+"it": "you"
+},
+{
+"ko": "tuo\t너의",
+"it": "your"
+},
+{
+"ko": "suo\t그의 · 그녀의",
+"it": "his, her"
+},
+{
+"ko": "anche\t또한",
+"it": "also"
+},
+{
+"ko": "così\t그렇게",
+"it": "so"
+},
+{
+"ko": "solo\t오직",
+"it": "only"
+},
+{
+"ko": "su\t~위에",
+"it": "on"
+},
+{
+"ko": "chi\t누구",
+"it": "who"
+},
+{
+"ko": "signore\t아저씨 · ~씨(남자)",
+"it": "sir, Mr."
+},
+{
+"ko": "lo\t그것을 · 그를",
+"it": "it, him"
+},
+{
+"ko": "dove\t어디",
+"it": "where"
+},
+{
+"ko": "quando\t언제",
+"it": "when"
+},
+{
+"ko": "dare\t주다",
+"it": "give"
+},
+{
+"ko": "niente\t아무것도",
+"it": "nothing"
+},
+{
+"ko": "grazie\t감사합니다",
+"it": "thanks"
+},
+{
+"ko": "bello\t아름다운",
+"it": "beautiful"
+},
+{
+"ko": "allora\t그러면",
+"it": "then"
+},
+{
+"ko": "ora\t지금",
+"it": "now"
+},
+{
+"ko": "capire\t이해하다",
+"it": "understand"
+},
+{
+"ko": "parlare\t말하다(이야기하다)",
+"it": "speak, talk"
+},
+{
+"ko": "sentire\t듣다 · 느끼다",
+"it": "hear, feel"
+},
+{
+"ko": "pensare\t생각하다",
+"it": "think"
+},
+{
+"ko": "molto\t매우 · 많이",
+"it": "very, much"
+},
+{
+"ko": "lui\t그",
+"it": "he"
+},
+{
+"ko": "prendere\t잡다 · 가져가다 · 타다",
+"it": "take"
+},
+{
+"ko": "mai\t결코 · 한 번도",
+"it": "never, ever"
+},
+{
+"ko": "noi\t우리",
+"it": "we"
+},
+{
+"ko": "casa\t집",
+"it": "house"
+},
+{
+"ko": "piacere\t기쁨 · 만나서 반가워요",
+"it": "pleasure"
+},
+{
+"ko": "sempre\t항상",
+"it": "always"
+},
+{
+"ko": "guardare\t보다(바라보다)",
+"it": "look at, watch"
+},
+{
+"ko": "due\t둘",
+"it": "two"
+},
+{
+"ko": "poi\t그 다음에",
+"it": "then"
+},
+{
+"ko": "o\t또는",
+"it": "or"
+},
+{
+"ko": "eh\t응? · 그렇지",
+"it": "eh"
+},
+{
+"ko": "lasciare\t두고 가다 · 놓아두다",
+"it": "leave, let"
+},
+{
+"ko": "scusare\t용서하다 · 실례합니다(scusi)",
+"it": "excuse"
+},
+{
+"ko": "portare\t가져가다 · 데려가다",
+"it": "bring, carry"
+},
+{
+"ko": "vi\t너희를 · 너희에게",
+"it": "you (plural)"
+},
+{
+"ko": "ciao\t안녕(만날 때 · 헤어질 때)",
+"it": "hi, bye"
+},
+{
+"ko": "voi\t너희",
+"it": "you"
+},
+{
+"ko": "mettere\t놓다",
+"it": "put"
+},
+{
+"ko": "ah\t아",
+"it": "ah"
+},
+{
+"ko": "altro\t다른",
+"it": "other"
+},
+{
+"ko": "prima\t먼저",
+"it": "before"
+},
+{
+"ko": "tanto\t그렇게 많이",
+"it": "so much"
+},
+{
+"ko": "trovare\t찾아내다",
+"it": "find"
+},
+{
+"ko": "certo\t확실한 · 물론",
+"it": "certain, of course"
+},
+{
+"ko": "figlio\t아들",
+"it": "son"
+},
+{
+"ko": "vero\t진짜의 · 사실인",
+"it": "true"
+},
+{
+"ko": "ragazzo\t소년 · 남자아이",
+"it": "boy"
+},
+{
+"ko": "ancora\t아직 · 또",
+"it": "still, again"
+},
+{
+"ko": "adesso\t지금",
+"it": "now"
+},
+{
+"ko": "via\t길 · 저리(가 버려)",
+"it": "street, away"
+},
+{
+"ko": "nostro\t우리의",
+"it": "our"
+},
+{
+"ko": "po'\t조금(un po')",
+"it": "a bit"
+},
+{
+"ko": "credere\t믿다 · ~라고 생각하다",
+"it": "believe"
+},
+{
+"ko": "qua\t여기",
+"it": "here"
+},
+{
+"ko": "volta\t번(횟수)",
+"it": "time (once, twice)"
+},
+{
+"ko": "ecco\t여기 있다",
+"it": "here is"
+},
+{
+"ko": "quanto\t얼마나",
+"it": "how much"
+},
+{
+"ko": "aspettare\t기다리다",
+"it": "wait"
+},
+{
+"ko": "giorno\t날",
+"it": "day"
+},
+{
+"ko": "padre\t아버지",
+"it": "father"
+},
+{
+"ko": "chiamare\t부르다",
+"it": "call"
+},
+{
+"ko": "tornare\t돌아오다",
+"it": "return"
+},
+{
+"ko": "anno\t해(년)",
+"it": "year"
+},
+{
+"ko": "uomo\t남자",
+"it": "man"
+},
+{
+"ko": "nessuno\t아무도",
+"it": "nobody"
+},
+{
+"ko": "oh\t오",
+"it": "oh"
+},
+{
+"ko": "li\t그들을 · 거기",
+"it": "them"
+},
+{
+"ko": "già\t이미",
+"it": "already"
+},
+{
+"ko": "morire\t죽다",
+"it": "die"
+},
+{
+"ko": "arrivare\t도착하다",
+"it": "arrive"
+},
+{
+"ko": "conoscere\t알다(사람 · 장소)",
+"it": "know (a person, a place)"
+},
+{
+"ko": "donna\t여자",
+"it": "woman"
+},
+{
+"ko": "tempo\t시간 · 날씨",
+"it": "time, weather"
+},
+{
+"ko": "male\t나쁘게 · 아픔",
+"it": "badly"
+},
+{
+"ko": "vita\t삶",
+"it": "life"
+},
+{
+"ko": "amico\t친구",
+"it": "friend"
+},
+{
+"ko": "proprio\t바로 · 정말로",
+"it": "really, just"
+},
+{
+"ko": "però\t그러나",
+"it": "however"
+},
+{
+"ko": "chiedere\t묻다 · 부탁하다",
+"it": "ask"
+},
+{
+"ko": "qualcosa\t무언가",
+"it": "something"
+},
+{
+"ko": "pregare\t기도하다 · 부탁하다",
+"it": "pray, beg"
+},
+{
+"ko": "bravo\t잘하는 · 훌륭한",
+"it": "good, skilled"
+},
+{
+"ko": "ce\t우리에게(ci 의 바뀐 꼴) · 거기에",
+"it": "us, there"
+},
+{
+"ko": "mamma\t엄마",
+"it": "mother"
+},
+{
+"ko": "loro\t그들",
+"it": "they"
+},
+{
+"ko": "forse\t아마",
+"it": "maybe"
+},
+{
+"ko": "vostro\t너희의",
+"it": "your"
+},
+{
+"ko": "buono\t좋은 · 맛있는",
+"it": "good"
+},
+{
+"ko": "dopo\t~후에",
+"it": "after"
+},
+{
+"ko": "cercare\t찾아보다",
+"it": "look for"
+},
+{
+"ko": "grande\t큰",
+"it": "big"
+},
+{
+"ko": "senza\t~없이",
+"it": "without"
+},
+{
+"ko": "finire\t끝내다",
+"it": "finish"
+},
+{
+"ko": "meglio\t더 낫게",
+"it": "better"
+},
+{
+"ko": "sembrare\t~처럼 보이다",
+"it": "seem"
+},
+{
+"ko": "bastare\t충분하다",
+"it": "suffice"
+},
+{
+"ko": "bambino\t아이",
+"it": "child"
+},
+{
+"ko": "mano\t손",
+"it": "hand"
+},
+{
+"ko": "posto\t자리",
+"it": "place"
+},
+{
+"ko": "parte\t부분",
+"it": "part"
+},
+{
+"ko": "musica\t음악",
+"it": "music"
+},
+{
+"ko": "perdere\t잃다",
+"it": "lose"
+},
+{
+"ko": "troppo\t너무",
+"it": "too much"
+},
+{
+"ko": "fuori\t밖에",
+"it": "outside"
+},
+{
+"ko": "subito\t즉시",
+"it": "immediately"
+},
+{
+"ko": "lavoro\t일 · 직장",
+"it": "work, job"
+},
+{
+"ko": "tenere\t잡고 있다",
+"it": "hold"
+},
+{
+"ko": "pure\t~도 · 역시",
+"it": "also"
+},
+{
+"ko": "pronto\t준비된",
+"it": "ready"
+},
+{
+"ko": "papà\t아빠",
+"it": "dad"
+},
+{
+"ko": "stesso\t같은",
+"it": "same"
+},
+{
+"ko": "momento\t순간",
+"it": "moment"
+},
+{
+"ko": "buongiorno\t안녕하세요(아침 · 낮)",
+"it": "good morning"
+},
+{
+"ko": "quale\t어느",
+"it": "which"
+},
+{
+"ko": "tre\t셋",
+"it": "three"
+},
+{
+"ko": "soldo\t돈",
+"it": "money"
+},
+{
+"ko": "oggi\t오늘",
+"it": "today"
+},
+{
+"ko": "mangiare\t먹다",
+"it": "eat"
+},
+{
+"ko": "madre\t어머니",
+"it": "mother"
+},
+{
+"ko": "tra\t~사이에 · ~뒤에(시간)",
+"it": "between, in (time)"
+},
+{
+"ko": "lì\t저기",
+"it": "there"
+},
+{
+"ko": "moglie\t아내",
+"it": "wife"
+},
+{
+"ko": "bere\t마시다",
+"it": "drink"
+},
+{
+"ko": "domani\t내일",
+"it": "tomorrow"
+},
+{
+"ko": "nuovo\t새로운",
+"it": "new"
+},
+{
+"ko": "dio\t신",
+"it": "god"
+},
+{
+"ko": "amore\t사랑",
+"it": "love"
+},
+{
+"ko": "insieme\t함께",
+"it": "together"
+},
+{
+"ko": "paura\t두려움",
+"it": "fear"
+},
+{
+"ko": "qualcuno\t누군가",
+"it": "someone"
+},
+{
+"ko": "caro\t사랑하는 · 비싼",
+"it": "dear, expensive"
+},
+{
+"ko": "persona\t사람",
+"it": "person"
+},
+{
+"ko": "succedere\t일어나다",
+"it": "happen"
+},
+{
+"ko": "provare\t해 보다 · 느끼다",
+"it": "try, feel"
+},
+{
+"ko": "poco\t조금 · 적게",
+"it": "little"
+},
+{
+"ko": "passare\t지나가다 · 보내다(시간)",
+"it": "pass, spend (time)"
+},
+{
+"ko": "leggere\t읽다",
+"it": "read"
+},
+{
+"ko": "ogni\t모든",
+"it": "every"
+},
+{
+"ko": "entrare\t들어가다",
+"it": "enter"
+},
+{
+"ko": "bisogno\t필요",
+"it": "need"
+},
+{
+"ko": "successo\t성공",
+"it": "success"
+},
+{
+"ko": "là\t저기",
+"it": "there"
+},
+{
+"ko": "qualche\t몇몇의 · 어떤",
+"it": "some"
+},
+{
+"ko": "dottore\t의사 · 선생님(호칭)",
+"it": "doctor"
+},
+{
+"ko": "invece\t~대신에 · 반면에",
+"it": "instead"
+},
+{
+"ko": "dormire\t자다",
+"it": "sleep"
+},
+{
+"ko": "servire\t필요하다 · 시중들다",
+"it": "be needed, serve"
+},
+{
+"ko": "sicuro\t확실한",
+"it": "sure"
+},
+{
+"ko": "davvero\t정말",
+"it": "really"
+},
+{
+"ko": "notte\t밤",
+"it": "night"
+},
+{
+"ko": "forza\t힘 · 힘내!",
+"it": "strength, come on!"
+},
+{
+"ko": "ricordare\t기억하다",
+"it": "remember"
+},
+{
+"ko": "dentro\t안에",
+"it": "inside"
+},
+{
+"ko": "avanti\t앞으로 · 들어오세요",
+"it": "forward, come in"
+},
+{
+"ko": "nome\t이름",
+"it": "name"
+},
+{
+"ko": "testa\t머리",
+"it": "head"
+},
+{
+"ko": "presto\t일찍 · 곧",
+"it": "early, soon"
+},
+{
+"ko": "ridere\t웃다",
+"it": "laugh"
+},
+{
+"ko": "ehi\t이봐",
+"it": "hey"
+},
+{
+"ko": "secondo\t~에 따르면 · 두 번째",
+"it": "according to, second"
+},
+{
+"ko": "pagare\t지불하다",
+"it": "pay"
+},
+{
+"ko": "favore\t호의",
+"it": "favor"
+},
+{
+"ko": "riuscire\t해내다 · 성공하다",
+"it": "manage, succeed"
+},
+{
+"ko": "gente\t사람들",
+"it": "people"
+},
+{
+"ko": "lavorare\t일하다",
+"it": "work"
+},
+{
+"ko": "scrivere\t쓰다(글을)",
+"it": "write"
+},
+{
+"ko": "beh\t뭐 · 글쎄",
+"it": "well"
+},
+{
+"ko": "ragione\t이유 · 옳음",
+"it": "reason, right"
+},
+{
+"ko": "dispiacere\t유감이다 · 미안하다",
+"it": "be sorry"
+},
+{
+"ko": "piccolo\t작은",
+"it": "small"
+},
+{
+"ko": "uccidere\t죽이다",
+"it": "kill"
+},
+{
+"ko": "voce\t목소리",
+"it": "voice"
+},
+{
+"ko": "uscire\t나가다",
+"it": "go out"
+},
+{
+"ko": "parola\t단어",
+"it": "word"
+},
+{
+"ko": "amare\t사랑하다",
+"it": "love"
+},
+{
+"ko": "sotto\t~아래에",
+"it": "under"
+},
+{
+"ko": "cui\t~하는 그 사람 · 그것(관계대명사)",
+"it": "whom, which"
+},
+{
+"ko": "diventare\t되다",
+"it": "become"
+},
+{
+"ko": "morto\t죽은",
+"it": "dead"
+},
+{
+"ko": "permettere\t허락하다",
+"it": "allow"
+},
+{
+"ko": "aiutare\t돕다",
+"it": "help"
+},
+{
+"ko": "fratello\t남자 형제(오빠 · 형 · 남동생)",
+"it": "brother"
+},
+{
+"ko": "marito\t남편",
+"it": "husband"
+},
+{
+"ko": "mondo\t세계",
+"it": "world"
+},
+{
+"ko": "neanche\t~조차 않다",
+"it": "not even"
+},
+{
+"ko": "aprire\t열다",
+"it": "open"
+},
+{
+"ko": "problema\t문제",
+"it": "problem"
+},
+{
+"ko": "famiglia\t가족",
+"it": "family"
+},
+{
+"ko": "chiudere\t닫다",
+"it": "close"
+},
+{
+"ko": "quindi\t그러므로",
+"it": "therefore"
+},
+{
+"ko": "macchina\t자동차",
+"it": "car"
+},
+{
+"ko": "giusto\t옳은 · 맞는",
+"it": "right, correct"
+},
+{
+"ko": "piano\t천천히 · 계획 · 층",
+"it": "slowly, plan, floor"
+},
+{
+"ko": "mezzo\t절반 · 반의",
+"it": "half"
+},
+{
+"ko": "modo\t방법",
+"it": "way"
+},
+{
+"ko": "fermare\t멈추다",
+"it": "stop"
+},
+{
+"ko": "storia\t이야기 · 역사",
+"it": "story, history"
+},
+{
+"ko": "fino\t~까지",
+"it": "until"
+},
+{
+"ko": "restare\t머물다",
+"it": "stay"
+},
+{
+"ko": "vecchio\t늙은 · 오래된",
+"it": "old"
+},
+{
+"ko": "cambiare\t바꾸다",
+"it": "change"
+}
+]
