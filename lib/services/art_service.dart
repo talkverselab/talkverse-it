@@ -21,7 +21,7 @@ class ArtService {
 
   static const manifestUrl = 'https://auth.talkverse.uk/art/it/manifest';
   /// 회화 장면 컷(uk 세션 2026-11-02 개통): `GET …/art/it/scene/manifest?episode=<편id>` → items[{episode,cut,key_1168,key_584,w,h}], 그림 = base+key.
-  /// 컷 번호 N = A·B 대화 한 쌍(턴 2개)당 1장(N 은 1부터). 그림에는 말풍선·글자가 없고 앱이 얹는다.
+  /// 컷 번호는 1부터, 대사를 컷 수로 고르게 나눠 보인다([cutNo]). 그림에는 말풍선·글자가 없고 앱이 얹는다.
   static const sceneManifestUrl = 'https://auth.talkverse.uk/art/it/scene/manifest';
   final Map<String, Map<int, String>> _scene = {}; // 편id → {컷번호 → URL(584폭)}
   final Map<String, Future<void>> _sceneLoading = {};
@@ -64,17 +64,26 @@ class ArtService {
   static Set<String> wordsOf(String text) =>
       text.toLowerCase().split(RegExp(r'[^\p{L}\p{N}]+', unicode: true)).where((w) => w.isNotEmpty).toSet();
 
-  /// 편의 장면 컷 URL(턴 번호 1부터 → 컷 (num+1)~/2). 없으면 null. 편당 한 번만 받아 둔다(실패해도 조용히 null).
-  Future<String?> sceneCut(String episodeId, int turnNum, {bool large = false}) async {
-    final n = (turnNum + 1) ~/ 2;
+  /// 대사를 그 편의 컷 수로 고르게 나눈다(12-26 uk 공용 규칙): 줄 i(0부터)·전체 N줄·컷 C장 → 컷 `i*C ~/ N + 1`.
+  /// C 는 가장 큰 컷 번호. 8줄·4컷은 두 줄에 한 컷이고, 줄이 더 많아도 그림이 대사를 앞서가지 않는다.
+  static int cutNo(int turnNum, int total, int cuts) => ((turnNum - 1) * cuts ~/ total + 1).clamp(1, cuts);
+
+  /// 컷 목록에서 이 줄의 그림. 빠진 컷은 가장 가까운 컷(같으면 앞 컷). 목록이 비면 null.
+  static String? pickCut(Map<int, String> cuts, int turnNum, int total) {
+    if (cuts.isEmpty || total <= 0) return null;
+    final keys = cuts.keys.toList()..sort();
+    final n = cutNo(turnNum, total, keys.last);
+    return cuts[keys.reduce((a, b) => (a - n).abs() <= (b - n).abs() ? a : b)];
+  }
+
+  /// 편의 장면 컷 URL(줄 번호 1부터, `total` = 그 편의 줄 수). 없으면 null. 편당 한 번만 받아 둔다(실패해도 조용히 null).
+  Future<String?> sceneCut(String episodeId, int turnNum, {required int total, bool large = false}) async {
     // 학습자가 여자로 설정돼 있으면 여자판 컷(편id + '_f', 일본어앱 2026-11-03)을 먼저 — 없으면 기본 컷
     if (LearnerPrefs.gender.value == 'female') {
-      final f = await _sceneCuts('${episodeId}_f', large: large);
-      if (f[n] != null) return f[n];
+      final f = pickCut(await _sceneCuts('${episodeId}_f', large: large), turnNum, total);
+      if (f != null) return f;
     }
-    final cuts = await _sceneCuts(episodeId, large: large);
-    if (cuts.isEmpty) return null;
-    return cuts[n] ?? cuts[cuts.keys.reduce((a, b) => (a - n).abs() <= (b - n).abs() ? a : b)];
+    return pickCut(await _sceneCuts(episodeId, large: large), turnNum, total);
   }
 
   Future<Map<int, String>> _sceneCuts(String episodeId, {bool large = false}) async {
