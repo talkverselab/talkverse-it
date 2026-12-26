@@ -68,22 +68,27 @@ class ArtService {
   /// C 는 가장 큰 컷 번호. 8줄·4컷은 두 줄에 한 컷이고, 줄이 더 많아도 그림이 대사를 앞서가지 않는다.
   static int cutNo(int turnNum, int total, int cuts) => ((turnNum - 1) * cuts ~/ total + 1).clamp(1, cuts);
 
+  /// 그림이 앞부분만 있어 고르게 나누면 뜻이 어긋나는 편 — 두 줄에 한 컷을 지킨다(uk 12-26).
+  /// r5_life_b1: 14줄인데 그림 4장이 1~8줄. 5~7번 컷이 들어오면 두 방식이 같아지니 그때 뺀다.
+  static const twoLineEpisodes = {'r5_life_b1'};
+
   /// 컷 목록에서 이 줄의 그림. 빠진 컷은 가장 가까운 컷(같으면 앞 컷). 목록이 비면 null.
-  static String? pickCut(Map<int, String> cuts, int turnNum, int total) {
+  static String? pickCut(Map<int, String> cuts, int turnNum, int total, {bool twoLines = false}) {
     if (cuts.isEmpty || total <= 0) return null;
     final keys = cuts.keys.toList()..sort();
-    final n = cutNo(turnNum, total, keys.last);
+    final n = cutNo(turnNum, twoLines ? keys.last * 2 : total, keys.last);
     return cuts[keys.reduce((a, b) => (a - n).abs() <= (b - n).abs() ? a : b)];
   }
 
   /// 편의 장면 컷 URL(줄 번호 1부터, `total` = 그 편의 줄 수). 없으면 null. 편당 한 번만 받아 둔다(실패해도 조용히 null).
   Future<String?> sceneCut(String episodeId, int turnNum, {required int total, bool large = false}) async {
+    final twoLines = twoLineEpisodes.contains(episodeId);
     // 학습자가 여자로 설정돼 있으면 여자판 컷(편id + '_f', 일본어앱 2026-11-03)을 먼저 — 없으면 기본 컷
     if (LearnerPrefs.gender.value == 'female') {
-      final f = pickCut(await _sceneCuts('${episodeId}_f', large: large), turnNum, total);
+      final f = pickCut(await _sceneCuts('${episodeId}_f', large: large), turnNum, total, twoLines: twoLines);
       if (f != null) return f;
     }
-    return pickCut(await _sceneCuts(episodeId, large: large), turnNum, total);
+    return pickCut(await _sceneCuts(episodeId, large: large), turnNum, total, twoLines: twoLines);
   }
 
   Future<Map<int, String>> _sceneCuts(String episodeId, {bool large = false}) async {
