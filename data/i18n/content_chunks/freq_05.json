@@ -316,8 +316,8 @@
 "it": "table"
 },
 {
-"ko": "maledetto\t저주받은 · 빌어먹을",
-"it": "cursed · damned"
+"ko": "maledetto\t저주받은",
+"it": "cursed"
 },
 {
 "ko": "disturbare\t방해하다",
@@ -449,7 +449,7 @@
 },
 {
 "ko": "sesso\t성별",
-"it": "sex"
+"it": "gender (male or female)"
 },
 {
 "ko": "mentire\t거짓말하다",

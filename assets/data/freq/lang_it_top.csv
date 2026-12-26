@@ -772,7 +772,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr,en
 810,necessario,adj,,필요한,,,R5,,necessary
 811,incredibile,adj,,믿기 힘든,,,R5,,incredible
 812,combinare,verb,,꾸미다 · 저지르다,,,R5,,to arrange · to be up to
-813,accidente,noun,,뜻밖의 사고 · 이런!,,,R5,,accident · damn!
+813,accidente,noun,,뜻밖의 사고 · 이런!,,,R5,,accident · good heavens!
 814,distruggere,verb,,파괴하다,,,R5,,to destroy
 815,laggiù,adv,,저기 아래,,,R5,,down there
 816,mostro,noun,,괴물,,,R5,,monster
@@ -984,7 +984,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr,en
 1043,ordinare,verb,,주문하다,,,R5,,to order
 1044,ministro,noun,,장관,,,R5,,minister
 1045,vittoria,noun,,승리,,,R5,,victory
-1046,mannaggia,interj,,제기랄,,,R5,,damn
+1046,mannaggia,interj,,아이참 · 이런(속상할 때),,,R5,,darn · oh no
 1048,spiacere,verb,,유감이다 · 미안하다,,,R5,,to be sorry
 1049,baciare,verb,,키스하다,,,R5,,to kiss
 1050,dimostrare,verb,,증명하다,,,R5,,to prove
@@ -1078,7 +1078,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr,en
 1147,considerare,verb,,고려하다,,,R5,,to consider
 1148,naturale,adj,,자연의,,,R5,,natural
 1149,tavola,noun,,식탁,,,R5,,table
-1150,maledetto,adj,,저주받은 · 빌어먹을,,,R5,,cursed · damned
+1150,maledetto,adj,,저주받은,,,R5,,cursed
 1151,disturbare,verb,,방해하다,,,R5,,to disturb
 1152,immagine,noun,,이미지,,,R5,,image
 1153,commettere,verb,,저지르다,,,R5,,to commit
@@ -1111,7 +1111,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr,en
 1187,ricominciare,verb,,다시 시작하다,,,R5,,to restart
 1190,giurare,verb,,맹세하다,,,R5,,to swear
 1191,ferro,noun,,철 · 다리미,,,R5,,iron
-1192,sesso,noun,,성별,,,R5,,sex
+1192,sesso,noun,,성별,,,R5,,gender (male or female)
 1193,mentire,verb,,거짓말하다,,,R5,,"to lie, tell a lie"
 1194,sedia,noun,,의자,,,R5,,chair
 1196,differenza,noun,,차이,,,R5,,difference
@@ -1421,7 +1421,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr,en
 1544,medio,adj,,중간의,,,R5,,middle
 1545,completo,adj,,완전한 · 꽉 찬,,,R5,,complete · full
 1548,restituire,verb,,돌려주다,,,R5,,"to give back, return"
-1550,vergine,noun,,처녀,,,R5,,virgin
+1550,vergine,adj,,손대지 않은 · 순수한,,,R5,,untouched · pure
 1551,attacco,noun,,공격,,,R5,,attack
 1553,esperienza,noun,,경험,,,R5,,experience
 1556,impegnare,verb,,몰두시키다,,,R5,,"to occupy, engage"
@@ -1564,7 +1564,6 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr,en
 1713,privato,adj,,사적인,,,R5,,private
 1714,ginocchio,noun,,무릎,,,R5,,knee
 1716,cimitero,noun,,묘지,,,R5,,cemetery
-1718,sessuale,adj,,성적인,,,R5,,sexual
 1719,denunciare,verb,,신고하다 · 고발하다,,,R5,,to report (to the police)
 1720,follia,noun,,미친 짓,,,R5,,madness
 1721,tensione,noun,,긴장,,,R5,,tension
@@ -1760,7 +1759,6 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr,en
 1949,penna,noun,,펜,,,R5,,pen
 1950,corridoio,noun,,복도,,,R5,,corridor
 1951,augurare,verb,,기원하다,,,R5,,to wish
-1952,suicidio,noun,,자살,,,R5,,suicide
 1953,riparare,verb,,수리하다,,,R5,,to repair
 1954,protezione,noun,,보호,,,R5,,protection
 1955,giovedì,noun,,목요일,,,R5,,Thursday
@@ -1786,7 +1784,6 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr,en
 1980,violento,adj,,폭력적인,,,R5,,violent
 1981,vestito,noun,,옷 · 원피스,,,R5,,clothes · dress
 1982,assegno,noun,,수표,,,R5,,"check, cheque (bank)"
-1983,pipì,noun,,오줌,,,R5,,pee
 1984,centinaio,noun,,약 백,,,R5,,about a hundred
 1986,ditta,noun,,회사,,,R5,,company
 1987,piatto,noun,,접시 · 요리,,,R5,,plate · dish
@@ -2219,7 +2216,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr,en
 2488,laboratorio,noun,,실험실,,,,,laboratory
 2489,fornire,verb,,제공하다,,,,,to provide
 2490,est,noun,,동쪽,,,,,east
-2492,impiccare,verb,,교수형에 처하다,,,,,to hang
+2492,appendere,verb,,걸다 · 매달다(물건을),,,,,to hang (something)
 2493,Russia,noun,,러시아,,,,,Russia
 2494,resistenza,noun,,저항,,,,,resistance
 2496,guerriero,noun,,전사,,,,,warrior

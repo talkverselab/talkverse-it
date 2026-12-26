@@ -41,7 +41,7 @@ void main() {
     expect({for (final r in body) r[1]}.length, body.length);
     expect(body.where((r) => r.length != 10 || '${r[4]}'.trim().isEmpty || '${r[9]}'.trim().isEmpty), isEmpty);
     final words = {for (final r in body) '${r[1]}'};
-    expect(words.intersection({'merda', 'idiota', 'cazzo', 'stronzo', 'puttana', 'giovanni', 'maria', 'puo', 'faccio'}), isEmpty);
+    expect(words.intersection({'merda', 'idiota', 'cazzo', 'stronzo', 'puttana', 'giovanni', 'maria', 'puo', 'faccio', 'suicidio', 'impiccare', 'sessuale'}), isEmpty);
     expect(words.containsAll({'essere', 'casa', 'Roma', "po'", 'vacca', 'porco'}), isTrue);
   });
 

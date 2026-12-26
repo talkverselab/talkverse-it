@@ -1,17 +1,5 @@
 [
 {
-"ko": "sasso\t돌",
-"it": "stone"
-},
-{
-"ko": "Europa\t유럽",
-"it": "Europe"
-},
-{
-"ko": "orgoglioso\t자랑스러운",
-"it": "proud"
-},
-{
 "ko": "cima\t꼭대기",
 "it": "top"
 },
@@ -880,8 +868,8 @@
 "it": "east"
 },
 {
-"ko": "impiccare\t교수형에 처하다",
-"it": "to hang"
+"ko": "appendere\t걸다 · 매달다(물건을)",
+"it": "to hang (something)"
 },
 {
 "ko": "Russia\t러시아",

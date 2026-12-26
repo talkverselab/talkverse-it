@@ -1,9 +1,5 @@
 [
 {
-"ko": "patente\t운전면허증",
-"it": "driving licence"
-},
-{
 "ko": "richiedere\t요청하다",
 "it": "to request"
 },
@@ -42,10 +38,6 @@
 {
 "ko": "augurare\t기원하다",
 "it": "to wish"
-},
-{
-"ko": "suicidio\t자살",
-"it": "suicide"
 },
 {
 "ko": "riparare\t수리하다",
@@ -146,10 +138,6 @@
 {
 "ko": "assegno\t수표",
 "it": "check, cheque (bank)"
-},
-{
-"ko": "pipì\t오줌",
-"it": "pee"
 },
 {
 "ko": "centinaio\t약 백",
@@ -998,5 +986,17 @@
 {
 "ko": "coincidenza\t우연",
 "it": "coincidence"
+},
+{
+"ko": "sasso\t돌",
+"it": "stone"
+},
+{
+"ko": "Europa\t유럽",
+"it": "Europe"
+},
+{
+"ko": "orgoglioso\t자랑스러운",
+"it": "proud"
 }
 ]

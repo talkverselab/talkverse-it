@@ -260,10 +260,6 @@
 "it": "cemetery"
 },
 {
-"ko": "sessuale\t성적인",
-"it": "sexual"
-},
-{
 "ko": "denunciare\t신고하다 · 고발하다",
 "it": "to report (to the police)"
 },
@@ -998,5 +994,9 @@
 {
 "ko": "frutto\t열매 · 과일",
 "it": "fruit"
+},
+{
+"ko": "patente\t운전면허증",
+"it": "driving licence"
 }
 ]
